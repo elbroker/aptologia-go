@@ -1,0 +1,7 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/madrid,ciudad,madrid,Madrid,,0.0502,0.0595,0.0186,538,27
+bajas-precio-venta/madrid/apartamentos,ciudad,madrid,Madrid,apartamentos,0.0540,0.0595,0.0194,463,25
+bajas-precio-venta/madrid/3-habitaciones,ciudad,madrid,Madrid,3-habitaciones,0.0628,0.0595,0.0226,398,25
+bajas-precio-venta/madrid/estrato-3,ciudad,madrid,Madrid,estrato-3,0.0417,0.0294,0.0125,240,10
+bajas-precio-venta/madrid/estrato-4,ciudad,madrid,Madrid,estrato-4,0.0652,0.0601,0.0304,230,15
+bajas-precio-venta/madrid/la-prosperidad,barrio,madrid/la-prosperidad,La Prosperidad,,0.0431,0.0610,0.0259,232,10

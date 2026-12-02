@@ -1,0 +1,16 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-piso-alto/pereira,ciudad,pereira,Pereira,,0.0884,0.5421,2900000,2700000,1378,747,631
+prima-piso-alto/pereira/apartamentos,ciudad,pereira,Pereira,apartamentos,0.0884,0.5421,2900000,2700000,1378,747,631
+prima-piso-alto/pereira/2-habitaciones,ciudad,pereira,Pereira,2-habitaciones,-0.0189,0.5549,2600000,2600000,474,263,211
+prima-piso-alto/pereira/3-habitaciones,ciudad,pereira,Pereira,3-habitaciones,0.0884,0.5379,3300000,2850000,779,419,360
+prima-piso-alto/pereira/estrato-4,ciudad,pereira,Pereira,estrato-4,0.0323,0.6000,1700000,1700000,175,105,70
+prima-piso-alto/pereira/estrato-5,ciudad,pereira,Pereira,estrato-5,0.0294,0.5767,2500000,2200000,352,203,149
+prima-piso-alto/pereira/estrato-6,ciudad,pereira,Pereira,estrato-6,0.0627,0.5161,3500000,3100000,806,416,390
+prima-piso-alto/pereira/los-alpes,barrio,pereira/los-alpes,Los Alpes,,0.2207,0.4607,3550000,2850000,89,41,48
+prima-piso-alto/pereira/los-alamos,barrio,pereira/los-alamos,Los Alamos,,0.1563,0.5000,3500000,3500000,54,27,27
+prima-piso-alto/pereira/pinares-alto,barrio,pereira/pinares-alto,Pinares Alto,,0.1029,0.4200,4800000,5000000,50,21,29
+prima-piso-alto/pereira/alamos,barrio,pereira/alamos,Alamos,,0.1018,0.5302,2800000,2775000,149,79,70
+prima-piso-alto/pereira/pinares,barrio,pereira/pinares,Pinares,,0.0884,0.4950,3800000,3175000,301,149,152
+prima-piso-alto/pereira/galicia,barrio,pereira/galicia,Galicia,,0.0769,0.6444,2050000,1950000,90,58,32
+prima-piso-alto/pereira/condina,barrio,pereira/condina,Condina,,0.0469,0.6329,1750000,1600000,79,50,29
+prima-piso-alto/pereira/cerritos,barrio,pereira/cerritos,Cerritos,,0.0369,0.7143,4350000,4100000,154,110,44

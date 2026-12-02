@@ -1,0 +1,7 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/bello,ciudad,bello,Bello,,0.0257,0.0374,0.0166,2408,62
+bajas-precio-venta/bello/apartamentos,ciudad,bello,Bello,apartamentos,0.0257,0.0385,0.0160,2060,53
+bajas-precio-venta/bello/2-habitaciones,ciudad,bello,Bello,2-habitaciones,0.0364,0.0500,0.0260,577,21
+bajas-precio-venta/bello/3-habitaciones,ciudad,bello,Bello,3-habitaciones,0.0226,0.0378,0.0124,1372,31
+bajas-precio-venta/bello/estrato-3,ciudad,bello,Bello,estrato-3,0.0313,0.0355,0.0129,1085,34
+bajas-precio-venta/bello/estrato-4,ciudad,bello,Bello,estrato-4,0.0237,0.0378,0.0257,971,23

@@ -1,0 +1,26 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,Ibagué,Arkamónica,6040000,,,6040000,,,,,,4,7,34,
+2,Ibagué,Vergel,5270000,,,5270000,,,,,,5,6,43,
+3,Ibagué,Urbanización los Parrales,5010000,,,5010000,,,,,,4,3,54,
+4,Ibagué,Calambeo,5000000,,,5000000,,,,,,4,0,29,
+5,Ibagué,Cádiz,4940000,,,4940000,,,,,,4,4,25,
+6,Ibagué,El Jordán,4890000,1630000,22900,4890000,5.6,950000,2420000,57,0,2,79,45,38
+7,Ibagué,Varsovia,4890000,,,4890000,,,,,,4,3,44,
+8,Ibagué,La Samaria,4870000,1630000,25800,4870000,6.4,1180000,1870000,55,1.6,3,102,99,51
+9,Ibagué,Rincón de Piedra Pintada,4810000,,,4810000,,,,,,4,6,55,
+10,Ibagué,Villa Café,4810000,,,4810000,,,,,,,2,32,
+11,Ibagué,Mirolindo,4750000,1510000,21800,4750000,5.5,1090000,2210000,57,0,2,80,59,50
+12,Ibagué,Aparco,4680000,,,4680000,,,,,,4,12,33,
+13,Ibagué,Piedra Pintada,4560000,1860000,24200,4560000,6.4,1000000,2620000,58,0,2,72,45,34
+14,Ibagué,Loteo San Francisco Aparco,4380000,1970000,34200,4380000,9.4,1360000,3440000,61,0,4,91,28,34
+15,Ibagué,El Limonar,4380000,,,4380000,,,,,,,4,24,
+16,Ibagué,Hacienda Santa Cruz,4250000,1500000,23300,4250000,6.6,970000,2520000,63,1.6,2,102,56,70
+17,Ibagué,La Florida,4240000,2200000,28400,4240000,8,1260000,2550000,57,0,3,75,23,29
+18,Ibagué,Belén,4140000,,,4140000,,,,,,4,2,33,
+19,Ibagué,Arkaniza I,4130000,,,4130000,,,,,,,8,44,
+20,Ibagué,La Pola,3980000,,,3980000,,,,,,4,5,72,
+21,Ibagué,Picaleña y Mirolindo,3950000,1780000,27700,3950000,8.4,1340000,2350000,59,0,3,104,114,61
+22,Ibagué,Santa Helena,3870000,,,3870000,,,,,,4,2,45,
+23,Ibagué,Ambalá,3870000,,,3870000,,,,,,3,1,31,
+24,Ibagué,San Diego,3810000,,,3810000,,,,,,3,1,28,
+25,Ibagué,Santa Rita,3590000,,,3590000,,,,,,,5,26,

@@ -1,0 +1,9 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-mascotas/cali,ciudad,cali,Cali,,0.0667,0.0372,3000000,2000000,6044,225,5819
+prima-mascotas/cali/apartamentos,ciudad,cali,Cali,apartamentos,0.0357,0.0374,2800000,1800000,3934,147,3787
+prima-mascotas/cali/apartaestudios,ciudad,cali,Cali,apartaestudios,-0.2000,0.0443,2000000,1250000,1016,45,971
+prima-mascotas/cali/2-habitaciones,ciudad,cali,Cali,2-habitaciones,0.0000,0.0345,1500000,1500000,1478,51,1427
+prima-mascotas/cali/3-habitaciones,ciudad,cali,Cali,3-habitaciones,0.0694,0.0434,5300000,2500000,1635,71,1564
+prima-mascotas/cali/estrato-4,ciudad,cali,Cali,estrato-4,0.0333,0.0449,1515000,1600000,1246,56,1190
+prima-mascotas/cali/estrato-6,ciudad,cali,Cali,estrato-6,0.0714,0.0804,7900000,6950000,1169,94,1075
+prima-mascotas/cali/pance,barrio,cali/pance,Pance,,0.0667,0.0754,5750000,5000000,451,34,417

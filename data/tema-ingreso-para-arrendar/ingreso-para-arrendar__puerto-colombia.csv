@@ -1,0 +1,10 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/puerto-colombia,ciudad,puerto-colombia,Puerto Colombia,,8883333,5.07,2665000,665
+ingreso-para-arrendar/puerto-colombia/apartamentos,ciudad,puerto-colombia,Puerto Colombia,apartamentos,8166667,4.66,2450000,547
+ingreso-para-arrendar/puerto-colombia/casas,ciudad,puerto-colombia,Puerto Colombia,casas,30000000,17.13,9000000,112
+ingreso-para-arrendar/puerto-colombia/2-habitaciones,ciudad,puerto-colombia,Puerto Colombia,2-habitaciones,6000000,3.43,1800000,322
+ingreso-para-arrendar/puerto-colombia/3-habitaciones,ciudad,puerto-colombia,Puerto Colombia,3-habitaciones,11333333,6.47,3400000,195
+ingreso-para-arrendar/puerto-colombia/estrato-3,ciudad,puerto-colombia,Puerto Colombia,estrato-3,6000000,3.43,1800000,80
+ingreso-para-arrendar/puerto-colombia/estrato-4,ciudad,puerto-colombia,Puerto Colombia,estrato-4,9833333,5.62,2950000,54
+ingreso-para-arrendar/puerto-colombia/salgar,barrio,puerto-colombia/salgar,Salgar,,9666667,5.52,2900000,36
+ingreso-para-arrendar/puerto-colombia/sin-datos,barrio,puerto-colombia/sin-datos,Sin Datos,,8333333,4.76,2500000,49

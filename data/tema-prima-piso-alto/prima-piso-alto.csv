@@ -1,0 +1,209 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-piso-alto/armenia,ciudad,armenia,Armenia,,-0.2233,0.7759,2500000,2600000,299,232,67
+prima-piso-alto/armenia/apartamentos,ciudad,armenia,Armenia,apartamentos,-0.2233,0.7759,2500000,2600000,299,232,67
+prima-piso-alto/barranquilla,ciudad,barranquilla,Barranquilla,,0.1500,0.6124,3400000,2860000,2002,1226,776
+prima-piso-alto/barranquilla/1-habitacion,ciudad,barranquilla,Barranquilla,1-habitacion,0.2000,0.5677,2585000,2280000,192,109,83
+prima-piso-alto/barranquilla/2-habitaciones,ciudad,barranquilla,Barranquilla,2-habitaciones,0.0909,0.6252,2900000,1900000,699,437,262
+prima-piso-alto/barranquilla/3-habitaciones,ciudad,barranquilla,Barranquilla,3-habitaciones,0.1632,0.6087,4000000,3500000,1035,630,405
+prima-piso-alto/barranquilla/alameda-del-rio,barrio,barranquilla/alameda-del-rio,"Alameda del Rio, Barranquilla",,0.0179,0.6145,1500000,1400000,83,51,32
+prima-piso-alto/barranquilla/altos-de-riomar,barrio,barranquilla/altos-de-riomar,"Altos de Riomar, Barranquilla",,0.2500,0.4457,5300000,4300000,92,41,51
+prima-piso-alto/barranquilla/altos-del-prado,barrio,barranquilla/altos-del-prado,"Altos del Prado, Barranquilla",,0.1500,0.6547,4736000,3625000,139,91,48
+prima-piso-alto/barranquilla/apartamentos,ciudad,barranquilla,Barranquilla,apartamentos,0.1500,0.6124,3400000,2860000,2002,1226,776
+prima-piso-alto/barranquilla/ciudad-jardin,barrio,barranquilla/ciudad-jardin,"Ciudad Jardin, Barranquilla",,0.0383,0.6500,2550000,3000000,60,39,21
+prima-piso-alto/barranquilla/estrato-3,ciudad,barranquilla,Barranquilla,estrato-3,0.0526,0.6223,1700000,1400000,278,173,105
+prima-piso-alto/barranquilla/estrato-4,ciudad,barranquilla,Barranquilla,estrato-4,0.1519,0.6250,3000000,2400000,584,365,219
+prima-piso-alto/barranquilla/estrato-5,ciudad,barranquilla,Barranquilla,estrato-5,0.1200,0.6003,3700000,3050000,603,362,241
+prima-piso-alto/barranquilla/estrato-6,ciudad,barranquilla,Barranquilla,estrato-6,0.3284,0.6262,5600000,4200000,503,315,188
+prima-piso-alto/barranquilla/las-tres-avemarias,barrio,barranquilla/las-tres-avemarias,"Las Tres Avemarias, Barranquilla",,0.4070,0.5962,5900000,4300000,52,31,21
+prima-piso-alto/barranquilla/miramar,barrio,barranquilla/miramar,"Miramar, Barranquilla",,0.2727,0.7191,2500000,2000000,89,64,25
+prima-piso-alto/barranquilla/riomar,barrio,barranquilla/riomar,"Riomar, Barranquilla",,0.0444,0.6729,4600000,4300000,107,72,35
+prima-piso-alto/barranquilla/villa-campestre,barrio,barranquilla/villa-campestre,"Villa Campestre, Barranquilla",,-0.0933,0.7653,3400000,3500000,98,75,23
+prima-piso-alto/barranquilla/villa-country,barrio,barranquilla/villa-country,"Villa Country, Barranquilla",,0.0767,0.4200,3500000,3500000,50,21,29
+prima-piso-alto/barranquilla/villa-santos,barrio,barranquilla/villa-santos,"Villa Santos, Barranquilla",,0.3889,0.6111,4000000,3000000,144,88,56
+prima-piso-alto/bello,ciudad,bello,Bello,,0.1111,0.8463,2100000,1800000,657,556,101
+prima-piso-alto/bello/2-habitaciones,ciudad,bello,Bello,2-habitaciones,0.1111,0.7273,1900000,1700000,165,120,45
+prima-piso-alto/bello/3-habitaciones,ciudad,bello,Bello,3-habitaciones,0.0778,0.9055,2200000,2000000,476,431,45
+prima-piso-alto/bello/apartamentos,ciudad,bello,Bello,apartamentos,0.1111,0.8463,2100000,1800000,657,556,101
+prima-piso-alto/bello/estrato-3,ciudad,bello,Bello,estrato-3,0.0000,0.8075,1900000,1800000,348,281,67
+prima-piso-alto/bogota,ciudad,bogota,Bogotá,,0.2431,0.4838,4200000,3500000,8629,4175,4454
+prima-piso-alto/bogota/1-habitacion,ciudad,bogota,Bogotá,1-habitacion,0.1143,0.4844,2305000,2500000,2312,1120,1192
+prima-piso-alto/bogota/2-habitaciones,ciudad,bogota,Bogotá,2-habitaciones,0.2431,0.4703,2800000,3000000,2958,1391,1567
+prima-piso-alto/bogota/3-habitaciones,ciudad,bogota,Bogotá,3-habitaciones,0.3200,0.4782,10000000,6500000,2758,1319,1439
+prima-piso-alto/bogota/apartamentos,ciudad,bogota,Bogotá,apartamentos,0.2431,0.4838,4200000,3500000,8629,4175,4454
+prima-piso-alto/bogota/bella-suiza,barrio,bogota/bella-suiza,"Bella Suiza, Bogotá",,0.2395,0.4706,6250000,3850000,68,32,36
+prima-piso-alto/bogota/cabrera,barrio,bogota/cabrera,"Cabrera, Bogotá",,0.0353,0.6056,18000000,13350000,71,43,28
+prima-piso-alto/bogota/cedritos,barrio,bogota/cedritos,"Cedritos, Bogotá",,0.3714,0.4113,3200000,2500000,231,95,136
+prima-piso-alto/bogota/chapinero,barrio,bogota/chapinero,"Chapinero, Bogotá",,0.0624,0.5084,3580000,3071650,238,121,117
+prima-piso-alto/bogota/chapinero-alto,barrio,bogota/chapinero-alto,"Chapinero Alto, Bogotá",,0.0758,0.6019,3595000,3000000,103,62,41
+prima-piso-alto/bogota/chapinero-central,barrio,bogota/chapinero-central,"Chapinero Central, Bogotá",,0.1229,0.5400,2200000,1970000,50,27,23
+prima-piso-alto/bogota/chico,barrio,bogota/chico,"Chico, Bogotá",,0.3810,0.4586,11650000,6350000,266,122,144
+prima-piso-alto/bogota/chico-navarra,barrio,bogota/chico-navarra,"Chicó Navarra, Bogotá",,0.1028,0.2155,8500000,6000000,116,25,91
+prima-piso-alto/bogota/chico-norte,barrio,bogota/chico-norte,"Chico Norte, Bogotá",,0.2500,0.5088,6700000,5500000,452,230,222
+prima-piso-alto/bogota/chico-reservado,barrio,bogota/chico-reservado,"Chicó Reservado, Bogotá",,0.4214,0.4919,17000000,9238600,185,91,94
+prima-piso-alto/bogota/ciudad-salitre,barrio,bogota/ciudad-salitre,"Ciudad Salitre, Bogotá",,0.7091,0.6944,4000000,2775000,72,50,22
+prima-piso-alto/bogota/colina-campestre,barrio,bogota/colina-campestre,"Colina Campestre, Bogotá",,0.2333,0.6074,2200000,2300000,135,82,53
+prima-piso-alto/bogota/el-chico,barrio,bogota/el-chico,"El Chico, Bogotá",,0.3514,0.4158,8350000,7500000,101,42,59
+prima-piso-alto/bogota/el-nogal,barrio,bogota/el-nogal,"El Nogal, Bogotá",,0.0429,0.5000,10500000,8500000,116,58,58
+prima-piso-alto/bogota/el-redil,barrio,bogota/el-redil,"El Redil, Bogotá",,0.1250,0.6019,1200000,1100000,108,65,43
+prima-piso-alto/bogota/el-refugio,barrio,bogota/el-refugio,"El Refugio, Bogotá",,0.2188,0.6212,15500000,12000000,66,41,25
+prima-piso-alto/bogota/el-virrey,barrio,bogota/el-virrey,"El Virrey, Bogotá",,0.5238,0.5316,12450000,6850000,79,42,37
+prima-piso-alto/bogota/estrato-3,ciudad,bogota,Bogotá,estrato-3,0.1006,0.4726,1600000,1510000,1608,760,848
+prima-piso-alto/bogota/estrato-4,ciudad,bogota,Bogotá,estrato-4,0.1762,0.5614,2500000,2400000,2093,1175,918
+prima-piso-alto/bogota/estrato-5,ciudad,bogota,Bogotá,estrato-5,0.2308,0.4626,5777000,3600000,1070,495,575
+prima-piso-alto/bogota/estrato-6,ciudad,bogota,Bogotá,estrato-6,0.2500,0.4628,12500000,7500000,3548,1642,1906
+prima-piso-alto/bogota/fontibon,barrio,bogota/fontibon,"Fontibon, Bogotá",,-0.0968,0.7576,1400000,1600000,132,100,32
+prima-piso-alto/bogota/la-cabrera,barrio,bogota/la-cabrera,"La Cabrera, Bogotá",,0.2500,0.6985,18000000,12507000,272,190,82
+prima-piso-alto/bogota/la-calleja,barrio,bogota/la-calleja,"La Calleja, Bogotá",,-0.0353,0.4510,6400000,4550000,51,23,28
+prima-piso-alto/bogota/la-carolina,barrio,bogota/la-carolina,"La Carolina, Bogotá",,0.2943,0.3731,12000000,6000000,67,25,42
+prima-piso-alto/bogota/lagos-de-torca,barrio,bogota/lagos-de-torca,"Lagos de Torca, Bogotá",,0.0667,0.7700,1600000,1550000,100,77,23
+prima-piso-alto/bogota/los-rosales,barrio,bogota/los-rosales,"Los Rosales, Bogotá",,0.4783,0.4387,14000000,9500000,310,136,174
+prima-piso-alto/bogota/rosales,barrio,bogota/rosales,"Rosales, Bogotá",,0.2844,0.4792,10400000,10500000,96,46,50
+prima-piso-alto/bogota/san-patricio,barrio,bogota/san-patricio,"San Patricio, Bogotá",,0.0225,0.2603,4700000,5200000,73,19,54
+prima-piso-alto/bogota/santa-barbara,barrio,bogota/santa-barbara,"Santa Barbara, Bogotá",,0.1105,0.3507,6000000,4600000,211,74,137
+prima-piso-alto/bogota/santa-barbara-alta,barrio,bogota/santa-barbara-alta,"Santa Barbara Alta, Bogotá",,0.2000,0.4058,18000000,15000000,69,28,41
+prima-piso-alto/bogota/teusaquillo,barrio,bogota/teusaquillo,"Teusaquillo, Bogotá",,0.1892,0.4130,2400000,2900000,46,19,27
+prima-piso-alto/bucaramanga,ciudad,bucaramanga,Bucaramanga,,0.3929,0.5931,2850000,1600000,204,121,83
+prima-piso-alto/bucaramanga/3-habitaciones,ciudad,bucaramanga,Bucaramanga,3-habitaciones,0.3929,0.6190,2875000,1600000,126,78,48
+prima-piso-alto/bucaramanga/apartamentos,ciudad,bucaramanga,Bucaramanga,apartamentos,0.3929,0.5931,2850000,1600000,204,121,83
+prima-piso-alto/cali,ciudad,cali,Cali,,0.0345,0.4459,3000000,1550000,1164,519,645
+prima-piso-alto/cali/2-habitaciones,ciudad,cali,Cali,2-habitaciones,0.0968,0.4193,1800000,1250000,477,200,277
+prima-piso-alto/cali/3-habitaciones,ciudad,cali,Cali,3-habitaciones,-0.0678,0.5135,4900000,2200000,444,228,216
+prima-piso-alto/cali/apartamentos,ciudad,cali,Cali,apartamentos,0.0345,0.4459,3000000,1550000,1164,519,645
+prima-piso-alto/cali/bochalema,barrio,cali/bochalema,"Bochalema, Cali",,0.0333,0.6364,1750000,1550000,66,42,24
+prima-piso-alto/cali/estrato-4,ciudad,cali,Cali,estrato-4,0.0164,0.4933,1600000,1500000,373,184,189
+prima-piso-alto/cali/estrato-6,ciudad,cali,Cali,estrato-6,0.0500,0.6301,7500000,5000000,292,184,108
+prima-piso-alto/cali/pance,barrio,cali/pance,"Pance, Cali",,-0.0678,0.3514,5500000,4000000,74,26,48
+prima-piso-alto/cali/valle-del-lili,barrio,cali/valle-del-lili,"Valle del Lili, Cali",,0.0968,0.6875,1850000,1600000,80,55,25
+prima-piso-alto/cartagena,ciudad,cartagena,Cartagena,,0.2258,0.5412,4800000,3500000,861,466,395
+prima-piso-alto/cartagena/2-habitaciones,ciudad,cartagena,Cartagena,2-habitaciones,0.0222,0.4655,4500000,3200000,391,182,209
+prima-piso-alto/cartagena/3-habitaciones,ciudad,cartagena,Cartagena,3-habitaciones,0.5132,0.6779,6000000,4018500,298,202,96
+prima-piso-alto/cartagena/apartamentos,ciudad,cartagena,Cartagena,apartamentos,0.2258,0.5412,4800000,3500000,861,466,395
+prima-piso-alto/cartagena/bocagrande,barrio,cartagena/bocagrande,"Bocagrande, Cartagena",,0.6444,0.7935,5900000,4500000,92,73,19
+prima-piso-alto/cartagena/crespo,barrio,cartagena/crespo,"Crespo, Cartagena",,0.4188,0.6727,4500000,3350000,55,37,18
+prima-piso-alto/cartagena/estrato-5,ciudad,cartagena,Cartagena,estrato-5,0.1111,0.5698,4500000,3600000,358,204,154
+prima-piso-alto/cartagena/estrato-6,ciudad,cartagena,Cartagena,estrato-6,0.4048,0.6228,6500000,4500000,289,180,109
+prima-piso-alto/cartagena/la-boquilla,barrio,cartagena/la-boquilla,"La Boquilla, Cartagena",,0.0222,0.4906,4500000,4500000,53,26,27
+prima-piso-alto/cartagena/manga,barrio,cartagena/manga,"Manga, Cartagena",,0.2093,0.7978,6000000,3800000,89,71,18
+prima-piso-alto/chia,ciudad,chia,Chía,,-0.0357,0.3612,1650000,1800000,299,108,191
+prima-piso-alto/chia/apartamentos,ciudad,chia,Chía,apartamentos,-0.0357,0.3612,1650000,1800000,299,108,191
+prima-piso-alto/colombia,pais,colombia,Colombia,,0.1105,0.5960,3600000,2900000,34022,20278,13744
+prima-piso-alto/colombia/1-habitacion,pais,colombia,Colombia,1-habitacion,0.0952,0.4815,2635000,2500000,4210,2027,2183
+prima-piso-alto/colombia/2-habitaciones,pais,colombia,Colombia,2-habitaciones,0.0909,0.5747,3200000,2450000,12458,7160,5298
+prima-piso-alto/colombia/3-habitaciones,pais,colombia,Colombia,3-habitaciones,0.1125,0.6501,4000000,3500000,15574,10124,5450
+prima-piso-alto/colombia/apartamentos,pais,colombia,Colombia,apartamentos,0.1105,0.5960,3600000,2900000,34022,20278,13744
+prima-piso-alto/colombia/estrato-3,pais,colombia,Colombia,estrato-3,0.0606,0.4820,1800000,1600000,5591,2695,2896
+prima-piso-alto/colombia/estrato-4,pais,colombia,Colombia,estrato-4,0.1029,0.6444,2850000,2400000,9182,5917,3265
+prima-piso-alto/colombia/estrato-5,pais,colombia,Colombia,estrato-5,0.1111,0.6343,4200000,3600000,8218,5213,3005
+prima-piso-alto/colombia/estrato-6,pais,colombia,Colombia,estrato-6,0.1321,0.6092,6600000,6000000,9942,6057,3885
+prima-piso-alto/cucuta,ciudad,cucuta,Cúcuta,,0.2444,0.3827,1425000,1200000,162,62,100
+prima-piso-alto/cucuta/3-habitaciones,ciudad,cucuta,Cúcuta,3-habitaciones,0.2444,0.4216,1540000,1359000,102,43,59
+prima-piso-alto/cucuta/apartamentos,ciudad,cucuta,Cúcuta,apartamentos,0.2444,0.3827,1425000,1200000,162,62,100
+prima-piso-alto/envigado,ciudad,envigado,Envigado,,0.1071,0.6887,4500000,4000000,2759,1900,859
+prima-piso-alto/envigado/2-habitaciones,ciudad,envigado,Envigado,2-habitaciones,0.0476,0.7360,4300000,4000000,947,697,250
+prima-piso-alto/envigado/3-habitaciones,ciudad,envigado,Envigado,3-habitaciones,0.1519,0.6860,4500000,4000000,1640,1125,515
+prima-piso-alto/envigado/apartamentos,ciudad,envigado,Envigado,apartamentos,0.1071,0.6887,4500000,4000000,2759,1900,859
+prima-piso-alto/envigado/camino-verde,barrio,envigado/camino-verde,"Camino Verde, Envigado",,-0.0698,0.8361,3950000,4100000,122,102,20
+prima-piso-alto/envigado/cumbres,barrio,envigado/cumbres,"Cumbres, Envigado",,0.1519,0.6516,4300000,4025000,155,101,54
+prima-piso-alto/envigado/el-esmeraldal,barrio,envigado/el-esmeraldal,"El Esmeraldal, Envigado",,0.1111,0.8051,4300000,4200000,118,95,23
+prima-piso-alto/envigado/el-portal,barrio,envigado/el-portal,"El Portal, Envigado",,0.3000,0.5652,5200000,4000000,46,26,20
+prima-piso-alto/envigado/estrato-3,ciudad,envigado,Envigado,estrato-3,0.0476,0.2155,3150000,2800000,232,50,182
+prima-piso-alto/envigado/estrato-4,ciudad,envigado,Envigado,estrato-4,0.0441,0.7181,3600000,3800000,720,517,203
+prima-piso-alto/envigado/estrato-5,ciudad,envigado,Envigado,estrato-5,0.1546,0.7510,4600000,4500000,1522,1143,379
+prima-piso-alto/envigado/las-antillas,barrio,envigado/las-antillas,"Las Antillas, Envigado",,-0.1250,0.6769,3400000,3850000,65,44,21
+prima-piso-alto/envigado/loma-de-las-brujas,barrio,envigado/loma-de-las-brujas,"Loma de las Brujas, Envigado",,0.4865,0.7341,5700000,5500000,173,127,46
+prima-piso-alto/envigado/loma-del-escobero,barrio,envigado/loma-del-escobero,"Loma del Escobero, Envigado",,0.0476,0.6127,4600000,4200000,173,106,67
+prima-piso-alto/envigado/loma-del-esmeraldal,barrio,envigado/loma-del-esmeraldal,"Loma del Esmeraldal, Envigado",,0.3000,0.8544,4500000,4500000,158,135,23
+prima-piso-alto/envigado/mesa,barrio,envigado/mesa,"Mesa, Envigado",,0.0568,0.3684,4320000,4250000,57,21,36
+prima-piso-alto/envigado/zuniga,barrio,envigado/zuniga,"Zuñiga, Envigado",,-0.1154,0.7157,4800000,4000000,102,73,29
+prima-piso-alto/itagui,ciudad,itagui,Itagüí,,0.0370,0.7398,2800000,2400000,342,253,89
+prima-piso-alto/itagui/apartamentos,ciudad,itagui,Itagüí,apartamentos,0.0370,0.7398,2800000,2400000,342,253,89
+prima-piso-alto/la-estrella,ciudad,la-estrella,La Estrella,,-0.1000,0.8341,2600000,2300000,217,181,36
+prima-piso-alto/la-estrella/apartamentos,ciudad,la-estrella,La Estrella,apartamentos,-0.1000,0.8341,2600000,2300000,217,181,36
+prima-piso-alto/manizales,ciudad,manizales,Manizales,,0.1852,0.4505,2200000,1530000,222,100,122
+prima-piso-alto/manizales/apartamentos,ciudad,manizales,Manizales,apartamentos,0.1852,0.4505,2200000,1530000,222,100,122
+prima-piso-alto/medellin,ciudad,medellin,Medellín,,0.0648,0.6513,5000000,3500000,8606,5605,3001
+prima-piso-alto/medellin/1-habitacion,ciudad,medellin,Medellín,1-habitacion,0.0952,0.5503,4000000,3000000,736,405,331
+prima-piso-alto/medellin/2-habitaciones,ciudad,medellin,Medellín,2-habitaciones,0.0893,0.6241,4500000,2600000,3067,1914,1153
+prima-piso-alto/medellin/3-habitaciones,ciudad,medellin,Medellín,3-habitaciones,0.0395,0.7105,5400000,4200000,4180,2970,1210
+prima-piso-alto/medellin/alejandria,barrio,medellin/alejandria,"Alejandría, Medellín",,-0.0980,0.8205,6550000,6000000,117,96,21
+prima-piso-alto/medellin/altos-del-poblado,barrio,medellin/altos-del-poblado,"Altos del Poblado, Medellín",,-0.4900,0.8435,5100000,7000000,115,97,18
+prima-piso-alto/medellin/apartamentos,ciudad,medellin,Medellín,apartamentos,0.0648,0.6513,5000000,3500000,8606,5605,3001
+prima-piso-alto/medellin/belen,barrio,medellin/belen,"Belén, Medellín",,0.5730,0.6291,3300000,2600000,151,95,56
+prima-piso-alto/medellin/boston,barrio,medellin/boston,"Boston, Medellín",,0.2250,0.4462,2500000,1950000,65,29,36
+prima-piso-alto/medellin/calasanz,barrio,medellin/calasanz,"Calasanz, Medellín",,0.1034,0.6667,2700000,2700000,150,100,50
+prima-piso-alto/medellin/castropol,barrio,medellin/castropol,"Castropol, Medellín",,0.0566,0.8716,5500000,5250000,296,258,38
+prima-piso-alto/medellin/conquistadores,barrio,medellin/conquistadores,"Conquistadores, Medellín",,0.1899,0.4559,4300000,3300000,68,31,37
+prima-piso-alto/medellin/el-diamante-no-2,barrio,medellin/el-diamante-no-2,"El Diamante No. 2, Medellín",,0.0435,0.5849,5800000,5800000,53,31,22
+prima-piso-alto/medellin/el-poblado,barrio,medellin/el-poblado,"El Poblado, Medellín",,-0.0769,0.7131,6000000,5900000,1537,1096,441
+prima-piso-alto/medellin/el-tesoro,barrio,medellin/el-tesoro,"El Tesoro, Medellín",,0.0000,0.7723,8200000,7700000,224,173,51
+prima-piso-alto/medellin/estrato-3,ciudad,medellin,Medellín,estrato-3,0.1333,0.3742,2000000,1850000,783,293,490
+prima-piso-alto/medellin/estrato-4,ciudad,medellin,Medellín,estrato-4,0.1711,0.5273,3300000,2600000,1390,733,657
+prima-piso-alto/medellin/estrato-5,ciudad,medellin,Medellín,estrato-5,0.1556,0.6619,4500000,3700000,2591,1715,876
+prima-piso-alto/medellin/estrato-6,ciudad,medellin,Medellín,estrato-6,0.0109,0.7629,6500000,6500000,3674,2803,871
+prima-piso-alto/medellin/la-castellana,barrio,medellin/la-castellana,"La Castellana, Medellín",,-0.0366,0.2741,3950000,3300000,135,37,98
+prima-piso-alto/medellin/las-acacias,barrio,medellin/las-acacias,"Las Acacias, Medellín",,0.4722,0.4894,5300000,3050000,47,23,24
+prima-piso-alto/medellin/las-lomas,barrio,medellin/las-lomas,"Las Lomas, Medellín",,0.1724,0.6533,6500000,7400000,75,49,26
+prima-piso-alto/medellin/las-palmas,barrio,medellin/las-palmas,"Las Palmas, Medellín",,-0.3385,0.8466,4300000,3700000,189,160,29
+prima-piso-alto/medellin/laureles,barrio,medellin/laureles,"Laureles, Medellín",,0.1556,0.5381,5200000,3900000,420,226,194
+prima-piso-alto/medellin/loma-de-los-bernal,barrio,medellin/loma-de-los-bernal,"Loma de los Bernal, Medellín",,0.1125,0.6496,3500000,2900000,117,76,41
+prima-piso-alto/medellin/lorena,barrio,medellin/lorena,"Lorena, Medellín",,-0.0319,0.5238,5000000,3300000,63,33,30
+prima-piso-alto/medellin/los-balsos,barrio,medellin/los-balsos,"Los Balsos, Medellín",,0.1017,0.8507,6700000,6700000,268,228,40
+prima-piso-alto/medellin/los-naranjos,barrio,medellin/los-naranjos,"Los Naranjos, Medellín",,0.6216,0.5926,6500000,5550000,54,32,22
+prima-piso-alto/medellin/patio-bonito,barrio,medellin/patio-bonito,"Patio Bonito, Medellín",,0.0938,0.6883,4000000,4150000,77,53,24
+prima-piso-alto/medellin/poblado,barrio,medellin/poblado,"Poblado, Medellín",,-0.1852,0.8349,6000000,7500000,315,263,52
+prima-piso-alto/medellin/robledo,barrio,medellin/robledo,"Robledo, Medellín",,0.2500,0.6818,1900000,1600000,110,75,35
+prima-piso-alto/medellin/rodeo-alto,barrio,medellin/rodeo-alto,"Rodeo Alto, Medellín",,0.0000,0.5424,2400000,2400000,59,32,27
+prima-piso-alto/medellin/san-diego,barrio,medellin/san-diego,"San Diego, Medellín",,0.2105,0.5735,4000000,3200000,68,39,29
+prima-piso-alto/medellin/san-joaquin,barrio,medellin/san-joaquin,"San Joaquín, Medellín",,0.0208,0.2951,3300000,3200000,61,18,43
+prima-piso-alto/medellin/san-lucas,barrio,medellin/san-lucas,"San Lucas, Medellín",,0.0395,0.6061,7800000,7600000,132,80,52
+prima-piso-alto/medellin/santa-maria-de-los-angeles,barrio,medellin/santa-maria-de-los-angeles,"Santa María de los Ángeles, Medellín",,0.1750,0.7790,5500000,5350000,181,141,40
+prima-piso-alto/pereira,ciudad,pereira,Pereira,,0.0884,0.5421,2900000,2700000,1378,747,631
+prima-piso-alto/pereira/2-habitaciones,ciudad,pereira,Pereira,2-habitaciones,-0.0189,0.5549,2600000,2600000,474,263,211
+prima-piso-alto/pereira/3-habitaciones,ciudad,pereira,Pereira,3-habitaciones,0.0884,0.5379,3300000,2850000,779,419,360
+prima-piso-alto/pereira/alamos,barrio,pereira/alamos,"Alamos, Pereira",,0.1018,0.5302,2800000,2775000,149,79,70
+prima-piso-alto/pereira/apartamentos,ciudad,pereira,Pereira,apartamentos,0.0884,0.5421,2900000,2700000,1378,747,631
+prima-piso-alto/pereira/cerritos,barrio,pereira/cerritos,"Cerritos, Pereira",,0.0369,0.7143,4350000,4100000,154,110,44
+prima-piso-alto/pereira/condina,barrio,pereira/condina,"Condina, Pereira",,0.0469,0.6329,1750000,1600000,79,50,29
+prima-piso-alto/pereira/estrato-4,ciudad,pereira,Pereira,estrato-4,0.0323,0.6000,1700000,1700000,175,105,70
+prima-piso-alto/pereira/estrato-5,ciudad,pereira,Pereira,estrato-5,0.0294,0.5767,2500000,2200000,352,203,149
+prima-piso-alto/pereira/estrato-6,ciudad,pereira,Pereira,estrato-6,0.0627,0.5161,3500000,3100000,806,416,390
+prima-piso-alto/pereira/galicia,barrio,pereira/galicia,"Galicia, Pereira",,0.0769,0.6444,2050000,1950000,90,58,32
+prima-piso-alto/pereira/los-alamos,barrio,pereira/los-alamos,"Los Alamos, Pereira",,0.1563,0.5000,3500000,3500000,54,27,27
+prima-piso-alto/pereira/los-alpes,barrio,pereira/los-alpes,"Los Alpes, Pereira",,0.2207,0.4607,3550000,2850000,89,41,48
+prima-piso-alto/pereira/pinares,barrio,pereira/pinares,"Pinares, Pereira",,0.0884,0.4950,3800000,3175000,301,149,152
+prima-piso-alto/pereira/pinares-alto,barrio,pereira/pinares-alto,"Pinares Alto, Pereira",,0.1029,0.4200,4800000,5000000,50,21,29
+prima-piso-alto/rionegro,ciudad,rionegro,Rionegro,,0.0567,0.7075,2600000,2700000,1422,1006,416
+prima-piso-alto/rionegro/2-habitaciones,ciudad,rionegro,Rionegro,2-habitaciones,0.0588,0.6958,2600000,2600000,825,574,251
+prima-piso-alto/rionegro/3-habitaciones,ciudad,rionegro,Rionegro,3-habitaciones,0.0000,0.7641,2750000,2700000,513,392,121
+prima-piso-alto/rionegro/apartamentos,ciudad,rionegro,Rionegro,apartamentos,0.0567,0.7075,2600000,2700000,1422,1006,416
+prima-piso-alto/rionegro/barro-blanco,barrio,rionegro/barro-blanco,"Barro Blanco, Rionegro",,0.1200,0.8014,2900000,2625000,141,113,28
+prima-piso-alto/rionegro/el-porvenir,barrio,rionegro/el-porvenir,"El Porvenir, Rionegro",,0.3061,0.7989,2600000,2625000,179,143,36
+prima-piso-alto/rionegro/estrato-3,ciudad,rionegro,Rionegro,estrato-3,0.0294,0.5956,1650000,1700000,136,81,55
+prima-piso-alto/rionegro/estrato-4,ciudad,rionegro,Rionegro,estrato-4,0.1029,0.7235,2200000,1800000,510,369,141
+prima-piso-alto/rionegro/estrato-5,ciudad,rionegro,Rionegro,estrato-5,0.0182,0.7703,2800000,3100000,679,523,156
+prima-piso-alto/rionegro/fontibon,barrio,rionegro/fontibon,"Fontibon, Rionegro",,0.0588,0.6667,1800000,1700000,93,62,31
+prima-piso-alto/rionegro/llano-grande,barrio,rionegro/llano-grande,"Llano Grande, Rionegro",,-0.6778,0.3784,2700000,6650000,74,28,46
+prima-piso-alto/rionegro/san-antonio-de-pereira,barrio,rionegro/san-antonio-de-pereira,"San Antonio de Pereira, Rionegro",,0.0000,0.8176,2600000,2600000,159,130,29
+prima-piso-alto/sabaneta,ciudad,sabaneta,Sabaneta,,0.1000,0.8638,3100000,2600000,1917,1656,261
+prima-piso-alto/sabaneta/2-habitaciones,ciudad,sabaneta,Sabaneta,2-habitaciones,0.1599,0.8555,2900000,2200000,595,509,86
+prima-piso-alto/sabaneta/3-habitaciones,ciudad,sabaneta,Sabaneta,3-habitaciones,0.1000,0.8744,3200000,2700000,1258,1100,158
+prima-piso-alto/sabaneta/apartamentos,ciudad,sabaneta,Sabaneta,apartamentos,0.1000,0.8638,3100000,2600000,1917,1656,261
+prima-piso-alto/sabaneta/estrato-2,ciudad,sabaneta,Sabaneta,estrato-2,0.0500,0.6211,2100000,1950000,95,59,36
+prima-piso-alto/sabaneta/estrato-3,ciudad,sabaneta,Sabaneta,estrato-3,0.0411,0.7556,2600000,2200000,360,272,88
+prima-piso-alto/sabaneta/estrato-4,ciudad,sabaneta,Sabaneta,estrato-4,0.1333,0.9009,3200000,2850000,1352,1218,134
+prima-piso-alto/sabaneta/maria-auxiliadora,barrio,sabaneta/maria-auxiliadora,"Maria Auxiliadora, Sabaneta",,-0.0130,0.7255,2000000,2000000,102,74,28
+prima-piso-alto/sabaneta/monteazul,barrio,sabaneta/monteazul,"Monteazul, Sabaneta",,0.2037,0.6786,3125000,2700000,56,38,18
+prima-piso-alto/santa-marta,ciudad,santa-marta,Santa Marta,,0.0000,0.6320,3500000,2500000,519,328,191
+prima-piso-alto/santa-marta/1-habitacion,ciudad,santa-marta,Santa Marta,1-habitacion,0.0000,0.6393,2600000,2500000,183,117,66
+prima-piso-alto/santa-marta/2-habitaciones,ciudad,santa-marta,Santa Marta,2-habitaciones,0.0435,0.6040,3800000,2200000,202,122,80
+prima-piso-alto/santa-marta/3-habitaciones,ciudad,santa-marta,Santa Marta,3-habitaciones,0.6283,0.6508,5000000,2349500,126,82,44
+prima-piso-alto/santa-marta/apartamentos,ciudad,santa-marta,Santa Marta,apartamentos,0.0000,0.6320,3500000,2500000,519,328,191
+prima-piso-alto/santa-marta/bello-horizonte,barrio,santa-marta/bello-horizonte,"Bello Horizonte, Santa Marta",,0.0000,0.6970,4600000,3550000,66,46,20
+prima-piso-alto/santa-marta/estrato-6,ciudad,santa-marta,Santa Marta,estrato-6,0.0556,0.7000,3975000,3400000,280,196,84
+prima-piso-alto/soacha,ciudad,soacha,Soacha,,0.0588,0.4787,950000,880000,94,45,49
+prima-piso-alto/soacha/apartamentos,ciudad,soacha,Soacha,apartamentos,0.0588,0.4787,950000,880000,94,45,49
+prima-piso-alto/soacha/estrato-3,ciudad,soacha,Soacha,estrato-3,0.0588,0.4815,900000,865000,81,39,42
+prima-piso-alto/zipaquira,ciudad,zipaquira,Zipaquirá,,0.0400,0.5340,1300000,1000000,206,110,96
+prima-piso-alto/zipaquira/3-habitaciones,ciudad,zipaquira,Zipaquirá,3-habitaciones,0.0400,0.5525,1283500,1000000,181,100,81
+prima-piso-alto/zipaquira/apartamentos,ciudad,zipaquira,Zipaquirá,apartamentos,0.0400,0.5340,1300000,1000000,206,110,96
+prima-piso-alto/zipaquira/estrato-3,ciudad,zipaquira,Zipaquirá,estrato-3,0.0526,0.4688,1100000,950000,128,60,68

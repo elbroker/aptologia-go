@@ -1,0 +1,7 @@
+estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos
+administracion/soacha,ciudad,soacha,Soacha,,116788,0.1500,795000,202
+administracion/soacha/apartamentos,ciudad,soacha,Soacha,apartamentos,116500,0.1494,790000,191
+administracion/soacha/2-habitaciones,ciudad,soacha,Soacha,2-habitaciones,117000,0.1525,738500,88
+administracion/soacha/3-habitaciones,ciudad,soacha,Soacha,3-habitaciones,112800,0.1444,800000,103
+administracion/soacha/estrato-3,ciudad,soacha,Soacha,estrato-3,116788,0.1487,800000,164
+administracion/soacha/ciudad-verde,barrio,soacha/ciudad-verde,Ciudad Verde,,119063,0.1433,800000,58

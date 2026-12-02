@@ -1,0 +1,934 @@
+lugar,nivel,metrica,segmento,periodo,valor,n,fuente
+Bogotá,municipio,pisos-ponderados,,2026,2,39748,UAECD
+Samper,dentro de Bogotá,pisos-ponderados,,2026,14,13,UAECD
+Veracruz,dentro de Bogotá,pisos-ponderados,,2026,10,26,UAECD
+Ciudad Salitre Nor-Oriental,dentro de Bogotá,pisos-ponderados,,2026,10,13,UAECD
+Ciudad Salitre Sur-Oriental,dentro de Bogotá,pisos-ponderados,,2026,10,34,UAECD
+La Esperanza Norte,dentro de Bogotá,pisos-ponderados,,2026,9,26,UAECD
+Sagrado Corazon,dentro de Bogotá,pisos-ponderados,,2026,9,16,UAECD
+Salitre Occidental,dentro de Bogotá,pisos-ponderados,,2026,8,33,UAECD
+La Cabrera,dentro de Bogotá,pisos-ponderados,,2026,8,23,UAECD
+El Nogal,dentro de Bogotá,pisos-ponderados,,2026,7.5,20,UAECD
+Las Nieves,dentro de Bogotá,pisos-ponderados,,2026,7,35,UAECD
+La Capuchina,dentro de Bogotá,pisos-ponderados,,2026,7,24,UAECD
+La Esperanza Sur,dentro de Bogotá,pisos-ponderados,,2026,7,6,UAECD
+Terminal de Transportes,dentro de Bogotá,pisos-ponderados,,2026,7,11,UAECD
+Ciudad Hayuelos,dentro de Bogotá,pisos-ponderados,,2026,7,19,UAECD
+Las Acacias,dentro de Bogotá,pisos-ponderados,,2026,7,17,UAECD
+La Salle,dentro de Bogotá,pisos-ponderados,,2026,7,12,UAECD
+Los Rosales,dentro de Bogotá,pisos-ponderados,,2026,7,24,UAECD
+Bellavista,dentro de Bogotá,pisos-ponderados,,2026,7,31,UAECD
+Antiguo Country,dentro de Bogotá,pisos-ponderados,,2026,7,31,UAECD
+Chico Norte III Sector,dentro de Bogotá,pisos-ponderados,,2026,7,41,UAECD
+Country Club,dentro de Bogotá,pisos-ponderados,,2026,7,7,UAECD
+La Carolina,dentro de Bogotá,pisos-ponderados,,2026,7,22,UAECD
+Rincon del Chico,dentro de Bogotá,pisos-ponderados,,2026,7,27,UAECD
+Sucre,dentro de Bogotá,pisos-ponderados,,2026,6.5,18,UAECD
+El Refugio,dentro de Bogotá,pisos-ponderados,,2026,6.5,32,UAECD
+Ginebra,dentro de Bogotá,pisos-ponderados,,2026,6.5,12,UAECD
+Acacias Usaquen,dentro de Bogotá,pisos-ponderados,,2026,6.5,20,UAECD
+Bosque de Pinos I,dentro de Bogotá,pisos-ponderados,,2026,6.5,10,UAECD
+Atenas,dentro de Bogotá,pisos-ponderados,,2026,6.5,12,UAECD
+Atlanta,dentro de Bogotá,pisos-ponderados,,2026,6,7,UAECD
+La Alameda,dentro de Bogotá,pisos-ponderados,,2026,6,22,UAECD
+La Catedral,dentro de Bogotá,pisos-ponderados,,2026,6,33,UAECD
+Paulo VI,dentro de Bogotá,pisos-ponderados,,2026,6,10,UAECD
+El Dorado Industrial,dentro de Bogotá,pisos-ponderados,,2026,6,7,UAECD
+El Tintal Central,dentro de Bogotá,pisos-ponderados,,2026,6,21,UAECD
+Nuevo Techo,dentro de Bogotá,pisos-ponderados,,2026,6,15,UAECD
+Villa Alsacia,dentro de Bogotá,pisos-ponderados,,2026,6,9,UAECD
+Emaus,dentro de Bogotá,pisos-ponderados,,2026,6,13,UAECD
+Granada,dentro de Bogotá,pisos-ponderados,,2026,6,20,UAECD
+Bosque Calderon,dentro de Bogotá,pisos-ponderados,,2026,6,35,UAECD
+Pardo Rubio,dentro de Bogotá,pisos-ponderados,,2026,6,26,UAECD
+Marly,dentro de Bogotá,pisos-ponderados,,2026,6,30,UAECD
+Chapinero Norte,dentro de Bogotá,pisos-ponderados,,2026,6,28,UAECD
+Ingemar,dentro de Bogotá,pisos-ponderados,,2026,6,12,UAECD
+Chico Norte II Sector,dentro de Bogotá,pisos-ponderados,,2026,6,56,UAECD
+Porciuncula,dentro de Bogotá,pisos-ponderados,,2026,6,24,UAECD
+Chico Norte,dentro de Bogotá,pisos-ponderados,,2026,6,49,UAECD
+El Chico,dentro de Bogotá,pisos-ponderados,,2026,6,59,UAECD
+El Retiro,dentro de Bogotá,pisos-ponderados,,2026,6,20,UAECD
+Espartillal,dentro de Bogotá,pisos-ponderados,,2026,6,17,UAECD
+Lago Gaitan,dentro de Bogotá,pisos-ponderados,,2026,6,22,UAECD
+Bella Suiza,dentro de Bogotá,pisos-ponderados,,2026,6,35,UAECD
+Santa Bibiana,dentro de Bogotá,pisos-ponderados,,2026,6,50,UAECD
+Victoria Norte,dentro de Bogotá,pisos-ponderados,,2026,6,32,UAECD
+Mazuren,dentro de Bogotá,pisos-ponderados,,2026,6,16,UAECD
+El Plan,dentro de Bogotá,pisos-ponderados,,2026,6,22,UAECD
+Casablanca Suba,dentro de Bogotá,pisos-ponderados,,2026,6,7,UAECD
+San Diego,dentro de Bogotá,pisos-ponderados,,2026,5.5,22,UAECD
+Andes Norte,dentro de Bogotá,pisos-ponderados,,2026,5.5,18,UAECD
+Tunal Oriental,dentro de Bogotá,pisos-ponderados,,2026,5,34,UAECD
+Nicolas de Federman,dentro de Bogotá,pisos-ponderados,,2026,5,54,UAECD
+Metropolis,dentro de Bogotá,pisos-ponderados,,2026,5,11,UAECD
+Bochica,dentro de Bogotá,pisos-ponderados,,2026,5,25,UAECD
+El Cortijo,dentro de Bogotá,pisos-ponderados,,2026,5,19,UAECD
+Bochica II,dentro de Bogotá,pisos-ponderados,,2026,5,17,UAECD
+Gran America,dentro de Bogotá,pisos-ponderados,,2026,5,16,UAECD
+Tintala,dentro de Bogotá,pisos-ponderados,,2026,5,19,UAECD
+Palermo,dentro de Bogotá,pisos-ponderados,,2026,5,46,UAECD
+Belalcazar,dentro de Bogotá,pisos-ponderados,,2026,5,28,UAECD
+La Macarena,dentro de Bogotá,pisos-ponderados,,2026,5,24,UAECD
+Cataluna,dentro de Bogotá,pisos-ponderados,,2026,5,9,UAECD
+Chapinero Central,dentro de Bogotá,pisos-ponderados,,2026,5,39,UAECD
+La Calleja,dentro de Bogotá,pisos-ponderados,,2026,5,33,UAECD
+Santa Barbara Oriental,dentro de Bogotá,pisos-ponderados,,2026,5,30,UAECD
+Santa Barbara Central,dentro de Bogotá,pisos-ponderados,,2026,5,69,UAECD
+Molinos Norte,dentro de Bogotá,pisos-ponderados,,2026,5,51,UAECD
+Santa Barbara Occidental,dentro de Bogotá,pisos-ponderados,,2026,5,86,UAECD
+San Patricio,dentro de Bogotá,pisos-ponderados,,2026,5,59,UAECD
+Cedritos,dentro de Bogotá,pisos-ponderados,,2026,5,26,UAECD
+Britalia,dentro de Bogotá,pisos-ponderados,,2026,5,57,UAECD
+Iberia,dentro de Bogotá,pisos-ponderados,,2026,5,24,UAECD
+Puente Largo,dentro de Bogotá,pisos-ponderados,,2026,5,54,UAECD
+Pasadena,dentro de Bogotá,pisos-ponderados,,2026,5,20,UAECD
+Santa Helena,dentro de Bogotá,pisos-ponderados,,2026,5,13,UAECD
+Campanella,dentro de Bogotá,pisos-ponderados,,2026,5,11,UAECD
+Santa Teresa,dentro de Bogotá,pisos-ponderados,,2026,4.5,16,UAECD
+Cantagallo,dentro de Bogotá,pisos-ponderados,,2026,4.5,12,UAECD
+Casablanca,dentro de Bogotá,pisos-ponderados,,2026,4,40,UAECD
+Ciudadela el Recreo II,dentro de Bogotá,pisos-ponderados,,2026,4,35,UAECD
+Campin Occidental,dentro de Bogotá,pisos-ponderados,,2026,4,23,UAECD
+Ciudad Bachue I Etapa,dentro de Bogotá,pisos-ponderados,,2026,4,70,UAECD
+Santa Monica,dentro de Bogotá,pisos-ponderados,,2026,4,6,UAECD
+La Soledad,dentro de Bogotá,pisos-ponderados,,2026,4,65,UAECD
+Santa Teresita,dentro de Bogotá,pisos-ponderados,,2026,4,34,UAECD
+San Luis,dentro de Bogotá,pisos-ponderados,,2026,4,64,UAECD
+Chapinero Occidental,dentro de Bogotá,pisos-ponderados,,2026,4,40,UAECD
+Quesada,dentro de Bogotá,pisos-ponderados,,2026,4,21,UAECD
+Galerias,dentro de Bogotá,pisos-ponderados,,2026,4,24,UAECD
+Banco Central,dentro de Bogotá,pisos-ponderados,,2026,4,25,UAECD
+Alfonso Lopez,dentro de Bogotá,pisos-ponderados,,2026,4,40,UAECD
+Quinta Camacho,dentro de Bogotá,pisos-ponderados,,2026,4,31,UAECD
+Lisboa,dentro de Bogotá,pisos-ponderados,,2026,4,39,UAECD
+El Contador,dentro de Bogotá,pisos-ponderados,,2026,4,38,UAECD
+Los Cedros,dentro de Bogotá,pisos-ponderados,,2026,4,67,UAECD
+La Liberia,dentro de Bogotá,pisos-ponderados,,2026,4,16,UAECD
+Caobos Salazar,dentro de Bogotá,pisos-ponderados,,2026,4,39,UAECD
+El Redil,dentro de Bogotá,pisos-ponderados,,2026,4,10,UAECD
+Batan,dentro de Bogotá,pisos-ponderados,,2026,4,61,UAECD
+Nueva Tibabuyes,dentro de Bogotá,pisos-ponderados,,2026,4,23,UAECD
+La Magdalena I,dentro de Bogotá,pisos-ponderados,,2026,4,13,UAECD
+El Ensueno,dentro de Bogotá,pisos-ponderados,,2026,3.5,12,UAECD
+Ciudad Techo II,dentro de Bogotá,pisos-ponderados,,2026,3.5,22,UAECD
+La Merced,dentro de Bogotá,pisos-ponderados,,2026,3.5,8,UAECD
+San Martin,dentro de Bogotá,pisos-ponderados,,2026,3.5,12,UAECD
+Mirandela,dentro de Bogotá,pisos-ponderados,,2026,3.5,26,UAECD
+El Pino,dentro de Bogotá,pisos-ponderados,,2026,3.5,34,UAECD
+Santa Ana Sur,dentro de Bogotá,pisos-ponderados,,2026,3,29,UAECD
+Sevilla,dentro de Bogotá,pisos-ponderados,,2026,3,12,UAECD
+Ciudad Berna,dentro de Bogotá,pisos-ponderados,,2026,3,30,UAECD
+Caracas,dentro de Bogotá,pisos-ponderados,,2026,3,11,UAECD
+Ciudad Jardin Sur,dentro de Bogotá,pisos-ponderados,,2026,3,78,UAECD
+Quinta Ramos,dentro de Bogotá,pisos-ponderados,,2026,3,7,UAECD
+Modelo Sur,dentro de Bogotá,pisos-ponderados,,2026,3,15,UAECD
+Policarpa,dentro de Bogotá,pisos-ponderados,,2026,3,27,UAECD
+Granada Sur,dentro de Bogotá,pisos-ponderados,,2026,3,50,UAECD
+Montebello,dentro de Bogotá,pisos-ponderados,,2026,3,21,UAECD
+Cordoba,dentro de Bogotá,pisos-ponderados,,2026,3,35,UAECD
+Santa Ines Sur,dentro de Bogotá,pisos-ponderados,,2026,3,60,UAECD
+Villa del Cerro,dentro de Bogotá,pisos-ponderados,,2026,3,34,UAECD
+San Jose Sur,dentro de Bogotá,pisos-ponderados,,2026,3,55,UAECD
+Gustavo Restrepo,dentro de Bogotá,pisos-ponderados,,2026,3,83,UAECD
+Sosiego Sur,dentro de Bogotá,pisos-ponderados,,2026,3,47,UAECD
+Veinte de Julio,dentro de Bogotá,pisos-ponderados,,2026,3,61,UAECD
+San Isidro,dentro de Bogotá,pisos-ponderados,,2026,3,16,UAECD
+Suramerica,dentro de Bogotá,pisos-ponderados,,2026,3,17,UAECD
+Marco Fidel Suarez,dentro de Bogotá,pisos-ponderados,,2026,3,55,UAECD
+Molinos del Sur,dentro de Bogotá,pisos-ponderados,,2026,3,74,UAECD
+Marco Fidel Suarez I,dentro de Bogotá,pisos-ponderados,,2026,3,91,UAECD
+Marruecos,dentro de Bogotá,pisos-ponderados,,2026,3,72,UAECD
+Puerto Rico,dentro de Bogotá,pisos-ponderados,,2026,3,42,UAECD
+La Fraguita,dentro de Bogotá,pisos-ponderados,,2026,3,27,UAECD
+San Antonio,dentro de Bogotá,pisos-ponderados,,2026,3,71,UAECD
+Restrepo,dentro de Bogotá,pisos-ponderados,,2026,3,66,UAECD
+Restrepo Occidental,dentro de Bogotá,pisos-ponderados,,2026,3,77,UAECD
+Olaya,dentro de Bogotá,pisos-ponderados,,2026,3,35,UAECD
+Quiroga Sur,dentro de Bogotá,pisos-ponderados,,2026,3,37,UAECD
+Santa Lucia,dentro de Bogotá,pisos-ponderados,,2026,3,62,UAECD
+Eduardo Frey,dentro de Bogotá,pisos-ponderados,,2026,3,30,UAECD
+Ingles,dentro de Bogotá,pisos-ponderados,,2026,3,60,UAECD
+Villa Mayor Oriental,dentro de Bogotá,pisos-ponderados,,2026,3,30,UAECD
+Villa Mayor,dentro de Bogotá,pisos-ponderados,,2026,3,19,UAECD
+Venecia Occidental,dentro de Bogotá,pisos-ponderados,,2026,3,45,UAECD
+Venecia,dentro de Bogotá,pisos-ponderados,,2026,3,63,UAECD
+El Carmen,dentro de Bogotá,pisos-ponderados,,2026,3,47,UAECD
+Fatima,dentro de Bogotá,pisos-ponderados,,2026,3,70,UAECD
+Isla del Sol,dentro de Bogotá,pisos-ponderados,,2026,3,71,UAECD
+Verona,dentro de Bogotá,pisos-ponderados,,2026,3,83,UAECD
+Muzu,dentro de Bogotá,pisos-ponderados,,2026,3,20,UAECD
+Madelena,dentro de Bogotá,pisos-ponderados,,2026,3,78,UAECD
+La Estancia,dentro de Bogotá,pisos-ponderados,,2026,3,73,UAECD
+Galicia,dentro de Bogotá,pisos-ponderados,,2026,3,32,UAECD
+Maria Cano,dentro de Bogotá,pisos-ponderados,,2026,3,65,UAECD
+El Chircal Sur,dentro de Bogotá,pisos-ponderados,,2026,3,69,UAECD
+La Aurora,dentro de Bogotá,pisos-ponderados,,2026,3,86,UAECD
+Santa Librada,dentro de Bogotá,pisos-ponderados,,2026,3,82,UAECD
+La Marichuela,dentro de Bogotá,pisos-ponderados,,2026,3,80,UAECD
+El Virrey,dentro de Bogotá,pisos-ponderados,,2026,3,86,UAECD
+San Juan Bautista,dentro de Bogotá,pisos-ponderados,,2026,3,33,UAECD
+Las Aguas,dentro de Bogotá,pisos-ponderados,,2026,3,36,UAECD
+Centro Administrativo,dentro de Bogotá,pisos-ponderados,,2026,3,32,UAECD
+Santa Ines,dentro de Bogotá,pisos-ponderados,,2026,3,20,UAECD
+Ricaurte,dentro de Bogotá,pisos-ponderados,,2026,3,55,UAECD
+La Estanzuela,dentro de Bogotá,pisos-ponderados,,2026,3,53,UAECD
+Eduardo Santos,dentro de Bogotá,pisos-ponderados,,2026,3,66,UAECD
+Santa Isabel Sur,dentro de Bogotá,pisos-ponderados,,2026,3,60,UAECD
+Santa Isabel,dentro de Bogotá,pisos-ponderados,,2026,3,48,UAECD
+Veraguas,dentro de Bogotá,pisos-ponderados,,2026,3,41,UAECD
+La Pepita,dentro de Bogotá,pisos-ponderados,,2026,3,36,UAECD
+El Progreso,dentro de Bogotá,pisos-ponderados,,2026,3,47,UAECD
+Comuneros,dentro de Bogotá,pisos-ponderados,,2026,3,45,UAECD
+La Asuncion,dentro de Bogotá,pisos-ponderados,,2026,3,45,UAECD
+Montes,dentro de Bogotá,pisos-ponderados,,2026,3,52,UAECD
+Primavera Occidental,dentro de Bogotá,pisos-ponderados,,2026,3,64,UAECD
+San Francisco,dentro de Bogotá,pisos-ponderados,,2026,3,70,UAECD
+Santa Matilde,dentro de Bogotá,pisos-ponderados,,2026,3,28,UAECD
+Bochica,dentro de Bogotá,pisos-ponderados,,2026,3,26,UAECD
+Tibana,dentro de Bogotá,pisos-ponderados,,2026,3,27,UAECD
+San Rafael,dentro de Bogotá,pisos-ponderados,,2026,3,12,UAECD
+Barcelona,dentro de Bogotá,pisos-ponderados,,2026,3,24,UAECD
+Galan,dentro de Bogotá,pisos-ponderados,,2026,3,85,UAECD
+La Pradera,dentro de Bogotá,pisos-ponderados,,2026,3,29,UAECD
+La Trinidad,dentro de Bogotá,pisos-ponderados,,2026,3,24,UAECD
+San Gabriel,dentro de Bogotá,pisos-ponderados,,2026,3,22,UAECD
+Colon,dentro de Bogotá,pisos-ponderados,,2026,3,51,UAECD
+Las Margaritas,dentro de Bogotá,pisos-ponderados,,2026,3,14,UAECD
+San Eusebio,dentro de Bogotá,pisos-ponderados,,2026,3,63,UAECD
+Autopista Muzu,dentro de Bogotá,pisos-ponderados,,2026,3,78,UAECD
+Autopista Sur,dentro de Bogotá,pisos-ponderados,,2026,3,50,UAECD
+Ospina Perez,dentro de Bogotá,pisos-ponderados,,2026,3,59,UAECD
+Alcala,dentro de Bogotá,pisos-ponderados,,2026,3,43,UAECD
+Alqueria,dentro de Bogotá,pisos-ponderados,,2026,3,49,UAECD
+Remanso Sur,dentro de Bogotá,pisos-ponderados,,2026,3,35,UAECD
+Hipotecho,dentro de Bogotá,pisos-ponderados,,2026,3,78,UAECD
+Hipotecho Occidental,dentro de Bogotá,pisos-ponderados,,2026,3,46,UAECD
+Provivienda Oriental,dentro de Bogotá,pisos-ponderados,,2026,3,78,UAECD
+Provivienda,dentro de Bogotá,pisos-ponderados,,2026,3,92,UAECD
+Provivienda Occidental,dentro de Bogotá,pisos-ponderados,,2026,3,87,UAECD
+Boita,dentro de Bogotá,pisos-ponderados,,2026,3,49,UAECD
+Jacqueline,dentro de Bogotá,pisos-ponderados,,2026,3,75,UAECD
+Timiza A,dentro de Bogotá,pisos-ponderados,,2026,3,49,UAECD
+Escocia,dentro de Bogotá,pisos-ponderados,,2026,3,87,UAECD
+La Estacion Bosa,dentro de Bogotá,pisos-ponderados,,2026,3,49,UAECD
+Bosa,dentro de Bogotá,pisos-ponderados,,2026,3,65,UAECD
+Jimenez de Quesada,dentro de Bogotá,pisos-ponderados,,2026,3,29,UAECD
+San Pablo Bosa,dentro de Bogotá,pisos-ponderados,,2026,3,88,UAECD
+Pastrana,dentro de Bogotá,pisos-ponderados,,2026,3,64,UAECD
+Timiza B,dentro de Bogotá,pisos-ponderados,,2026,3,53,UAECD
+Roma,dentro de Bogotá,pisos-ponderados,,2026,3,87,UAECD
+El Rubi,dentro de Bogotá,pisos-ponderados,,2026,3,54,UAECD
+Olarte,dentro de Bogotá,pisos-ponderados,,2026,3,83,UAECD
+Catalina II,dentro de Bogotá,pisos-ponderados,,2026,3,65,UAECD
+Alqueria la Fragua Norte,dentro de Bogotá,pisos-ponderados,,2026,3,45,UAECD
+Alqueria la Fragua,dentro de Bogotá,pisos-ponderados,,2026,3,54,UAECD
+Las Delicias,dentro de Bogotá,pisos-ponderados,,2026,3,77,UAECD
+Catalina,dentro de Bogotá,pisos-ponderados,,2026,3,88,UAECD
+Jose Maria Carbonel,dentro de Bogotá,pisos-ponderados,,2026,3,87,UAECD
+Hipotecho Sur,dentro de Bogotá,pisos-ponderados,,2026,3,77,UAECD
+Andalucia II,dentro de Bogotá,pisos-ponderados,,2026,3,54,UAECD
+Patio Bonito,dentro de Bogotá,pisos-ponderados,,2026,3,88,UAECD
+Patio Bonito II,dentro de Bogotá,pisos-ponderados,,2026,3,68,UAECD
+Gran Britalia I,dentro de Bogotá,pisos-ponderados,,2026,3,91,UAECD
+Campo Hermoso,dentro de Bogotá,pisos-ponderados,,2026,3,27,UAECD
+Llano Grande,dentro de Bogotá,pisos-ponderados,,2026,3,32,UAECD
+Tocarema,dentro de Bogotá,pisos-ponderados,,2026,3,48,UAECD
+Jose Antonio Galan,dentro de Bogotá,pisos-ponderados,,2026,3,71,UAECD
+Antonia Santos,dentro de Bogotá,pisos-ponderados,,2026,3,47,UAECD
+Ciudadela el Recreo,dentro de Bogotá,pisos-ponderados,,2026,3,46,UAECD
+Casa Blanca Sur,dentro de Bogotá,pisos-ponderados,,2026,3,76,UAECD
+Escocia,dentro de Bogotá,pisos-ponderados,,2026,3,88,UAECD
+Bosa Nova el Porvenir,dentro de Bogotá,pisos-ponderados,,2026,3,46,UAECD
+Timiza C,dentro de Bogotá,pisos-ponderados,,2026,3,54,UAECD
+Renania Urapanes,dentro de Bogotá,pisos-ponderados,,2026,3,18,UAECD
+Santa Catalina,dentro de Bogotá,pisos-ponderados,,2026,3,56,UAECD
+El Danubio Azul,dentro de Bogotá,pisos-ponderados,,2026,3,34,UAECD
+El Portal del Brasil,dentro de Bogotá,pisos-ponderados,,2026,3,9,UAECD
+San Martin,dentro de Bogotá,pisos-ponderados,,2026,3,16,UAECD
+Villa Anny I,dentro de Bogotá,pisos-ponderados,,2026,3,16,UAECD
+El Paraiso,dentro de Bogotá,pisos-ponderados,,2026,3,27,UAECD
+Brasilia,dentro de Bogotá,pisos-ponderados,,2026,3,85,UAECD
+Chicala,dentro de Bogotá,pisos-ponderados,,2026,3,17,UAECD
+Ciudad de Cali,dentro de Bogotá,pisos-ponderados,,2026,3,93,UAECD
+Provivienda Occidental,dentro de Bogotá,pisos-ponderados,,2026,3,72,UAECD
+Osorio X Urbano,dentro de Bogotá,pisos-ponderados,,2026,3,43,UAECD
+Tintalito,dentro de Bogotá,pisos-ponderados,,2026,3,33,UAECD
+Dintalito,dentro de Bogotá,pisos-ponderados,,2026,3,53,UAECD
+Chucua de la Vaca I,dentro de Bogotá,pisos-ponderados,,2026,3,81,UAECD
+Betania,dentro de Bogotá,pisos-ponderados,,2026,3,36,UAECD
+Parcela el Porvenir,dentro de Bogotá,pisos-ponderados,,2026,3,35,UAECD
+La Cabana,dentro de Bogotá,pisos-ponderados,,2026,3,36,UAECD
+Las Margaritas,dentro de Bogotá,pisos-ponderados,,2026,3,83,UAECD
+El Corzo I,dentro de Bogotá,pisos-ponderados,,2026,3,15,UAECD
+Jose Joaquin Vargas,dentro de Bogotá,pisos-ponderados,,2026,3,46,UAECD
+San Miguel,dentro de Bogotá,pisos-ponderados,,2026,3,24,UAECD
+Acevedo Tejada,dentro de Bogotá,pisos-ponderados,,2026,3,25,UAECD
+El Salitre,dentro de Bogotá,pisos-ponderados,,2026,3,31,UAECD
+Jorge Eliecer Gaitan,dentro de Bogotá,pisos-ponderados,,2026,3,52,UAECD
+Doce de Octubre,dentro de Bogotá,pisos-ponderados,,2026,3,41,UAECD
+San Fernando Occidental,dentro de Bogotá,pisos-ponderados,,2026,3,55,UAECD
+Simon Bolivar,dentro de Bogotá,pisos-ponderados,,2026,3,38,UAECD
+La Libertad,dentro de Bogotá,pisos-ponderados,,2026,3,30,UAECD
+La Castellana,dentro de Bogotá,pisos-ponderados,,2026,3,47,UAECD
+La Patria,dentro de Bogotá,pisos-ponderados,,2026,3,35,UAECD
+Rionegro,dentro de Bogotá,pisos-ponderados,,2026,3,53,UAECD
+Bonanza,dentro de Bogotá,pisos-ponderados,,2026,3,83,UAECD
+Palo Blanco,dentro de Bogotá,pisos-ponderados,,2026,3,21,UAECD
+La Estrada,dentro de Bogotá,pisos-ponderados,,2026,3,80,UAECD
+Bellavista Occidental,dentro de Bogotá,pisos-ponderados,,2026,3,52,UAECD
+La Estradita,dentro de Bogotá,pisos-ponderados,,2026,3,23,UAECD
+Bosque Popular,dentro de Bogotá,pisos-ponderados,,2026,3,46,UAECD
+Normandia,dentro de Bogotá,pisos-ponderados,,2026,3,58,UAECD
+Santa Maria,dentro de Bogotá,pisos-ponderados,,2026,3,49,UAECD
+Boyaca,dentro de Bogotá,pisos-ponderados,,2026,3,74,UAECD
+El Real,dentro de Bogotá,pisos-ponderados,,2026,3,29,UAECD
+El Encanto,dentro de Bogotá,pisos-ponderados,,2026,3,38,UAECD
+San Ignacio,dentro de Bogotá,pisos-ponderados,,2026,3,56,UAECD
+Santa Helenita,dentro de Bogotá,pisos-ponderados,,2026,3,91,UAECD
+Tabora,dentro de Bogotá,pisos-ponderados,,2026,3,51,UAECD
+La Granja,dentro de Bogotá,pisos-ponderados,,2026,3,45,UAECD
+Primavera,dentro de Bogotá,pisos-ponderados,,2026,3,55,UAECD
+Florencia,dentro de Bogotá,pisos-ponderados,,2026,3,53,UAECD
+Florida Blanca,dentro de Bogotá,pisos-ponderados,,2026,3,80,UAECD
+Los Alamos,dentro de Bogotá,pisos-ponderados,,2026,3,72,UAECD
+Garces Navas,dentro de Bogotá,pisos-ponderados,,2026,3,81,UAECD
+Garces Navas Oriental,dentro de Bogotá,pisos-ponderados,,2026,3,87,UAECD
+Engativa Zona Urbana,dentro de Bogotá,pisos-ponderados,,2026,3,74,UAECD
+Villa Gladys,dentro de Bogotá,pisos-ponderados,,2026,3,18,UAECD
+Quirigua Oriental,dentro de Bogotá,pisos-ponderados,,2026,3,29,UAECD
+Bolivia Oriental,dentro de Bogotá,pisos-ponderados,,2026,3,11,UAECD
+Villas de Granada,dentro de Bogotá,pisos-ponderados,,2026,3,80,UAECD
+Villa Amalia,dentro de Bogotá,pisos-ponderados,,2026,3,76,UAECD
+Villas de Granada I,dentro de Bogotá,pisos-ponderados,,2026,3,78,UAECD
+El Muelle,dentro de Bogotá,pisos-ponderados,,2026,3,83,UAECD
+Gran Granada,dentro de Bogotá,pisos-ponderados,,2026,3,18,UAECD
+Garces Navas Sur,dentro de Bogotá,pisos-ponderados,,2026,3,26,UAECD
+Sabana del Dorado,dentro de Bogotá,pisos-ponderados,,2026,3,87,UAECD
+Villa Sagrario,dentro de Bogotá,pisos-ponderados,,2026,3,15,UAECD
+San Antonio Urbano,dentro de Bogotá,pisos-ponderados,,2026,3,31,UAECD
+Luis Carlos Galan,dentro de Bogotá,pisos-ponderados,,2026,3,29,UAECD
+Marandu,dentro de Bogotá,pisos-ponderados,,2026,3,75,UAECD
+La Faena,dentro de Bogotá,pisos-ponderados,,2026,3,44,UAECD
+Centro Engativa II,dentro de Bogotá,pisos-ponderados,,2026,3,54,UAECD
+El Gaco,dentro de Bogotá,pisos-ponderados,,2026,3,23,UAECD
+La Riviera,dentro de Bogotá,pisos-ponderados,,2026,3,43,UAECD
+Bolivia,dentro de Bogotá,pisos-ponderados,,2026,3,79,UAECD
+San Antonio Engativa,dentro de Bogotá,pisos-ponderados,,2026,3,76,UAECD
+Villa del Mar,dentro de Bogotá,pisos-ponderados,,2026,3,66,UAECD
+Florida,dentro de Bogotá,pisos-ponderados,,2026,3,12,UAECD
+Santa Fe,dentro de Bogotá,pisos-ponderados,,2026,3,65,UAECD
+La Favorita,dentro de Bogotá,pisos-ponderados,,2026,3,34,UAECD
+San Victorino,dentro de Bogotá,pisos-ponderados,,2026,3,13,UAECD
+El Recuerdo,dentro de Bogotá,pisos-ponderados,,2026,3,46,UAECD
+Ortezal,dentro de Bogotá,pisos-ponderados,,2026,3,55,UAECD
+Quinta Paredes,dentro de Bogotá,pisos-ponderados,,2026,3,21,UAECD
+Santa Cecilia,dentro de Bogotá,pisos-ponderados,,2026,3,66,UAECD
+Bosque de Modelia,dentro de Bogotá,pisos-ponderados,,2026,3,8,UAECD
+San Jose de Fontibon,dentro de Bogotá,pisos-ponderados,,2026,3,79,UAECD
+Villemar,dentro de Bogotá,pisos-ponderados,,2026,3,39,UAECD
+Guadual Fontibon,dentro de Bogotá,pisos-ponderados,,2026,3,32,UAECD
+El Carmen Fontibon,dentro de Bogotá,pisos-ponderados,,2026,3,69,UAECD
+Charco Urbano,dentro de Bogotá,pisos-ponderados,,2026,3,9,UAECD
+La Laguna Fontibon,dentro de Bogotá,pisos-ponderados,,2026,3,22,UAECD
+Villa Carmenza,dentro de Bogotá,pisos-ponderados,,2026,3,29,UAECD
+Puente Grande,dentro de Bogotá,pisos-ponderados,,2026,3,26,UAECD
+El Refugio,dentro de Bogotá,pisos-ponderados,,2026,3,69,UAECD
+Marsella,dentro de Bogotá,pisos-ponderados,,2026,3,84,UAECD
+Vision de Oriente,dentro de Bogotá,pisos-ponderados,,2026,3,32,UAECD
+Villa Alsacia II,dentro de Bogotá,pisos-ponderados,,2026,3,41,UAECD
+La Pampa,dentro de Bogotá,pisos-ponderados,,2026,3,8,UAECD
+Vergel Occidental,dentro de Bogotá,pisos-ponderados,,2026,3,85,UAECD
+Valladolid,dentro de Bogotá,pisos-ponderados,,2026,3,71,UAECD
+Osorio III,dentro de Bogotá,pisos-ponderados,,2026,3,8,UAECD
+Sabana Grande,dentro de Bogotá,pisos-ponderados,,2026,3,23,UAECD
+El Vergel Oriental,dentro de Bogotá,pisos-ponderados,,2026,3,24,UAECD
+La Magdalena,dentro de Bogotá,pisos-ponderados,,2026,3,26,UAECD
+Teusaquillo,dentro de Bogotá,pisos-ponderados,,2026,3,47,UAECD
+Armenia,dentro de Bogotá,pisos-ponderados,,2026,3,18,UAECD
+Estrella,dentro de Bogotá,pisos-ponderados,,2026,3,13,UAECD
+Las Americas,dentro de Bogotá,pisos-ponderados,,2026,3,24,UAECD
+Campin,dentro de Bogotá,pisos-ponderados,,2026,3,18,UAECD
+Concepcion Norte,dentro de Bogotá,pisos-ponderados,,2026,3,19,UAECD
+La Esperanza,dentro de Bogotá,pisos-ponderados,,2026,3,23,UAECD
+Baquero,dentro de Bogotá,pisos-ponderados,,2026,3,21,UAECD
+Muequeta,dentro de Bogotá,pisos-ponderados,,2026,3,16,UAECD
+Siete de Agosto,dentro de Bogotá,pisos-ponderados,,2026,3,37,UAECD
+Maria Cristina,dentro de Bogotá,pisos-ponderados,,2026,3,28,UAECD
+San Gabriel Norte,dentro de Bogotá,pisos-ponderados,,2026,3,38,UAECD
+Santa Ana,dentro de Bogotá,pisos-ponderados,,2026,3,36,UAECD
+Santa Ana Occidental,dentro de Bogotá,pisos-ponderados,,2026,3,36,UAECD
+El Toberin,dentro de Bogotá,pisos-ponderados,,2026,3,52,UAECD
+La Pradera Norte,dentro de Bogotá,pisos-ponderados,,2026,3,49,UAECD
+San Cristobal Norte,dentro de Bogotá,pisos-ponderados,,2026,3,86,UAECD
+Barrancas Norte,dentro de Bogotá,pisos-ponderados,,2026,3,81,UAECD
+Barrancas,dentro de Bogotá,pisos-ponderados,,2026,3,54,UAECD
+Cedro Salazar,dentro de Bogotá,pisos-ponderados,,2026,3,43,UAECD
+Cedro Narvaez,dentro de Bogotá,pisos-ponderados,,2026,3,12,UAECD
+Las Orquideas,dentro de Bogotá,pisos-ponderados,,2026,3,39,UAECD
+Tibabita,dentro de Bogotá,pisos-ponderados,,2026,3,40,UAECD
+La Granja Norte,dentro de Bogotá,pisos-ponderados,,2026,3,18,UAECD
+El Vervenal,dentro de Bogotá,pisos-ponderados,,2026,3,44,UAECD
+El Cerezo,dentro de Bogotá,pisos-ponderados,,2026,3,22,UAECD
+San Antonio Noroccidental,dentro de Bogotá,pisos-ponderados,,2026,3,45,UAECD
+San Jose de Usaquen,dentro de Bogotá,pisos-ponderados,,2026,3,22,UAECD
+Horizontes Norte,dentro de Bogotá,pisos-ponderados,,2026,3,57,UAECD
+Verbenal San Antonio,dentro de Bogotá,pisos-ponderados,,2026,3,52,UAECD
+Bosque de Pinos III,dentro de Bogotá,pisos-ponderados,,2026,3,24,UAECD
+Canaima,dentro de Bogotá,pisos-ponderados,,2026,3,16,UAECD
+Granada Norte,dentro de Bogotá,pisos-ponderados,,2026,3,28,UAECD
+San Jose del Prado,dentro de Bogotá,pisos-ponderados,,2026,3,69,UAECD
+Prado Veraniego,dentro de Bogotá,pisos-ponderados,,2026,3,66,UAECD
+Ciudad Jardin Norte,dentro de Bogotá,pisos-ponderados,,2026,3,74,UAECD
+Monaco,dentro de Bogotá,pisos-ponderados,,2026,3,59,UAECD
+Niza Suba,dentro de Bogotá,pisos-ponderados,,2026,3,48,UAECD
+Gilmar,dentro de Bogotá,pisos-ponderados,,2026,3,32,UAECD
+Prado Veraniego Norte,dentro de Bogotá,pisos-ponderados,,2026,3,44,UAECD
+Prado Veraniego Sur,dentro de Bogotá,pisos-ponderados,,2026,3,78,UAECD
+Nueva Zelandia,dentro de Bogotá,pisos-ponderados,,2026,3,48,UAECD
+Club de los Lagartos,dentro de Bogotá,pisos-ponderados,,2026,3,25,UAECD
+Las Villas,dentro de Bogotá,pisos-ponderados,,2026,3,28,UAECD
+Canodromo,dentro de Bogotá,pisos-ponderados,,2026,3,55,UAECD
+Portales del Norte,dentro de Bogotá,pisos-ponderados,,2026,3,32,UAECD
+El Rincon,dentro de Bogotá,pisos-ponderados,,2026,3,54,UAECD
+Puerta del Sol,dentro de Bogotá,pisos-ponderados,,2026,3,51,UAECD
+El Rincon Norte,dentro de Bogotá,pisos-ponderados,,2026,3,51,UAECD
+Aures,dentro de Bogotá,pisos-ponderados,,2026,3,58,UAECD
+Aures II,dentro de Bogotá,pisos-ponderados,,2026,3,73,UAECD
+Villa Elisa,dentro de Bogotá,pisos-ponderados,,2026,3,77,UAECD
+Costa Azul,dentro de Bogotá,pisos-ponderados,,2026,3,72,UAECD
+Villa Maria,dentro de Bogotá,pisos-ponderados,,2026,3,56,UAECD
+Las Flores,dentro de Bogotá,pisos-ponderados,,2026,3,60,UAECD
+Suba Urbano,dentro de Bogotá,pisos-ponderados,,2026,3,48,UAECD
+La Gaitana,dentro de Bogotá,pisos-ponderados,,2026,3,71,UAECD
+Rincon de Santa Ines,dentro de Bogotá,pisos-ponderados,,2026,3,38,UAECD
+Almirante Colon,dentro de Bogotá,pisos-ponderados,,2026,3,28,UAECD
+Lago de Suba,dentro de Bogotá,pisos-ponderados,,2026,3,55,UAECD
+La Chucua,dentro de Bogotá,pisos-ponderados,,2026,3,57,UAECD
+Ttes de Colombia,dentro de Bogotá,pisos-ponderados,,2026,3,50,UAECD
+Salitre Suba,dentro de Bogotá,pisos-ponderados,,2026,3,47,UAECD
+Lech Walesa,dentro de Bogotá,pisos-ponderados,,2026,3,54,UAECD
+Lombardia,dentro de Bogotá,pisos-ponderados,,2026,3,56,UAECD
+Toscana,dentro de Bogotá,pisos-ponderados,,2026,3,61,UAECD
+San Cayetano,dentro de Bogotá,pisos-ponderados,,2026,3,69,UAECD
+Sabana de Tibabuyes,dentro de Bogotá,pisos-ponderados,,2026,3,54,UAECD
+Tibabuyes,dentro de Bogotá,pisos-ponderados,,2026,3,60,UAECD
+Sabana de Tibabuyes Norte,dentro de Bogotá,pisos-ponderados,,2026,3,30,UAECD
+Ciudad Hunza,dentro de Bogotá,pisos-ponderados,,2026,3,55,UAECD
+La Carolina de Suba,dentro de Bogotá,pisos-ponderados,,2026,3,36,UAECD
+Rincon de Suba,dentro de Bogotá,pisos-ponderados,,2026,3,34,UAECD
+Potrerillo,dentro de Bogotá,pisos-ponderados,,2026,3,23,UAECD
+Bosques de San Jorge,dentro de Bogotá,pisos-ponderados,,2026,3,14,UAECD
+Tuna Baja,dentro de Bogotá,pisos-ponderados,,2026,3,56,UAECD
+Villa Hermosa,dentro de Bogotá,pisos-ponderados,,2026,3,51,UAECD
+Pinos de Lombardia,dentro de Bogotá,pisos-ponderados,,2026,3,38,UAECD
+Tibabuyes II,dentro de Bogotá,pisos-ponderados,,2026,3,11,UAECD
+Tibabuyes Occidental,dentro de Bogotá,pisos-ponderados,,2026,3,78,UAECD
+San Carlos de Suba,dentro de Bogotá,pisos-ponderados,,2026,3,33,UAECD
+Bilbao,dentro de Bogotá,pisos-ponderados,,2026,3,40,UAECD
+San Pedro,dentro de Bogotá,pisos-ponderados,,2026,3,59,UAECD
+Lisboa,dentro de Bogotá,pisos-ponderados,,2026,3,84,UAECD
+Santa Cecilia,dentro de Bogotá,pisos-ponderados,,2026,3,98,UAECD
+Tibabuyes,dentro de Bogotá,pisos-ponderados,,2026,3,78,UAECD
+Casa Blanca Suba I,dentro de Bogotá,pisos-ponderados,,2026,3,20,UAECD
+Berlin,dentro de Bogotá,pisos-ponderados,,2026,3,59,UAECD
+La Gaitana Oriental,dentro de Bogotá,pisos-ponderados,,2026,3,25,UAECD
+Rincon Altamar,dentro de Bogotá,pisos-ponderados,,2026,3,47,UAECD
+Villa Maria I,dentro de Bogotá,pisos-ponderados,,2026,3,35,UAECD
+San Bernardino Xix,dentro de Bogotá,pisos-ponderados,,2026,3,16,UAECD
+Las Guacamayas III,dentro de Bogotá,pisos-ponderados,,2026,3,67,UAECD
+Las Lomas,dentro de Bogotá,pisos-ponderados,,2026,3,53,UAECD
+San Agustin,dentro de Bogotá,pisos-ponderados,,2026,3,47,UAECD
+Los Molinos,dentro de Bogotá,pisos-ponderados,,2026,3,83,UAECD
+Diana Turbay,dentro de Bogotá,pisos-ponderados,,2026,3,88,UAECD
+Barcelona Sur,dentro de Bogotá,pisos-ponderados,,2026,3,35,UAECD
+Villa de los Alpes I,dentro de Bogotá,pisos-ponderados,,2026,3,40,UAECD
+Barlovento,dentro de Bogotá,pisos-ponderados,,2026,3,30,UAECD
+Arborizadora Baja,dentro de Bogotá,pisos-ponderados,,2026,3,48,UAECD
+Sierra Morena,dentro de Bogotá,pisos-ponderados,,2026,3,57,UAECD
+Sierra Morena,dentro de Bogotá,pisos-ponderados,,2026,3,57,UAECD
+La Primavera I,dentro de Bogotá,pisos-ponderados,,2026,3,28,UAECD
+Nuevo San Andres,dentro de Bogotá,pisos-ponderados,,2026,3,26,UAECD
+Candelaria la Nueva,dentro de Bogotá,pisos-ponderados,,2026,3,54,UAECD
+Quintas del Sur,dentro de Bogotá,pisos-ponderados,,2026,3,25,UAECD
+Los Laureles II,dentro de Bogotá,pisos-ponderados,,2026,3,55,UAECD
+El Satelite,dentro de Bogotá,pisos-ponderados,,2026,3,34,UAECD
+Arborizadora Alta,dentro de Bogotá,pisos-ponderados,,2026,3,38,UAECD
+El Paraiso Bosa,dentro de Bogotá,pisos-ponderados,,2026,3,28,UAECD
+Nueva York,dentro de Bogotá,pisos-ponderados,,2026,3,24,UAECD
+El Carmelo,dentro de Bogotá,pisos-ponderados,,2026,3,61,UAECD
+Saucedal,dentro de Bogotá,pisos-ponderados,,2026,3,10,UAECD
+Tairona,dentro de Bogotá,pisos-ponderados,,2026,3,10,UAECD
+Patio Bonito III,dentro de Bogotá,pisos-ponderados,,2026,3,38,UAECD
+Jorge Uribe Botero,dentro de Bogotá,pisos-ponderados,,2026,3,33,UAECD
+Villa Nelly III Sector,dentro de Bogotá,pisos-ponderados,,2026,3,18,UAECD
+Calandaima,dentro de Bogotá,pisos-ponderados,,2026,3,74,UAECD
+San Bernardino II,dentro de Bogotá,pisos-ponderados,,2026,3,21,UAECD
+Centro Administrativo Occ.,dentro de Bogotá,pisos-ponderados,,2026,3,5,UAECD
+Ciudad Bachue,dentro de Bogotá,pisos-ponderados,,2026,3,64,UAECD
+Ciudad Bachue II,dentro de Bogotá,pisos-ponderados,,2026,3,31,UAECD
+Maria Paz,dentro de Bogotá,pisos-ponderados,,2026,3,76,UAECD
+San Pedro de los Robles,dentro de Bogotá,pisos-ponderados,,2026,3,13,UAECD
+Interindustrial,dentro de Bogotá,pisos-ponderados,,2026,3,18,UAECD
+Kasandra,dentro de Bogotá,pisos-ponderados,,2026,3,18,UAECD
+Juan Xxiii,dentro de Bogotá,pisos-ponderados,,2026,3,18,UAECD
+Paramo Urbano I,dentro de Bogotá,pisos-ponderados,,2026,3,10,UAECD
+Buenavista,dentro de Bogotá,pisos-ponderados,,2026,3,71,UAECD
+Escuela de Carabineros,dentro de Bogotá,pisos-ponderados,,2026,3,10,UAECD
+Tibabuyes Universal,dentro de Bogotá,pisos-ponderados,,2026,3,39,UAECD
+Las Mercedes I,dentro de Bogotá,pisos-ponderados,,2026,3,13,UAECD
+Zona Franca,dentro de Bogotá,pisos-ponderados,,2026,3,6,UAECD
+Callejon Santa Barbara,dentro de Bogotá,pisos-ponderados,,2026,2.5,58,UAECD
+La Valvanera,dentro de Bogotá,pisos-ponderados,,2026,2.5,20,UAECD
+El Vergel,dentro de Bogotá,pisos-ponderados,,2026,2.5,32,UAECD
+La Camelia II,dentro de Bogotá,pisos-ponderados,,2026,2.5,10,UAECD
+Ospina Perez Sur,dentro de Bogotá,pisos-ponderados,,2026,2.5,78,UAECD
+Chucua de la Vaca II,dentro de Bogotá,pisos-ponderados,,2026,2.5,82,UAECD
+La Soledad Norte,dentro de Bogotá,pisos-ponderados,,2026,2.5,46,UAECD
+San Felipe,dentro de Bogotá,pisos-ponderados,,2026,2.5,36,UAECD
+Santa Sofia,dentro de Bogotá,pisos-ponderados,,2026,2.5,32,UAECD
+Seminario,dentro de Bogotá,pisos-ponderados,,2026,2.5,10,UAECD
+San Antonio Norte,dentro de Bogotá,pisos-ponderados,,2026,2.5,14,UAECD
+Villa Alcazar,dentro de Bogotá,pisos-ponderados,,2026,2.5,48,UAECD
+La Alameda,dentro de Bogotá,pisos-ponderados,,2026,2.5,50,UAECD
+El Rocio Norte,dentro de Bogotá,pisos-ponderados,,2026,2.5,8,UAECD
+Buenos Aires,dentro de Bogotá,pisos-ponderados,,2026,2,40,UAECD
+Vitelma,dentro de Bogotá,pisos-ponderados,,2026,2,52,UAECD
+Las Mercedes,dentro de Bogotá,pisos-ponderados,,2026,2,58,UAECD
+San Cristobal Sur,dentro de Bogotá,pisos-ponderados,,2026,2,65,UAECD
+La Maria,dentro de Bogotá,pisos-ponderados,,2026,2,21,UAECD
+San Javier,dentro de Bogotá,pisos-ponderados,,2026,2,8,UAECD
+Velodromo,dentro de Bogotá,pisos-ponderados,,2026,2,11,UAECD
+Sociego,dentro de Bogotá,pisos-ponderados,,2026,2,24,UAECD
+Narino Sur,dentro de Bogotá,pisos-ponderados,,2026,2,23,UAECD
+Calvo Sur,dentro de Bogotá,pisos-ponderados,,2026,2,21,UAECD
+Bello Horizonte,dentro de Bogotá,pisos-ponderados,,2026,2,91,UAECD
+Atenas,dentro de Bogotá,pisos-ponderados,,2026,2,31,UAECD
+San Pedro,dentro de Bogotá,pisos-ponderados,,2026,2,38,UAECD
+San Vicente,dentro de Bogotá,pisos-ponderados,,2026,2,32,UAECD
+La Victoria,dentro de Bogotá,pisos-ponderados,,2026,2,56,UAECD
+La Gloria Occidental,dentro de Bogotá,pisos-ponderados,,2026,2,45,UAECD
+Los Alpes,dentro de Bogotá,pisos-ponderados,,2026,2,49,UAECD
+Bellavista Sur,dentro de Bogotá,pisos-ponderados,,2026,2,36,UAECD
+San Jose Sur Oriental,dentro de Bogotá,pisos-ponderados,,2026,2,37,UAECD
+Altamira,dentro de Bogotá,pisos-ponderados,,2026,2,81,UAECD
+Moralba,dentro de Bogotá,pisos-ponderados,,2026,2,31,UAECD
+La Gloria Oriental,dentro de Bogotá,pisos-ponderados,,2026,2,86,UAECD
+Nueva Gloria,dentro de Bogotá,pisos-ponderados,,2026,2,32,UAECD
+San Martin Sur,dentro de Bogotá,pisos-ponderados,,2026,2,70,UAECD
+Nueva Delhi,dentro de Bogotá,pisos-ponderados,,2026,2,36,UAECD
+El Pinar,dentro de Bogotá,pisos-ponderados,,2026,2,51,UAECD
+Juan Rey (la Paz),dentro de Bogotá,pisos-ponderados,,2026,2,43,UAECD
+Los Libertadores,dentro de Bogotá,pisos-ponderados,,2026,2,64,UAECD
+Santa Rita Sur Oriental,dentro de Bogotá,pisos-ponderados,,2026,2,64,UAECD
+El Paraiso,dentro de Bogotá,pisos-ponderados,,2026,2,19,UAECD
+Canada O Guira,dentro de Bogotá,pisos-ponderados,,2026,2,55,UAECD
+Villabel,dentro de Bogotá,pisos-ponderados,,2026,2,9,UAECD
+Las Gaviotas,dentro de Bogotá,pisos-ponderados,,2026,2,18,UAECD
+La Belleza,dentro de Bogotá,pisos-ponderados,,2026,2,29,UAECD
+Altos del Zipa,dentro de Bogotá,pisos-ponderados,,2026,2,18,UAECD
+Yomasa,dentro de Bogotá,pisos-ponderados,,2026,2,32,UAECD
+Las Guacamayas I,dentro de Bogotá,pisos-ponderados,,2026,2,79,UAECD
+Santa Ines Sur II,dentro de Bogotá,pisos-ponderados,,2026,2,28,UAECD
+Hospital San Carlos,dentro de Bogotá,pisos-ponderados,,2026,2,62,UAECD
+Villa de los Alpes,dentro de Bogotá,pisos-ponderados,,2026,2,61,UAECD
+San Jorge Sur,dentro de Bogotá,pisos-ponderados,,2026,2,45,UAECD
+Granjas San Pablo,dentro de Bogotá,pisos-ponderados,,2026,2,93,UAECD
+La Resurreccion,dentro de Bogotá,pisos-ponderados,,2026,2,60,UAECD
+El Playon,dentro de Bogotá,pisos-ponderados,,2026,2,57,UAECD
+Arboleda Sur,dentro de Bogotá,pisos-ponderados,,2026,2,80,UAECD
+Granjas de Santa Sofia,dentro de Bogotá,pisos-ponderados,,2026,2,53,UAECD
+San Luis,dentro de Bogotá,pisos-ponderados,,2026,2,46,UAECD
+Cerros de Oriente,dentro de Bogotá,pisos-ponderados,,2026,2,71,UAECD
+Guiparma,dentro de Bogotá,pisos-ponderados,,2026,2,18,UAECD
+Santander,dentro de Bogotá,pisos-ponderados,,2026,2,14,UAECD
+La Fragua,dentro de Bogotá,pisos-ponderados,,2026,2,52,UAECD
+Quiroga,dentro de Bogotá,pisos-ponderados,,2026,2,45,UAECD
+Quiroga Central,dentro de Bogotá,pisos-ponderados,,2026,2,57,UAECD
+Quiroga I,dentro de Bogotá,pisos-ponderados,,2026,2,42,UAECD
+Santander Sur,dentro de Bogotá,pisos-ponderados,,2026,2,32,UAECD
+Centenario,dentro de Bogotá,pisos-ponderados,,2026,2,35,UAECD
+Santiago Perez,dentro de Bogotá,pisos-ponderados,,2026,2,13,UAECD
+Libertador,dentro de Bogotá,pisos-ponderados,,2026,2,42,UAECD
+Bravo Paez,dentro de Bogotá,pisos-ponderados,,2026,2,23,UAECD
+Claret,dentro de Bogotá,pisos-ponderados,,2026,2,43,UAECD
+Murillo Toro,dentro de Bogotá,pisos-ponderados,,2026,2,32,UAECD
+San Vicente Ferrer,dentro de Bogotá,pisos-ponderados,,2026,2,89,UAECD
+Samore,dentro de Bogotá,pisos-ponderados,,2026,2,64,UAECD
+Nuevo Muzu,dentro de Bogotá,pisos-ponderados,,2026,2,84,UAECD
+Ismael Perdomo,dentro de Bogotá,pisos-ponderados,,2026,2,31,UAECD
+Rincon de la Valvanera,dentro de Bogotá,pisos-ponderados,,2026,2,12,UAECD
+La Coruna,dentro de Bogotá,pisos-ponderados,,2026,2,49,UAECD
+Los Tres Reyes,dentro de Bogotá,pisos-ponderados,,2026,2,42,UAECD
+Perdomo Alto,dentro de Bogotá,pisos-ponderados,,2026,2,32,UAECD
+Quiba I,dentro de Bogotá,pisos-ponderados,,2026,2,44,UAECD
+Arborizadora Alta  II,dentro de Bogotá,pisos-ponderados,,2026,2,51,UAECD
+San Carlos,dentro de Bogotá,pisos-ponderados,,2026,2,41,UAECD
+Millan,dentro de Bogotá,pisos-ponderados,,2026,2,43,UAECD
+Gran Yomasa,dentro de Bogotá,pisos-ponderados,,2026,2,66,UAECD
+Abraham Lincoln,dentro de Bogotá,pisos-ponderados,,2026,2,43,UAECD
+Tunjuelito,dentro de Bogotá,pisos-ponderados,,2026,2,61,UAECD
+Las Acacias,dentro de Bogotá,pisos-ponderados,,2026,2,98,UAECD
+San Francisco,dentro de Bogotá,pisos-ponderados,,2026,2,69,UAECD
+Lucero del Sur,dentro de Bogotá,pisos-ponderados,,2026,2,94,UAECD
+Danubio,dentro de Bogotá,pisos-ponderados,,2026,2,77,UAECD
+Lucero Alto,dentro de Bogotá,pisos-ponderados,,2026,2,86,UAECD
+La Andrea,dentro de Bogotá,pisos-ponderados,,2026,2,84,UAECD
+Barranquillita,dentro de Bogotá,pisos-ponderados,,2026,2,82,UAECD
+La Cabana,dentro de Bogotá,pisos-ponderados,,2026,2,49,UAECD
+Santa Librada Norte,dentro de Bogotá,pisos-ponderados,,2026,2,94,UAECD
+Quiba,dentro de Bogotá,pisos-ponderados,,2026,2,51,UAECD
+Sotavento,dentro de Bogotá,pisos-ponderados,,2026,2,37,UAECD
+Monteblanco,dentro de Bogotá,pisos-ponderados,,2026,2,83,UAECD
+Chuniza,dentro de Bogotá,pisos-ponderados,,2026,2,86,UAECD
+Usminia,dentro de Bogotá,pisos-ponderados,,2026,2,76,UAECD
+San Rafael,dentro de Bogotá,pisos-ponderados,,2026,2,87,UAECD
+Estrella del Sur,dentro de Bogotá,pisos-ponderados,,2026,2,86,UAECD
+Comuneros,dentro de Bogotá,pisos-ponderados,,2026,2,47,UAECD
+Sumapaz,dentro de Bogotá,pisos-ponderados,,2026,2,77,UAECD
+Gibraltar Sur,dentro de Bogotá,pisos-ponderados,,2026,2,84,UAECD
+Serranias I,dentro de Bogotá,pisos-ponderados,,2026,2,48,UAECD
+Villa Candelaria,dentro de Bogotá,pisos-ponderados,,2026,2,20,UAECD
+Porvenir,dentro de Bogotá,pisos-ponderados,,2026,2,38,UAECD
+Villa Israel,dentro de Bogotá,pisos-ponderados,,2026,2,61,UAECD
+La Fiscala Norte,dentro de Bogotá,pisos-ponderados,,2026,2,50,UAECD
+Centro Usme Urbano,dentro de Bogotá,pisos-ponderados,,2026,2,59,UAECD
+El Curubo,dentro de Bogotá,pisos-ponderados,,2026,2,15,UAECD
+La Esperanza Sur,dentro de Bogotá,pisos-ponderados,,2026,2,55,UAECD
+Charala,dentro de Bogotá,pisos-ponderados,,2026,2,47,UAECD
+La Comuna,dentro de Bogotá,pisos-ponderados,,2026,2,54,UAECD
+El Progreso Usme,dentro de Bogotá,pisos-ponderados,,2026,2,73,UAECD
+El Nuevo Portal,dentro de Bogotá,pisos-ponderados,,2026,2,78,UAECD
+Puerta Al Llano de Usme,dentro de Bogotá,pisos-ponderados,,2026,2,61,UAECD
+San Felipe de Usme,dentro de Bogotá,pisos-ponderados,,2026,2,61,UAECD
+La Concordia,dentro de Bogotá,pisos-ponderados,,2026,2,14,UAECD
+Egipto,dentro de Bogotá,pisos-ponderados,,2026,2,14,UAECD
+San Bernardo,dentro de Bogotá,pisos-ponderados,,2026,2,28,UAECD
+Las Cruces,dentro de Bogotá,pisos-ponderados,,2026,2,44,UAECD
+Santa Barbara,dentro de Bogotá,pisos-ponderados,,2026,2,33,UAECD
+La Sabana,dentro de Bogotá,pisos-ponderados,,2026,2,18,UAECD
+Voto Nacional,dentro de Bogotá,pisos-ponderados,,2026,2,24,UAECD
+Pensilvania,dentro de Bogotá,pisos-ponderados,,2026,2,57,UAECD
+Los Ejidos,dentro de Bogotá,pisos-ponderados,,2026,2,44,UAECD
+Jorge Gaitan Cortes,dentro de Bogotá,pisos-ponderados,,2026,2,69,UAECD
+La Camelia,dentro de Bogotá,pisos-ponderados,,2026,2,31,UAECD
+Provivienda Norte,dentro de Bogotá,pisos-ponderados,,2026,2,33,UAECD
+Remanso,dentro de Bogotá,pisos-ponderados,,2026,2,64,UAECD
+Tejar,dentro de Bogotá,pisos-ponderados,,2026,2,34,UAECD
+Autopista Muzu Oriental,dentro de Bogotá,pisos-ponderados,,2026,2,33,UAECD
+La Campina,dentro de Bogotá,pisos-ponderados,,2026,2,78,UAECD
+Ciudad Kennedy Sur,dentro de Bogotá,pisos-ponderados,,2026,2,71,UAECD
+Ciudad Kennedy Occidental,dentro de Bogotá,pisos-ponderados,,2026,2,58,UAECD
+Ciudad Kennedy,dentro de Bogotá,pisos-ponderados,,2026,2,82,UAECD
+Ciudad Kennedy Oriental,dentro de Bogotá,pisos-ponderados,,2026,2,90,UAECD
+Ciudad Kennedy Central,dentro de Bogotá,pisos-ponderados,,2026,2,80,UAECD
+Timiza,dentro de Bogotá,pisos-ponderados,,2026,2,43,UAECD
+San Diego-Bosa,dentro de Bogotá,pisos-ponderados,,2026,2,48,UAECD
+Ciudad Kennedy Norte,dentro de Bogotá,pisos-ponderados,,2026,2,90,UAECD
+La Paz Bosa,dentro de Bogotá,pisos-ponderados,,2026,2,72,UAECD
+Bosa Nova,dentro de Bogotá,pisos-ponderados,,2026,2,23,UAECD
+Nueva Granada Bosa,dentro de Bogotá,pisos-ponderados,,2026,2,45,UAECD
+Paso Ancho,dentro de Bogotá,pisos-ponderados,,2026,2,59,UAECD
+Mandalay,dentro de Bogotá,pisos-ponderados,,2026,2,28,UAECD
+La Cecilia,dentro de Bogotá,pisos-ponderados,,2026,2,61,UAECD
+El Retazo,dentro de Bogotá,pisos-ponderados,,2026,2,78,UAECD
+Class,dentro de Bogotá,pisos-ponderados,,2026,2,41,UAECD
+Gran Colombiano,dentro de Bogotá,pisos-ponderados,,2026,2,84,UAECD
+Villa del Rio,dentro de Bogotá,pisos-ponderados,,2026,2,78,UAECD
+Gualoche,dentro de Bogotá,pisos-ponderados,,2026,2,66,UAECD
+Gran Britalia,dentro de Bogotá,pisos-ponderados,,2026,2,64,UAECD
+El Jardin,dentro de Bogotá,pisos-ponderados,,2026,2,45,UAECD
+Villas del Progreso,dentro de Bogotá,pisos-ponderados,,2026,2,46,UAECD
+Los Laureles,dentro de Bogotá,pisos-ponderados,,2026,2,12,UAECD
+Jimenez de Quesada II Sector,dentro de Bogotá,pisos-ponderados,,2026,2,59,UAECD
+Los Sauces,dentro de Bogotá,pisos-ponderados,,2026,2,53,UAECD
+San Pedro,dentro de Bogotá,pisos-ponderados,,2026,2,29,UAECD
+La Libertad,dentro de Bogotá,pisos-ponderados,,2026,2,54,UAECD
+San Antonio,dentro de Bogotá,pisos-ponderados,,2026,2,63,UAECD
+Chico Sur,dentro de Bogotá,pisos-ponderados,,2026,2,82,UAECD
+Alqueria la Fragua II,dentro de Bogotá,pisos-ponderados,,2026,2,48,UAECD
+San Bernardino I,dentro de Bogotá,pisos-ponderados,,2026,2,56,UAECD
+Los Almendros,dentro de Bogotá,pisos-ponderados,,2026,2,74,UAECD
+El Jazmin,dentro de Bogotá,pisos-ponderados,,2026,2,50,UAECD
+Dindalito,dentro de Bogotá,pisos-ponderados,,2026,2,97,UAECD
+Dindalito,dentro de Bogotá,pisos-ponderados,,2026,2,41,UAECD
+Brasil,dentro de Bogotá,pisos-ponderados,,2026,2,68,UAECD
+San Bernardino Potreritos,dentro de Bogotá,pisos-ponderados,,2026,2,61,UAECD
+El Remanso I,dentro de Bogotá,pisos-ponderados,,2026,2,73,UAECD
+Galan,dentro de Bogotá,pisos-ponderados,,2026,2,57,UAECD
+El Corzo,dentro de Bogotá,pisos-ponderados,,2026,2,66,UAECD
+Santa Fe Bosa,dentro de Bogotá,pisos-ponderados,,2026,2,93,UAECD
+Canaveralejo,dentro de Bogotá,pisos-ponderados,,2026,2,47,UAECD
+La Independencia,dentro de Bogotá,pisos-ponderados,,2026,2,70,UAECD
+Islandia,dentro de Bogotá,pisos-ponderados,,2026,2,61,UAECD
+Popular Modelo,dentro de Bogotá,pisos-ponderados,,2026,2,63,UAECD
+El Rosario,dentro de Bogotá,pisos-ponderados,,2026,2,14,UAECD
+La Esmeralda,dentro de Bogotá,pisos-ponderados,,2026,2,45,UAECD
+Pablo VI Norte,dentro de Bogotá,pisos-ponderados,,2026,2,17,UAECD
+San Fernando,dentro de Bogotá,pisos-ponderados,,2026,2,54,UAECD
+Los Andes,dentro de Bogotá,pisos-ponderados,,2026,2,53,UAECD
+Potosi,dentro de Bogotá,pisos-ponderados,,2026,2,70,UAECD
+Santa Rosa,dentro de Bogotá,pisos-ponderados,,2026,2,38,UAECD
+Julio Florez,dentro de Bogotá,pisos-ponderados,,2026,2,72,UAECD
+Las Ferias,dentro de Bogotá,pisos-ponderados,,2026,2,46,UAECD
+Las Ferias Occidental,dentro de Bogotá,pisos-ponderados,,2026,2,53,UAECD
+La Cabana,dentro de Bogotá,pisos-ponderados,,2026,2,30,UAECD
+San Joaquin,dentro de Bogotá,pisos-ponderados,,2026,2,40,UAECD
+El Laurel,dentro de Bogotá,pisos-ponderados,,2026,2,25,UAECD
+El Minuto de Dios,dentro de Bogotá,pisos-ponderados,,2026,2,65,UAECD
+Normandia Occidental,dentro de Bogotá,pisos-ponderados,,2026,2,67,UAECD
+Autopista Medellin,dentro de Bogotá,pisos-ponderados,,2026,2,63,UAECD
+Paris Gaitan,dentro de Bogotá,pisos-ponderados,,2026,2,73,UAECD
+La Serena,dentro de Bogotá,pisos-ponderados,,2026,2,56,UAECD
+Villa Luz,dentro de Bogotá,pisos-ponderados,,2026,2,70,UAECD
+Los Cerezos,dentro de Bogotá,pisos-ponderados,,2026,2,62,UAECD
+Paris,dentro de Bogotá,pisos-ponderados,,2026,2,56,UAECD
+Bolivia,dentro de Bogotá,pisos-ponderados,,2026,2,31,UAECD
+Los Angeles,dentro de Bogotá,pisos-ponderados,,2026,2,69,UAECD
+Los Alamos,dentro de Bogotá,pisos-ponderados,,2026,2,47,UAECD
+El Cedro,dentro de Bogotá,pisos-ponderados,,2026,2,48,UAECD
+El Madrigal,dentro de Bogotá,pisos-ponderados,,2026,2,49,UAECD
+Santa Cecilia,dentro de Bogotá,pisos-ponderados,,2026,2,23,UAECD
+Ciudadela Colsubsidio,dentro de Bogotá,pisos-ponderados,,2026,2,51,UAECD
+Villas de Alcala,dentro de Bogotá,pisos-ponderados,,2026,2,73,UAECD
+Quirigua I,dentro de Bogotá,pisos-ponderados,,2026,2,38,UAECD
+Quirigua II,dentro de Bogotá,pisos-ponderados,,2026,2,45,UAECD
+El Liston,dentro de Bogotá,pisos-ponderados,,2026,2,18,UAECD
+Paloquemao,dentro de Bogotá,pisos-ponderados,,2026,2,22,UAECD
+Samper Mendoza,dentro de Bogotá,pisos-ponderados,,2026,2,23,UAECD
+Salazar Gomez,dentro de Bogotá,pisos-ponderados,,2026,2,36,UAECD
+Puente Aranda,dentro de Bogotá,pisos-ponderados,,2026,2,45,UAECD
+Centro Industrial,dentro de Bogotá,pisos-ponderados,,2026,2,19,UAECD
+Capellania,dentro de Bogotá,pisos-ponderados,,2026,2,32,UAECD
+Montevideo,dentro de Bogotá,pisos-ponderados,,2026,2,22,UAECD
+Modelia,dentro de Bogotá,pisos-ponderados,,2026,2,46,UAECD
+Modelia Occidental,dentro de Bogotá,pisos-ponderados,,2026,2,74,UAECD
+Versalles Fontibon,dentro de Bogotá,pisos-ponderados,,2026,2,82,UAECD
+La Cabana Fontibon,dentro de Bogotá,pisos-ponderados,,2026,2,64,UAECD
+Puerta de Teja,dentro de Bogotá,pisos-ponderados,,2026,2,30,UAECD
+Ferrocaja Fontibon,dentro de Bogotá,pisos-ponderados,,2026,2,87,UAECD
+Belen Fontibon,dentro de Bogotá,pisos-ponderados,,2026,2,72,UAECD
+Centro Fontibon,dentro de Bogotá,pisos-ponderados,,2026,2,69,UAECD
+San Pablo Jerico,dentro de Bogotá,pisos-ponderados,,2026,2,74,UAECD
+Brisas Aldea Fontibon,dentro de Bogotá,pisos-ponderados,,2026,2,50,UAECD
+La Giralda,dentro de Bogotá,pisos-ponderados,,2026,2,36,UAECD
+Bavaria,dentro de Bogotá,pisos-ponderados,,2026,2,52,UAECD
+Pio Xii,dentro de Bogotá,pisos-ponderados,,2026,2,25,UAECD
+Castilla,dentro de Bogotá,pisos-ponderados,,2026,2,64,UAECD
+Las Dos Avenidas,dentro de Bogotá,pisos-ponderados,,2026,2,38,UAECD
+El Chanco I,dentro de Bogotá,pisos-ponderados,,2026,2,13,UAECD
+La Merced Norte,dentro de Bogotá,pisos-ponderados,,2026,2,23,UAECD
+Alcazares,dentro de Bogotá,pisos-ponderados,,2026,2,29,UAECD
+Colombia,dentro de Bogotá,pisos-ponderados,,2026,2,37,UAECD
+Quinta Mutis,dentro de Bogotá,pisos-ponderados,,2026,2,15,UAECD
+Benjamin Herrera,dentro de Bogotá,pisos-ponderados,,2026,2,17,UAECD
+La Paz,dentro de Bogotá,pisos-ponderados,,2026,2,36,UAECD
+Rafael Uribe,dentro de Bogotá,pisos-ponderados,,2026,2,13,UAECD
+Polo Club,dentro de Bogotá,pisos-ponderados,,2026,2,55,UAECD
+Juan Xxiii,dentro de Bogotá,pisos-ponderados,,2026,2,24,UAECD
+Alcazares Norte,dentro de Bogotá,pisos-ponderados,,2026,2,14,UAECD
+Once de Noviembre,dentro de Bogotá,pisos-ponderados,,2026,2,21,UAECD
+La Aurora,dentro de Bogotá,pisos-ponderados,,2026,2,25,UAECD
+La Perseverancia,dentro de Bogotá,pisos-ponderados,,2026,2,40,UAECD
+Usaquen,dentro de Bogotá,pisos-ponderados,,2026,2,47,UAECD
+Estrella del Norte,dentro de Bogotá,pisos-ponderados,,2026,2,53,UAECD
+Las Margaritas,dentro de Bogotá,pisos-ponderados,,2026,2,46,UAECD
+Prado Pinzon,dentro de Bogotá,pisos-ponderados,,2026,2,57,UAECD
+Niza Sur,dentro de Bogotá,pisos-ponderados,,2026,2,54,UAECD
+San Jose de Bavaria,dentro de Bogotá,pisos-ponderados,,2026,2,34,UAECD
+Niza Norte,dentro de Bogotá,pisos-ponderados,,2026,2,40,UAECD
+Estoril,dentro de Bogotá,pisos-ponderados,,2026,2,50,UAECD
+Villa del Prado,dentro de Bogotá,pisos-ponderados,,2026,2,87,UAECD
+Casablanca Suba Urbano,dentro de Bogotá,pisos-ponderados,,2026,2,38,UAECD
+Los Naranjos,dentro de Bogotá,pisos-ponderados,,2026,2,44,UAECD
+El Poa,dentro de Bogotá,pisos-ponderados,,2026,2,58,UAECD
+Tuna Alta,dentro de Bogotá,pisos-ponderados,,2026,2,31,UAECD
+Altos de Chozica,dentro de Bogotá,pisos-ponderados,,2026,2,39,UAECD
+Suba Cerros,dentro de Bogotá,pisos-ponderados,,2026,2,60,UAECD
+Vereda Suba Naranjos,dentro de Bogotá,pisos-ponderados,,2026,2,17,UAECD
+Santa Rita de Suba,dentro de Bogotá,pisos-ponderados,,2026,2,86,UAECD
+Las Brisas,dentro de Bogotá,pisos-ponderados,,2026,2,9,UAECD
+San Blas,dentro de Bogotá,pisos-ponderados,,2026,2,31,UAECD
+Primero de Mayo,dentro de Bogotá,pisos-ponderados,,2026,2,11,UAECD
+San Blas II,dentro de Bogotá,pisos-ponderados,,2026,2,37,UAECD
+Monte Carlo,dentro de Bogotá,pisos-ponderados,,2026,2,16,UAECD
+Ramajal,dentro de Bogotá,pisos-ponderados,,2026,2,20,UAECD
+Puente Colorado,dentro de Bogotá,pisos-ponderados,,2026,2,16,UAECD
+Quindio,dentro de Bogotá,pisos-ponderados,,2026,2,27,UAECD
+San Rafael Usme,dentro de Bogotá,pisos-ponderados,,2026,2,21,UAECD
+Altos del Zuque,dentro de Bogotá,pisos-ponderados,,2026,2,25,UAECD
+Altos del Poblado,dentro de Bogotá,pisos-ponderados,,2026,2,20,UAECD
+Juan Rey Sur,dentro de Bogotá,pisos-ponderados,,2026,2,72,UAECD
+Las Guacamayas II,dentro de Bogotá,pisos-ponderados,,2026,2,61,UAECD
+Las Guacamayas IV,dentro de Bogotá,pisos-ponderados,,2026,2,56,UAECD
+Colmena I los Pinares,dentro de Bogotá,pisos-ponderados,,2026,2,39,UAECD
+Diana Turbay Arrayanes,dentro de Bogotá,pisos-ponderados,,2026,2,71,UAECD
+La Resurreccion I,dentro de Bogotá,pisos-ponderados,,2026,2,27,UAECD
+Diana Turbay Cultivos,dentro de Bogotá,pisos-ponderados,,2026,2,31,UAECD
+Carmen del Sol,dentro de Bogotá,pisos-ponderados,,2026,2,27,UAECD
+Los Arrayanes II,dentro de Bogotá,pisos-ponderados,,2026,2,33,UAECD
+Espino,dentro de Bogotá,pisos-ponderados,,2026,2,28,UAECD
+Rincon de Galicia,dentro de Bogotá,pisos-ponderados,,2026,2,43,UAECD
+Primavera II,dentro de Bogotá,pisos-ponderados,,2026,2,76,UAECD
+Las Brisas,dentro de Bogotá,pisos-ponderados,,2026,2,87,UAECD
+Potosi,dentro de Bogotá,pisos-ponderados,,2026,2,95,UAECD
+El Penon del Cortijo,dentro de Bogotá,pisos-ponderados,,2026,2,54,UAECD
+Jerusalen,dentro de Bogotá,pisos-ponderados,,2026,2,65,UAECD
+Bellavista,dentro de Bogotá,pisos-ponderados,,2026,2,71,UAECD
+La Pradera,dentro de Bogotá,pisos-ponderados,,2026,2,93,UAECD
+Sierra Morena,dentro de Bogotá,pisos-ponderados,,2026,2,33,UAECD
+Santa Viviana,dentro de Bogotá,pisos-ponderados,,2026,2,61,UAECD
+Sierra Morena II,dentro de Bogotá,pisos-ponderados,,2026,2,26,UAECD
+El Mirador de la Estancia,dentro de Bogotá,pisos-ponderados,,2026,2,15,UAECD
+Perdomo Alto,dentro de Bogotá,pisos-ponderados,,2026,2,21,UAECD
+Arborizadora Alta I,dentro de Bogotá,pisos-ponderados,,2026,2,39,UAECD
+Compartir,dentro de Bogotá,pisos-ponderados,,2026,2,66,UAECD
+San Benito,dentro de Bogotá,pisos-ponderados,,2026,2,54,UAECD
+La Picota Oriental,dentro de Bogotá,pisos-ponderados,,2026,2,52,UAECD
+La Picota,dentro de Bogotá,pisos-ponderados,,2026,2,68,UAECD
+Meissen,dentro de Bogotá,pisos-ponderados,,2026,2,40,UAECD
+Mexico,dentro de Bogotá,pisos-ponderados,,2026,2,43,UAECD
+Ronda,dentro de Bogotá,pisos-ponderados,,2026,2,38,UAECD
+Las Manas,dentro de Bogotá,pisos-ponderados,,2026,2,13,UAECD
+Casa de Teja,dentro de Bogotá,pisos-ponderados,,2026,2,44,UAECD
+Palermo Sur,dentro de Bogotá,pisos-ponderados,,2026,2,48,UAECD
+Granada Sur,dentro de Bogotá,pisos-ponderados,,2026,2,39,UAECD
+Serranias,dentro de Bogotá,pisos-ponderados,,2026,2,18,UAECD
+Naciones Unidas,dentro de Bogotá,pisos-ponderados,,2026,2,63,UAECD
+El Tesoro,dentro de Bogotá,pisos-ponderados,,2026,2,45,UAECD
+Villa Gloria,dentro de Bogotá,pisos-ponderados,,2026,2,76,UAECD
+Duitama,dentro de Bogotá,pisos-ponderados,,2026,2,5,UAECD
+Alaska,dentro de Bogotá,pisos-ponderados,,2026,2,17,UAECD
+Juan Pablo II,dentro de Bogotá,pisos-ponderados,,2026,2,81,UAECD
+Desarrollo Brazuelos I,dentro de Bogotá,pisos-ponderados,,2026,2,14,UAECD
+Juan Jose Rondon,dentro de Bogotá,pisos-ponderados,,2026,2,83,UAECD
+Villas el Diamante,dentro de Bogotá,pisos-ponderados,,2026,2,54,UAECD
+Bellavista Lucero Alto,dentro de Bogotá,pisos-ponderados,,2026,2,61,UAECD
+El Minuto de Maria,dentro de Bogotá,pisos-ponderados,,2026,2,42,UAECD
+La Paz,dentro de Bogotá,pisos-ponderados,,2026,2,83,UAECD
+Arborizadora Alta,dentro de Bogotá,pisos-ponderados,,2026,2,51,UAECD
+Arborizadora Alta,dentro de Bogotá,pisos-ponderados,,2026,2,50,UAECD
+El Mirador,dentro de Bogotá,pisos-ponderados,,2026,2,61,UAECD
+Antonio Jose de Sucre,dentro de Bogotá,pisos-ponderados,,2026,2,50,UAECD
+Salazar Usme,dentro de Bogotá,pisos-ponderados,,2026,2,8,UAECD
+Cedritos del Sur,dentro de Bogotá,pisos-ponderados,,2026,2,51,UAECD
+Danubio II,dentro de Bogotá,pisos-ponderados,,2026,2,20,UAECD
+El Mochuelo,dentro de Bogotá,pisos-ponderados,,2026,2,69,UAECD
+La Fiscala,dentro de Bogotá,pisos-ponderados,,2026,2,28,UAECD
+Brazuelos Occidental,dentro de Bogotá,pisos-ponderados,,2026,2,5,UAECD
+Arrayanes I,dentro de Bogotá,pisos-ponderados,,2026,2,14,UAECD
+Los Olivares,dentro de Bogotá,pisos-ponderados,,2026,2,17,UAECD
+El Bosque,dentro de Bogotá,pisos-ponderados,,2026,2,17,UAECD
+Chapinerito,dentro de Bogotá,pisos-ponderados,,2026,2,16,UAECD
+La Orquidea de Usme,dentro de Bogotá,pisos-ponderados,,2026,2,21,UAECD
+La Esperanza de Usme,dentro de Bogotá,pisos-ponderados,,2026,2,51,UAECD
+La Reforma,dentro de Bogotá,pisos-ponderados,,2026,2,35,UAECD
+El Nevado,dentro de Bogotá,pisos-ponderados,,2026,2,16,UAECD
+Brisas del Llano,dentro de Bogotá,pisos-ponderados,,2026,2,10,UAECD
+Belen,dentro de Bogotá,pisos-ponderados,,2026,2,20,UAECD
+El Guavio,dentro de Bogotá,pisos-ponderados,,2026,2,27,UAECD
+La Pena,dentro de Bogotá,pisos-ponderados,,2026,2,13,UAECD
+Los Laches,dentro de Bogotá,pisos-ponderados,,2026,2,48,UAECD
+El Rocio,dentro de Bogotá,pisos-ponderados,,2026,2,81,UAECD
+El Dorado,dentro de Bogotá,pisos-ponderados,,2026,2,33,UAECD
+Ramirez,dentro de Bogotá,pisos-ponderados,,2026,2,39,UAECD
+Girardot,dentro de Bogotá,pisos-ponderados,,2026,2,36,UAECD
+Lourdes,dentro de Bogotá,pisos-ponderados,,2026,2,28,UAECD
+San Francisco Rural,dentro de Bogotá,pisos-ponderados,,2026,2,27,UAECD
+Gorgonzola,dentro de Bogotá,pisos-ponderados,,2026,2,28,UAECD
+Tundama,dentro de Bogotá,pisos-ponderados,,2026,2,13,UAECD
+Cementerio Jardines Apogeo,dentro de Bogotá,pisos-ponderados,,2026,2,50,UAECD
+Guadalupe,dentro de Bogotá,pisos-ponderados,,2026,2,9,UAECD
+Charles de Gaulle,dentro de Bogotá,pisos-ponderados,,2026,2,6,UAECD
+Argelia II,dentro de Bogotá,pisos-ponderados,,2026,2,33,UAECD
+Villa Anny II,dentro de Bogotá,pisos-ponderados,,2026,2,24,UAECD
+Remanso Urbano,dentro de Bogotá,pisos-ponderados,,2026,2,12,UAECD
+Chucua de la Vaca III,dentro de Bogotá,pisos-ponderados,,2026,2,35,UAECD
+La Vega San Bernardino,dentro de Bogotá,pisos-ponderados,,2026,2,6,UAECD
+Las Acacias,dentro de Bogotá,pisos-ponderados,,2026,2,9,UAECD
+Entrerios,dentro de Bogotá,pisos-ponderados,,2026,2,15,UAECD
+Alamos,dentro de Bogotá,pisos-ponderados,,2026,2,21,UAECD
+La Florida Occidental,dentro de Bogotá,pisos-ponderados,,2026,2,10,UAECD
+Estacion Central,dentro de Bogotá,pisos-ponderados,,2026,2,30,UAECD
+Industrial Centenario,dentro de Bogotá,pisos-ponderados,,2026,2,15,UAECD
+El Ejido,dentro de Bogotá,pisos-ponderados,,2026,2,12,UAECD
+Cundinamarca,dentro de Bogotá,pisos-ponderados,,2026,2,15,UAECD
+Granjas de Techo,dentro de Bogotá,pisos-ponderados,,2026,2,6,UAECD
+Franco,dentro de Bogotá,pisos-ponderados,,2026,2,23,UAECD
+Cooperativa de Sub-Oficiales,dentro de Bogotá,pisos-ponderados,,2026,2,7,UAECD
+Lusitania,dentro de Bogotá,pisos-ponderados,,2026,2,20,UAECD
+Moravia,dentro de Bogotá,pisos-ponderados,,2026,2,12,UAECD
+El Vergel,dentro de Bogotá,pisos-ponderados,,2026,2,20,UAECD
+Bosque Izquierdo,dentro de Bogotá,pisos-ponderados,,2026,2,16,UAECD
+El Paraiso,dentro de Bogotá,pisos-ponderados,,2026,2,21,UAECD
+Siberia Central,dentro de Bogotá,pisos-ponderados,,2026,2,47,UAECD
+La Cita,dentro de Bogotá,pisos-ponderados,,2026,2,29,UAECD
+Bosque de Pinos,dentro de Bogotá,pisos-ponderados,,2026,2,67,UAECD
+La Uribe,dentro de Bogotá,pisos-ponderados,,2026,2,13,UAECD
+La Estrellita I,dentro de Bogotá,pisos-ponderados,,2026,2,47,UAECD
+Vereda Suba Cerros II,dentro de Bogotá,pisos-ponderados,,2026,2,8,UAECD
+Ingemar Oriental I,dentro de Bogotá,pisos-ponderados,,2026,2,11,UAECD
+La Perseverancia I,dentro de Bogotá,pisos-ponderados,,2026,2,5,UAECD
+Siberia II,dentro de Bogotá,pisos-ponderados,,2026,2,13,UAECD
+Centro Usme,dentro de Bogotá,pisos-ponderados,,2026,2,9,UAECD
+Vereda el Tintal Urbano,dentro de Bogotá,pisos-ponderados,,2026,2,13,UAECD
+Paramo Urbano,dentro de Bogotá,pisos-ponderados,,2026,2,5,UAECD
+San Luis Altos del Cabo Rural II,dentro de Bogotá,pisos-ponderados,,2026,2,69,UAECD
+San Isidro Rural II,dentro de Bogotá,pisos-ponderados,,2026,2,29,UAECD
+La Estrellita,dentro de Bogotá,pisos-ponderados,,2026,2,15,UAECD
+Tocaimita Oriental,dentro de Bogotá,pisos-ponderados,,2026,2,5,UAECD
+El Chanco II,dentro de Bogotá,pisos-ponderados,,2026,2,7,UAECD
+San Isidro Rural,dentro de Bogotá,pisos-ponderados,,2026,2,6,UAECD
+Paramo Rural V,dentro de Bogotá,pisos-ponderados,,2026,2,6,UAECD
+Torca II,dentro de Bogotá,pisos-ponderados,,2026,2,7,UAECD
+Molinos de Oriente,dentro de Bogotá,pisos-ponderados,,2026,1.5,10,UAECD
+Aguas Claras I,dentro de Bogotá,pisos-ponderados,,2026,1.5,50,UAECD
+Caracoli,dentro de Bogotá,pisos-ponderados,,2026,1.5,78,UAECD
+El Bosque Central I,dentro de Bogotá,pisos-ponderados,,2026,1.5,14,UAECD
+El Nuevo Portal II,dentro de Bogotá,pisos-ponderados,,2026,1.5,32,UAECD
+La Huerta,dentro de Bogotá,pisos-ponderados,,2026,1.5,6,UAECD
+Corabastos,dentro de Bogotá,pisos-ponderados,,2026,1.5,6,UAECD
+El Remanso,dentro de Bogotá,pisos-ponderados,,2026,1.5,10,UAECD
+Los Soches,dentro de Bogotá,pisos-ponderados,,2026,1,47,UAECD
+La Cabana,dentro de Bogotá,pisos-ponderados,,2026,1,27,UAECD
+Bolonia,dentro de Bogotá,pisos-ponderados,,2026,1,49,UAECD
+El Portal del Divino,dentro de Bogotá,pisos-ponderados,,2026,1,36,UAECD
+Los Laureles Sur Oriental I,dentro de Bogotá,pisos-ponderados,,2026,1,16,UAECD
+Villa Diana,dentro de Bogotá,pisos-ponderados,,2026,1,61,UAECD
+Juan Jose Rondon I,dentro de Bogotá,pisos-ponderados,,2026,1,42,UAECD
+San Pedro Sur,dentro de Bogotá,pisos-ponderados,,2026,1,24,UAECD
+Tihuaque,dentro de Bogotá,pisos-ponderados,,2026,1,33,UAECD
+Dona Liliana,dentro de Bogotá,pisos-ponderados,,2026,1,37,UAECD
+Ciudad Londres I,dentro de Bogotá,pisos-ponderados,,2026,1,13,UAECD
+Santo Domingo,dentro de Bogotá,pisos-ponderados,,2026,1,56,UAECD
+Los Tres Reyes I,dentro de Bogotá,pisos-ponderados,,2026,1,32,UAECD
+Espino I,dentro de Bogotá,pisos-ponderados,,2026,1,19,UAECD
+Los Alpes Sur,dentro de Bogotá,pisos-ponderados,,2026,1,56,UAECD
+Cordillera del Sur,dentro de Bogotá,pisos-ponderados,,2026,1,39,UAECD
+Paraiso Quiba,dentro de Bogotá,pisos-ponderados,,2026,1,84,UAECD
+Arabia,dentro de Bogotá,pisos-ponderados,,2026,1,63,UAECD
+Bella Flor,dentro de Bogotá,pisos-ponderados,,2026,1,64,UAECD
+La Torre,dentro de Bogotá,pisos-ponderados,,2026,1,30,UAECD
+Bella Flor Sur,dentro de Bogotá,pisos-ponderados,,2026,1,33,UAECD
+Quiba Urbano,dentro de Bogotá,pisos-ponderados,,2026,1,18,UAECD
+El Mochuelo Urbano,dentro de Bogotá,pisos-ponderados,,2026,1,19,UAECD
+Brisas del Volador,dentro de Bogotá,pisos-ponderados,,2026,1,23,UAECD
+Desarrollo Brazuelos,dentro de Bogotá,pisos-ponderados,,2026,1,16,UAECD
+Lagunitas Urbano,dentro de Bogotá,pisos-ponderados,,2026,1,74,UAECD
+El Refugio I,dentro de Bogotá,pisos-ponderados,,2026,1,34,UAECD
+Villa Anita,dentro de Bogotá,pisos-ponderados,,2026,1,30,UAECD
+Tocaimita Oriental I,dentro de Bogotá,pisos-ponderados,,2026,1,14,UAECD
+Arrayanes V,dentro de Bogotá,pisos-ponderados,,2026,1,57,UAECD
+Las Violetas,dentro de Bogotá,pisos-ponderados,,2026,1,10,UAECD
+El Tuno,dentro de Bogotá,pisos-ponderados,,2026,1,14,UAECD
+Tibabita I,dentro de Bogotá,pisos-ponderados,,2026,1,10,UAECD
+Santa Cecilia Puente Norte,dentro de Bogotá,pisos-ponderados,,2026,1,35,UAECD
+San Bernardino Xviii,dentro de Bogotá,pisos-ponderados,,2026,1,11,UAECD
+La Esperanza,dentro de Bogotá,pisos-ponderados,,2026,1,20,UAECD
+El Pedregal,dentro de Bogotá,pisos-ponderados,,2026,1,18,UAECD
+El Triangulo,dentro de Bogotá,pisos-ponderados,,2026,1,16,UAECD
+El Bosque Sur Oriental Rural III,dentro de Bogotá,pisos-ponderados,,2026,1,18,UAECD
+La Esperanza Sur I,dentro de Bogotá,pisos-ponderados,,2026,1,11,UAECD
+Torca I,dentro de Bogotá,pisos-ponderados,,2026,1,6,UAECD
+El Nuevo Portal II Rural,dentro de Bogotá,pisos-ponderados,,2026,1,8,UAECD
+El Mochuelo II Norte,dentro de Bogotá,pisos-ponderados,,2026,1,10,UAECD

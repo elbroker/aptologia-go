@@ -1,0 +1,8 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/armenia,ciudad,armenia,Armenia,,0.0905,0.3330,2500000,2300000,1123,374,749
+prima-balcon/armenia/apartamentos,ciudad,armenia,Armenia,apartamentos,0.0905,0.3525,2510571,2200000,783,276,507
+prima-balcon/armenia/apartaestudios,ciudad,armenia,Armenia,apartaestudios,0.1250,0.3899,1750000,1400000,159,62,97
+prima-balcon/armenia/2-habitaciones,ciudad,armenia,Armenia,2-habitaciones,0.0905,0.3556,2445000,2000000,315,112,203
+prima-balcon/armenia/3-habitaciones,ciudad,armenia,Armenia,3-habitaciones,0.0667,0.3929,2760681,2420000,364,143,221
+prima-balcon/armenia/estrato-5,ciudad,armenia,Armenia,estrato-5,-0.0840,0.5176,2500000,2500000,369,191,178
+prima-balcon/armenia/la-castellana,barrio,armenia/la-castellana,La Castellana,,0.1538,0.5694,2510571,2320000,72,41,31

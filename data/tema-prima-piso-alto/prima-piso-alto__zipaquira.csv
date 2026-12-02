@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-piso-alto/zipaquira,ciudad,zipaquira,Zipaquirá,,0.0400,0.5340,1300000,1000000,206,110,96
+prima-piso-alto/zipaquira/apartamentos,ciudad,zipaquira,Zipaquirá,apartamentos,0.0400,0.5340,1300000,1000000,206,110,96
+prima-piso-alto/zipaquira/3-habitaciones,ciudad,zipaquira,Zipaquirá,3-habitaciones,0.0400,0.5525,1283500,1000000,181,100,81
+prima-piso-alto/zipaquira/estrato-3,ciudad,zipaquira,Zipaquirá,estrato-3,0.0526,0.4688,1100000,950000,128,60,68

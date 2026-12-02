@@ -1,0 +1,9 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,La Ceja,San Nicolas,63,2600000,38900,6380000,7.3,1870000,3630000,76,4.3,4,213,56,63
+2,La Ceja,La Milagrosa,49,2410000,35800,6290000,6.8,1500000,3330000,66,3.7,3,140,28,49
+3,La Ceja,Zona Oriental,48,2230000,27000,,,1190000,2760000,63,0,3,85,0,48
+4,La Ceja,Zona Norte,48,1860000,26900,,,1130000,3020000,64,0,3,65,0,48
+5,La Ceja,Zona Sur,47,2090000,27200,,,1140000,3150000,69,0,3,86,0,47
+6,La Ceja,El Tambo,46,2630000,37200,6620000,6.7,1610000,3700000,62,4.5,3,172,57,46
+7,La Ceja,Fátima,43,2360000,29200,,,1280000,2980000,59,2.9,2,137,13,43
+8,La Ceja,Zona Occidental,41,2010000,28500,,,1190000,3190000,70,0,3,86,0,41

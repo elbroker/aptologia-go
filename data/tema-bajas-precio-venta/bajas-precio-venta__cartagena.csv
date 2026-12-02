@@ -1,0 +1,19 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/cartagena,ciudad,cartagena,Cartagena,,0.0225,0.0597,0.0129,7921,178
+bajas-precio-venta/cartagena/apartamentos,ciudad,cartagena,Cartagena,apartamentos,0.0252,0.0597,0.0127,6310,159
+bajas-precio-venta/cartagena/casas,ciudad,cartagena,Cartagena,casas,0.0125,0.0577,0.0132,1517,19
+bajas-precio-venta/cartagena/1-habitacion,ciudad,cartagena,Cartagena,1-habitacion,0.0307,0.0502,0.0099,911,28
+bajas-precio-venta/cartagena/2-habitaciones,ciudad,cartagena,Cartagena,2-habitaciones,0.0305,0.0500,0.0119,2430,74
+bajas-precio-venta/cartagena/3-habitaciones,ciudad,cartagena,Cartagena,3-habitaciones,0.0179,0.0769,0.0155,2575,46
+bajas-precio-venta/cartagena/estrato-3,ciudad,cartagena,Cartagena,estrato-3,0.0280,0.0385,0.0202,892,25
+bajas-precio-venta/cartagena/estrato-4,ciudad,cartagena,Cartagena,estrato-4,0.0185,0.0526,0.0176,1136,21
+bajas-precio-venta/cartagena/estrato-5,ciudad,cartagena,Cartagena,estrato-5,0.0203,0.0625,0.0107,2419,49
+bajas-precio-venta/cartagena/estrato-6,ciudad,cartagena,Cartagena,estrato-6,0.0243,0.0560,0.0120,3173,77
+bajas-precio-venta/cartagena/torices,barrio,cartagena/torices,Torices,,0.0610,0.0339,0.0183,164,10
+bajas-precio-venta/cartagena/el-cabrero,barrio,cartagena/el-cabrero,El Cabrero,,0.0602,0.0612,0.0150,133,8
+bajas-precio-venta/cartagena/cartagena-de-indias,barrio,cartagena/cartagena-de-indias,Cartagena de Indias,,0.0290,0.0932,0.0097,310,9
+bajas-precio-venta/cartagena/bocagrande,barrio,cartagena/bocagrande,Bocagrande,,0.0273,0.0690,0.0071,989,27
+bajas-precio-venta/cartagena/serena-del-mar,barrio,cartagena/serena-del-mar,Serena del Mar,,0.0252,0.0500,0.0252,555,14
+bajas-precio-venta/cartagena/castillogrande,barrio,cartagena/castillogrande,Castillogrande,,0.0246,0.0833,0.0277,325,8
+bajas-precio-venta/cartagena/la-boquilla,barrio,cartagena/la-boquilla,La Boquilla,,0.0192,0.0788,0.0048,417,8
+bajas-precio-venta/cartagena/manga,barrio,cartagena/manga,Manga,,0.0156,0.0769,0.0087,577,9

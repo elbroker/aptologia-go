@@ -1,0 +1,19 @@
+estudio,nivel,lugar,nombre,segmento,ahorro_apartaestudio,mediana_apartaestudio,mediana_apartamento_1_2,m2_apartaestudio,m2_apartamento,avisos_apartaestudio,avisos_apartamento
+apartaestudio-vs-apartamento/barranquilla,ciudad,barranquilla,Barranquilla,,0.1059,1967000,2200000,42500,34868,769,4282
+apartaestudio-vs-apartamento/barranquilla/villa-santos,barrio,barranquilla/villa-santos,Villa Santos,,0.3500,1950000,3000000,47561,40607,36,384
+apartaestudio-vs-apartamento/barranquilla/la-concepcion,barrio,barranquilla/la-concepcion,La Concepcion,,0.2941,1200000,1700000,26667,30000,17,60
+apartaestudio-vs-apartamento/barranquilla/los-alpes,barrio,barranquilla/los-alpes,Los Alpes,,0.2283,1775000,2300000,34348,37143,30,61
+apartaestudio-vs-apartamento/barranquilla/altos-de-riomar,barrio,barranquilla/altos-de-riomar,Altos de Riomar,,0.1864,2400000,2950000,56000,41176,36,166
+apartaestudio-vs-apartamento/barranquilla/granadillo,barrio,barranquilla/granadillo,Granadillo,,0.1818,1800000,2200000,29667,33333,18,80
+apartaestudio-vs-apartamento/barranquilla/el-poblado,barrio,barranquilla/el-poblado,El Poblado,,0.1790,2503988,3050000,49510,43571,28,55
+apartaestudio-vs-apartamento/barranquilla/el-porvenir,barrio,barranquilla/el-porvenir,El Porvenir,,0.1765,1400000,1700000,31111,33333,40,71
+apartaestudio-vs-apartamento/barranquilla/riomar,barrio,barranquilla/riomar,Riomar,,0.1709,2425000,2925000,43250,41304,24,132
+apartaestudio-vs-apartamento/barranquilla/altos-del-prado,barrio,barranquilla/altos-del-prado,Altos del Prado,,0.1667,2500000,3000000,55025,40722,39,117
+apartaestudio-vs-apartamento/barranquilla/ciudad-jardin,barrio,barranquilla/ciudad-jardin,Ciudad Jardin,,0.1517,1650000,1945000,40816,35811,61,130
+apartaestudio-vs-apartamento/barranquilla/alto-prado,barrio,barranquilla/alto-prado,Alto Prado,,0.1409,2500000,2910000,53061,41905,45,214
+apartaestudio-vs-apartamento/barranquilla/altamira,barrio,barranquilla/altamira,Altamira,,0.0833,2475000,2700000,44416,45000,22,68
+apartaestudio-vs-apartamento/barranquilla/abajo,barrio,barranquilla/abajo,Abajo,,0.0556,850000,900000,34000,39502,20,30
+apartaestudio-vs-apartamento/barranquilla/san-vicente,barrio,barranquilla/san-vicente,San Vicente,,0.0243,2146600,2200000,47308,37179,57,143
+apartaestudio-vs-apartamento/barranquilla/la-campina,barrio,barranquilla/la-campina,La Campiña,,0.0222,2608890,2668000,51414,35000,23,42
+apartaestudio-vs-apartamento/barranquilla/altos-del-limon,barrio,barranquilla/altos-del-limon,Altos del Limon,,-0.0715,2786000,2600000,51690,35556,18,35
+apartaestudio-vs-apartamento/barranquilla/sin-datos,barrio,barranquilla/sin-datos,Sin Datos,,-0.2763,2425000,1900000,56873,30780,22,91

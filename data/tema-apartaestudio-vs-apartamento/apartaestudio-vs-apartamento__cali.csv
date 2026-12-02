@@ -1,0 +1,6 @@
+estudio,nivel,lugar,nombre,segmento,ahorro_apartaestudio,mediana_apartaestudio,mediana_apartamento_1_2,m2_apartaestudio,m2_apartamento,avisos_apartaestudio,avisos_apartamento
+apartaestudio-vs-apartamento/cali,ciudad,cali,Cali,,0.1613,1300000,1550000,36000,26667,1016,2032
+apartaestudio-vs-apartamento/cali/ciudad-jardin,barrio,cali/ciudad-jardin,Ciudad Jardin,,0.4286,2000000,3500000,56818,60465,47,42
+apartaestudio-vs-apartamento/cali/pance,barrio,cali/pance,Pance,,0.3590,2500000,3900000,83333,61176,142,64
+apartaestudio-vs-apartamento/cali/el-jardin,barrio,cali/el-jardin,El Jardin,,0.1075,830000,930000,25000,18600,20,32
+apartaestudio-vs-apartamento/cali/la-flora,barrio,cali/la-flora,La Flora,,-0.0735,1825000,1700000,48684,40000,32,41

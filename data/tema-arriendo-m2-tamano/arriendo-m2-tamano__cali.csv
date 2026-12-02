@@ -1,0 +1,24 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/cali,ciudad,cali,Cali,,0.7556,28182,5755,Menos de 40 m²:53333:801|40 a 60 m²:25000:1326|60 a 80 m²:24167:1355|80 a 120 m²:30000:592|Más de 120 m²:30380:1681
+arriendo-m2-tamano/cali/apartamentos,ciudad,cali,Cali,apartamentos,0.9048,27778,3887,Menos de 40 m²:66667:265|40 a 60 m²:25000:913|60 a 80 m²:24167:1270|80 a 120 m²:30963:544|Más de 120 m²:35000:895
+arriendo-m2-tamano/cali/apartaestudios,ciudad,cali,Cali,apartaestudios,0.4423,36000,997,Menos de 40 m²:46875:528|40 a 60 m²:25000:402|60 a 80 m²:32500:59
+arriendo-m2-tamano/cali/casas,ciudad,cali,Cali,casas,-0.2000,25000,871,60 a 80 m²:20000:26|80 a 120 m²:15000:40|Más de 120 m²:25000:786
+arriendo-m2-tamano/cali/1-habitacion,ciudad,cali,Cali,1-habitacion,0.4365,50000,542,Menos de 40 m²:66667:243|40 a 60 m²:39800:200|60 a 80 m²:46410:72
+arriendo-m2-tamano/cali/2-habitaciones,ciudad,cali,Cali,2-habitaciones,-0.2806,24615,1466,40 a 60 m²:24545:536|60 a 80 m²:23810:692|80 a 120 m²:32609:155|Más de 120 m²:34118:67
+arriendo-m2-tamano/cali/3-habitaciones,ciudad,cali,Cali,3-habitaciones,-0.3715,28333,1626,40 a 60 m²:22642:177|60 a 80 m²:24194:492|80 a 120 m²:29000:354|Más de 120 m²:36024:602
+arriendo-m2-tamano/cali/estrato-3,ciudad,cali,Cali,estrato-3,1.1000,19000,736,Menos de 40 m²:28000:96|40 a 60 m²:20000:293|60 a 80 m²:16333:223|80 a 120 m²:13789:50|Más de 120 m²:13333:74
+arriendo-m2-tamano/cali/estrato-4,ciudad,cali,Cali,estrato-4,0.9261,26087,1233,Menos de 40 m²:39286:123|40 a 60 m²:27273:386|60 a 80 m²:24615:502|80 a 120 m²:25828:104|Más de 120 m²:20397:118
+arriendo-m2-tamano/cali/estrato-5,ciudad,cali,Cali,estrato-5,1.1137,33333,982,Menos de 40 m²:55000:191|40 a 60 m²:37500:155|60 a 80 m²:32250:128|80 a 120 m²:33333:160|Más de 120 m²:26021:348
+arriendo-m2-tamano/cali/estrato-6,ciudad,cali,Cali,estrato-6,1.3301,41884,1044,Menos de 40 m²:86667:173|40 a 60 m²:65227:74|60 a 80 m²:55694:62|80 a 120 m²:47414:79|Más de 120 m²:37194:656
+arriendo-m2-tamano/cali/urbanizacion-la-flora,barrio,cali/urbanizacion-la-flora,Urbanizacion la Flora,,1.6672,28638,58,Menos de 40 m²:51597:12|40 a 60 m²:28889:17|Más de 120 m²:19345:16
+arriendo-m2-tamano/cali/parcelaciones-pance,barrio,cali/parcelaciones-pance,Parcelaciones Pance,,1.2500,39091,202,Menos de 40 m²:83333:51|40 a 60 m²:25935:26|60 a 80 m²:24769:60|80 a 120 m²:40368:18|Más de 120 m²:37037:47
+arriendo-m2-tamano/cali/pance,barrio,cali/pance,Pance,,1.2477,54054,373,Menos de 40 m²:86667:131|40 a 60 m²:62500:21|60 a 80 m²:60000:24|80 a 120 m²:45455:29|Más de 120 m²:38558:168
+arriendo-m2-tamano/cali/la-flora,barrio,cali/la-flora,La Flora,,1.1442,36447,104,Menos de 40 m²:51515:36|40 a 60 m²:33472:24|80 a 120 m²:31250:17|Más de 120 m²:24026:21
+arriendo-m2-tamano/cali/cristales,barrio,cali/cristales,Cristales,,1.0867,34222,76,40 a 60 m²:60283:15|80 a 120 m²:45093:12|Más de 120 m²:28889:40
+arriendo-m2-tamano/cali/el-jardin,barrio,cali/el-jardin,El Jardin,,0.8667,21250,57,Menos de 40 m²:26667:21|40 a 60 m²:18600:19|60 a 80 m²:14286:13
+arriendo-m2-tamano/cali/ciudad-jardin,barrio,cali/ciudad-jardin,Ciudad Jardin,,0.7231,40270,230,Menos de 40 m²:66445:35|40 a 60 m²:46553:36|60 a 80 m²:34459:13|80 a 120 m²:40000:29|Más de 120 m²:38562:117
+arriendo-m2-tamano/cali/el-ingenio,barrio,cali/el-ingenio,El Ingenio,,0.4205,33333,63,40 a 60 m²:42614:22|60 a 80 m²:28205:13|Más de 120 m²:30000:16
+arriendo-m2-tamano/cali/miraflores,barrio,cali/miraflores,Miraflores,,0.3550,32292,74,Menos de 40 m²:38393:26|40 a 60 m²:38983:13|Más de 120 m²:28333:27
+arriendo-m2-tamano/cali/bellavista,barrio,cali/bellavista,Bellavista,,0.1895,46154,117,40 a 60 m²:47826:21|60 a 80 m²:58333:16|80 a 120 m²:48171:23|Más de 120 m²:40207:57
+arriendo-m2-tamano/cali/valle-del-lili,barrio,cali/valle-del-lili,Valle del Lili,,0.0445,26471,403,40 a 60 m²:27200:77|60 a 80 m²:25714:226|80 a 120 m²:28889:79|Más de 120 m²:26042:13
+arriendo-m2-tamano/cali/bochalema,barrio,cali/bochalema,Bochalema,,-0.1716,26154,124,40 a 60 m²:27922:30|60 a 80 m²:24638:81|80 a 120 m²:33708:13

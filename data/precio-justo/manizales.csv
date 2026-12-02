@@ -1,0 +1,486 @@
+﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos
+Manizales,,apartamento,,4,4289000,5504000,6416000,706
+Manizales,,apartamento,,,4118000,5317000,6748000,4716
+Manizales,,apartamento,,6,4767000,6433000,7805000,1121
+Manizales,,casa,,3,2308000,3102000,3913000,761
+Manizales,,casa,,,2727000,3750000,5161000,4167
+Manizales,,apartaestudio,,4,5689000,6944000,7463000,79
+Manizales,,apartaestudio,,,5600000,6939000,8077000,349
+Manizales,,apartaestudio,,3,4433000,5484000,6417000,31
+Manizales,Alcazares,apartamento,,,5500000,6111000,6593000,19
+Manizales,Alcazares,apartamento,2,,6104000,6525000,6810000,12
+Manizales,,apartamento,,3,3833000,4627000,5577000,485
+Manizales,Alcazares,casa,,,2982000,3452000,4527000,16
+Manizales,Alcazares,casa,4 o más,,3230000,4388000,5136000,10
+Manizales,,casa,,4,3056000,3769000,5000000,475
+Manizales,Alhambra,casa,,,4750000,6022000,6555000,39
+Manizales,Alhambra,casa,3,,5805000,6136000,6615000,12
+Manizales,Alhambra,casa,4 o más,,4649000,5859000,6555000,27
+Manizales,,casa,,6,4265000,5480000,6697000,616
+Manizales,,casa,,5,3595000,4403000,5415000,192
+Manizales,,apartaestudio,,5,6136000,7143000,8158000,45
+Manizales,Alta Suiza,apartamento,,,4136000,5652000,6982000,143
+Manizales,Alta Suiza,apartamento,3,,4238000,5661000,6915000,86
+Manizales,Alta Suiza,apartamento,2,,4921000,6528000,7500000,35
+Manizales,,apartamento,,5,4667000,5965000,6957000,401
+Manizales,Alta Suiza,apartamento,4 o más,,3182000,3571000,3750000,13
+Manizales,Alta Suiza,casa,,,2500000,3421000,4618000,58
+Manizales,Alta Suiza,casa,4 o más,,2548000,3424000,4675000,48
+Manizales,Alto Tablazo,casa,,,1211000,3021000,3342000,8
+Manizales,Altos de Capri,casa,,,2708000,3551000,4263000,12
+Manizales,,casa,,2,2115000,3015000,3971000,154
+Manizales,Aranjuez,casa,,,1973000,2100000,2794000,29
+Manizales,Aranjuez,casa,4 o más,,1951000,2054000,2586000,23
+Manizales,Arboleda,apartamento,,,3965000,5021000,6078000,40
+Manizales,Arboleda,apartamento,3,,4334000,5144000,5674000,20
+Manizales,Arboleda,casa,,,3372000,4235000,4829000,42
+Manizales,Arboleda,casa,4 o más,,3371000,4235000,4714000,37
+Manizales,Arenillo,casa,,,3015000,4600000,5791000,63
+Manizales,Arenillo,casa,4 o más,,2440000,3289000,5265000,39
+Manizales,Arenillo,casa,3,,5313000,5714000,6404000,21
+Manizales,Asturias,casa,,,2843000,2967000,3456000,12
+Manizales,Asturias,casa,4 o más,,2843000,2935000,3096000,11
+Manizales,Av,apartamento,,,5948000,7408000,8054000,11
+Manizales,Av. Alberto Mendoza,apartamento,,,5918000,6600000,7315000,27
+Manizales,Av. Alberto Mendoza,apartamento,3,,7169000,7921000,8112000,8
+Manizales,Av. Alberto Mendoza,casa,,,5442000,6250000,7125000,14
+Manizales,,apartamento,,2,2824000,3593000,3935000,20
+Manizales,Av Santander,apartamento,,,3710000,5467000,6453000,23
+Manizales,Av Santander,apartamento,3,,4153000,5269000,5990000,8
+Manizales,,apartaestudio,,6,7059000,8077000,8684000,101
+Manizales,Avenida Alberto Mendoza,apartamento,,,6521000,7935000,9007000,48
+Manizales,Avenida Alberto Mendoza,apartamento,3,,6441000,7651000,8870000,28
+Manizales,Avenida Alberto Mendoza,apartamento,2,,7200000,8108000,9155000,13
+Manizales,Avenida Alberto Mendoza,casa,,,5827000,6439000,6972000,11
+Manizales,Avenida Kevin Angel,apartamento,,,5417000,6121000,6500000,29
+Manizales,Avenida Kevin Angel,apartamento,3,,4614000,6163000,6480000,18
+Manizales,Avenida Kevin Angel,apartamento,2,,5517000,6202000,6977000,10
+Manizales,Avenida Santander,apartaestudio,,,6909000,7556000,8118000,19
+Manizales,Avenida Santander,apartaestudio,1,,6675000,7582000,8235000,17
+Manizales,Avenida Santander,apartamento,,,4293000,5657000,7161000,119
+Manizales,Avenida Santander,apartamento,2,,4981000,5751000,7052000,32
+Manizales,Avenida Santander,apartamento,3,,4500000,6026000,7688000,58
+Manizales,Avenida Santander,apartamento,4 o más,,3538000,3824000,4832000,23
+Manizales,Avenida Santander,casa,,,3522000,4462000,5735000,28
+Manizales,Avenida Santander,casa,4 o más,,3601000,4474000,5868000,22
+Manizales,Baja Suiza,apartaestudio,,,7493000,7906000,8393000,8
+Manizales,Baja Suiza,apartaestudio,1,,7493000,7906000,8393000,8
+Manizales,Baja Suiza,apartamento,,,6667000,7123000,7581000,113
+Manizales,Baja Suiza,apartamento,2,,7023000,7500000,7974000,39
+Manizales,Baja Suiza,apartamento,3,,6497000,7000000,7360000,71
+Manizales,Bajo Tablazo,casa,,,3263000,3939000,4301000,24
+Manizales,Bajo Tablazo,casa,3,,3302000,3769000,4241000,14
+Manizales,Bajo Tablazo,casa,4 o más,,3500000,4153000,4348000,9
+Manizales,Batallon,apartamento,,,5660000,6449000,7070000,11
+Manizales,Batallon,apartamento,3,,5719000,6610000,7074000,10
+Manizales,Bavaria,casa,,,2500000,2606000,4028000,12
+Manizales,Bavaria,casa,4 o más,,2519000,2606000,3680000,10
+Manizales,Belen,apartaestudio,,,4730000,5606000,6444000,9
+Manizales,Belen,apartaestudio,1,,4730000,5606000,6444000,9
+Manizales,Belen,apartamento,,,3876000,4693000,5741000,44
+Manizales,Belen,apartamento,2,,5133000,6490000,7912000,10
+Manizales,Belen,apartamento,3,,4135000,4819000,5756000,14
+Manizales,Belen,apartamento,4 o más,,3412000,3697000,4429000,17
+Manizales,Belen,casa,,,2960000,3667000,5093000,35
+Manizales,Belen,casa,4 o más,,2908000,3667000,5047000,34
+Manizales,Bella Suiza,apartamento,,,5993000,6769000,7200000,21
+Manizales,Bella Suiza,apartamento,3,,5993000,6769000,7172000,9
+Manizales,Bosques de Niza,apartamento,,,3882000,5287000,6604000,25
+Manizales,Bosques de Niza,apartamento,3,,4106000,5213000,6327000,20
+Manizales,Bosques del Norte,casa,,,1800000,3000000,3403000,15
+Manizales,Bosques del Norte,casa,4 o más,,1800000,3000000,3472000,9
+Manizales,Cable,apartamento,,,4467000,5701000,8137000,40
+Manizales,Cable,apartamento,2,,3923000,6185000,7761000,8
+Manizales,Cable,apartamento,4 o más,,3616000,5438000,5825000,10
+Manizales,Cable,apartamento,3,,4794000,5701000,7938000,18
+Manizales,Cable,casa,,,4137000,4723000,6065000,10
+Manizales,Cable,casa,4 o más,,4222000,4723000,5401000,8
+Manizales,,casa,,1,1802000,2719000,3284000,10
+Manizales,Cambulos,apartamento,,,4692000,5300000,5636000,13
+Manizales,Cambulos,apartamento,3,,4676000,5438000,5646000,8
+Manizales,Camelia,apartamento,,,4072000,5212000,6178000,20
+Manizales,Camelia,apartamento,3,,4193000,5212000,6861000,14
+Manizales,Camelia,casa,,,3581000,4059000,4632000,18
+Manizales,Camelia,casa,4 o más,,3581000,4059000,4632000,18
+Manizales,Campo Amor,casa,,,1960000,2500000,3329000,8
+Manizales,Campo Hermoso,apartamento,,,3323000,3980000,4365000,34
+Manizales,Campo Hermoso,apartamento,3,,3727000,4028000,4228000,14
+Manizales,Campo Hermoso,casa,,,2884000,3421000,4164000,23
+Manizales,Campo Hermoso,casa,4 o más,,2770000,3207000,4149000,16
+Manizales,Campohermoso,apartamento,,,3121000,4120000,4770000,86
+Manizales,Campohermoso,apartamento,2,,3753000,4250000,5543000,16
+Manizales,Campohermoso,apartamento,3,,3400000,4200000,4715000,52
+Manizales,Campohermoso,apartamento,4 o más,,2633000,2892000,3652000,16
+Manizales,Campohermoso,casa,,,2659000,3214000,4308000,62
+Manizales,Campohermoso,casa,4 o más,,2600000,2900000,4010000,49
+Manizales,Campohermoso,casa,3,,3586000,4233000,4749000,12
+Manizales,Caribe,casa,,,2313000,2458000,3053000,10
+Manizales,Carola,casa,,,2500000,3733000,5093000,15
+Manizales,Carola,casa,4 o más,,1823000,3698000,4931000,12
+Manizales,Castilla,apartamento,,,4781000,5718000,6179000,14
+Manizales,Castilla,casa,,,3060000,3611000,4706000,13
+Manizales,Castilla,casa,4 o más,,3010000,3443000,3704000,9
+Manizales,Centenario,casa,,,1987000,2308000,2794000,11
+Manizales,Centenario,casa,4 o más,,1974000,2308000,2647000,8
+Manizales,Centro,apartaestudio,,,4400000,5610000,5732000,13
+Manizales,Centro,apartaestudio,1,,5414000,5695000,5881000,10
+Manizales,Centro,apartamento,,,3333000,4706000,6337000,245
+Manizales,Centro,apartamento,1,,5311000,7174000,8430000,15
+Manizales,Centro,apartamento,2,,4098000,5498000,7222000,49
+Manizales,Centro,apartamento,3,,4000000,5316000,6543000,111
+Manizales,Centro,apartamento,4 o más,,2251000,3177000,4507000,56
+Manizales,Centro,casa,,,2466000,3292000,5001000,180
+Manizales,Centro,casa,4 o más,,2415000,3232000,4922000,134
+Manizales,Centro,casa,3,,2931000,3982000,6000000,34
+Manizales,Cerro de Oro,apartaestudio,,,8677000,9017000,10019000,16
+Manizales,Cerro de Oro,apartaestudio,1,,8677000,9017000,10019000,16
+Manizales,Cerro de Oro,apartamento,,,7074000,7864000,8373000,108
+Manizales,Cerro de Oro,apartamento,2,,7428000,7774000,8302000,26
+Manizales,Cerro de Oro,apartamento,3,,6827000,7750000,8158000,70
+Manizales,Cerro de Oro,apartamento,1,,8741000,8887000,9856000,10
+Manizales,Cerro de Oro,casa,,,3883000,6000000,6750000,35
+Manizales,Cerro de Oro,casa,4 o más,,3574000,4358000,6688000,20
+Manizales,Cerro de Oro,casa,3,,5735000,6261000,6863000,13
+Manizales,Cerros de Alhambra,casa,,,4179000,4714000,6378000,10
+Manizales,Cerros de Alhambra,casa,4 o más,,4286000,5143000,6421000,9
+Manizales,Cervantes,apartamento,,,4541000,5300000,6181000,35
+Manizales,Cervantes,apartamento,3,,4545000,5463000,6111000,21
+Manizales,Cervantes,casa,,,2322000,3140000,4235000,30
+Manizales,Cervantes,casa,4 o más,,2337000,3140000,4235000,28
+Manizales,Chipre,apartaestudio,,,6103000,7265000,7463000,35
+Manizales,Chipre,apartaestudio,1,,6207000,7305000,7492000,32
+Manizales,Chipre,apartamento,,,4195000,5132000,6525000,202
+Manizales,Chipre,apartamento,2,,4331000,5405000,6892000,63
+Manizales,Chipre,apartamento,3,,4200000,5292000,6639000,109
+Manizales,Chipre,apartamento,4 o más,,3782000,4269000,5742000,11
+Manizales,Chipre,casa,,,3000000,3598000,4333000,178
+Manizales,Chipre,casa,3,,3461000,3858000,4277000,22
+Manizales,Chipre,casa,4 o más,,2948000,3579000,4433000,144
+Manizales,Colombia,casa,,,2430000,3354000,5078000,16
+Manizales,Colombia,casa,4 o más,,2596000,3652000,5129000,8
+Manizales,Colseguros,apartamento,,,5025000,6486000,7862000,31
+Manizales,Colseguros,apartamento,3,,4954000,6524000,7937000,26
+Manizales,Colseguros,casa,,,3430000,3755000,4963000,23
+Manizales,Colseguros,casa,4 o más,,3228000,3725000,4030000,19
+Manizales,El Arenillo,casa,,,4023000,4779000,5724000,20
+Manizales,El Arenillo,casa,4 o más,,3960000,4473000,5511000,14
+Manizales,El Bosque,apartamento,,,2977000,4563000,5987000,28
+Manizales,El Bosque,apartamento,2,,5524000,6180000,7000000,9
+Manizales,El Bosque,apartamento,3,,2778000,3667000,4712000,9
+Manizales,El Bosque,casa,,,2033000,2692000,4063000,73
+Manizales,El Bosque,casa,3,,2750000,3586000,4619000,11
+Manizales,El Bosque,casa,4 o más,,2033000,2500000,4063000,54
+Manizales,El Cable,apartamento,,,3413000,6528000,7863000,10
+Manizales,El Campin,apartamento,,,4097000,4902000,5674000,8
+Manizales,El Campin,casa,,,3240000,4000000,4887000,19
+Manizales,El Campin,casa,4 o más,,3324000,3875000,4740000,16
+Manizales,El Carmen,casa,,,1407000,2027000,2167000,13
+Manizales,El Carmen,casa,4 o más,,1313000,2014000,2125000,12
+Manizales,El Centro,apartaestudio,,,5476000,5833000,7571000,9
+Manizales,El Centro,apartaestudio,1,,5476000,5833000,7571000,9
+Manizales,El Centro,apartamento,,,3274000,4528000,5806000,73
+Manizales,El Centro,apartamento,2,,4291000,5448000,6132000,18
+Manizales,El Centro,apartamento,3,,3333000,4941000,5859000,33
+Manizales,El Centro,apartamento,4 o más,,2165000,3230000,3846000,17
+Manizales,El Centro,casa,,,1947000,2924000,3525000,43
+Manizales,El Centro,casa,4 o más,,1822000,2750000,3225000,39
+Manizales,El Guamal,apartamento,,,4667000,4825000,5250000,9
+Manizales,El Guamal,casa,,,2368000,3083000,3391000,13
+Manizales,El Guamal,casa,4 o más,,2360000,3000000,3218000,11
+Manizales,El Palmar,casa,,,1815000,2560000,3179000,20
+Manizales,El Palmar,casa,4 o más,,1790000,2451000,3125000,18
+Manizales,El Prado,casa,,,2596000,3145000,3750000,11
+Manizales,El Prado,casa,4 o más,,2746000,3156000,3750000,10
+Manizales,El Rosario,casa,,,5293000,5881000,6918000,62
+Manizales,El Rosario,casa,3,,5488000,6401000,7399000,21
+Manizales,El Rosario,casa,4 o más,,5000000,5739000,6250000,41
+Manizales,El Trebol,apartaestudio,,,7375000,8205000,8627000,20
+Manizales,El Trebol,apartaestudio,1,,7375000,8205000,8627000,20
+Manizales,El Trebol,apartamento,,,6679000,7469000,8101000,150
+Manizales,El Trebol,apartamento,2,,6924000,7782000,8301000,38
+Manizales,El Trebol,apartamento,1,,8099000,8306000,8607000,9
+Manizales,El Trebol,apartamento,3,,6525000,7232000,7953000,95
+Manizales,El Trebol,apartamento,4 o más,,4016000,4261000,5272000,8
+Manizales,El Trebol,casa,,,5338000,6077000,7278000,79
+Manizales,El Trebol,casa,3,,5397000,6038000,6822000,30
+Manizales,El Trebol,casa,4 o más,,5219000,6112000,7398000,46
+Manizales,Enea,casa,,,2967000,3667000,4167000,34
+Manizales,Enea,casa,4 o más,,3524000,3933000,4275000,12
+Manizales,Estambul,apartamento,,,3432000,4016000,4941000,32
+Manizales,Estambul,apartamento,2,,3840000,4997000,5428000,14
+Manizales,Estambul,apartamento,3,,3379000,3651000,4016000,15
+Manizales,Expoferias,apartaestudio,,,8121000,8484000,8592000,10
+Manizales,Expoferias,apartaestudio,1,,8131000,8484000,8888000,8
+Manizales,Expoferias,apartamento,,,7553000,8070000,8478000,55
+Manizales,Expoferias,apartamento,3,,7415000,7750000,8249000,32
+Manizales,Expoferias,apartamento,2,,8024000,8257000,8947000,16
+Manizales,Fanny Gonzalez,casa,,,3113000,3137000,3479000,10
+Manizales,Fanny Gonzalez,casa,4 o más,,3118000,3137000,3281000,8
+Manizales,Fatima,apartamento,,,2829000,3763000,4168000,10
+Manizales,Fatima,casa,,,2247000,2923000,4232000,47
+Manizales,Fatima,casa,4 o más,,2231000,3152000,4464000,42
+Manizales,Fundadores,casa,,,1719000,2215000,3075000,10
+Manizales,Guamal,apartamento,,,3682000,4047000,4294000,10
+Manizales,Guamal,casa,,,2125000,2917000,4566000,19
+Manizales,Guamal,casa,4 o más,,2222000,3102000,4622000,13
+Manizales,Guayacanes,apartamento,,,4494000,6043000,7015000,48
+Manizales,Guayacanes,apartamento,3,,3984000,4949000,6914000,23
+Manizales,Guayacanes,apartamento,2,,5761000,6641000,7135000,18
+Manizales,Guayacanes,casa,,,2841000,5509000,6868000,18
+Manizales,Guayacanes,casa,4 o más,,3604000,6402000,6868000,17
+Manizales,Kilometro 41,casa,,,3038000,3702000,4341000,19
+Manizales,Kilometro 41,casa,4 o más,,2686000,3058000,3727000,12
+Manizales,La Alhambra,casa,,,6250000,6421000,7000000,9
+Manizales,La Arboleda,apartamento,,,3770000,5217000,5923000,28
+Manizales,La Arboleda,apartamento,3,,4143000,5263000,6195000,23
+Manizales,La Arboleda,casa,,,3154000,3963000,5165000,28
+Manizales,La Arboleda,casa,4 o más,,3056000,3681000,4651000,24
+Manizales,La Argentina,apartamento,,,3676000,4105000,4917000,17
+Manizales,La Argentina,casa,,,2256000,3085000,3407000,34
+Manizales,La Argentina,casa,4 o más,,2200000,3036000,3450000,28
+Manizales,La Asuncion,casa,,,1944000,2557000,3241000,9
+Manizales,La Asuncion,casa,4 o más,,1944000,2345000,3060000,8
+Manizales,La Cabaña,casa,,,2848000,4162000,5342000,12
+Manizales,La Cabaña,casa,4 o más,,2848000,4114000,5179000,9
+Manizales,La Camelia,apartamento,,,4194000,5982000,7071000,35
+Manizales,La Camelia,apartamento,3,,4307000,5982000,6863000,19
+Manizales,La Camelia,casa,,,3062000,4001000,4626000,32
+Manizales,La Camelia,casa,4 o más,,2902000,4001000,4779000,28
+Manizales,La Carola,apartamento,,,4578000,4909000,5278000,8
+Manizales,La Carola,casa,,,2521000,3389000,4153000,40
+Manizales,La Carola,casa,4 o más,,2313000,3125000,3957000,23
+Manizales,La Carola,casa,3,,3636000,3833000,4627000,13
+Manizales,La Castilla,apartamento,,,5561000,5822000,6107000,14
+Manizales,La Cumbre,casa,,,2919000,3556000,4084000,51
+Manizales,La Cumbre,casa,3,,3098000,3692000,4110000,25
+Manizales,La Cumbre,casa,4 o más,,2502000,2950000,3396000,12
+Manizales,La Enea,apartamento,,,5050000,6444000,7279000,42
+Manizales,La Enea,apartamento,3,,4712000,6500000,7727000,25
+Manizales,La Enea,apartamento,2,,5200000,6042000,7143000,13
+Manizales,La Enea,casa,,,3073000,4000000,5387000,171
+Manizales,La Enea,casa,3,,3008000,4209000,6033000,62
+Manizales,La Enea,casa,4 o más,,3052000,3878000,4845000,99
+Manizales,La Estrella,apartamento,,,3937000,5360000,5813000,9
+Manizales,La Estrella,casa,,,2444000,4250000,4632000,17
+Manizales,La Estrella,casa,4 o más,,2609000,4173000,4629000,14
+Manizales,La Florida,casa,,,5308000,6098000,6986000,82
+Manizales,La Florida,casa,3,,5026000,6250000,7054000,30
+Manizales,La Florida,casa,4 o más,,5072000,6330000,7405000,17
+Manizales,La Francia,apartamento,,,4545000,5385000,6364000,193
+Manizales,La Francia,apartamento,3,,4576000,5246000,6250000,117
+Manizales,La Francia,apartamento,2,,5417000,6117000,7020000,54
+Manizales,La Francia,apartamento,4 o más,,4060000,4229000,4384000,12
+Manizales,La Francia,casa,,,3024000,3846000,4693000,106
+Manizales,La Francia,casa,4 o más,,2923000,3469000,4379000,70
+Manizales,La Francia,casa,3,,3457000,4306000,5529000,32
+Manizales,La Leonora,apartamento,,,4505000,6176000,6957000,17
+Manizales,La Leonora,apartamento,3,,4449000,5118000,6748000,14
+Manizales,La Leonora,casa,,,3421000,3750000,4082000,21
+Manizales,La Leonora,casa,4 o más,,3259000,3636000,4145000,16
+Manizales,La Linda,apartamento,,,3669000,3846000,3899000,11
+Manizales,La Linda,casa,,,2037000,2522000,3750000,27
+Manizales,La Linda,casa,4 o más,,1742000,2283000,2880000,18
+Manizales,La Rambla,apartamento,,,3518000,4443000,5092000,26
+Manizales,La Rambla,apartamento,3,,4064000,4495000,4964000,16
+Manizales,La Rambla,casa,,,3571000,4095000,4887000,45
+Manizales,La Rambla,casa,4 o más,,3558000,4046000,4286000,31
+Manizales,La Rambla,casa,3,,4292000,5078000,5234000,11
+Manizales,La Sultana,apartamento,,,4915000,6200000,6672000,75
+Manizales,La Sultana,apartamento,3,,4726000,6000000,6693000,33
+Manizales,La Sultana,apartamento,2,,5155000,6217000,6559000,35
+Manizales,La Sultana,casa,,,2076000,2740000,3795000,92
+Manizales,La Sultana,casa,3,,2688000,3382000,4249000,21
+Manizales,La Sultana,casa,4 o más,,1860000,2397000,3538000,68
+Manizales,La Toscana,apartamento,,,4167000,4900000,5614000,17
+Manizales,La Toscana,apartamento,3,,4117000,4748000,5071000,8
+Manizales,La Trinidad,casa,,,5020000,5470000,6198000,10
+Manizales,Las Americas,apartamento,,,2938000,4410000,5553000,18
+Manizales,Las Americas,apartamento,3,,3000000,4630000,5778000,13
+Manizales,Las Americas,casa,,,1511000,3101000,4018000,23
+Manizales,Las Americas,casa,4 o más,,1511000,3101000,4000000,17
+Manizales,Laureles,apartamento,,,4839000,6000000,7262000,95
+Manizales,Laureles,apartamento,2,,5217000,6765000,7254000,23
+Manizales,Laureles,apartamento,3,,5000000,6231000,7368000,53
+Manizales,Laureles,apartamento,4 o más,,3682000,4500000,5582000,14
+Manizales,Laureles,casa,,,2410000,3833000,4696000,31
+Manizales,Laureles,casa,4 o más,,2427000,4045000,5071000,20
+Manizales,Laureles,casa,3,,2647000,3401000,4349000,10
+Manizales,Leonora,apartamento,,,3144000,4531000,6000000,16
+Manizales,Leonora,casa,,,2922000,3753000,4662000,16
+Manizales,Leonora,casa,4 o más,,2919000,3611000,4088000,11
+Manizales,Liborio,casa,,,2228000,2902000,3253000,16
+Manizales,Liborio,casa,4 o más,,2299000,2902000,3226000,14
+Manizales,Linares,apartamento,,,3571000,4790000,5641000,10
+Manizales,Linares,casa,,,1741000,2224000,3366000,19
+Manizales,Linares,casa,4 o más,,1741000,2224000,3366000,19
+Manizales,Lleras,apartamento,,,3724000,5380000,7117000,19
+Manizales,Lleras,casa,,,2229000,3694000,4960000,23
+Manizales,Lleras,casa,4 o más,,2054000,3378000,3927000,17
+Manizales,Los Agustinos,apartamento,,,3879000,4775000,5275000,8
+Manizales,Los Agustinos,casa,,,2016000,2091000,2500000,21
+Manizales,Los Agustinos,casa,4 o más,,2016000,2081000,2500000,15
+Manizales,Los Alcazares,apartamento,,,5000000,6096000,6563000,24
+Manizales,Los Alcazares,apartamento,2,,6000000,6286000,6757000,17
+Manizales,Los Alcazares,casa,,,2734000,3327000,4113000,16
+Manizales,Los Alcazares,casa,4 o más,,2671000,3200000,3714000,11
+Manizales,Los Cambulos,apartamento,,,5192000,5556000,6000000,9
+Manizales,Los Laureles,apartamento,,,4885000,6118000,7377000,55
+Manizales,Los Laureles,apartamento,3,,5000000,6118000,7333000,37
+Manizales,Los Laureles,apartamento,2,,6033000,7558000,8679000,11
+Manizales,Los Nogales,apartamento,,,4333000,4642000,5048000,10
+Manizales,Los Nogales,apartamento,3,,4333000,4642000,5048000,10
+Manizales,Los Rosales,apartamento,,,3750000,4167000,5500000,33
+Manizales,Los Rosales,apartamento,3,,3929000,4717000,5513000,21
+Manizales,Los Rosales,apartamento,4 o más,,3366000,3898000,4145000,8
+Manizales,Los Rosales,casa,,,3425000,4333000,5418000,19
+Manizales,Los Rosales,casa,3,,4399000,5240000,6290000,8
+Manizales,Los Rosales,casa,4 o más,,3046000,3811000,4587000,10
+Manizales,Malhabar,casa,,,2200000,2880000,3214000,13
+Manizales,Malhabar,casa,4 o más,,2200000,2857000,3059000,9
+Manizales,Manizales,apartamento,,,5236000,6215000,8133000,18
+Manizales,Manizales,apartamento,3,,4843000,5278000,6423000,8
+Manizales,Manizales,casa,,,3155000,5030000,5672000,10
+Manizales,Milan,apartaestudio,,,6667000,8054000,8639000,18
+Manizales,Milan,apartaestudio,1,,6458000,8054000,8658000,16
+Manizales,Milan,apartamento,,,4732000,5890000,7384000,229
+Manizales,Milan,apartamento,3,,4850000,5897000,7239000,155
+Manizales,Milan,apartamento,2,,4938000,7700000,8025000,41
+Manizales,Milan,apartamento,4 o más,,3710000,4510000,5153000,20
+Manizales,Milan,casa,,,4064000,4850000,6789000,55
+Manizales,Milan,casa,4 o más,,3831000,4643000,7219000,31
+Manizales,Milan,casa,3,,4675000,5890000,6789000,19
+Manizales,Minitas,casa,,,1971000,2333000,3029000,19
+Manizales,Minitas,casa,4 o más,,1978000,2083000,2360000,10
+Manizales,Niza,apartamento,,,5551000,5955000,6312000,48
+Manizales,Niza,apartamento,3,,5535000,5834000,6278000,36
+Manizales,Niza,apartamento,2,,5970000,6279000,6654000,10
+Manizales,Nogales,apartamento,,,3901000,4326000,4646000,11
+Manizales,Nogales,apartamento,3,,4160000,4630000,4659000,9
+Manizales,Norte,apartamento,,,4297000,5077000,5619000,72
+Manizales,Norte,apartamento,2,,4272000,5478000,5885000,20
+Manizales,Norte,apartamento,3,,4369000,5077000,5496000,48
+Manizales,Norte,casa,,,2661000,3714000,4599000,23
+Manizales,Norte,casa,4 o más,,1861000,3407000,4420000,14
+Manizales,Ondas de Otun,apartamento,,,4545000,5668000,6500000,9
+Manizales,Palermo,apartaestudio,,,5394000,6658000,7654000,27
+Manizales,Palermo,apartaestudio,1,,5517000,6667000,7705000,25
+Manizales,Palermo,apartamento,,,4048000,4897000,6171000,464
+Manizales,Palermo,apartamento,2,,4555000,5461000,6288000,82
+Manizales,Palermo,apartamento,3,,4074000,4898000,6190000,253
+Manizales,Palermo,apartamento,1,,5690000,7059000,7581000,9
+Manizales,Palermo,apartamento,4 o más,,3687000,4167000,5175000,99
+Manizales,Palermo,casa,,,3553000,4492000,5615000,259
+Manizales,Palermo,casa,4 o más,,3279000,4109000,5180000,175
+Manizales,Palermo,casa,3,,4589000,5655000,6904000,63
+Manizales,Palogrande,apartamento,,,4220000,5686000,7298000,51
+Manizales,Palogrande,apartamento,3,,3917000,4417000,5686000,21
+Manizales,Palogrande,apartamento,1,,7396000,7822000,7979000,9
+Manizales,Palogrande,apartamento,2,,6364000,6974000,7138000,9
+Manizales,Palogrande,apartamento,4 o más,,3182000,4167000,6080000,11
+Manizales,Palogrande,casa,,,3247000,5000000,6167000,29
+Manizales,Palogrande,casa,4 o más,,4409000,5110000,6148000,19
+Manizales,Palonegro,casa,,,3462000,3917000,4333000,17
+Manizales,Palonegro,casa,3,,3938000,4232000,4445000,10
+Manizales,Panamericana,apartamento,,,4286000,5263000,5472000,21
+Manizales,Panamericana,apartamento,3,,4559000,5263000,5463000,13
+Manizales,Panamericana,casa,,,2106000,2739000,3848000,23
+Manizales,Panamericana,casa,4 o más,,2094000,2739000,3778000,21
+Manizales,Panorama,apartamento,,,3637000,4035000,4791000,11
+Manizales,Peralonso,casa,,,2528000,2733000,2919000,8
+Manizales,Puerta del Sol,apartamento,,,3738000,4192000,4847000,43
+Manizales,Puerta del Sol,apartamento,3,,3790000,4449000,4889000,19
+Manizales,Puerta del Sol,apartamento,2,,3915000,4286000,5002000,19
+Manizales,Puerta del Sol,casa,,,2893000,3509000,4434000,15
+Manizales,Puertas del Sol,apartamento,,,3895000,4159000,4534000,19
+Manizales,Puertas del Sol,apartamento,2,,3948000,4294000,4931000,10
+Manizales,Sacatin Viejo,apartamento,,,3256000,3739000,4308000,8
+Manizales,Saenz,apartaestudio,,,5640000,6944000,7576000,11
+Manizales,Saenz,apartaestudio,1,,5640000,6944000,7576000,11
+Manizales,Saenz,apartamento,,,4267000,6007000,7143000,10
+Manizales,San Antonio,apartamento,,,3248000,4364000,5616000,16
+Manizales,San Antonio,apartamento,2,,4083000,4698000,5404000,8
+Manizales,San Antonio,casa,,,2634000,3684000,4189000,14
+Manizales,San Antonio,casa,4 o más,,1367000,2773000,3816000,8
+Manizales,San Bernardo del Viento,casa,,,4952000,5598000,6987000,44
+Manizales,San Bernardo del Viento,casa,4 o más,,4715000,5571000,6886000,39
+Manizales,San Cayetano,casa,,,2164000,3300000,4030000,11
+Manizales,San Joaquin,apartamento,,,3350000,3778000,4167000,11
+Manizales,San Joaquin,casa,,,2162000,2938000,3827000,29
+Manizales,San Joaquin,casa,4 o más,,2411000,3077000,3796000,23
+Manizales,San Jorge,apartaestudio,,,4484000,6488000,7411000,8
+Manizales,San Jorge,apartamento,,,4052000,5152000,5938000,89
+Manizales,San Jorge,apartamento,3,,4295000,5192000,5730000,40
+Manizales,San Jorge,apartamento,2,,4723000,5769000,6249000,29
+Manizales,San Jorge,apartamento,4 o más,,2805000,3625000,4600000,9
+Manizales,San Jorge,casa,,,2675000,3500000,4208000,71
+Manizales,San Jorge,casa,4 o más,,2681000,3638000,4719000,50
+Manizales,San Jorge,casa,3,,2547000,3077000,4063000,15
+Manizales,San Jose,casa,,,3415000,3543000,3668000,8
+Manizales,San Marcel,apartamento,,,6900000,7412000,8356000,41
+Manizales,San Marcel,apartamento,3,,7333000,7771000,8611000,21
+Manizales,San Marcel,apartamento,2,,6333000,6939000,7325000,12
+Manizales,San Marcel,casa,,,5139000,5918000,6579000,52
+Manizales,San Marcel,casa,3,,5419000,5918000,6579000,35
+Manizales,San Marcel,casa,4 o más,,4514000,5900000,6190000,15
+Manizales,San Peregrino,casa,,,2700000,3635000,5042000,38
+Manizales,San Peregrino,casa,3,,2833000,3520000,5000000,17
+Manizales,San Peregrino,casa,4 o más,,2817000,3846000,5707000,19
+Manizales,San Rafael,apartamento,,,4630000,5422000,6111000,25
+Manizales,San Rafael,apartamento,3,,5159000,5488000,6181000,15
+Manizales,San Rafael,casa,,,4361000,4637000,5621000,8
+Manizales,Sancancio,apartamento,,,5000000,5476000,6842000,13
+Manizales,Santa Helena,apartamento,,,5264000,5656000,6613000,19
+Manizales,Santa Helena,apartamento,2,,5417000,5938000,7031000,11
+Manizales,Santagueda,casa,,,3676000,4343000,5548000,26
+Manizales,Santagueda,casa,4 o más,,3619000,4252000,5533000,24
+Manizales,Santos,apartamento,,,3704000,4145000,5238000,9
+Manizales,Santos,casa,,,2255000,2667000,3375000,16
+Manizales,Santos,casa,4 o más,,2200000,2667000,3167000,13
+Manizales,Sector Tejares,apartamento,,,6500000,6552000,7000000,13
+Manizales,Sector Tejares,apartamento,3,,6500000,6552000,7000000,13
+Manizales,Sector Tejares,casa,,,5011000,6536000,7104000,11
+Manizales,Sector Tejares,casa,4 o más,,5131000,6324000,6868000,8
+Manizales,Sinai,casa,,,2322000,2743000,3311000,18
+Manizales,Sinai,casa,3,,2292000,2869000,3561000,10
+Manizales,Sultana,apartamento,,,4649000,5200000,6250000,9
+Manizales,Sultana,casa,,,2922000,3704000,4069000,19
+Manizales,Sultana,casa,4 o más,,3381000,3793000,4525000,10
+Manizales,Tejares,apartamento,,,6162000,6615000,7091000,20
+Manizales,Tejares,apartamento,3,,6162000,6615000,7066000,16
+Manizales,Velez,apartamento,,,3906000,4679000,6750000,12
+Manizales,Velez,casa,,,2519000,3619000,3979000,13
+Manizales,Velez,casa,4 o más,,2426000,2667000,3906000,11
+Manizales,Versalles,apartamento,,,4263000,5360000,6559000,48
+Manizales,Versalles,apartamento,3,,4946000,5647000,6655000,27
+Manizales,Versalles,apartamento,2,,5365000,5965000,7271000,11
+Manizales,Versalles,casa,,,2525000,3578000,5125000,38
+Manizales,Versalles,casa,3,,2532000,3411000,4947000,14
+Manizales,Versalles,casa,4 o más,,2500000,3357000,5019000,18
+Manizales,Via la Linda,apartamento,,,3654000,3729000,3883000,9
+Manizales,Vía Panamericana,apartamento,,,4815000,5185000,5407000,11
+Manizales,Vía Panamericana,casa,,,3451000,4522000,6939000,11
+Manizales,Villa Cafe,casa,,,3297000,3448000,3648000,8
+Manizales,Villa Carmenza,apartamento,,,3709000,4213000,5481000,24
+Manizales,Villa Carmenza,apartamento,3,,3732000,4478000,5551000,18
+Manizales,Villa del Rio,apartamento,,,5352000,6283000,6329000,9
+Manizales,Villa Maria,casa,,,1887000,2222000,2929000,8
+Manizales,Villa Nueva,apartamento,,,3333000,3647000,4009000,8
+Manizales,Villa Pilar,apartamento,,,3567000,4000000,4842000,63
+Manizales,Villa Pilar,apartamento,3,,3602000,3840000,4604000,28
+Manizales,Villa Pilar,apartamento,2,,4044000,4500000,5402000,19
+Manizales,Villa Pilar,casa,,,2500000,3615000,5104000,17
+Manizales,Villa Pilar,casa,4 o más,,3465000,4089000,5214000,11
+Manizales,Villacarmenza,apartamento,,,3747000,4055000,4397000,14
+Manizales,Villacarmenza,apartamento,3,,3939000,4118000,4638000,11
+Manizales,Villamaria,apartamento,,,2981000,3692000,4627000,65
+Manizales,Villamaria,apartamento,2,,3692000,4019000,4400000,9
+Manizales,Villamaria,apartamento,3,,3247000,4108000,5323000,24
+Manizales,Villamaria,casa,,,2322000,2789000,3451000,46
+Manizales,Villamaria,casa,4 o más,,2625000,3095000,3455000,16
+Manizales,Villamaria,casa,3,,2568000,2917000,3525000,9
+Manizales,Villapilar,apartamento,,,3700000,4200000,5111000,109
+Manizales,Villapilar,apartamento,3,,3678000,4157000,4932000,64
+Manizales,Villapilar,apartamento,2,,3750000,4583000,5692000,37
+Manizales,Villapilar,casa,,,2485000,3566000,4123000,60
+Manizales,Villapilar,casa,3,,2958000,3644000,5011000,10
+Manizales,Villapilar,casa,4 o más,,2429000,3600000,4123000,44

@@ -1,0 +1,808 @@
+lugar,nivel,metrica,segmento,periodo,valor,n,fuente
+Colombia,pais,terrenos,,2026,3128355,806,IGAC
+Cartagena de Indias,dentro de Colombia,terrenos,,2026,173242,173242,IGAC
+Pasto,dentro de Colombia,terrenos,,2026,102345,102345,IGAC
+Palmira,dentro de Colombia,terrenos,,2026,80463,80463,IGAC
+Popayán,dentro de Colombia,terrenos,,2026,73060,73060,IGAC
+Buenaventura,dentro de Colombia,terrenos,,2026,65687,65687,IGAC
+Riohacha,dentro de Colombia,terrenos,,2026,43950,43950,IGAC
+Sogamoso,dentro de Colombia,terrenos,,2026,34649,34649,IGAC
+Guadalajara de Buga,dentro de Colombia,terrenos,,2026,30485,30485,IGAC
+Magangué,dentro de Colombia,terrenos,,2026,29492,29492,IGAC
+Villa del Rosario,dentro de Colombia,terrenos,,2026,28637,28637,IGAC
+Duitama,dentro de Colombia,terrenos,,2026,27848,27848,IGAC
+Ipiales,dentro de Colombia,terrenos,,2026,26983,26983,IGAC
+Maicao,dentro de Colombia,terrenos,,2026,26795,26795,IGAC
+Pitalito,dentro de Colombia,terrenos,,2026,25300,25300,IGAC
+Ciénaga,dentro de Colombia,terrenos,,2026,24642,24642,IGAC
+Espinal,dentro de Colombia,terrenos,,2026,24585,24585,IGAC
+Turbaco,dentro de Colombia,terrenos,,2026,24283,24283,IGAC
+Ocaña,dentro de Colombia,terrenos,,2026,22984,22984,IGAC
+Mosquera,dentro de Colombia,terrenos,,2026,22496,22496,IGAC
+Aguachica,dentro de Colombia,terrenos,,2026,22223,22223,IGAC
+Los Patios,dentro de Colombia,terrenos,,2026,22113,22113,IGAC
+Acacías,dentro de Colombia,terrenos,,2026,21708,21708,IGAC
+Granada,dentro de Colombia,terrenos,,2026,20852,20852,IGAC
+La Dorada,dentro de Colombia,terrenos,,2026,19316,19316,IGAC
+Calarcá,dentro de Colombia,terrenos,,2026,19170,19170,IGAC
+Quibdó,dentro de Colombia,terrenos,,2026,18997,18997,IGAC
+Santander de Quilichao,dentro de Colombia,terrenos,,2026,18736,18736,IGAC
+Santa Rosa de Cabal,dentro de Colombia,terrenos,,2026,17318,17318,IGAC
+San Gil,dentro de Colombia,terrenos,,2026,16836,16836,IGAC
+Puerto Asís,dentro de Colombia,terrenos,,2026,16687,16687,IGAC
+Montelíbano,dentro de Colombia,terrenos,,2026,16570,16570,IGAC
+Flandes,dentro de Colombia,terrenos,,2026,16559,16559,IGAC
+Paz de Ariporo,dentro de Colombia,terrenos,,2026,15823,15823,IGAC
+Arauca,dentro de Colombia,terrenos,,2026,15652,15652,IGAC
+Chía,dentro de Colombia,terrenos,,2026,15453,15453,IGAC
+San Andrés de Tumaco,dentro de Colombia,terrenos,,2026,14994,14994,IGAC
+Fundación,dentro de Colombia,terrenos,,2026,14938,14938,IGAC
+San Juan del Cesar,dentro de Colombia,terrenos,,2026,14891,14891,IGAC
+El Cerrito,dentro de Colombia,terrenos,,2026,14874,14874,IGAC
+Tame,dentro de Colombia,terrenos,,2026,13849,13849,IGAC
+Baranoa,dentro de Colombia,terrenos,,2026,13155,13155,IGAC
+Cereté,dentro de Colombia,terrenos,,2026,13155,13155,IGAC
+Corozal,dentro de Colombia,terrenos,,2026,13052,13052,IGAC
+Lorica,dentro de Colombia,terrenos,,2026,12632,12632,IGAC
+Agustín Codazzi,dentro de Colombia,terrenos,,2026,12599,12599,IGAC
+San José del Guaviare,dentro de Colombia,terrenos,,2026,12465,12465,IGAC
+Madrid,dentro de Colombia,terrenos,,2026,12422,12422,IGAC
+Chinchiná,dentro de Colombia,terrenos,,2026,12301,12301,IGAC
+Pamplona,dentro de Colombia,terrenos,,2026,11814,11814,IGAC
+Zarzal,dentro de Colombia,terrenos,,2026,11802,11802,IGAC
+Villamaría,dentro de Colombia,terrenos,,2026,11757,11757,IGAC
+Puerto Boyacá,dentro de Colombia,terrenos,,2026,11731,11731,IGAC
+Tierralta,dentro de Colombia,terrenos,,2026,11664,11664,IGAC
+Melgar,dentro de Colombia,terrenos,,2026,11590,11590,IGAC
+Saravena,dentro de Colombia,terrenos,,2026,11520,11520,IGAC
+El Banco,dentro de Colombia,terrenos,,2026,11252,11252,IGAC
+Mompós,dentro de Colombia,terrenos,,2026,11243,11243,IGAC
+Planeta Rica,dentro de Colombia,terrenos,,2026,11201,11201,IGAC
+Mariquita,dentro de Colombia,terrenos,,2026,10790,10790,IGAC
+Puerto Tejada,dentro de Colombia,terrenos,,2026,10742,10742,IGAC
+La Plata,dentro de Colombia,terrenos,,2026,10741,10741,IGAC
+San Onofre,dentro de Colombia,terrenos,,2026,10659,10659,IGAC
+Fonseca,dentro de Colombia,terrenos,,2026,10649,10649,IGAC
+Aguazul,dentro de Colombia,terrenos,,2026,10642,10642,IGAC
+La Jagua de Ibirico,dentro de Colombia,terrenos,,2026,10536,10536,IGAC
+Plato,dentro de Colombia,terrenos,,2026,10446,10446,IGAC
+Puerto López,dentro de Colombia,terrenos,,2026,10255,10255,IGAC
+San Marcos,dentro de Colombia,terrenos,,2026,10076,10076,IGAC
+Funza,dentro de Colombia,terrenos,,2026,9868,9868,IGAC
+Zona Bananera,dentro de Colombia,terrenos,,2026,9785,9785,IGAC
+Arjona,dentro de Colombia,terrenos,,2026,9710,9710,IGAC
+San Martín,dentro de Colombia,terrenos,,2026,9572,9572,IGAC
+Santiago de Tolú,dentro de Colombia,terrenos,,2026,9476,9476,IGAC
+San Vicente del Caguán,dentro de Colombia,terrenos,,2026,9445,9445,IGAC
+Chaparral,dentro de Colombia,terrenos,,2026,9371,9371,IGAC
+Paipa,dentro de Colombia,terrenos,,2026,9278,9278,IGAC
+Honda,dentro de Colombia,terrenos,,2026,9008,9008,IGAC
+La Tebaida,dentro de Colombia,terrenos,,2026,8906,8906,IGAC
+Campoalegre,dentro de Colombia,terrenos,,2026,8760,8760,IGAC
+Mocoa,dentro de Colombia,terrenos,,2026,8507,8507,IGAC
+Pivijay,dentro de Colombia,terrenos,,2026,8475,8475,IGAC
+Líbano,dentro de Colombia,terrenos,,2026,8451,8451,IGAC
+Curumaní,dentro de Colombia,terrenos,,2026,8258,8258,IGAC
+El Paso,dentro de Colombia,terrenos,,2026,8230,8230,IGAC
+Aracataca,dentro de Colombia,terrenos,,2026,8170,8170,IGAC
+La Unión,dentro de Colombia,terrenos,,2026,8086,8086,IGAC
+Socorro,dentro de Colombia,terrenos,,2026,8050,8050,IGAC
+Bosconia,dentro de Colombia,terrenos,,2026,7765,7765,IGAC
+Miranda,dentro de Colombia,terrenos,,2026,7656,7656,IGAC
+Barbosa,dentro de Colombia,terrenos,,2026,7580,7580,IGAC
+Ricaurte,dentro de Colombia,terrenos,,2026,7482,7482,IGAC
+Campo de La Cruz,dentro de Colombia,terrenos,,2026,7458,7458,IGAC
+Ayapel,dentro de Colombia,terrenos,,2026,7388,7388,IGAC
+Leticia,dentro de Colombia,terrenos,,2026,7334,7334,IGAC
+San Juan Nepomuceno,dentro de Colombia,terrenos,,2026,7299,7299,IGAC
+Caicedonia,dentro de Colombia,terrenos,,2026,7203,7203,IGAC
+Chinú,dentro de Colombia,terrenos,,2026,7185,7185,IGAC
+Rivera,dentro de Colombia,terrenos,,2026,7132,7132,IGAC
+Guamo,dentro de Colombia,terrenos,,2026,6923,6923,IGAC
+Circasia,dentro de Colombia,terrenos,,2026,6870,6870,IGAC
+Palermo,dentro de Colombia,terrenos,,2026,6832,6832,IGAC
+Sabanagrande,dentro de Colombia,terrenos,,2026,6730,6730,IGAC
+El Carmen de Bolívar,dentro de Colombia,terrenos,,2026,6673,6673,IGAC
+Puerto Rico,dentro de Colombia,terrenos,,2026,6627,6627,IGAC
+San Luis de Sincé,dentro de Colombia,terrenos,,2026,6596,6596,IGAC
+Túquerres,dentro de Colombia,terrenos,,2026,6446,6446,IGAC
+Lérida,dentro de Colombia,terrenos,,2026,6403,6403,IGAC
+Santa Rosa del Sur,dentro de Colombia,terrenos,,2026,6337,6337,IGAC
+Puerto Wilches,dentro de Colombia,terrenos,,2026,6284,6284,IGAC
+Ciénaga de Oro,dentro de Colombia,terrenos,,2026,6204,6204,IGAC
+Villanueva,dentro de Colombia,terrenos,,2026,6170,6170,IGAC
+Piendamó - Tunía,dentro de Colombia,terrenos,,2026,6161,6161,IGAC
+Riosucio,dentro de Colombia,terrenos,,2026,6161,6161,IGAC
+Villanueva,dentro de Colombia,terrenos,,2026,6145,6145,IGAC
+Santo Tomás,dentro de Colombia,terrenos,,2026,6114,6114,IGAC
+Sampués,dentro de Colombia,terrenos,,2026,5965,5965,IGAC
+Algeciras,dentro de Colombia,terrenos,,2026,5963,5963,IGAC
+Orito,dentro de Colombia,terrenos,,2026,5924,5924,IGAC
+El Copey,dentro de Colombia,terrenos,,2026,5888,5888,IGAC
+Patía,dentro de Colombia,terrenos,,2026,5870,5870,IGAC
+San Andrés,dentro de Colombia,terrenos,,2026,5853,5853,IGAC
+Purificación,dentro de Colombia,terrenos,,2026,5811,5811,IGAC
+Pacho,dentro de Colombia,terrenos,,2026,5701,5701,IGAC
+Valle del Guamuez,dentro de Colombia,terrenos,,2026,5688,5688,IGAC
+Andalucía,dentro de Colombia,terrenos,,2026,5630,5630,IGAC
+Barrancas,dentro de Colombia,terrenos,,2026,5607,5607,IGAC
+Ovejas,dentro de Colombia,terrenos,,2026,5580,5580,IGAC
+Garagoa,dentro de Colombia,terrenos,,2026,5530,5530,IGAC
+San Alberto,dentro de Colombia,terrenos,,2026,5459,5459,IGAC
+Anserma,dentro de Colombia,terrenos,,2026,5446,5446,IGAC
+Calima,dentro de Colombia,terrenos,,2026,5439,5439,IGAC
+Chinácota,dentro de Colombia,terrenos,,2026,5378,5378,IGAC
+Villagarzón,dentro de Colombia,terrenos,,2026,5349,5349,IGAC
+Ariguaní,dentro de Colombia,terrenos,,2026,5337,5337,IGAC
+Pelaya,dentro de Colombia,terrenos,,2026,5320,5320,IGAC
+El Zulia,dentro de Colombia,terrenos,,2026,5316,5316,IGAC
+San Diego,dentro de Colombia,terrenos,,2026,5307,5307,IGAC
+Arauquita,dentro de Colombia,terrenos,,2026,5307,5307,IGAC
+Puerto Gaitán,dentro de Colombia,terrenos,,2026,5299,5299,IGAC
+Corinto,dentro de Colombia,terrenos,,2026,5196,5196,IGAC
+San Martín,dentro de Colombia,terrenos,,2026,5191,5191,IGAC
+Sibaté,dentro de Colombia,terrenos,,2026,5182,5182,IGAC
+Tibú,dentro de Colombia,terrenos,,2026,5153,5153,IGAC
+Inírida,dentro de Colombia,terrenos,,2026,5147,5147,IGAC
+La Paz,dentro de Colombia,terrenos,,2026,5136,5136,IGAC
+Sibundoy,dentro de Colombia,terrenos,,2026,5135,5135,IGAC
+Tauramena,dentro de Colombia,terrenos,,2026,5126,5126,IGAC
+El Doncello,dentro de Colombia,terrenos,,2026,5084,5084,IGAC
+Agua de Dios,dentro de Colombia,terrenos,,2026,5076,5076,IGAC
+Sabana de Torres,dentro de Colombia,terrenos,,2026,5036,5036,IGAC
+Chimichagua,dentro de Colombia,terrenos,,2026,5000,5000,IGAC
+Palmar de Varela,dentro de Colombia,terrenos,,2026,4983,4983,IGAC
+Carmen de Apicalá,dentro de Colombia,terrenos,,2026,4962,4962,IGAC
+Restrepo,dentro de Colombia,terrenos,,2026,4942,4942,IGAC
+Dibulla,dentro de Colombia,terrenos,,2026,4896,4896,IGAC
+Gigante,dentro de Colombia,terrenos,,2026,4892,4892,IGAC
+Moniquirá,dentro de Colombia,terrenos,,2026,4853,4853,IGAC
+Luruaco,dentro de Colombia,terrenos,,2026,4835,4835,IGAC
+Guamal,dentro de Colombia,terrenos,,2026,4824,4824,IGAC
+Cartagena del Chairá,dentro de Colombia,terrenos,,2026,4804,4804,IGAC
+Puerto Carreño,dentro de Colombia,terrenos,,2026,4789,4789,IGAC
+Lebrija,dentro de Colombia,terrenos,,2026,4682,4682,IGAC
+San Vicente de Chucurí,dentro de Colombia,terrenos,,2026,4660,4660,IGAC
+Chimá,dentro de Colombia,terrenos,,2026,4474,4474,IGAC
+Mahates,dentro de Colombia,terrenos,,2026,4464,4464,IGAC
+Simití,dentro de Colombia,terrenos,,2026,4442,4442,IGAC
+Puebloviejo,dentro de Colombia,terrenos,,2026,4424,4424,IGAC
+San Pelayo,dentro de Colombia,terrenos,,2026,4406,4406,IGAC
+Tocancipá,dentro de Colombia,terrenos,,2026,4361,4361,IGAC
+Timbío,dentro de Colombia,terrenos,,2026,4301,4301,IGAC
+Aguadas,dentro de Colombia,terrenos,,2026,4214,4214,IGAC
+Ponedera,dentro de Colombia,terrenos,,2026,4214,4214,IGAC
+Villa Rica,dentro de Colombia,terrenos,,2026,4207,4207,IGAC
+Sitionuevo,dentro de Colombia,terrenos,,2026,4206,4206,IGAC
+San Cayetano,dentro de Colombia,terrenos,,2026,4183,4183,IGAC
+Pailitas,dentro de Colombia,terrenos,,2026,4169,4169,IGAC
+Armero,dentro de Colombia,terrenos,,2026,4107,4107,IGAC
+Vistahermosa,dentro de Colombia,terrenos,,2026,4100,4100,IGAC
+San Jacinto,dentro de Colombia,terrenos,,2026,4087,4087,IGAC
+Viterbo,dentro de Colombia,terrenos,,2026,4069,4069,IGAC
+Monterrey,dentro de Colombia,terrenos,,2026,4042,4042,IGAC
+Valencia,dentro de Colombia,terrenos,,2026,4021,4021,IGAC
+Cumaral,dentro de Colombia,terrenos,,2026,4010,4010,IGAC
+Supía,dentro de Colombia,terrenos,,2026,3958,3958,IGAC
+San Antero,dentro de Colombia,terrenos,,2026,3930,3930,IGAC
+Fresno,dentro de Colombia,terrenos,,2026,3914,3914,IGAC
+Puerto Libertador,dentro de Colombia,terrenos,,2026,3910,3910,IGAC
+San Pedro,dentro de Colombia,terrenos,,2026,3900,3900,IGAC
+Coveñas,dentro de Colombia,terrenos,,2026,3893,3893,IGAC
+Ginebra,dentro de Colombia,terrenos,,2026,3849,3849,IGAC
+Sandoná,dentro de Colombia,terrenos,,2026,3838,3838,IGAC
+Aipe,dentro de Colombia,terrenos,,2026,3822,3822,IGAC
+Bugalagrande,dentro de Colombia,terrenos,,2026,3751,3751,IGAC
+Galeras,dentro de Colombia,terrenos,,2026,3733,3733,IGAC
+Cimitarra,dentro de Colombia,terrenos,,2026,3733,3733,IGAC
+Los Palmitos,dentro de Colombia,terrenos,,2026,3720,3720,IGAC
+Riofrío,dentro de Colombia,terrenos,,2026,3708,3708,IGAC
+Chocontá,dentro de Colombia,terrenos,,2026,3687,3687,IGAC
+Santa Rosa,dentro de Colombia,terrenos,,2026,3682,3682,IGAC
+Belén de Umbría,dentro de Colombia,terrenos,,2026,3669,3669,IGAC
+Natagaima,dentro de Colombia,terrenos,,2026,3640,3640,IGAC
+Rovira,dentro de Colombia,terrenos,,2026,3637,3637,IGAC
+Saldaña,dentro de Colombia,terrenos,,2026,3614,3614,IGAC
+Astrea,dentro de Colombia,terrenos,,2026,3614,3614,IGAC
+Pueblo Nuevo,dentro de Colombia,terrenos,,2026,3610,3610,IGAC
+Vélez,dentro de Colombia,terrenos,,2026,3604,3604,IGAC
+Puerto Salgar,dentro de Colombia,terrenos,,2026,3567,3567,IGAC
+San Pedro,dentro de Colombia,terrenos,,2026,3549,3549,IGAC
+San Sebastián de Buenavista,dentro de Colombia,terrenos,,2026,3501,3501,IGAC
+Repelón,dentro de Colombia,terrenos,,2026,3501,3501,IGAC
+Guateque,dentro de Colombia,terrenos,,2026,3492,3492,IGAC
+Manatí,dentro de Colombia,terrenos,,2026,3483,3483,IGAC
+La Gloria,dentro de Colombia,terrenos,,2026,3437,3437,IGAC
+Silvia,dentro de Colombia,terrenos,,2026,3425,3425,IGAC
+Puerto Leguízamo,dentro de Colombia,terrenos,,2026,3416,3416,IGAC
+Vijes,dentro de Colombia,terrenos,,2026,3405,3405,IGAC
+San Agustín,dentro de Colombia,terrenos,,2026,3403,3403,IGAC
+Majagual,dentro de Colombia,terrenos,,2026,3401,3401,IGAC
+Barichara,dentro de Colombia,terrenos,,2026,3382,3382,IGAC
+Salamina,dentro de Colombia,terrenos,,2026,3379,3379,IGAC
+Zapatoca,dentro de Colombia,terrenos,,2026,3369,3369,IGAC
+Simijaca,dentro de Colombia,terrenos,,2026,3355,3355,IGAC
+Tamalameque,dentro de Colombia,terrenos,,2026,3353,3353,IGAC
+Maní,dentro de Colombia,terrenos,,2026,3324,3324,IGAC
+El Piñón,dentro de Colombia,terrenos,,2026,3286,3286,IGAC
+Venadillo,dentro de Colombia,terrenos,,2026,3268,3268,IGAC
+Chibolo,dentro de Colombia,terrenos,,2026,3266,3266,IGAC
+Charalá,dentro de Colombia,terrenos,,2026,3205,3205,IGAC
+Yotoco,dentro de Colombia,terrenos,,2026,3192,3192,IGAC
+Gamarra,dentro de Colombia,terrenos,,2026,3190,3190,IGAC
+Hatonuevo,dentro de Colombia,terrenos,,2026,3190,3190,IGAC
+La Calera,dentro de Colombia,terrenos,,2026,3178,3178,IGAC
+Tubará,dentro de Colombia,terrenos,,2026,3152,3152,IGAC
+Ortega,dentro de Colombia,terrenos,,2026,3140,3140,IGAC
+Fuente de Oro,dentro de Colombia,terrenos,,2026,3128,3128,IGAC
+Santa Rosa de Viterbo,dentro de Colombia,terrenos,,2026,3122,3122,IGAC
+Istmina,dentro de Colombia,terrenos,,2026,3113,3113,IGAC
+Villanueva,dentro de Colombia,terrenos,,2026,3026,3026,IGAC
+Nobsa,dentro de Colombia,terrenos,,2026,3024,3024,IGAC
+Santa Ana,dentro de Colombia,terrenos,,2026,2984,2984,IGAC
+Morroa,dentro de Colombia,terrenos,,2026,2966,2966,IGAC
+Candelaria,dentro de Colombia,terrenos,,2026,2964,2964,IGAC
+Becerril,dentro de Colombia,terrenos,,2026,2957,2957,IGAC
+Acandí,dentro de Colombia,terrenos,,2026,2920,2920,IGAC
+San Benito Abad,dentro de Colombia,terrenos,,2026,2878,2878,IGAC
+Quinchía,dentro de Colombia,terrenos,,2026,2863,2863,IGAC
+Barranco de Loba,dentro de Colombia,terrenos,,2026,2852,2852,IGAC
+Cicuco,dentro de Colombia,terrenos,,2026,2823,2823,IGAC
+Tolú Viejo,dentro de Colombia,terrenos,,2026,2820,2820,IGAC
+Planadas,dentro de Colombia,terrenos,,2026,2813,2813,IGAC
+Santa Lucía,dentro de Colombia,terrenos,,2026,2778,2778,IGAC
+Pupiales,dentro de Colombia,terrenos,,2026,2769,2769,IGAC
+La Unión,dentro de Colombia,terrenos,,2026,2764,2764,IGAC
+La Primavera,dentro de Colombia,terrenos,,2026,2756,2756,IGAC
+San Bernardo del Viento,dentro de Colombia,terrenos,,2026,2755,2755,IGAC
+Villa de Leyva,dentro de Colombia,terrenos,,2026,2747,2747,IGAC
+Achí,dentro de Colombia,terrenos,,2026,2740,2740,IGAC
+Manaure,dentro de Colombia,terrenos,,2026,2730,2730,IGAC
+Curití,dentro de Colombia,terrenos,,2026,2718,2718,IGAC
+Palestina,dentro de Colombia,terrenos,,2026,2718,2718,IGAC
+Mercaderes,dentro de Colombia,terrenos,,2026,2706,2706,IGAC
+Bolívar,dentro de Colombia,terrenos,,2026,2698,2698,IGAC
+Cumbal,dentro de Colombia,terrenos,,2026,2694,2694,IGAC
+Albania,dentro de Colombia,terrenos,,2026,2694,2694,IGAC
+Fortul,dentro de Colombia,terrenos,,2026,2685,2685,IGAC
+Nueva Granada,dentro de Colombia,terrenos,,2026,2672,2672,IGAC
+Guamal,dentro de Colombia,terrenos,,2026,2672,2672,IGAC
+Neira,dentro de Colombia,terrenos,,2026,2667,2667,IGAC
+Agrado,dentro de Colombia,terrenos,,2026,2652,2652,IGAC
+San Juan de Betulia,dentro de Colombia,terrenos,,2026,2649,2649,IGAC
+Rionegro,dentro de Colombia,terrenos,,2026,2644,2644,IGAC
+Soatá,dentro de Colombia,terrenos,,2026,2633,2633,IGAC
+Pinillos,dentro de Colombia,terrenos,,2026,2620,2620,IGAC
+Taminango,dentro de Colombia,terrenos,,2026,2611,2611,IGAC
+San José del Fragua,dentro de Colombia,terrenos,,2026,2609,2609,IGAC
+Suesca,dentro de Colombia,terrenos,,2026,2597,2597,IGAC
+Pensilvania,dentro de Colombia,terrenos,,2026,2586,2586,IGAC
+Uribia,dentro de Colombia,terrenos,,2026,2575,2575,IGAC
+El Paujíl,dentro de Colombia,terrenos,,2026,2568,2568,IGAC
+Marsella,dentro de Colombia,terrenos,,2026,2567,2567,IGAC
+Samaniego,dentro de Colombia,terrenos,,2026,2567,2567,IGAC
+El Retén,dentro de Colombia,terrenos,,2026,2546,2546,IGAC
+Samacá,dentro de Colombia,terrenos,,2026,2512,2512,IGAC
+Morales,dentro de Colombia,terrenos,,2026,2504,2504,IGAC
+San Martín de Loba,dentro de Colombia,terrenos,,2026,2500,2500,IGAC
+Turbaná,dentro de Colombia,terrenos,,2026,2490,2490,IGAC
+Manaure Balcón del Cesar,dentro de Colombia,terrenos,,2026,2489,2489,IGAC
+Manzanares,dentro de Colombia,terrenos,,2026,2488,2488,IGAC
+Polonuevo,dentro de Colombia,terrenos,,2026,2488,2488,IGAC
+Pácora,dentro de Colombia,terrenos,,2026,2480,2480,IGAC
+Sucre,dentro de Colombia,terrenos,,2026,2477,2477,IGAC
+Curillo,dentro de Colombia,terrenos,,2026,2477,2477,IGAC
+Buenavista,dentro de Colombia,terrenos,,2026,2457,2457,IGAC
+Cajamarca,dentro de Colombia,terrenos,,2026,2447,2447,IGAC
+San Luis,dentro de Colombia,terrenos,,2026,2445,2445,IGAC
+Guapi,dentro de Colombia,terrenos,,2026,2433,2433,IGAC
+Barranca de Upía,dentro de Colombia,terrenos,,2026,2422,2422,IGAC
+Urumita,dentro de Colombia,terrenos,,2026,2407,2407,IGAC
+Buesaco,dentro de Colombia,terrenos,,2026,2387,2387,IGAC
+Timaná,dentro de Colombia,terrenos,,2026,2382,2382,IGAC
+Concordia,dentro de Colombia,terrenos,,2026,2376,2376,IGAC
+Tarqui,dentro de Colombia,terrenos,,2026,2371,2371,IGAC
+Cunday,dentro de Colombia,terrenos,,2026,2365,2365,IGAC
+Toledo,dentro de Colombia,terrenos,,2026,2363,2363,IGAC
+Salamina,dentro de Colombia,terrenos,,2026,2359,2359,IGAC
+La Cruz,dentro de Colombia,terrenos,,2026,2352,2352,IGAC
+Santa Catalina,dentro de Colombia,terrenos,,2026,2345,2345,IGAC
+Tenjo,dentro de Colombia,terrenos,,2026,2344,2344,IGAC
+Yaguará,dentro de Colombia,terrenos,,2026,2337,2337,IGAC
+Distracción,dentro de Colombia,terrenos,,2026,2337,2337,IGAC
+Usiacurí,dentro de Colombia,terrenos,,2026,2302,2302,IGAC
+Belén,dentro de Colombia,terrenos,,2026,2298,2298,IGAC
+Tibasosa,dentro de Colombia,terrenos,,2026,2268,2268,IGAC
+Moñitos,dentro de Colombia,terrenos,,2026,2259,2259,IGAC
+Belén de Los Andaquíes,dentro de Colombia,terrenos,,2026,2252,2252,IGAC
+Hatillo de Loba,dentro de Colombia,terrenos,,2026,2243,2243,IGAC
+Tesalia,dentro de Colombia,terrenos,,2026,2215,2215,IGAC
+La Vega,dentro de Colombia,terrenos,,2026,2197,2197,IGAC
+Orocué,dentro de Colombia,terrenos,,2026,2174,2174,IGAC
+Suan,dentro de Colombia,terrenos,,2026,2159,2159,IGAC
+Samaná,dentro de Colombia,terrenos,,2026,2123,2123,IGAC
+Ataco,dentro de Colombia,terrenos,,2026,2122,2122,IGAC
+Choachí,dentro de Colombia,terrenos,,2026,2120,2120,IGAC
+La Argentina,dentro de Colombia,terrenos,,2026,2115,2115,IGAC
+Cotorra,dentro de Colombia,terrenos,,2026,2103,2103,IGAC
+Trinidad,dentro de Colombia,terrenos,,2026,2070,2070,IGAC
+Ambalema,dentro de Colombia,terrenos,,2026,2068,2068,IGAC
+Gramalote,dentro de Colombia,terrenos,,2026,2057,2057,IGAC
+Buenavista,dentro de Colombia,terrenos,,2026,2052,2052,IGAC
+Ramiriquí,dentro de Colombia,terrenos,,2026,2051,2051,IGAC
+El Tambo,dentro de Colombia,terrenos,,2026,2047,2047,IGAC
+Pore,dentro de Colombia,terrenos,,2026,2030,2030,IGAC
+Villavieja,dentro de Colombia,terrenos,,2026,2009,2009,IGAC
+Castilla la Nueva,dentro de Colombia,terrenos,,2026,2008,2008,IGAC
+San Carlos de Guaroa,dentro de Colombia,terrenos,,2026,1999,1999,IGAC
+Tenerife,dentro de Colombia,terrenos,,2026,1990,1990,IGAC
+San Antonio,dentro de Colombia,terrenos,,2026,1976,1976,IGAC
+Guasca,dentro de Colombia,terrenos,,2026,1976,1976,IGAC
+Tadó,dentro de Colombia,terrenos,,2026,1961,1961,IGAC
+Villanueva,dentro de Colombia,terrenos,,2026,1959,1959,IGAC
+Pedraza,dentro de Colombia,terrenos,,2026,1952,1952,IGAC
+San Andrés Sotavento,dentro de Colombia,terrenos,,2026,1950,1950,IGAC
+Miraflores,dentro de Colombia,terrenos,,2026,1949,1949,IGAC
+Pital,dentro de Colombia,terrenos,,2026,1947,1947,IGAC
+Pueblo Bello,dentro de Colombia,terrenos,,2026,1939,1939,IGAC
+Cerro de San Antonio,dentro de Colombia,terrenos,,2026,1939,1939,IGAC
+El Roble,dentro de Colombia,terrenos,,2026,1938,1938,IGAC
+Tiquisio,dentro de Colombia,terrenos,,2026,1938,1938,IGAC
+Aquitania,dentro de Colombia,terrenos,,2026,1924,1924,IGAC
+Caloto,dentro de Colombia,terrenos,,2026,1923,1923,IGAC
+Puente Nacional,dentro de Colombia,terrenos,,2026,1903,1903,IGAC
+Soplaviento,dentro de Colombia,terrenos,,2026,1898,1898,IGAC
+Santa Bárbara de Pinto,dentro de Colombia,terrenos,,2026,1894,1894,IGAC
+Tabio,dentro de Colombia,terrenos,,2026,1883,1883,IGAC
+Tello,dentro de Colombia,terrenos,,2026,1863,1863,IGAC
+Bochalema,dentro de Colombia,terrenos,,2026,1858,1858,IGAC
+San Juan de Arama,dentro de Colombia,terrenos,,2026,1855,1855,IGAC
+Solita,dentro de Colombia,terrenos,,2026,1851,1851,IGAC
+El Molino,dentro de Colombia,terrenos,,2026,1849,1849,IGAC
+Mogotes,dentro de Colombia,terrenos,,2026,1848,1848,IGAC
+La Unión,dentro de Colombia,terrenos,,2026,1845,1845,IGAC
+Algarrobo,dentro de Colombia,terrenos,,2026,1840,1840,IGAC
+Toca,dentro de Colombia,terrenos,,2026,1837,1837,IGAC
+Victoria,dentro de Colombia,terrenos,,2026,1836,1836,IGAC
+Guaranda,dentro de Colombia,terrenos,,2026,1835,1835,IGAC
+Isnos,dentro de Colombia,terrenos,,2026,1831,1831,IGAC
+Pijiño del Carmen,dentro de Colombia,terrenos,,2026,1829,1829,IGAC
+Hobo,dentro de Colombia,terrenos,,2026,1805,1805,IGAC
+Clemencia,dentro de Colombia,terrenos,,2026,1801,1801,IGAC
+El Playón,dentro de Colombia,terrenos,,2026,1797,1797,IGAC
+Coyaima,dentro de Colombia,terrenos,,2026,1793,1793,IGAC
+Hato Corozal,dentro de Colombia,terrenos,,2026,1789,1789,IGAC
+Oiba,dentro de Colombia,terrenos,,2026,1784,1784,IGAC
+Guadalupe,dentro de Colombia,terrenos,,2026,1766,1766,IGAC
+Zambrano,dentro de Colombia,terrenos,,2026,1763,1763,IGAC
+La Apartada,dentro de Colombia,terrenos,,2026,1759,1759,IGAC
+La Montañita,dentro de Colombia,terrenos,,2026,1738,1738,IGAC
+Socha,dentro de Colombia,terrenos,,2026,1727,1727,IGAC
+Chitagá,dentro de Colombia,terrenos,,2026,1721,1721,IGAC
+Caimito,dentro de Colombia,terrenos,,2026,1707,1707,IGAC
+San Miguel,dentro de Colombia,terrenos,,2026,1697,1697,IGAC
+El Retorno,dentro de Colombia,terrenos,,2026,1693,1693,IGAC
+Santuario,dentro de Colombia,terrenos,,2026,1691,1691,IGAC
+San Cristóbal,dentro de Colombia,terrenos,,2026,1687,1687,IGAC
+María La Baja,dentro de Colombia,terrenos,,2026,1679,1679,IGAC
+Capitanejo,dentro de Colombia,terrenos,,2026,1673,1673,IGAC
+Mitú,dentro de Colombia,terrenos,,2026,1662,1662,IGAC
+Guaitarilla,dentro de Colombia,terrenos,,2026,1661,1661,IGAC
+Río Viejo,dentro de Colombia,terrenos,,2026,1644,1644,IGAC
+Momil,dentro de Colombia,terrenos,,2026,1636,1636,IGAC
+Remolino,dentro de Colombia,terrenos,,2026,1633,1633,IGAC
+Icononzo,dentro de Colombia,terrenos,,2026,1627,1627,IGAC
+Condoto,dentro de Colombia,terrenos,,2026,1621,1621,IGAC
+Margarita,dentro de Colombia,terrenos,,2026,1619,1619,IGAC
+Guática,dentro de Colombia,terrenos,,2026,1612,1612,IGAC
+Puerto Rico,dentro de Colombia,terrenos,,2026,1611,1611,IGAC
+Tuchín,dentro de Colombia,terrenos,,2026,1608,1608,IGAC
+Dolores,dentro de Colombia,terrenos,,2026,1604,1604,IGAC
+Sabanas de San Ángel,dentro de Colombia,terrenos,,2026,1592,1592,IGAC
+Aranzazu,dentro de Colombia,terrenos,,2026,1589,1589,IGAC
+Cubarral,dentro de Colombia,terrenos,,2026,1584,1584,IGAC
+El Castillo,dentro de Colombia,terrenos,,2026,1572,1572,IGAC
+Apía,dentro de Colombia,terrenos,,2026,1567,1567,IGAC
+Bojacá,dentro de Colombia,terrenos,,2026,1552,1552,IGAC
+Purísima de La Concepción,dentro de Colombia,terrenos,,2026,1550,1550,IGAC
+Suárez,dentro de Colombia,terrenos,,2026,1540,1540,IGAC
+San Estanislao,dentro de Colombia,terrenos,,2026,1539,1539,IGAC
+Valparaíso,dentro de Colombia,terrenos,,2026,1534,1534,IGAC
+Acevedo,dentro de Colombia,terrenos,,2026,1534,1534,IGAC
+Arroyohondo,dentro de Colombia,terrenos,,2026,1525,1525,IGAC
+Betulia,dentro de Colombia,terrenos,,2026,1521,1521,IGAC
+San Francisco,dentro de Colombia,terrenos,,2026,1516,1516,IGAC
+Salento,dentro de Colombia,terrenos,,2026,1514,1514,IGAC
+Puerto Escondido,dentro de Colombia,terrenos,,2026,1510,1510,IGAC
+Puerto Santander,dentro de Colombia,terrenos,,2026,1509,1509,IGAC
+Salazar,dentro de Colombia,terrenos,,2026,1506,1506,IGAC
+Prado,dentro de Colombia,terrenos,,2026,1502,1502,IGAC
+Puerres,dentro de Colombia,terrenos,,2026,1495,1495,IGAC
+Puerto Guzmán,dentro de Colombia,terrenos,,2026,1492,1492,IGAC
+Mesetas,dentro de Colombia,terrenos,,2026,1487,1487,IGAC
+Rioblanco,dentro de Colombia,terrenos,,2026,1479,1479,IGAC
+Puerto Lleras,dentro de Colombia,terrenos,,2026,1464,1464,IGAC
+Mapiripán,dentro de Colombia,terrenos,,2026,1460,1460,IGAC
+Argelia,dentro de Colombia,terrenos,,2026,1459,1459,IGAC
+Génova,dentro de Colombia,terrenos,,2026,1442,1442,IGAC
+La Macarena,dentro de Colombia,terrenos,,2026,1440,1440,IGAC
+San Francisco,dentro de Colombia,terrenos,,2026,1426,1426,IGAC
+San Zenón,dentro de Colombia,terrenos,,2026,1418,1418,IGAC
+Muzo,dentro de Colombia,terrenos,,2026,1415,1415,IGAC
+Marquetalia,dentro de Colombia,terrenos,,2026,1410,1410,IGAC
+El Dorado,dentro de Colombia,terrenos,,2026,1408,1408,IGAC
+Alvarado,dentro de Colombia,terrenos,,2026,1404,1404,IGAC
+Landázuri,dentro de Colombia,terrenos,,2026,1402,1402,IGAC
+Íquira,dentro de Colombia,terrenos,,2026,1394,1394,IGAC
+Caparrapí,dentro de Colombia,terrenos,,2026,1387,1387,IGAC
+Filadelfia,dentro de Colombia,terrenos,,2026,1386,1386,IGAC
+San José de Uré,dentro de Colombia,terrenos,,2026,1386,1386,IGAC
+El Tambo,dentro de Colombia,terrenos,,2026,1378,1378,IGAC
+San Fernando,dentro de Colombia,terrenos,,2026,1375,1375,IGAC
+Puerto Caicedo,dentro de Colombia,terrenos,,2026,1371,1371,IGAC
+San Pablo,dentro de Colombia,terrenos,,2026,1367,1367,IGAC
+Timbiquí,dentro de Colombia,terrenos,,2026,1365,1365,IGAC
+Milán,dentro de Colombia,terrenos,,2026,1362,1362,IGAC
+Suaza,dentro de Colombia,terrenos,,2026,1361,1361,IGAC
+Padilla,dentro de Colombia,terrenos,,2026,1355,1355,IGAC
+Talaigua Nuevo,dentro de Colombia,terrenos,,2026,1342,1342,IGAC
+Mistrató,dentro de Colombia,terrenos,,2026,1339,1339,IGAC
+Unguía,dentro de Colombia,terrenos,,2026,1334,1334,IGAC
+Lejanías,dentro de Colombia,terrenos,,2026,1334,1334,IGAC
+La Florida,dentro de Colombia,terrenos,,2026,1334,1334,IGAC
+San Carlos,dentro de Colombia,terrenos,,2026,1323,1323,IGAC
+San Bernardo,dentro de Colombia,terrenos,,2026,1321,1321,IGAC
+Regidor,dentro de Colombia,terrenos,,2026,1320,1320,IGAC
+Barbacoas,dentro de Colombia,terrenos,,2026,1315,1315,IGAC
+Consacá,dentro de Colombia,terrenos,,2026,1306,1306,IGAC
+El Peñón,dentro de Colombia,terrenos,,2026,1298,1298,IGAC
+Calamar,dentro de Colombia,terrenos,,2026,1287,1287,IGAC
+San Luis de Palenque,dentro de Colombia,terrenos,,2026,1267,1267,IGAC
+Arenal,dentro de Colombia,terrenos,,2026,1266,1266,IGAC
+San Jacinto del Cauca,dentro de Colombia,terrenos,,2026,1261,1261,IGAC
+Montecristo,dentro de Colombia,terrenos,,2026,1254,1254,IGAC
+Pueblo Rico,dentro de Colombia,terrenos,,2026,1244,1244,IGAC
+Balboa,dentro de Colombia,terrenos,,2026,1234,1234,IGAC
+Gachancipá,dentro de Colombia,terrenos,,2026,1227,1227,IGAC
+Cumaribo,dentro de Colombia,terrenos,,2026,1223,1223,IGAC
+Tuta,dentro de Colombia,terrenos,,2026,1222,1222,IGAC
+San Luis de Gaceno,dentro de Colombia,terrenos,,2026,1216,1216,IGAC
+Colón,dentro de Colombia,terrenos,,2026,1208,1208,IGAC
+Nilo,dentro de Colombia,terrenos,,2026,1200,1200,IGAC
+Monguí,dentro de Colombia,terrenos,,2026,1193,1193,IGAC
+Solano,dentro de Colombia,terrenos,,2026,1190,1190,IGAC
+Herveo,dentro de Colombia,terrenos,,2026,1183,1183,IGAC
+Chachagüí,dentro de Colombia,terrenos,,2026,1175,1175,IGAC
+Risaralda,dentro de Colombia,terrenos,,2026,1169,1169,IGAC
+Suaita,dentro de Colombia,terrenos,,2026,1168,1168,IGAC
+Alpujarra,dentro de Colombia,terrenos,,2026,1163,1163,IGAC
+Coello,dentro de Colombia,terrenos,,2026,1160,1160,IGAC
+Páez,dentro de Colombia,terrenos,,2026,1158,1158,IGAC
+Villahermosa,dentro de Colombia,terrenos,,2026,1156,1156,IGAC
+Gualmatán,dentro de Colombia,terrenos,,2026,1153,1153,IGAC
+Baraya,dentro de Colombia,terrenos,,2026,1152,1152,IGAC
+Contratación,dentro de Colombia,terrenos,,2026,1147,1147,IGAC
+Puerto Parra,dentro de Colombia,terrenos,,2026,1141,1141,IGAC
+Turmequé,dentro de Colombia,terrenos,,2026,1131,1131,IGAC
+San Andrés,dentro de Colombia,terrenos,,2026,1130,1130,IGAC
+Córdoba,dentro de Colombia,terrenos,,2026,1128,1128,IGAC
+Pesca,dentro de Colombia,terrenos,,2026,1126,1126,IGAC
+Zapayán,dentro de Colombia,terrenos,,2026,1119,1119,IGAC
+Firavitoba,dentro de Colombia,terrenos,,2026,1114,1114,IGAC
+Los Córdobas,dentro de Colombia,terrenos,,2026,1111,1111,IGAC
+Calamar,dentro de Colombia,terrenos,,2026,1110,1110,IGAC
+Norcasia,dentro de Colombia,terrenos,,2026,1108,1108,IGAC
+Nuquí,dentro de Colombia,terrenos,,2026,1105,1105,IGAC
+Pijao,dentro de Colombia,terrenos,,2026,1100,1100,IGAC
+Olaya Herrera,dentro de Colombia,terrenos,,2026,1100,1100,IGAC
+Santana,dentro de Colombia,terrenos,,2026,1096,1096,IGAC
+Santa María,dentro de Colombia,terrenos,,2026,1095,1095,IGAC
+Guachené,dentro de Colombia,terrenos,,2026,1090,1090,IGAC
+Los Andes,dentro de Colombia,terrenos,,2026,1087,1087,IGAC
+Palmito,dentro de Colombia,terrenos,,2026,1087,1087,IGAC
+Chita,dentro de Colombia,terrenos,,2026,1081,1081,IGAC
+Funes,dentro de Colombia,terrenos,,2026,1081,1081,IGAC
+Teruel,dentro de Colombia,terrenos,,2026,1079,1079,IGAC
+Villarrica,dentro de Colombia,terrenos,,2026,1069,1069,IGAC
+Coloso,dentro de Colombia,terrenos,,2026,1065,1065,IGAC
+Güepsa,dentro de Colombia,terrenos,,2026,1060,1060,IGAC
+El Tablón de Gómez,dentro de Colombia,terrenos,,2026,1060,1060,IGAC
+Bahía Solano,dentro de Colombia,terrenos,,2026,1055,1055,IGAC
+Guachucal,dentro de Colombia,terrenos,,2026,1053,1053,IGAC
+Riosucio,dentro de Colombia,terrenos,,2026,1051,1051,IGAC
+El Cocuy,dentro de Colombia,terrenos,,2026,1046,1046,IGAC
+Cravo Norte,dentro de Colombia,terrenos,,2026,1046,1046,IGAC
+La Vega,dentro de Colombia,terrenos,,2026,1035,1035,IGAC
+Tibaná,dentro de Colombia,terrenos,,2026,1025,1025,IGAC
+El Guamo,dentro de Colombia,terrenos,,2026,1023,1023,IGAC
+Concepción,dentro de Colombia,terrenos,,2026,1017,1017,IGAC
+Altamira,dentro de Colombia,terrenos,,2026,1006,1006,IGAC
+La Tola,dentro de Colombia,terrenos,,2026,995,995,IGAC
+Belalcázar,dentro de Colombia,terrenos,,2026,987,987,IGAC
+Útica,dentro de Colombia,terrenos,,2026,987,987,IGAC
+Ulloa,dentro de Colombia,terrenos,,2026,986,986,IGAC
+Cabuyaro,dentro de Colombia,terrenos,,2026,985,985,IGAC
+Ventaquemada,dentro de Colombia,terrenos,,2026,983,983,IGAC
+Canalete,dentro de Colombia,terrenos,,2026,981,981,IGAC
+Piedras,dentro de Colombia,terrenos,,2026,971,971,IGAC
+Santa Rosalía,dentro de Colombia,terrenos,,2026,966,966,IGAC
+Inzá,dentro de Colombia,terrenos,,2026,966,966,IGAC
+Sáchica,dentro de Colombia,terrenos,,2026,954,954,IGAC
+Almaguer,dentro de Colombia,terrenos,,2026,952,952,IGAC
+Sutamarchán,dentro de Colombia,terrenos,,2026,949,949,IGAC
+Albania,dentro de Colombia,terrenos,,2026,939,939,IGAC
+Santiago,dentro de Colombia,terrenos,,2026,928,928,IGAC
+La Llanada,dentro de Colombia,terrenos,,2026,925,925,IGAC
+Boavita,dentro de Colombia,terrenos,,2026,924,924,IGAC
+Cantagallo,dentro de Colombia,terrenos,,2026,923,923,IGAC
+Guayatá,dentro de Colombia,terrenos,,2026,917,917,IGAC
+Buenos Aires,dentro de Colombia,terrenos,,2026,910,910,IGAC
+Cértegui,dentro de Colombia,terrenos,,2026,899,899,IGAC
+Linares,dentro de Colombia,terrenos,,2026,899,899,IGAC
+San José,dentro de Colombia,terrenos,,2026,897,897,IGAC
+Tangua,dentro de Colombia,terrenos,,2026,896,896,IGAC
+Jenesano,dentro de Colombia,terrenos,,2026,896,896,IGAC
+Miraflores,dentro de Colombia,terrenos,,2026,890,890,IGAC
+Sabanalarga,dentro de Colombia,terrenos,,2026,889,889,IGAC
+Otanche,dentro de Colombia,terrenos,,2026,885,885,IGAC
+Uribe,dentro de Colombia,terrenos,,2026,871,871,IGAC
+Cerrito,dentro de Colombia,terrenos,,2026,869,869,IGAC
+Paz de Río,dentro de Colombia,terrenos,,2026,868,868,IGAC
+Cajibío,dentro de Colombia,terrenos,,2026,867,867,IGAC
+El Carmen de Atrato,dentro de Colombia,terrenos,,2026,867,867,IGAC
+Paicol,dentro de Colombia,terrenos,,2026,867,867,IGAC
+Leiva,dentro de Colombia,terrenos,,2026,865,865,IGAC
+San Sebastián,dentro de Colombia,terrenos,,2026,865,865,IGAC
+Murillo,dentro de Colombia,terrenos,,2026,862,862,IGAC
+Pinchote,dentro de Colombia,terrenos,,2026,860,860,IGAC
+El Charco,dentro de Colombia,terrenos,,2026,856,856,IGAC
+La Esperanza,dentro de Colombia,terrenos,,2026,853,853,IGAC
+Yacuanquer,dentro de Colombia,terrenos,,2026,852,852,IGAC
+Simacota,dentro de Colombia,terrenos,,2026,850,850,IGAC
+Soracá,dentro de Colombia,terrenos,,2026,848,848,IGAC
+Valle de San José,dentro de Colombia,terrenos,,2026,840,840,IGAC
+Nariño,dentro de Colombia,terrenos,,2026,838,838,IGAC
+Puerto Rondón,dentro de Colombia,terrenos,,2026,835,835,IGAC
+El Carmen de Chucurí,dentro de Colombia,terrenos,,2026,833,833,IGAC
+Ráquira,dentro de Colombia,terrenos,,2026,828,828,IGAC
+La Merced,dentro de Colombia,terrenos,,2026,823,823,IGAC
+Palocabildo,dentro de Colombia,terrenos,,2026,820,820,IGAC
+Arboledas,dentro de Colombia,terrenos,,2026,814,814,IGAC
+Pauna,dentro de Colombia,terrenos,,2026,807,807,IGAC
+Arcabuco,dentro de Colombia,terrenos,,2026,804,804,IGAC
+La Celia,dentro de Colombia,terrenos,,2026,793,793,IGAC
+Mongua,dentro de Colombia,terrenos,,2026,788,788,IGAC
+Cubará,dentro de Colombia,terrenos,,2026,786,786,IGAC
+Belén,dentro de Colombia,terrenos,,2026,784,784,IGAC
+Cómbita,dentro de Colombia,terrenos,,2026,784,784,IGAC
+Tenza,dentro de Colombia,terrenos,,2026,783,783,IGAC
+Cuaspud Carlosama,dentro de Colombia,terrenos,,2026,780,780,IGAC
+Ciénega,dentro de Colombia,terrenos,,2026,778,778,IGAC
+San Bernardo,dentro de Colombia,terrenos,,2026,778,778,IGAC
+Corrales,dentro de Colombia,terrenos,,2026,778,778,IGAC
+Ragonvalia,dentro de Colombia,terrenos,,2026,774,774,IGAC
+Tasco,dentro de Colombia,terrenos,,2026,771,771,IGAC
+Caldono,dentro de Colombia,terrenos,,2026,770,770,IGAC
+Pamplonita,dentro de Colombia,terrenos,,2026,764,764,IGAC
+Chinavita,dentro de Colombia,terrenos,,2026,759,759,IGAC
+Lloró,dentro de Colombia,terrenos,,2026,757,757,IGAC
+San Lorenzo,dentro de Colombia,terrenos,,2026,757,757,IGAC
+Valle de San Juan,dentro de Colombia,terrenos,,2026,755,755,IGAC
+Córdoba,dentro de Colombia,terrenos,,2026,752,752,IGAC
+Puracé,dentro de Colombia,terrenos,,2026,749,749,IGAC
+Iles,dentro de Colombia,terrenos,,2026,747,747,IGAC
+Morales,dentro de Colombia,terrenos,,2026,740,740,IGAC
+Guaca,dentro de Colombia,terrenos,,2026,738,738,IGAC
+Nátaga,dentro de Colombia,terrenos,,2026,735,735,IGAC
+Santa María,dentro de Colombia,terrenos,,2026,733,733,IGAC
+Ancuya,dentro de Colombia,terrenos,,2026,728,728,IGAC
+Durania,dentro de Colombia,terrenos,,2026,725,725,IGAC
+Norosí,dentro de Colombia,terrenos,,2026,723,723,IGAC
+Sapuyes,dentro de Colombia,terrenos,,2026,723,723,IGAC
+Guataquí,dentro de Colombia,terrenos,,2026,718,718,IGAC
+Guadalupe,dentro de Colombia,terrenos,,2026,711,711,IGAC
+Saboyá,dentro de Colombia,terrenos,,2026,701,701,IGAC
+Bolívar,dentro de Colombia,terrenos,,2026,693,693,IGAC
+Roncesvalles,dentro de Colombia,terrenos,,2026,692,692,IGAC
+Totoró,dentro de Colombia,terrenos,,2026,691,691,IGAC
+Casabianca,dentro de Colombia,terrenos,,2026,687,687,IGAC
+Nunchía,dentro de Colombia,terrenos,,2026,684,684,IGAC
+Santa Isabel,dentro de Colombia,terrenos,,2026,684,684,IGAC
+Iza,dentro de Colombia,terrenos,,2026,683,683,IGAC
+Machetá,dentro de Colombia,terrenos,,2026,674,674,IGAC
+Siachoque,dentro de Colombia,terrenos,,2026,671,671,IGAC
+Policarpa,dentro de Colombia,terrenos,,2026,671,671,IGAC
+Tipacoque,dentro de Colombia,terrenos,,2026,662,662,IGAC
+La Belleza,dentro de Colombia,terrenos,,2026,658,658,IGAC
+Sotará Paispamba,dentro de Colombia,terrenos,,2026,657,657,IGAC
+Anzoátegui,dentro de Colombia,terrenos,,2026,647,647,IGAC
+Morelia,dentro de Colombia,terrenos,,2026,645,645,IGAC
+Medio San Juan,dentro de Colombia,terrenos,,2026,631,631,IGAC
+Albán,dentro de Colombia,terrenos,,2026,630,630,IGAC
+Oporapa,dentro de Colombia,terrenos,,2026,630,630,IGAC
+Támara,dentro de Colombia,terrenos,,2026,624,624,IGAC
+Bajo Baudó,dentro de Colombia,terrenos,,2026,615,615,IGAC
+Falan,dentro de Colombia,terrenos,,2026,612,612,IGAC
+Páez,dentro de Colombia,terrenos,,2026,607,607,IGAC
+Toribío,dentro de Colombia,terrenos,,2026,605,605,IGAC
+Onzaga,dentro de Colombia,terrenos,,2026,602,602,IGAC
+San Mateo,dentro de Colombia,terrenos,,2026,600,600,IGAC
+Cerinza,dentro de Colombia,terrenos,,2026,596,596,IGAC
+Gámeza,dentro de Colombia,terrenos,,2026,595,595,IGAC
+El Peñol,dentro de Colombia,terrenos,,2026,592,592,IGAC
+Atrato,dentro de Colombia,terrenos,,2026,591,591,IGAC
+Francisco Pizarro,dentro de Colombia,terrenos,,2026,581,581,IGAC
+La Capilla,dentro de Colombia,terrenos,,2026,580,580,IGAC
+El Espino,dentro de Colombia,terrenos,,2026,576,576,IGAC
+Úmbita,dentro de Colombia,terrenos,,2026,576,576,IGAC
+La Uvita,dentro de Colombia,terrenos,,2026,573,573,IGAC
+Güicán de La Sierra,dentro de Colombia,terrenos,,2026,572,572,IGAC
+Lourdes,dentro de Colombia,terrenos,,2026,567,567,IGAC
+Contadero,dentro de Colombia,terrenos,,2026,565,565,IGAC
+Suárez,dentro de Colombia,terrenos,,2026,554,554,IGAC
+Saladoblanco,dentro de Colombia,terrenos,,2026,553,553,IGAC
+Ricaurte,dentro de Colombia,terrenos,,2026,546,546,IGAC
+Florián,dentro de Colombia,terrenos,,2026,545,545,IGAC
+Cucaita,dentro de Colombia,terrenos,,2026,543,543,IGAC
+Aratoca,dentro de Colombia,terrenos,,2026,541,541,IGAC
+Aldana,dentro de Colombia,terrenos,,2026,540,540,IGAC
+Bagadó,dentro de Colombia,terrenos,,2026,539,539,IGAC
+Sucre,dentro de Colombia,terrenos,,2026,539,539,IGAC
+Floresta,dentro de Colombia,terrenos,,2026,533,533,IGAC
+González,dentro de Colombia,terrenos,,2026,532,532,IGAC
+Río Quito,dentro de Colombia,terrenos,,2026,531,531,IGAC
+La Jagua del Pilar,dentro de Colombia,terrenos,,2026,531,531,IGAC
+San José del Palmar,dentro de Colombia,terrenos,,2026,530,530,IGAC
+Tona,dentro de Colombia,terrenos,,2026,527,527,IGAC
+Matanza,dentro de Colombia,terrenos,,2026,525,525,IGAC
+Potosí,dentro de Colombia,terrenos,,2026,512,512,IGAC
+Marulanda,dentro de Colombia,terrenos,,2026,509,509,IGAC
+Labranzagrande,dentro de Colombia,terrenos,,2026,509,509,IGAC
+Marmato,dentro de Colombia,terrenos,,2026,502,502,IGAC
+Páramo,dentro de Colombia,terrenos,,2026,500,500,IGAC
+San Eduardo,dentro de Colombia,terrenos,,2026,498,498,IGAC
+Nuevo Colón,dentro de Colombia,terrenos,,2026,496,496,IGAC
+Rosas,dentro de Colombia,terrenos,,2026,496,496,IGAC
+Imués,dentro de Colombia,terrenos,,2026,496,496,IGAC
+Coromoro,dentro de Colombia,terrenos,,2026,494,494,IGAC
+Colón,dentro de Colombia,terrenos,,2026,493,493,IGAC
+Campohermoso,dentro de Colombia,terrenos,,2026,478,478,IGAC
+Alto Baudó,dentro de Colombia,terrenos,,2026,477,477,IGAC
+Cucutilla,dentro de Colombia,terrenos,,2026,475,475,IGAC
+Zetaquira,dentro de Colombia,terrenos,,2026,467,467,IGAC
+Santa Helena del Opón,dentro de Colombia,terrenos,,2026,466,466,IGAC
+Unión Panamericana,dentro de Colombia,terrenos,,2026,463,463,IGAC
+Bojayá,dentro de Colombia,terrenos,,2026,456,456,IGAC
+Labateca,dentro de Colombia,terrenos,,2026,455,455,IGAC
+Los Santos,dentro de Colombia,terrenos,,2026,453,453,IGAC
+Tópaga,dentro de Colombia,terrenos,,2026,451,451,IGAC
+Santa Rosa,dentro de Colombia,terrenos,,2026,450,450,IGAC
+El Rosario,dentro de Colombia,terrenos,,2026,449,449,IGAC
+Palestina,dentro de Colombia,terrenos,,2026,449,449,IGAC
+Silos,dentro de Colombia,terrenos,,2026,441,441,IGAC
+San Juanito,dentro de Colombia,terrenos,,2026,439,439,IGAC
+San Pablo de Borbur,dentro de Colombia,terrenos,,2026,437,437,IGAC
+Chalán,dentro de Colombia,terrenos,,2026,435,435,IGAC
+Cumbitara,dentro de Colombia,terrenos,,2026,434,434,IGAC
+Somondoco,dentro de Colombia,terrenos,,2026,432,432,IGAC
+Santa Sofía,dentro de Colombia,terrenos,,2026,431,431,IGAC
+Balboa,dentro de Colombia,terrenos,,2026,430,430,IGAC
+Chámeza,dentro de Colombia,terrenos,,2026,429,429,IGAC
+Juradó,dentro de Colombia,terrenos,,2026,429,429,IGAC
+Sotaquirá,dentro de Colombia,terrenos,,2026,425,425,IGAC
+Chitaraque,dentro de Colombia,terrenos,,2026,423,423,IGAC
+Galán,dentro de Colombia,terrenos,,2026,423,423,IGAC
+Suratá,dentro de Colombia,terrenos,,2026,422,422,IGAC
+Guavatá,dentro de Colombia,terrenos,,2026,422,422,IGAC
+Ospina,dentro de Colombia,terrenos,,2026,416,416,IGAC
+Villa Caro,dentro de Colombia,terrenos,,2026,412,412,IGAC
+Sucre,dentro de Colombia,terrenos,,2026,406,406,IGAC
+Oicatá,dentro de Colombia,terrenos,,2026,401,401,IGAC
+Sutatenza,dentro de Colombia,terrenos,,2026,400,400,IGAC
+Enciso,dentro de Colombia,terrenos,,2026,398,398,IGAC
+Florencia,dentro de Colombia,terrenos,,2026,396,396,IGAC
+Quípama,dentro de Colombia,terrenos,,2026,395,395,IGAC
+San José de Miranda,dentro de Colombia,terrenos,,2026,394,394,IGAC
+Susacón,dentro de Colombia,terrenos,,2026,391,391,IGAC
+Macanal,dentro de Colombia,terrenos,,2026,386,386,IGAC
+Tinjacá,dentro de Colombia,terrenos,,2026,385,385,IGAC
+Santa Bárbara,dentro de Colombia,terrenos,,2026,382,382,IGAC
+Puerto Nariño,dentro de Colombia,terrenos,,2026,378,378,IGAC
+San José de Pare,dentro de Colombia,terrenos,,2026,377,377,IGAC
+Sativanorte,dentro de Colombia,terrenos,,2026,375,375,IGAC
+Boyacá,dentro de Colombia,terrenos,,2026,375,375,IGAC
+Tota,dentro de Colombia,terrenos,,2026,374,374,IGAC
+Socotá,dentro de Colombia,terrenos,,2026,374,374,IGAC
+Gutiérrez,dentro de Colombia,terrenos,,2026,366,366,IGAC
+Chimá,dentro de Colombia,terrenos,,2026,366,366,IGAC
+San Joaquín,dentro de Colombia,terrenos,,2026,364,364,IGAC
+Sácama,dentro de Colombia,terrenos,,2026,364,364,IGAC
+Charta,dentro de Colombia,terrenos,,2026,362,362,IGAC
+Chiscas,dentro de Colombia,terrenos,,2026,361,361,IGAC
+Chipatá,dentro de Colombia,terrenos,,2026,359,359,IGAC
+Viracachá,dentro de Colombia,terrenos,,2026,359,359,IGAC
+Motavita,dentro de Colombia,terrenos,,2026,358,358,IGAC
+Nóvita,dentro de Colombia,terrenos,,2026,357,357,IGAC
+Providencia,dentro de Colombia,terrenos,,2026,355,355,IGAC
+San Pedro de Cartago,dentro de Colombia,terrenos,,2026,353,353,IGAC
+Ocamonte,dentro de Colombia,terrenos,,2026,352,352,IGAC
+Coper,dentro de Colombia,terrenos,,2026,351,351,IGAC
+Topaipí,dentro de Colombia,terrenos,,2026,344,344,IGAC
+Panqueba,dentro de Colombia,terrenos,,2026,338,338,IGAC
+Pachavita,dentro de Colombia,terrenos,,2026,337,337,IGAC
+La Paz,dentro de Colombia,terrenos,,2026,337,337,IGAC
+Cabrera,dentro de Colombia,terrenos,,2026,334,334,IGAC
+Gámbita,dentro de Colombia,terrenos,,2026,332,332,IGAC
+Sora,dentro de Colombia,terrenos,,2026,331,331,IGAC
+Palmas del Socorro,dentro de Colombia,terrenos,,2026,324,324,IGAC
+Jericó,dentro de Colombia,terrenos,,2026,322,322,IGAC
+Beltrán,dentro de Colombia,terrenos,,2026,319,319,IGAC
+Arboleda,dentro de Colombia,terrenos,,2026,318,318,IGAC
+Confines,dentro de Colombia,terrenos,,2026,315,315,IGAC
+Jambaló,dentro de Colombia,terrenos,,2026,313,313,IGAC
+El Calvario,dentro de Colombia,terrenos,,2026,308,308,IGAC
+Caldas,dentro de Colombia,terrenos,,2026,308,308,IGAC
+Buenavista,dentro de Colombia,terrenos,,2026,307,307,IGAC
+Rondón,dentro de Colombia,terrenos,,2026,306,306,IGAC
+Guapotá,dentro de Colombia,terrenos,,2026,305,305,IGAC
+Guacamayas,dentro de Colombia,terrenos,,2026,301,301,IGAC
+Hato,dentro de Colombia,terrenos,,2026,289,289,IGAC
+La Sierra,dentro de Colombia,terrenos,,2026,285,285,IGAC
+Carcasí,dentro de Colombia,terrenos,,2026,282,282,IGAC
+Chivatá,dentro de Colombia,terrenos,,2026,281,281,IGAC
+San Miguel de Sema,dentro de Colombia,terrenos,,2026,277,277,IGAC
+Berbeo,dentro de Colombia,terrenos,,2026,274,274,IGAC
+Mosquera,dentro de Colombia,terrenos,,2026,268,268,IGAC
+Cácota,dentro de Colombia,terrenos,,2026,268,268,IGAC
+Pisba,dentro de Colombia,terrenos,,2026,266,266,IGAC
+El Peñón,dentro de Colombia,terrenos,,2026,254,254,IGAC
+Maripí,dentro de Colombia,terrenos,,2026,252,252,IGAC
+Almeida,dentro de Colombia,terrenos,,2026,251,251,IGAC
+López de Micay,dentro de Colombia,terrenos,,2026,246,246,IGAC
+Pajarito,dentro de Colombia,terrenos,,2026,244,244,IGAC
+Molagavita,dentro de Colombia,terrenos,,2026,242,242,IGAC
+Santacruz,dentro de Colombia,terrenos,,2026,238,238,IGAC
+Gachantivá,dentro de Colombia,terrenos,,2026,233,233,IGAC
+Herrán,dentro de Colombia,terrenos,,2026,231,231,IGAC
+Togüí,dentro de Colombia,terrenos,,2026,229,229,IGAC
+Vetas,dentro de Colombia,terrenos,,2026,226,226,IGAC
+California,dentro de Colombia,terrenos,,2026,224,224,IGAC
+Briceño,dentro de Colombia,terrenos,,2026,221,221,IGAC
+Albania,dentro de Colombia,terrenos,,2026,220,220,IGAC
+Roberto Payán,dentro de Colombia,terrenos,,2026,219,219,IGAC
+Covarachía,dentro de Colombia,terrenos,,2026,216,216,IGAC
+Santiago,dentro de Colombia,terrenos,,2026,214,214,IGAC
+Mallama,dentro de Colombia,terrenos,,2026,209,209,IGAC
+Jesús María,dentro de Colombia,terrenos,,2026,208,208,IGAC
+Mutiscua,dentro de Colombia,terrenos,,2026,207,207,IGAC
+Sativasur,dentro de Colombia,terrenos,,2026,206,206,IGAC
+El Guacamayo,dentro de Colombia,terrenos,,2026,204,204,IGAC
+Palmar,dentro de Colombia,terrenos,,2026,196,196,IGAC
+Chivor,dentro de Colombia,terrenos,,2026,192,192,IGAC
+Altos del Rosario,dentro de Colombia,terrenos,,2026,191,191,IGAC
+Piamonte,dentro de Colombia,terrenos,,2026,186,186,IGAC
+Taraira,dentro de Colombia,terrenos,,2026,185,185,IGAC
+Carurú,dentro de Colombia,terrenos,,2026,182,182,IGAC
+Encino,dentro de Colombia,terrenos,,2026,179,179,IGAC
+Santa Bárbara,dentro de Colombia,terrenos,,2026,177,177,IGAC
+Chíquiza,dentro de Colombia,terrenos,,2026,173,173,IGAC
+Barrancominas*,dentro de Colombia,terrenos,,2026,170,170,IGAC
+La Victoria,dentro de Colombia,terrenos,,2026,168,168,IGAC
+San Miguel,dentro de Colombia,terrenos,,2026,166,166,IGAC
+Sipí,dentro de Colombia,terrenos,,2026,157,157,IGAC
+La Salina,dentro de Colombia,terrenos,,2026,151,151,IGAC
+Tutazá,dentro de Colombia,terrenos,,2026,149,149,IGAC
+Busbanzá,dentro de Colombia,terrenos,,2026,142,142,IGAC
+Cepitá,dentro de Colombia,terrenos,,2026,134,134,IGAC
+San Benito,dentro de Colombia,terrenos,,2026,121,121,IGAC
+Aguada,dentro de Colombia,terrenos,,2026,121,121,IGAC
+Betéitiva,dentro de Colombia,terrenos,,2026,117,117,IGAC
+Cuítiva,dentro de Colombia,terrenos,,2026,107,107,IGAC
+Puerto Concordia,dentro de Colombia,terrenos,,2026,102,102,IGAC
+Tununguá,dentro de Colombia,terrenos,,2026,100,100,IGAC
+Macaravita,dentro de Colombia,terrenos,,2026,98,98,IGAC
+Cabrera,dentro de Colombia,terrenos,,2026,96,96,IGAC
+Paya,dentro de Colombia,terrenos,,2026,80,80,IGAC
+Recetor,dentro de Colombia,terrenos,,2026,66,66,IGAC
+Jordán,dentro de Colombia,terrenos,,2026,52,52,IGAC
+El Cantón del San Pablo,dentro de Colombia,terrenos,,2026,23,23,IGAC

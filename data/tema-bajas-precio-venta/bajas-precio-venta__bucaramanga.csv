@@ -1,0 +1,10 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/bucaramanga,ciudad,bucaramanga,Bucaramanga,,0.0288,0.0500,0.0148,3507,101
+bajas-precio-venta/bucaramanga/apartamentos,ciudad,bucaramanga,Bucaramanga,apartamentos,0.0311,0.0441,0.0186,2474,77
+bajas-precio-venta/bucaramanga/casas,ciudad,bucaramanga,Bucaramanga,casas,0.0221,0.0882,0.0063,950,21
+bajas-precio-venta/bucaramanga/3-habitaciones,ciudad,bucaramanga,Bucaramanga,3-habitaciones,0.0323,0.0390,0.0152,1517,49
+bajas-precio-venta/bucaramanga/estrato-3,ciudad,bucaramanga,Bucaramanga,estrato-3,0.0215,0.0400,0.0090,557,12
+bajas-precio-venta/bucaramanga/estrato-4,ciudad,bucaramanga,Bucaramanga,estrato-4,0.0266,0.0556,0.0184,1468,39
+bajas-precio-venta/bucaramanga/estrato-5,ciudad,bucaramanga,Bucaramanga,estrato-5,0.0340,0.0441,0.0085,589,20
+bajas-precio-venta/bucaramanga/estrato-6,ciudad,bucaramanga,Bucaramanga,estrato-6,0.0338,0.0538,0.0175,798,27
+bajas-precio-venta/bucaramanga/cabecera-del-llano,barrio,bucaramanga/cabecera-del-llano,Cabecera del Llano,,0.0373,0.0420,0.0187,482,18

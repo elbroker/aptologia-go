@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/sopo,ciudad,sopo,Sopó,,43166667,24.65,12950000,112
+ingreso-para-arrendar/sopo/casas,ciudad,sopo,Sopó,casas,46166667,26.37,13850000,94
+ingreso-para-arrendar/sopo/estrato-6,ciudad,sopo,Sopó,estrato-6,51833333,29.60,15550000,46
+ingreso-para-arrendar/sopo/aposentos,barrio,sopo/aposentos,Aposentos,,51916667,29.65,15575000,26

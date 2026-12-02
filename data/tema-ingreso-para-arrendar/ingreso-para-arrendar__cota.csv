@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/cota,ciudad,cota,Cota,,25709167,14.68,7712750,220
+ingreso-para-arrendar/cota/casas,ciudad,cota,Cota,casas,28333333,16.18,8500000,185
+ingreso-para-arrendar/cota/estrato-5,ciudad,cota,Cota,estrato-5,30000000,17.13,9000000,43
+ingreso-para-arrendar/cota/pueblo-viejo,barrio,cota/pueblo-viejo,Pueblo Viejo,,33416667,19.09,10025000,36

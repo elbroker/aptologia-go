@@ -1,0 +1,362 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-amoblado/armenia,ciudad,armenia,Armenia,,0.4444,0.1603,2600000,2220000,1123,180,943
+prima-amoblado/armenia/2-habitaciones,ciudad,armenia,Armenia,2-habitaciones,0.5175,0.1460,2900000,2090485,315,46,269
+prima-amoblado/armenia/3-habitaciones,ciudad,armenia,Armenia,3-habitaciones,0.2579,0.1291,3000000,2320000,364,47,317
+prima-amoblado/armenia/apartaestudios,ciudad,armenia,Armenia,apartaestudios,0.5488,0.2390,2100000,1400000,159,38,121
+prima-amoblado/armenia/apartamentos,ciudad,armenia,Armenia,apartamentos,0.3815,0.1494,2790000,2200000,783,117,666
+prima-amoblado/armenia/avenida-19-norte,barrio,armenia/avenida-19-norte,"Avenida 19 Norte, Armenia",,0.5488,0.4884,2500000,1675000,43,21,22
+prima-amoblado/armenia/conjunto-residencial-coinca,barrio,armenia/conjunto-residencial-coinca,"Conjunto Residencial Coinca, Armenia",,0.5175,0.2442,2970000,2200000,86,21,65
+prima-amoblado/armenia/estrato-5,ciudad,armenia,Armenia,estrato-5,0.5625,0.1707,2500000,2500000,369,63,306
+prima-amoblado/atlantico,ciudad,atlantico,Atlantico,,0.5203,0.2466,2800000,1710000,146,36,110
+prima-amoblado/barranquilla,ciudad,barranquilla,Barranquilla,,0.3750,0.1480,3400000,2900000,11454,1695,9759
+prima-amoblado/barranquilla/1-habitacion,ciudad,barranquilla,Barranquilla,1-habitacion,0.2632,0.3422,2800000,1900000,941,322,619
+prima-amoblado/barranquilla/2-habitaciones,ciudad,barranquilla,Barranquilla,2-habitaciones,0.4704,0.1619,3400000,2000000,3341,541,2800
+prima-amoblado/barranquilla/3-habitaciones,ciudad,barranquilla,Barranquilla,3-habitaciones,0.3750,0.1169,4450000,3199000,4345,508,3837
+prima-amoblado/barranquilla/alameda-del-rio,barrio,barranquilla/alameda-del-rio,"Alameda del Rio, Barranquilla",,0.5385,0.0916,2000000,1350000,382,35,347
+prima-amoblado/barranquilla/altamira,barrio,barranquilla/altamira,"Altamira, Barranquilla",,0.1842,0.3874,2800000,2700000,111,43,68
+prima-amoblado/barranquilla/alto-prado,barrio,barranquilla/alto-prado,"Alto Prado, Barranquilla",,0.3118,0.1801,3300000,3800000,633,114,519
+prima-amoblado/barranquilla/altos-de-riomar,barrio,barranquilla/altos-de-riomar,"Altos de Riomar, Barranquilla",,0.3750,0.1834,4500000,3800000,698,128,570
+prima-amoblado/barranquilla/altos-del-limon,barrio,barranquilla/altos-del-limon,"Altos del Limon, Barranquilla",,0.1250,0.2260,3800000,3220000,146,33,113
+prima-amoblado/barranquilla/altos-del-prado,barrio,barranquilla/altos-del-prado,"Altos del Prado, Barranquilla",,0.2383,0.2296,3620000,4000000,379,87,292
+prima-amoblado/barranquilla/andalucia,barrio,barranquilla/andalucia,"Andalucia, Barranquilla",,0.2915,0.1667,2630000,2790000,138,23,115
+prima-amoblado/barranquilla/apartaestudios,ciudad,barranquilla,Barranquilla,apartaestudios,0.2222,0.3017,2500000,1720000,769,232,537
+prima-amoblado/barranquilla/apartamentos,ciudad,barranquilla,Barranquilla,apartamentos,0.3871,0.1574,3500000,2550000,8908,1402,7506
+prima-amoblado/barranquilla/buenavista,barrio,barranquilla/buenavista,"Buenavista, Barranquilla",,0.4545,0.2583,5800000,5450000,120,31,89
+prima-amoblado/barranquilla/casas,ciudad,barranquilla,Barranquilla,casas,0.1399,0.0343,8500000,8000000,1777,61,1716
+prima-amoblado/barranquilla/ciudad-jardin,barrio,barranquilla/ciudad-jardin,"Ciudad Jardin, Barranquilla",,0.3874,0.1034,2550000,2400000,406,42,364
+prima-amoblado/barranquilla/ciudad-mallorquin,barrio,barranquilla/ciudad-mallorquin,"Ciudad Mallorquin, Barranquilla",,0.4118,0.1486,2500000,1700000,222,33,189
+prima-amoblado/barranquilla/el-golf,barrio,barranquilla/el-golf,"El Golf, Barranquilla",,0.0487,0.1270,3985000,3300000,189,24,165
+prima-amoblado/barranquilla/el-poblado,barrio,barranquilla/el-poblado,"El Poblado, Barranquilla",,0.3518,0.2941,3100000,3319000,136,40,96
+prima-amoblado/barranquilla/el-porvenir,barrio,barranquilla/el-porvenir,"El Porvenir, Barranquilla",,0.0370,0.1304,1700000,2700000,230,30,200
+prima-amoblado/barranquilla/el-tabor,barrio,barranquilla/el-tabor,"El Tabor, Barranquilla",,0.2000,0.2167,3640000,3000000,203,44,159
+prima-amoblado/barranquilla/estrato-3,ciudad,barranquilla,Barranquilla,estrato-3,0.4930,0.0957,2393000,1500000,1254,120,1134
+prima-amoblado/barranquilla/estrato-4,ciudad,barranquilla,Barranquilla,estrato-4,0.4857,0.1202,3000000,2500000,2588,311,2277
+prima-amoblado/barranquilla/estrato-5,ciudad,barranquilla,Barranquilla,estrato-5,0.4063,0.1582,3400000,3230000,2636,417,2219
+prima-amoblado/barranquilla/estrato-6,ciudad,barranquilla,Barranquilla,estrato-6,0.3062,0.1890,4500000,4900000,1947,368,1579
+prima-amoblado/barranquilla/granadillo,barrio,barranquilla/granadillo,"Granadillo, Barranquilla",,-0.0833,0.2000,2200000,2668000,170,34,136
+prima-amoblado/barranquilla/localidad-norte-centro-historico,barrio,barranquilla/localidad-norte-centro-historico,"Localidad Norte Centro Histórico, Barranquilla",,0.8750,0.1429,3082737,1900000,231,33,198
+prima-amoblado/barranquilla/los-alpes,barrio,barranquilla/los-alpes,"Los Alpes, Barranquilla",,0.2941,0.1831,2000000,2500000,142,26,116
+prima-amoblado/barranquilla/miramar,barrio,barranquilla/miramar,"Miramar, Barranquilla",,0.6114,0.1357,3200000,2000000,280,38,242
+prima-amoblado/barranquilla/nuevo-horizonte,barrio,barranquilla/nuevo-horizonte,"Nuevo Horizonte, Barranquilla",,0.3253,0.1944,2295000,2700000,108,21,87
+prima-amoblado/barranquilla/paraiso,barrio,barranquilla/paraiso,"Paraiso, Barranquilla",,0.6574,0.1355,2550000,2400000,251,34,217
+prima-amoblado/barranquilla/rio-alto,barrio,barranquilla/rio-alto,"Rio Alto, Barranquilla",,0.3097,0.1210,4500000,3375000,157,19,138
+prima-amoblado/barranquilla/riomar,barrio,barranquilla/riomar,"Riomar, Barranquilla",,0.2750,0.1183,4580000,3900000,482,57,425
+prima-amoblado/barranquilla/san-salvador,barrio,barranquilla/san-salvador,"San Salvador, Barranquilla",,0.2442,0.1061,5800000,4000000,198,21,177
+prima-amoblado/barranquilla/san-vicente,barrio,barranquilla/san-vicente,"San Vicente, Barranquilla",,0.2632,0.2372,2750000,2322500,312,74,238
+prima-amoblado/barranquilla/villa-campestre,barrio,barranquilla/villa-campestre,"Villa Campestre, Barranquilla",,0.3500,0.1200,4550000,3500000,250,30,220
+prima-amoblado/barranquilla/villa-carolina,barrio,barranquilla/villa-carolina,"Villa Carolina, Barranquilla",,0.4800,0.1284,3700000,2437000,257,33,224
+prima-amoblado/barranquilla/villa-country,barrio,barranquilla/villa-country,"Villa Country, Barranquilla",,0.0469,0.1161,3250000,3500000,224,26,198
+prima-amoblado/barranquilla/villa-santos,barrio,barranquilla/villa-santos,"Villa Santos, Barranquilla",,0.4704,0.2530,3950000,3300000,755,191,564
+prima-amoblado/bello,ciudad,bello,Bello,,0.0526,0.0272,2300000,2000000,2682,73,2609
+prima-amoblado/bello/3-habitaciones,ciudad,bello,Bello,3-habitaciones,0.0761,0.0305,2300000,2200000,1674,51,1623
+prima-amoblado/bello/apartamentos,ciudad,bello,Bello,apartamentos,0.0526,0.0295,2300000,2000000,2475,73,2402
+prima-amoblado/bello/estrato-3,ciudad,bello,Bello,estrato-3,0.0500,0.0410,2100000,1810000,1147,47,1100
+prima-amoblado/bogota,ciudad,bogota,Bogotá,,0.0667,0.1712,3700000,3100000,29424,5037,24387
+prima-amoblado/bogota/1-habitacion,ciudad,bogota,Bogotá,1-habitacion,0.0556,0.2523,2995000,2200000,5946,1500,4446
+prima-amoblado/bogota/2-habitaciones,ciudad,bogota,Bogotá,2-habitaciones,0.1322,0.1636,5284000,2100000,7359,1204,6155
+prima-amoblado/bogota/3-habitaciones,ciudad,bogota,Bogotá,3-habitaciones,0.0213,0.1418,7500000,6500000,6819,967,5852
+prima-amoblado/bogota/antiguo-country,barrio,bogota/antiguo-country,"Antiguo Country, Bogotá",,-0.0448,0.2442,5500000,5091500,172,42,130
+prima-amoblado/bogota/apartaestudios,ciudad,bogota,Bogotá,apartaestudios,0.1176,0.2146,2420000,1800000,4236,909,3327
+prima-amoblado/bogota/apartamentos,ciudad,bogota,Bogotá,apartamentos,0.0667,0.1776,4200000,3000000,21729,3858,17871
+prima-amoblado/bogota/barrios-unidos,barrio,bogota/barrios-unidos,"Barrios Unidos, Bogotá",,0.3333,0.2081,2000000,1700000,221,46,175
+prima-amoblado/bogota/bella-suiza,barrio,bogota/bella-suiza,"Bella Suiza, Bogotá",,-0.1111,0.1394,3950000,4000000,208,29,179
+prima-amoblado/bogota/cabrera,barrio,bogota/cabrera,"Cabrera, Bogotá",,-0.0972,0.1971,10000000,17300000,137,27,110
+prima-amoblado/bogota/casas,ciudad,bogota,Bogotá,casas,-0.0323,0.0781,10500000,10500000,3459,270,3189
+prima-amoblado/bogota/cedritos,barrio,bogota/cedritos,"Cedritos, Bogotá",,-0.0435,0.2255,2545000,2681200,745,168,577
+prima-amoblado/bogota/centro-internacional,barrio,bogota/centro-internacional,"Centro Internacional, Bogotá",,-0.0094,0.2296,2500000,2275000,270,62,208
+prima-amoblado/bogota/chapinero,barrio,bogota/chapinero,"Chapinero, Bogotá",,0.3143,0.2147,2500000,2400000,764,164,600
+prima-amoblado/bogota/chapinero-alto,barrio,bogota/chapinero-alto,"Chapinero Alto, Bogotá",,0.1245,0.1691,3182000,3000000,473,80,393
+prima-amoblado/bogota/chapinero-central,barrio,bogota/chapinero-central,"Chapinero Central, Bogotá",,0.3235,0.1373,2127000,1750000,357,49,308
+prima-amoblado/bogota/chico,barrio,bogota/chico,"Chico, Bogotá",,0.0774,0.2884,5500000,7500000,579,167,412
+prima-amoblado/bogota/chico-alto,barrio,bogota/chico-alto,"Chicó Alto, Bogotá",,0.0714,0.2071,7000000,15000000,140,29,111
+prima-amoblado/bogota/chico-navarra,barrio,bogota/chico-navarra,"Chicó Navarra, Bogotá",,0.0556,0.2299,5500000,6000000,274,63,211
+prima-amoblado/bogota/chico-norte,barrio,bogota/chico-norte,"Chico Norte, Bogotá",,0.0270,0.3534,4900000,5554000,1330,470,860
+prima-amoblado/bogota/chico-norte-iii,barrio,bogota/chico-norte-iii,"Chico Norte Iii, Bogotá",,0.1111,0.2963,4052500,3950000,81,24,57
+prima-amoblado/bogota/chico-reservado,barrio,bogota/chico-reservado,"Chicó Reservado, Bogotá",,0.1912,0.2772,9000000,12000000,451,125,326
+prima-amoblado/bogota/chico-virrey,barrio,bogota/chico-virrey,"Chico Virrey, Bogotá",,0.0087,0.4130,8600000,8500000,46,19,27
+prima-amoblado/bogota/ciudad-salitre,barrio,bogota/ciudad-salitre,"Ciudad Salitre, Bogotá",,0.0859,0.1667,3288500,2901000,168,28,140
+prima-amoblado/bogota/colina-campestre,barrio,bogota/colina-campestre,"Colina Campestre, Bogotá",,-0.2195,0.1437,2226000,2441500,334,48,286
+prima-amoblado/bogota/el-chico,barrio,bogota/el-chico,"El Chico, Bogotá",,-0.0357,0.2840,6300000,7000000,405,115,290
+prima-amoblado/bogota/el-nogal,barrio,bogota/el-nogal,"El Nogal, Bogotá",,-0.1882,0.1916,5500000,9500000,334,64,270
+prima-amoblado/bogota/el-recuerdo,barrio,bogota/el-recuerdo,"El Recuerdo, Bogotá",,0.5299,0.4063,2800500,2204000,64,26,38
+prima-amoblado/bogota/el-redil,barrio,bogota/el-redil,"El Redil, Bogotá",,-0.2948,0.4146,1000000,1509050,205,85,120
+prima-amoblado/bogota/el-salitre,barrio,bogota/el-salitre,"El Salitre, Bogotá",,0.3494,0.3699,5000000,3400000,73,27,46
+prima-amoblado/bogota/el-virrey,barrio,bogota/el-virrey,"El Virrey, Bogotá",,0.1370,0.2611,7900000,8660000,180,47,133
+prima-amoblado/bogota/engativa,barrio,bogota/engativa,"Engativá, Bogotá",,0.3815,0.1714,2262500,1700000,175,30,145
+prima-amoblado/bogota/estrato-3,ciudad,bogota,Bogotá,estrato-3,0.1176,0.1220,1800000,1600000,5550,677,4873
+prima-amoblado/bogota/estrato-4,ciudad,bogota,Bogotá,estrato-4,0.0732,0.1615,2450000,2500000,6509,1051,5458
+prima-amoblado/bogota/estrato-5,ciudad,bogota,Bogotá,estrato-5,0.0258,0.1868,3848000,4800000,3464,647,2817
+prima-amoblado/bogota/estrato-6,ciudad,bogota,Bogotá,estrato-6,0.0400,0.2236,7000000,10000000,8373,1872,6501
+prima-amoblado/bogota/fontibon,barrio,bogota/fontibon,"Fontibon, Bogotá",,0.4682,0.1028,2850000,1500000,399,41,358
+prima-amoblado/bogota/la-cabrera,barrio,bogota/la-cabrera,"La Cabrera, Bogotá",,-0.2021,0.2014,12500000,16000000,571,115,456
+prima-amoblado/bogota/la-calleja,barrio,bogota/la-calleja,"La Calleja, Bogotá",,0.1875,0.1560,5200000,5218200,141,22,119
+prima-amoblado/bogota/la-candelaria,barrio,bogota/la-candelaria,"La Candelaria, Bogotá",,0.1389,0.2500,2125000,1850000,104,26,78
+prima-amoblado/bogota/la-carolina,barrio,bogota/la-carolina,"La Carolina, Bogotá",,0.2658,0.2733,8000000,8520000,172,47,125
+prima-amoblado/bogota/la-castellana,barrio,bogota/la-castellana,"La Castellana, Bogotá",,-0.1118,0.1761,2300000,5000000,176,31,145
+prima-amoblado/bogota/la-macarena,barrio,bogota/la-macarena,"La Macarena, Bogotá",,0.3636,0.2627,3000000,2300000,118,31,87
+prima-amoblado/bogota/las-aguas,barrio,bogota/las-aguas,"Las Aguas, Bogotá",,0.1315,0.3929,1800000,1700000,84,33,51
+prima-amoblado/bogota/las-nieves,barrio,bogota/las-nieves,"Las Nieves, Bogotá",,0.1776,0.2595,1900000,1700000,262,68,194
+prima-amoblado/bogota/los-rosales,barrio,bogota/los-rosales,"Los Rosales, Bogotá",,0.1500,0.1366,12000000,11000000,637,87,550
+prima-amoblado/bogota/mirandela,barrio,bogota/mirandela,"Mirandela, Bogotá",,-0.3611,0.3718,1150000,2000000,78,29,49
+prima-amoblado/bogota/modelia,barrio,bogota/modelia,"Modelia, Bogotá",,0.2886,0.1534,2500000,2000000,163,25,138
+prima-amoblado/bogota/pasadena,barrio,bogota/pasadena,"Pasadena, Bogotá",,0.0000,0.0966,2784000,3500000,207,20,187
+prima-amoblado/bogota/rincon-del-chico,barrio,bogota/rincon-del-chico,"Rincon del Chico, Bogotá",,0.2854,0.2083,4197200,5500000,144,30,114
+prima-amoblado/bogota/rosales,barrio,bogota/rosales,"Rosales, Bogotá",,-0.0533,0.1697,8500000,10800000,165,28,137
+prima-amoblado/bogota/san-felipe,barrio,bogota/san-felipe,"San Felipe, Bogotá",,0.0899,0.3239,2000000,1800000,71,23,48
+prima-amoblado/bogota/san-jose-de-bavaria,barrio,bogota/san-jose-de-bavaria,"San Jose de Bavaria, Bogotá",,-0.0270,0.0846,12000000,8000000,272,23,249
+prima-amoblado/bogota/san-patricio,barrio,bogota/san-patricio,"San Patricio, Bogotá",,0.1563,0.2376,5300000,5100000,282,67,215
+prima-amoblado/bogota/santa-barbara,barrio,bogota/santa-barbara,"Santa Barbara, Bogotá",,0.0861,0.2246,3900000,5000000,619,139,480
+prima-amoblado/bogota/santa-barbara-alta,barrio,bogota/santa-barbara-alta,"Santa Barbara Alta, Bogotá",,-0.6588,0.1734,5500000,20000000,173,30,143
+prima-amoblado/bogota/santa-barbara-central,barrio,bogota/santa-barbara-central,"Santa Barbara Central, Bogotá",,-0.0250,0.2455,4500000,4800000,224,55,169
+prima-amoblado/bogota/santa-barbara-norte,barrio,bogota/santa-barbara-norte,"Santa Barbara Norte, Bogotá",,-0.0308,0.2124,5325000,5500000,113,24,89
+prima-amoblado/bogota/santa-barbara-occidental,barrio,bogota/santa-barbara-occidental,"Santa Barbara Occidental, Bogotá",,0.1429,0.2065,4150000,4700000,155,32,123
+prima-amoblado/bogota/santa-barbara-oriental,barrio,bogota/santa-barbara-oriental,"Santa Barbara Oriental, Bogotá",,0.1667,0.2130,3600000,4600000,108,23,85
+prima-amoblado/bogota/santa-bibiana,barrio,bogota/santa-bibiana,"Santa Bibiana, Bogotá",,0.4242,0.3448,5000000,4900000,87,30,57
+prima-amoblado/bogota/santa-fe,barrio,bogota/santa-fe,"Santa Fe, Bogotá",,0.1469,0.4583,2015000,1787500,48,22,26
+prima-amoblado/bogota/santa-paula,barrio,bogota/santa-paula,"Santa Paula, Bogotá",,-0.0200,0.3004,4474500,4900000,273,82,191
+prima-amoblado/bogota/teusaquillo,barrio,bogota/teusaquillo,"Teusaquillo, Bogotá",,0.0395,0.1379,2047000,2350000,232,32,200
+prima-amoblado/bogota/usaquen,barrio,bogota/usaquen,"Usaquen, Bogotá",,0.1923,0.1261,3460000,5001000,230,29,201
+prima-amoblado/bogota/virrey,barrio,bogota/virrey,"Virrey, Bogotá",,-0.1090,0.2603,7000000,7800000,73,19,54
+prima-amoblado/bucaramanga,ciudad,bucaramanga,Bucaramanga,,0.1964,0.0553,2700000,2600000,1319,73,1246
+prima-amoblado/bucaramanga/3-habitaciones,ciudad,bucaramanga,Bucaramanga,3-habitaciones,0.4079,0.0881,3300000,2500000,477,42,435
+prima-amoblado/bucaramanga/apartamentos,ciudad,bucaramanga,Bucaramanga,apartamentos,0.1964,0.0809,2700000,2349000,853,69,784
+prima-amoblado/cajica,ciudad,cajica,Cajicá,,0.2684,0.0688,4300000,5000000,1309,90,1219
+prima-amoblado/cajica/apartamentos,ciudad,cajica,Cajicá,apartamentos,0.2709,0.0717,2775000,1975000,558,40,518
+prima-amoblado/cajica/casas,ciudad,cajica,Cajicá,casas,0.2308,0.0652,8000000,7000000,721,47,674
+prima-amoblado/cali,ciudad,cali,Cali,,0.2500,0.0753,2860000,2000000,6044,455,5589
+prima-amoblado/cali/1-habitacion,ciudad,cali,Cali,1-habitacion,0.0000,0.1390,2350000,1890000,554,77,477
+prima-amoblado/cali/2-habitaciones,ciudad,cali,Cali,2-habitaciones,0.4333,0.0622,2830000,1500000,1478,92,1386
+prima-amoblado/cali/3-habitaciones,ciudad,cali,Cali,3-habitaciones,0.4783,0.0636,4500000,2500000,1635,104,1531
+prima-amoblado/cali/apartaestudios,ciudad,cali,Cali,apartaestudios,0.1563,0.1083,2200000,1200000,1016,110,906
+prima-amoblado/cali/apartamentos,ciudad,cali,Cali,apartamentos,0.4333,0.0763,3000000,1750000,3934,300,3634
+prima-amoblado/cali/casas,ciudad,cali,Cali,casas,0.2500,0.0411,15000000,8800000,1094,45,1049
+prima-amoblado/cali/ciudad-jardin,barrio,cali/ciudad-jardin,"Ciudad Jardin, Cali",,0.0000,0.0978,2500000,7000000,276,27,249
+prima-amoblado/cali/estrato-4,ciudad,cali,Cali,estrato-4,0.6364,0.0626,2325000,1550000,1246,78,1168
+prima-amoblado/cali/estrato-5,ciudad,cali,Cali,estrato-5,0.1000,0.1078,3000000,3000000,1011,109,902
+prima-amoblado/cali/estrato-6,ciudad,cali,Cali,estrato-6,0.1647,0.0992,6250000,7000000,1169,116,1053
+prima-amoblado/cali/pance,barrio,cali/pance,"Pance, Cali",,0.0000,0.0865,4000000,5000000,451,39,412
+prima-amoblado/cali/parcelaciones-pance,barrio,cali/parcelaciones-pance,"Parcelaciones Pance, Cali",,0.0000,0.0870,2500000,2500000,230,20,210
+prima-amoblado/cali/valle-del-lili,barrio,cali/valle-del-lili,"Valle del Lili, Cali",,0.6471,0.0889,2750000,1600000,405,36,369
+prima-amoblado/cartagena,ciudad,cartagena,Cartagena,,0.2585,0.2751,4500000,3500000,5664,1558,4106
+prima-amoblado/cartagena/1-habitacion,ciudad,cartagena,Cartagena,1-habitacion,0.2107,0.4087,3437500,2688000,756,309,447
+prima-amoblado/cartagena/2-habitaciones,ciudad,cartagena,Cartagena,2-habitaciones,0.2600,0.3209,4200000,2800000,2393,768,1625
+prima-amoblado/cartagena/3-habitaciones,ciudad,cartagena,Cartagena,3-habitaciones,0.5156,0.2214,6500000,4200000,1617,358,1259
+prima-amoblado/cartagena/apartaestudios,ciudad,cartagena,Cartagena,apartaestudios,-0.0300,0.3864,2700000,2242476,88,34,54
+prima-amoblado/cartagena/apartamentos,ciudad,cartagena,Cartagena,apartamentos,0.2585,0.2981,4440000,3200000,4938,1472,3466
+prima-amoblado/cartagena/boca-grande,barrio,cartagena/boca-grande,"Boca Grande, Cartagena",,0.3889,0.3504,5000000,4600000,117,41,76
+prima-amoblado/cartagena/bocagrande,barrio,cartagena/bocagrande,"Bocagrande, Cartagena",,0.4868,0.2951,5500000,4500000,471,139,332
+prima-amoblado/cartagena/cartagena-de-indias,barrio,cartagena/cartagena-de-indias,"Cartagena de Indias, Cartagena",,0.7356,0.5094,5500000,3809000,53,27,26
+prima-amoblado/cartagena/casas,ciudad,cartagena,Cartagena,casas,0.1700,0.0815,8000000,7000000,638,52,586
+prima-amoblado/cartagena/castillogrande,barrio,cartagena/castillogrande,"Castillogrande, Cartagena",,0.4000,0.2595,7750000,7500000,185,48,137
+prima-amoblado/cartagena/cielo-mar,barrio,cartagena/cielo-mar,"Cielo Mar, Cartagena",,0.3158,0.3209,5000000,3940000,134,43,91
+prima-amoblado/cartagena/crespo,barrio,cartagena/crespo,"Crespo, Cartagena",,0.2973,0.3841,4500000,3700000,315,121,194
+prima-amoblado/cartagena/el-cabrero,barrio,cartagena/el-cabrero,"El Cabrero, Cartagena",,0.4633,0.3622,4700000,3800000,196,71,125
+prima-amoblado/cartagena/el-centro,barrio,cartagena/el-centro,"El Centro, Cartagena",,0.2790,0.2950,4058000,3550000,139,41,98
+prima-amoblado/cartagena/el-laguito,barrio,cartagena/el-laguito,"El Laguito, Cartagena",,0.7715,0.5208,4250000,3100000,96,50,46
+prima-amoblado/cartagena/estrato-3,ciudad,cartagena,Cartagena,estrato-3,0.1600,0.2123,2500000,1809230,537,114,423
+prima-amoblado/cartagena/estrato-4,ciudad,cartagena,Cartagena,estrato-4,0.2011,0.2072,3200000,2568500,830,172,658
+prima-amoblado/cartagena/estrato-5,ciudad,cartagena,Cartagena,estrato-5,0.2304,0.3006,4500000,3800000,1570,472,1098
+prima-amoblado/cartagena/estrato-6,ciudad,cartagena,Cartagena,estrato-6,0.2500,0.3541,5525000,5000000,1234,437,797
+prima-amoblado/cartagena/la-boquilla,barrio,cartagena/la-boquilla,"La Boquilla, Cartagena",,0.2250,0.4088,4800000,4000000,296,121,175
+prima-amoblado/cartagena/la-providencia,barrio,cartagena/la-providencia,"La Providencia, Cartagena",,0.2600,0.1807,3650000,2750000,166,30,136
+prima-amoblado/cartagena/manga,barrio,cartagena/manga,"Manga, Cartagena",,0.2585,0.1441,5977500,5500000,555,80,475
+prima-amoblado/cartagena/manzanillo,barrio,cartagena/manzanillo,"Manzanillo, Cartagena",,0.2651,0.2553,3605000,2520000,94,24,70
+prima-amoblado/cartagena/marbella,barrio,cartagena/marbella,"Marbella, Cartagena",,0.2162,0.4337,4350000,3800000,249,108,141
+prima-amoblado/cartagena/serena-del-mar,barrio,cartagena/serena-del-mar,"Serena del Mar, Cartagena",,0.2321,0.2512,3400000,2800000,633,159,474
+prima-amoblado/cartagena/torices,barrio,cartagena/torices,"Torices, Cartagena",,0.1600,0.4589,2800000,2474000,146,67,79
+prima-amoblado/cartagena/zona-norte,barrio,cartagena/zona-norte,"Zona Norte, Cartagena",,0.4870,0.3553,5500000,3325000,76,27,49
+prima-amoblado/chia,ciudad,chia,Chía,,0.0680,0.0905,3139500,4000000,1724,156,1568
+prima-amoblado/chia/apartamentos,ciudad,chia,Chía,apartamentos,0.0680,0.0961,1877000,1650000,718,69,649
+prima-amoblado/chia/casas,ciudad,chia,Chía,casas,0.0000,0.0735,9875000,8000000,898,66,832
+prima-amoblado/chia/estrato-6,ciudad,chia,Chía,estrato-6,0.0000,0.1104,13000000,11600000,308,34,274
+prima-amoblado/colombia,pais,colombia,Colombia,,0.3111,0.1166,4900000,3500000,187757,21898,165859
+prima-amoblado/colombia/1-habitacion,pais,colombia,Colombia,1-habitacion,0.1875,0.2565,3400000,2500000,15972,4097,11875
+prima-amoblado/colombia/2-habitaciones,pais,colombia,Colombia,2-habitaciones,0.3934,0.1224,4950000,2800000,52077,6375,45702
+prima-amoblado/colombia/3-habitaciones,pais,colombia,Colombia,3-habitaciones,0.4211,0.0857,6300000,3750000,68616,5880,62736
+prima-amoblado/colombia/apartaestudios,pais,colombia,Colombia,apartaestudios,0.2037,0.1691,2500000,1850000,13312,2251,11061
+prima-amoblado/colombia/apartamentos,pais,colombia,Colombia,apartamentos,0.3118,0.1190,4950000,3350000,143832,17111,126721
+prima-amoblado/colombia/casas,pais,colombia,Colombia,casas,0.4074,0.0828,13000000,8000000,30613,2536,28077
+prima-amoblado/colombia/estrato-3,pais,colombia,Colombia,estrato-3,0.1600,0.0745,2100000,1700000,22170,1651,20519
+prima-amoblado/colombia/estrato-4,pais,colombia,Colombia,estrato-4,0.2297,0.0887,3000000,2850000,38043,3375,34668
+prima-amoblado/colombia/estrato-5,pais,colombia,Colombia,estrato-5,0.2857,0.1082,4900000,4300000,40229,4353,35876
+prima-amoblado/colombia/estrato-6,pais,colombia,Colombia,estrato-6,0.2977,0.1864,7200000,6500000,42487,7919,34568
+prima-amoblado/cota,ciudad,cota,Cota,,0.3889,0.1364,10000000,7000000,220,30,190
+prima-amoblado/cucuta,ciudad,cucuta,Cúcuta,,0.7766,0.0337,2325000,1400000,1603,54,1549
+prima-amoblado/cucuta/apartamentos,ciudad,cucuta,Cúcuta,apartamentos,0.7766,0.0422,2375000,1260000,1137,48,1089
+prima-amoblado/cucuta/el-centro,barrio,cucuta/el-centro,"El Centro, Cúcuta",,0.7766,0.0379,2300000,1500000,554,21,533
+prima-amoblado/el-retiro,ciudad,el-retiro,El Retiro,,0.2564,0.0861,9700000,5200000,2172,187,1985
+prima-amoblado/el-retiro/2-habitaciones,ciudad,el-retiro,El Retiro,2-habitaciones,0.2564,0.0570,4900000,4200000,702,40,662
+prima-amoblado/el-retiro/apartamentos,ciudad,el-retiro,El Retiro,apartamentos,0.2564,0.0476,4580000,4000000,1134,54,1080
+prima-amoblado/el-retiro/casas,ciudad,el-retiro,El Retiro,casas,0.4333,0.1295,14500000,11000000,965,125,840
+prima-amoblado/el-retiro/estrato-5,ciudad,el-retiro,El Retiro,estrato-5,0.2141,0.0741,11000000,5500000,998,74,924
+prima-amoblado/el-retiro/los-salados,barrio,el-retiro/los-salados,"Los Salados, El Retiro",,0.0246,0.0681,10000000,5700000,279,19,260
+prima-amoblado/envigado,ciudad,envigado,Envigado,,0.4286,0.0686,6650000,4500000,19032,1305,17727
+prima-amoblado/envigado/1-habitacion,ciudad,envigado,Envigado,1-habitacion,0.3111,0.1774,6000000,3900000,451,80,371
+prima-amoblado/envigado/2-habitaciones,ciudad,envigado,Envigado,2-habitaciones,0.4464,0.0771,5900000,4200000,5342,412,4930
+prima-amoblado/envigado/3-habitaciones,ciudad,envigado,Envigado,3-habitaciones,0.3750,0.0502,6000000,4500000,8903,447,8456
+prima-amoblado/envigado/alto-de-las-palmas,barrio,envigado/alto-de-las-palmas,"Alto de las Palmas, Envigado",,0.4875,0.1731,18250000,13650000,104,18,86
+prima-amoblado/envigado/apartamentos,ciudad,envigado,Envigado,apartamentos,0.4286,0.0629,6000000,4300000,15208,957,14251
+prima-amoblado/envigado/casas,ciudad,envigado,Envigado,casas,0.5789,0.1026,19000000,10900000,3254,334,2920
+prima-amoblado/envigado/cumbres,barrio,envigado/cumbres,"Cumbres, Envigado",,0.0361,0.0588,5900000,4500000,936,55,881
+prima-amoblado/envigado/el-esmeraldal,barrio,envigado/el-esmeraldal,"El Esmeraldal, Envigado",,0.4286,0.0459,5700000,4400000,392,18,374
+prima-amoblado/envigado/el-trianon,barrio,envigado/el-trianon,"El Trianon, Envigado",,0.3286,0.1016,4300000,3500000,187,19,168
+prima-amoblado/envigado/escobero,barrio,envigado/escobero,"Escobero, Envigado",,0.4911,0.0985,11600000,5000000,325,32,293
+prima-amoblado/envigado/estrato-3,ciudad,envigado,Envigado,estrato-3,0.2349,0.0435,4320000,2900000,1402,61,1341
+prima-amoblado/envigado/estrato-4,ciudad,envigado,Envigado,estrato-4,0.2398,0.0605,5200000,3800000,3734,226,3508
+prima-amoblado/envigado/estrato-5,ciudad,envigado,Envigado,estrato-5,0.4141,0.0654,6650000,4700000,8813,576,8237
+prima-amoblado/envigado/estrato-6,ciudad,envigado,Envigado,estrato-6,0.4440,0.1363,12500000,8000000,1966,268,1698
+prima-amoblado/envigado/la-cuenca,barrio,envigado/la-cuenca,"La Cuenca, Envigado",,0.0000,0.1385,3000000,3000000,231,32,199
+prima-amoblado/envigado/las-palmas,barrio,envigado/las-palmas,"Las Palmas, Envigado",,0.4706,0.2404,12250000,10500000,183,44,139
+prima-amoblado/envigado/loma-benedictinos,barrio,envigado/loma-benedictinos,"Loma Benedictinos, Envigado",,0.2120,0.0647,6275000,5350000,278,18,260
+prima-amoblado/envigado/loma-de-las-brujas,barrio,envigado/loma-de-las-brujas,"Loma de las Brujas, Envigado",,-0.0163,0.0663,5550000,5500000,814,54,760
+prima-amoblado/envigado/loma-del-chocho,barrio,envigado/loma-del-chocho,"Loma del Chocho, Envigado",,0.4943,0.0866,12825000,5500000,531,46,485
+prima-amoblado/envigado/loma-del-escobero,barrio,envigado/loma-del-escobero,"Loma del Escobero, Envigado",,1.1094,0.0568,12500000,4800000,881,50,831
+prima-amoblado/envigado/loma-del-esmeraldal,barrio,envigado/loma-del-esmeraldal,"Loma del Esmeraldal, Envigado",,0.0465,0.0694,6000000,4400000,807,56,751
+prima-amoblado/envigado/mesa,barrio,envigado/mesa,"Mesa, Envigado",,0.2791,0.0727,7575000,4350000,330,24,306
+prima-amoblado/envigado/zuniga,barrio,envigado/zuniga,"Zuñiga, Envigado",,0.2300,0.0480,6150000,5000000,479,23,456
+prima-amoblado/floridablanca,ciudad,floridablanca,Floridablanca,,0.2316,0.1185,2950000,2500000,768,91,677
+prima-amoblado/floridablanca/2-habitaciones,ciudad,floridablanca,Floridablanca,2-habitaciones,0.2316,0.2388,2950000,2000000,134,32,102
+prima-amoblado/floridablanca/apartamentos,ciudad,floridablanca,Floridablanca,apartamentos,0.2316,0.1346,2900000,2500000,639,86,553
+prima-amoblado/floridablanca/canaveral,barrio,floridablanca/canaveral,"Cañaveral, Floridablanca",,0.2035,0.2340,2850000,2800000,312,73,239
+prima-amoblado/guarne,ciudad,guarne,Guarne,,0.4921,0.1747,8250000,5500000,229,40,189
+prima-amoblado/guarne/casas,ciudad,guarne,Guarne,casas,0.4921,0.2000,8750000,6900000,180,36,144
+prima-amoblado/itagui,ciudad,itagui,Itagüí,,0.1204,0.0320,3200000,2700000,2003,64,1939
+prima-amoblado/itagui/3-habitaciones,ciudad,itagui,Itagüí,3-habitaciones,0.1875,0.0281,3300000,2800000,1140,32,1108
+prima-amoblado/itagui/apartamentos,ciudad,itagui,Itagüí,apartamentos,0.1204,0.0300,3125000,2700000,1802,54,1748
+prima-amoblado/la-ceja,ciudad,la-ceja,La Ceja,,0.4583,0.0551,6100000,2700000,1125,62,1063
+prima-amoblado/la-ceja/casas,ciudad,la-ceja,La Ceja,casas,0.5108,0.0988,11000000,5500000,425,42,383
+prima-amoblado/manizales,ciudad,manizales,Manizales,,0.3953,0.0947,2400000,1700000,1541,146,1395
+prima-amoblado/manizales/2-habitaciones,ciudad,manizales,Manizales,2-habitaciones,0.5500,0.0856,2800000,1400000,374,32,342
+prima-amoblado/manizales/3-habitaciones,ciudad,manizales,Manizales,3-habitaciones,0.3953,0.0936,3000000,2000000,342,32,310
+prima-amoblado/manizales/apartaestudios,ciudad,manizales,Manizales,apartaestudios,0.2414,0.1579,1685000,1100000,304,48,256
+prima-amoblado/manizales/apartamentos,ciudad,manizales,Manizales,apartamentos,0.4543,0.0890,2600000,1600000,865,77,788
+prima-amoblado/manizales/estrato-6,ciudad,manizales,Manizales,estrato-6,0.3000,0.1380,2400000,4000000,297,41,256
+prima-amoblado/medellin,ciudad,medellin,Medellín,,0.4259,0.1266,6800000,4500000,57765,7315,50450
+prima-amoblado/medellin/1-habitacion,ciudad,medellin,Medellín,1-habitacion,0.2500,0.2612,4700000,3650000,4545,1187,3358
+prima-amoblado/medellin/2-habitaciones,ciudad,medellin,Medellín,2-habitaciones,0.4452,0.1430,6650000,4000000,15175,2170,13005
+prima-amoblado/medellin/3-habitaciones,ciudad,medellin,Medellín,3-habitaciones,0.4895,0.1036,8200000,4900000,23924,2479,21445
+prima-amoblado/medellin/alejandria,barrio,medellin/alejandria,"Alejandría, Medellín",,0.1905,0.2698,6800000,6350000,882,238,644
+prima-amoblado/medellin/altos-del-poblado,barrio,medellin/altos-del-poblado,"Altos del Poblado, Medellín",,0.5625,0.1316,8000000,5500000,1011,133,878
+prima-amoblado/medellin/apartaestudios,ciudad,medellin,Medellín,apartaestudios,0.2698,0.1381,3600000,2300000,4221,583,3638
+prima-amoblado/medellin/apartamentos,ciudad,medellin,Medellín,apartamentos,0.4375,0.1335,6900000,4500000,46709,6235,40474
+prima-amoblado/medellin/astorga,barrio,medellin/astorga,"Astorga, Medellín",,0.1267,0.2246,5450000,6800000,187,42,145
+prima-amoblado/medellin/belen,barrio,medellin/belen,"Belén, Medellín",,0.5185,0.0788,4300000,3200000,787,62,725
+prima-amoblado/medellin/belen-la-palma,barrio,medellin/belen-la-palma,"Belen la Palma, Medellín",,0.3103,0.1429,3700000,3100000,175,25,150
+prima-amoblado/medellin/bolivariana,barrio,medellin/bolivariana,"Bolivariana, Medellín",,0.6899,0.1317,4950000,3800000,167,22,145
+prima-amoblado/medellin/buenos-aires,barrio,medellin/buenos-aires,"Buenos Aires, Medellín",,0.4583,0.0893,3600000,2500000,347,31,316
+prima-amoblado/medellin/calasanz,barrio,medellin/calasanz,"Calasanz, Medellín",,0.2766,0.0270,3000000,2800000,1296,35,1261
+prima-amoblado/medellin/casas,ciudad,medellin,Medellín,casas,0.4000,0.0727,16000000,8000000,6835,497,6338
+prima-amoblado/medellin/castropol,barrio,medellin/castropol,"Castropol, Medellín",,0.4815,0.1220,8000000,5200000,1901,232,1669
+prima-amoblado/medellin/ciudad-del-rio,barrio,medellin/ciudad-del-rio,"Ciudad del Rio, Medellín",,0.3182,0.0950,5300000,4400000,1021,97,924
+prima-amoblado/medellin/cola-del-zorro,barrio,medellin/cola-del-zorro,"Cola del Zorro, Medellín",,0.4063,0.1508,13500000,7500000,126,19,107
+prima-amoblado/medellin/conquistadores,barrio,medellin/conquistadores,"Conquistadores, Medellín",,0.2037,0.1134,3810000,4200000,538,61,477
+prima-amoblado/medellin/el-campestre,barrio,medellin/el-campestre,"El Campestre, Medellín",,0.5000,0.2370,8700000,7300000,211,50,161
+prima-amoblado/medellin/el-castillo,barrio,medellin/el-castillo,"El Castillo, Medellín",,0.5819,0.1682,8100000,5650000,214,36,178
+prima-amoblado/medellin/el-diamante-no-2,barrio,medellin/el-diamante-no-2,"El Diamante No. 2, Medellín",,0.5714,0.1729,7100000,5150000,376,65,311
+prima-amoblado/medellin/el-poblado,barrio,medellin/el-poblado,"El Poblado, Medellín",,0.5214,0.1737,7700000,5500000,7506,1304,6202
+prima-amoblado/medellin/el-tesoro,barrio,medellin/el-tesoro,"El Tesoro, Medellín",,0.2500,0.2009,10000000,8000000,2041,410,1631
+prima-amoblado/medellin/estadio,barrio,medellin/estadio,"Estadio, Medellín",,0.3182,0.0499,3500000,3000000,381,19,362
+prima-amoblado/medellin/estrato-3,ciudad,medellin,Medellín,estrato-3,0.3913,0.0390,3000000,1950000,3950,154,3796
+prima-amoblado/medellin/estrato-4,ciudad,medellin,Medellín,estrato-4,0.3514,0.0725,3800000,3000000,7652,555,7097
+prima-amoblado/medellin/estrato-5,ciudad,medellin,Medellín,estrato-5,0.3182,0.0970,5500000,4400000,13445,1304,12141
+prima-amoblado/medellin/estrato-6,ciudad,medellin,Medellín,estrato-6,0.4155,0.1801,8000000,6100000,22407,4036,18371
+prima-amoblado/medellin/florida-nueva,barrio,medellin/florida-nueva,"Florida Nueva, Medellín",,0.9302,0.1512,5500000,4500000,377,57,320
+prima-amoblado/medellin/la-aguacatala,barrio,medellin/la-aguacatala,"La Aguacatala, Medellín",,0.3175,0.2474,5650000,4200000,384,95,289
+prima-amoblado/medellin/la-calera,barrio,medellin/la-calera,"La Calera, Medellín",,0.2727,0.1115,14000000,12000000,287,32,255
+prima-amoblado/medellin/la-candelaria,barrio,medellin/la-candelaria,"La Candelaria, Medellín",,0.6571,0.1087,6150000,2500000,184,20,164
+prima-amoblado/medellin/la-castellana,barrio,medellin/la-castellana,"La Castellana, Medellín",,0.1304,0.0491,2800000,4000000,632,31,601
+prima-amoblado/medellin/la-florida,barrio,medellin/la-florida,"La Florida, Medellín",,0.5692,0.2386,9000000,6500000,725,173,552
+prima-amoblado/medellin/la-linde,barrio,medellin/la-linde,"La Linde, Medellín",,0.0588,0.2558,8150000,6100000,86,22,64
+prima-amoblado/medellin/la-palma,barrio,medellin/la-palma,"La Palma, Medellín",,0.0732,0.0917,3050000,2950000,218,20,198
+prima-amoblado/medellin/lalinde,barrio,medellin/lalinde,"Lalinde, Medellín",,0.3966,0.2696,8000000,6000000,664,179,485
+prima-amoblado/medellin/las-acacias,barrio,medellin/las-acacias,"Las Acacias, Medellín",,0.2473,0.0979,3900000,4500000,337,33,304
+prima-amoblado/medellin/las-lomas,barrio,medellin/las-lomas,"Las Lomas, Medellín",,0.1667,0.1690,6900000,6000000,491,83,408
+prima-amoblado/medellin/las-palmas,barrio,medellin/las-palmas,"Las Palmas, Medellín",,0.2545,0.0730,6200000,4500000,1027,75,952
+prima-amoblado/medellin/laureles,barrio,medellin/laureles,"Laureles, Medellín",,0.2452,0.0893,4650000,4500000,3102,277,2825
+prima-amoblado/medellin/loma-de-los-bernal,barrio,medellin/loma-de-los-bernal,"Loma de los Bernal, Medellín",,0.6071,0.0397,4800000,3300000,756,30,726
+prima-amoblado/medellin/loma-de-los-gonzalez,barrio,medellin/loma-de-los-gonzalez,"Loma de los Gonzalez, Medellín",,0.3077,0.2039,7000000,5000000,515,105,410
+prima-amoblado/medellin/loma-de-san-julian,barrio,medellin/loma-de-san-julian,"Loma de San Julian, Medellín",,0.2877,0.1579,5000000,3625000,133,21,112
+prima-amoblado/medellin/loma-del-indio,barrio,medellin/loma-del-indio,"Loma del Indio, Medellín",,0.2000,0.1489,4150000,3650000,376,56,320
+prima-amoblado/medellin/loma-los-gonzalez,barrio,medellin/loma-los-gonzalez,"Loma los Gonzalez, Medellín",,0.2258,0.1485,6875000,4900000,202,30,172
+prima-amoblado/medellin/lorena,barrio,medellin/lorena,"Lorena, Medellín",,0.3571,0.0817,3800000,4500000,367,30,337
+prima-amoblado/medellin/los-balsos,barrio,medellin/los-balsos,"Los Balsos, Medellín",,0.2985,0.1584,8000000,6325000,2531,401,2130
+prima-amoblado/medellin/los-balsos-no-2,barrio,medellin/los-balsos-no-2,"Los Balsos No.2, Medellín",,-0.0972,0.2949,7200000,7400000,78,23,55
+prima-amoblado/medellin/los-colores,barrio,medellin/los-colores,"Los Colores, Medellín",,0.2286,0.0977,3900000,3600000,430,42,388
+prima-amoblado/medellin/los-conquistadores,barrio,medellin/los-conquistadores,"Los Conquistadores, Medellín",,0.0909,0.0991,3200000,4000000,222,22,200
+prima-amoblado/medellin/los-naranjos,barrio,medellin/los-naranjos,"Los Naranjos, Medellín",,0.2500,0.2141,8000000,6000000,411,88,323
+prima-amoblado/medellin/los-parra,barrio,medellin/los-parra,"Los Parra, Medellín",,0.3952,0.2162,9850000,6500000,185,40,145
+prima-amoblado/medellin/manila,barrio,medellin/manila,"Manila, Medellín",,0.2533,0.1605,4700000,6100000,243,39,204
+prima-amoblado/medellin/milla-de-oro,barrio,medellin/milla-de-oro,"Milla de Oro, Medellín",,0.4706,0.2208,8000000,6300000,231,51,180
+prima-amoblado/medellin/patio-bonito,barrio,medellin/patio-bonito,"Patio Bonito, Medellín",,0.4452,0.1259,5175000,4500000,683,86,597
+prima-amoblado/medellin/poblado,barrio,medellin/poblado,"Poblado, Medellín",,0.4259,0.2268,8000000,5700000,2394,543,1851
+prima-amoblado/medellin/provenza,barrio,medellin/provenza,"Provenza, Medellín",,0.4483,0.2650,9500000,6500000,234,62,172
+prima-amoblado/medellin/san-diego,barrio,medellin/san-diego,"San Diego, Medellín",,0.4211,0.1041,4700000,3600000,394,41,353
+prima-amoblado/medellin/san-joaquin,barrio,medellin/san-joaquin,"San Joaquín, Medellín",,0.3571,0.0863,3600000,3100000,336,29,307
+prima-amoblado/medellin/san-lucas,barrio,medellin/san-lucas,"San Lucas, Medellín",,0.4895,0.2023,9750000,7500000,1315,266,1049
+prima-amoblado/medellin/santa-fe,barrio,medellin/santa-fe,"Santa Fé, Medellín",,0.6667,0.1728,5500000,3600000,191,33,158
+prima-amoblado/medellin/santa-maria-de-los-angeles,barrio,medellin/santa-maria-de-los-angeles,"Santa María de los Ángeles, Medellín",,0.5395,0.1118,8000000,5500000,1387,155,1232
+prima-amoblado/medellin/via-las-palmas,barrio,medellin/via-las-palmas,"Vía las Palmas, Medellín",,0.5163,0.1894,7250000,4800000,359,68,291
+prima-amoblado/medellin/villa-carlota,barrio,medellin/villa-carlota,"Villa Carlota, Medellín",,0.2759,0.1884,4950000,4500000,345,65,280
+prima-amoblado/monteria,ciudad,monteria,Montería,,0.6170,0.0877,3050000,2800000,479,42,437
+prima-amoblado/monteria/la-castellana,barrio,monteria/la-castellana,"La Castellana, Montería",,0.7857,0.1048,3250000,2675000,210,22,188
+prima-amoblado/pereira,ciudad,pereira,Pereira,,0.2903,0.0799,3375000,3200000,6512,520,5992
+prima-amoblado/pereira/1-habitacion,ciudad,pereira,Pereira,1-habitacion,0.2500,0.1753,2500000,1980000,308,54,254
+prima-amoblado/pereira/2-habitaciones,ciudad,pereira,Pereira,2-habitaciones,0.4939,0.1261,3200000,2600000,1316,166,1150
+prima-amoblado/pereira/3-habitaciones,ciudad,pereira,Pereira,3-habitaciones,0.2500,0.0533,3600000,3000000,2271,121,2150
+prima-amoblado/pereira/apartaestudios,ciudad,pereira,Pereira,apartaestudios,0.3189,0.1506,2525000,1950000,385,58,327
+prima-amoblado/pereira/apartamentos,ciudad,pereira,Pereira,apartamentos,0.3438,0.0852,3100000,2780000,4097,349,3748
+prima-amoblado/pereira/casas,ciudad,pereira,Pereira,casas,0.1561,0.0557,8000000,5800000,2030,113,1917
+prima-amoblado/pereira/centro,barrio,pereira/centro,"Centro, Pereira",,0.2500,0.0853,2600000,2850000,551,47,504
+prima-amoblado/pereira/cerritos,barrio,pereira/cerritos,"Cerritos, Pereira",,0.1561,0.1015,4500000,4800000,1133,115,1018
+prima-amoblado/pereira/condina,barrio,pereira/condina,"Condina, Pereira",,0.4939,0.1357,2300000,1700000,140,19,121
+prima-amoblado/pereira/estrato-4,ciudad,pereira,Pereira,estrato-4,0.4375,0.1008,2350000,1850000,595,60,535
+prima-amoblado/pereira/estrato-5,ciudad,pereira,Pereira,estrato-5,0.3553,0.0735,3100000,2850000,1401,103,1298
+prima-amoblado/pereira/estrato-6,ciudad,pereira,Pereira,estrato-6,0.3455,0.0712,4500000,3780000,2358,168,2190
+prima-amoblado/pereira/galicia,barrio,pereira/galicia,"Galicia, Pereira",,0.2727,0.0879,3000000,2200000,239,21,218
+prima-amoblado/pereira/los-alamos,barrio,pereira/los-alamos,"Los Alamos, Pereira",,0.1257,0.0530,3500000,3100000,547,29,518
+prima-amoblado/pereira/los-alpes,barrio,pereira/los-alpes,"Los Alpes, Pereira",,0.4231,0.0760,3800000,2900000,250,19,231
+prima-amoblado/pereira/pinares,barrio,pereira/pinares,"Pinares, Pereira",,0.6140,0.0903,4600000,3400000,698,63,635
+prima-amoblado/pereira/pinares-de-san-martin,barrio,pereira/pinares-de-san-martin,"Pinares de San Martin, Pereira",,0.3889,0.0856,3100000,3600000,222,19,203
+prima-amoblado/puerto-colombia,ciudad,puerto-colombia,Puerto Colombia,,0.4050,0.1053,3200000,2500000,665,70,595
+prima-amoblado/puerto-colombia/apartamentos,ciudad,puerto-colombia,Puerto Colombia,apartamentos,0.3364,0.1079,2900000,2200000,547,59,488
+prima-amoblado/ricaurte,ciudad,ricaurte,Ricaurte,,0.1429,0.4215,1254800,1200000,121,51,70
+prima-amoblado/ricaurte/2-habitaciones,ciudad,ricaurte,Ricaurte,2-habitaciones,0.1429,0.4048,1150000,1100000,84,34,50
+prima-amoblado/ricaurte/apartamentos,ciudad,ricaurte,Ricaurte,apartamentos,0.1429,0.4057,1200000,1100000,106,43,63
+prima-amoblado/rionegro,ciudad,rionegro,Rionegro,,0.3636,0.0688,7500000,2800000,10343,712,9631
+prima-amoblado/rionegro/1-habitacion,ciudad,rionegro,Rionegro,1-habitacion,0.2500,0.2191,4200000,2500000,461,101,360
+prima-amoblado/rionegro/2-habitaciones,ciudad,rionegro,Rionegro,2-habitaciones,0.5000,0.0293,3850000,2500000,4330,127,4203
+prima-amoblado/rionegro/3-habitaciones,ciudad,rionegro,Rionegro,3-habitaciones,0.3462,0.0198,3500000,2700000,2579,51,2528
+prima-amoblado/rionegro/apartaestudios,ciudad,rionegro,Rionegro,apartaestudios,0.2500,0.1405,2775000,2200000,299,42,257
+prima-amoblado/rionegro/apartamentos,ciudad,rionegro,Rionegro,apartamentos,0.3462,0.0380,3950000,2600000,7427,282,7145
+prima-amoblado/rionegro/casas,ciudad,rionegro,Rionegro,casas,0.4130,0.1483,15750000,9200000,2617,388,2229
+prima-amoblado/rionegro/el-porvenir,barrio,rionegro/el-porvenir,"El Porvenir, Rionegro",,0.3636,0.0375,5600000,2500000,1253,47,1206
+prima-amoblado/rionegro/estrato-3,ciudad,rionegro,Rionegro,estrato-3,0.3382,0.0701,3980000,1750000,728,51,677
+prima-amoblado/rionegro/estrato-4,ciudad,rionegro,Rionegro,estrato-4,0.3824,0.0379,4500000,2300000,2823,107,2716
+prima-amoblado/rionegro/estrato-5,ciudad,rionegro,Rionegro,estrato-5,0.1818,0.0768,7000000,3000000,3957,304,3653
+prima-amoblado/rionegro/estrato-6,ciudad,rionegro,Rionegro,estrato-6,0.2436,0.1792,18000000,10000000,759,136,623
+prima-amoblado/rionegro/llano-grande,barrio,rionegro/llano-grande,"Llano Grande, Rionegro",,0.2500,0.1788,11400000,9400000,604,108,496
+prima-amoblado/rionegro/llanogrande,barrio,rionegro/llanogrande,"Llanogrande, Rionegro",,0.3167,0.1991,15000000,11250000,437,87,350
+prima-amoblado/rionegro/sajonia,barrio,rionegro/sajonia,"Sajonia, Rionegro",,-0.4621,0.0923,7800000,6500000,195,18,177
+prima-amoblado/rionegro/san-antonio-de-pereira,barrio,rionegro/san-antonio-de-pereira,"San Antonio de Pereira, Rionegro",,0.3252,0.0467,4000000,2700000,450,21,429
+prima-amoblado/sabaneta,ciudad,sabaneta,Sabaneta,,0.4474,0.0498,4000000,3100000,8763,436,8327
+prima-amoblado/sabaneta/1-habitacion,ciudad,sabaneta,Sabaneta,1-habitacion,0.4948,0.1694,3600000,2500000,248,42,206
+prima-amoblado/sabaneta/2-habitaciones,ciudad,sabaneta,Sabaneta,2-habitaciones,0.4231,0.0547,3950000,2850000,2595,142,2453
+prima-amoblado/sabaneta/3-habitaciones,ciudad,sabaneta,Sabaneta,3-habitaciones,0.4571,0.0407,4300000,3200000,5384,219,5165
+prima-amoblado/sabaneta/apartamentos,ciudad,sabaneta,Sabaneta,apartamentos,0.4474,0.0489,4000000,3100000,8327,407,7920
+prima-amoblado/sabaneta/aves-maria,barrio,sabaneta/aves-maria,"Aves Maria, Sabaneta",,0.0000,0.0327,3800000,3400000,612,20,592
+prima-amoblado/sabaneta/estrato-3,ciudad,sabaneta,Sabaneta,estrato-3,0.8407,0.0373,3500000,2400000,1098,41,1057
+prima-amoblado/sabaneta/estrato-4,ciudad,sabaneta,Sabaneta,estrato-4,0.3071,0.0572,4000000,3200000,5179,296,4883
+prima-amoblado/sabaneta/las-lomitas,barrio,sabaneta/las-lomitas,"Las Lomitas, Sabaneta",,-0.0882,0.0822,3350000,3300000,669,55,614
+prima-amoblado/santa-marta,ciudad,santa-marta,Santa Marta,,0.0545,0.3861,3175000,2600000,1523,588,935
+prima-amoblado/santa-marta/1-habitacion,ciudad,santa-marta,Santa Marta,1-habitacion,0.0545,0.5570,2550000,2500000,386,215,171
+prima-amoblado/santa-marta/2-habitaciones,ciudad,santa-marta,Santa Marta,2-habitaciones,0.2857,0.4049,3800000,2575000,494,200,294
+prima-amoblado/santa-marta/3-habitaciones,ciudad,santa-marta,Santa Marta,3-habitaciones,-0.0417,0.2837,4900000,2540000,349,99,250
+prima-amoblado/santa-marta/apartamentos,ciudad,santa-marta,Santa Marta,apartamentos,0.0545,0.4127,3425000,2565000,1260,520,740
+prima-amoblado/santa-marta/bello-horizonte,barrio,santa-marta/bello-horizonte,"Bello Horizonte, Santa Marta",,0.0000,0.5784,4000000,4500000,102,59,43
+prima-amoblado/santa-marta/estrato-5,ciudad,santa-marta,Santa Marta,estrato-5,0.0000,0.4645,3000000,3050000,183,85,98
+prima-amoblado/santa-marta/estrato-6,ciudad,santa-marta,Santa Marta,estrato-6,0.0243,0.6011,3700000,4000000,539,324,215
+prima-amoblado/santa-marta/playa-salguero,barrio,santa-marta/playa-salguero,"Playa Salguero, Santa Marta",,-0.0783,0.6207,3600000,3650000,58,36,22
+prima-amoblado/santa-marta/pozos-colorados,barrio,santa-marta/pozos-colorados,"Pozos Colorados, Santa Marta",,0.0545,0.6746,3200000,2800000,126,85,41
+prima-amoblado/santa-marta/rodadero,barrio,santa-marta/rodadero,"Rodadero, Santa Marta",,0.0417,0.5556,2500000,3250000,72,40,32
+prima-amoblado/santa-marta/rodadero-sur,barrio,santa-marta/rodadero-sur,"Rodadero Sur, Santa Marta",,-0.0137,0.7037,3000000,3150000,81,57,24
+prima-amoblado/santa-marta/rodadero-tradicional,barrio,santa-marta/rodadero-tradicional,"Rodadero Tradicional, Santa Marta",,-0.2593,0.1327,2350000,2500000,196,26,170

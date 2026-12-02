@@ -1,0 +1,47 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/envigado,ciudad,envigado,Envigado,,0.8875,48690,18660,Menos de 40 m²:82759:395|40 a 60 m²:50000:280|60 a 80 m²:51333:4482|80 a 120 m²:48864:8191|Más de 120 m²:43846:5312
+arriendo-m2-tamano/envigado/apartamentos,ciudad,envigado,Envigado,apartamentos,0.7957,49231,15157,Menos de 40 m²:81818:29|40 a 60 m²:45455:218|60 a 80 m²:50833:4361|80 a 120 m²:48913:8044|Más de 120 m²:45565:2505
+arriendo-m2-tamano/envigado/apartaestudios,ciudad,envigado,Envigado,apartaestudios,0.6454,72881,559,Menos de 40 m²:82288:364|40 a 60 m²:72000:53|60 a 80 m²:57799:108|80 a 120 m²:50012:24
+arriendo-m2-tamano/envigado/1-habitacion,ciudad,envigado,Envigado,1-habitacion,0.3327,61940,448,Menos de 40 m²:83409:24|40 a 60 m²:79630:75|60 a 80 m²:58462:249|80 a 120 m²:62585:92
+arriendo-m2-tamano/envigado/2-habitaciones,ciudad,envigado,Envigado,2-habitaciones,-0.1326,52367,5328,40 a 60 m²:43370:56|60 a 80 m²:53425:2496|80 a 120 m²:51724:2599|Más de 120 m²:50000:175
+arriendo-m2-tamano/envigado/3-habitaciones,ciudad,envigado,Envigado,3-habitaciones,-0.1121,46667,8878,40 a 60 m²:41225:86|60 a 80 m²:46154:1600|80 a 120 m²:47059:5237|Más de 120 m²:46429:1953
+arriendo-m2-tamano/envigado/estrato-2,ciudad,envigado,Envigado,estrato-2,0.2316,33333,152,40 a 60 m²:36000:23|60 a 80 m²:30000:63|80 a 120 m²:43611:38|Más de 120 m²:29231:23
+arriendo-m2-tamano/envigado/estrato-3,ciudad,envigado,Envigado,estrato-3,1.5455,39706,1371,Menos de 40 m²:77273:259|40 a 60 m²:40678:105|60 a 80 m²:39130:339|80 a 120 m²:36735:375|Más de 120 m²:30357:293
+arriendo-m2-tamano/envigado/estrato-4,ciudad,envigado,Envigado,estrato-4,1.4286,46154,3666,Menos de 40 m²:85000:79|40 a 60 m²:59615:37|60 a 80 m²:47143:1457|80 a 120 m²:46111:1514|Más de 120 m²:35000:579
+arriendo-m2-tamano/envigado/estrato-5,ciudad,envigado,Envigado,estrato-5,1.1094,50000,8683,Menos de 40 m²:93750:23|40 a 60 m²:70864:62|60 a 80 m²:54545:1659|80 a 120 m²:50000:4322|Más de 120 m²:44444:2617
+arriendo-m2-tamano/envigado/estrato-6,ciudad,envigado,Envigado,estrato-6,0.7025,51190,1876,40 a 60 m²:83333:26|60 a 80 m²:61719:172|80 a 120 m²:51190:516|Más de 120 m²:48947:1160
+arriendo-m2-tamano/envigado/alcala,barrio,envigado/alcala,Alcala,,2.0778,38976,134,Menos de 40 m²:113333:13|60 a 80 m²:40000:35|80 a 120 m²:33000:53|Más de 120 m²:36823:28
+arriendo-m2-tamano/envigado/el-dorado,barrio,envigado/el-dorado,El Dorado,,1.9629,72727,305,Menos de 40 m²:85000:189|60 a 80 m²:38971:43|80 a 120 m²:34495:42|Más de 120 m²:28689:30
+arriendo-m2-tamano/envigado/el-salado,barrio,envigado/el-salado,El Salado,,1.7586,48000,145,Menos de 40 m²:66667:41|60 a 80 m²:43836:43|80 a 120 m²:47778:40|Más de 120 m²:24167:19
+arriendo-m2-tamano/envigado/loma-del-escobero,barrio,envigado/loma-del-escobero,Loma del Escobero,,0.9697,50000,842,40 a 60 m²:83333:26|60 a 80 m²:59712:180|80 a 120 m²:48980:347|Más de 120 m²:42308:285
+arriendo-m2-tamano/envigado/las-vegas,barrio,envigado/las-vegas,Las Vegas,,0.5200,52907,504,60 a 80 m²:54286:213|80 a 120 m²:50934:264|Más de 120 m²:35714:21
+arriendo-m2-tamano/envigado/zuniga,barrio,envigado/zuniga,Zuñiga,,0.4471,45769,471,60 a 80 m²:58667:33|80 a 120 m²:47000:273|Más de 120 m²:40541:158
+arriendo-m2-tamano/envigado/el-escobero,barrio,envigado/el-escobero,El Escobero,,0.4333,48748,76,60 a 80 m²:59722:13|80 a 120 m²:48661:44|Más de 120 m²:41667:17
+arriendo-m2-tamano/envigado/jardines,barrio,envigado/jardines,Jardines,,0.4280,49324,221,60 a 80 m²:55333:53|80 a 120 m²:49438:115|Más de 120 m²:38750:53
+arriendo-m2-tamano/envigado/las-palmas,barrio,envigado/las-palmas,Las Palmas,,0.4066,60000,175,60 a 80 m²:77612:27|80 a 120 m²:63063:39|Más de 120 m²:55179:104
+arriendo-m2-tamano/envigado/el-portal,barrio,envigado/el-portal,El Portal,,0.3784,41667,216,60 a 80 m²:51688:26|80 a 120 m²:40721:104|Más de 120 m²:37500:74
+arriendo-m2-tamano/envigado/primavera,barrio,envigado/primavera,Primavera,,0.3668,42262,86,60 a 80 m²:43284:33|80 a 120 m²:48315:26|Más de 120 m²:31667:22
+arriendo-m2-tamano/envigado/la-abadia,barrio,envigado/la-abadia,La Abadia,,0.3548,46739,257,60 a 80 m²:54835:40|80 a 120 m²:46899:138|Más de 120 m²:40476:79
+arriendo-m2-tamano/envigado/la-magnolia,barrio,envigado/la-magnolia,La Magnolia,,0.3523,32174,113,60 a 80 m²:37564:16|80 a 120 m²:31250:27|Más de 120 m²:27778:58
+arriendo-m2-tamano/envigado/zona-centro,barrio,envigado/zona-centro,Zona Centro,,0.3492,44446,184,Menos de 40 m²:48571:20|60 a 80 m²:45163:42|80 a 120 m²:46000:71|Más de 120 m²:36000:49
+arriendo-m2-tamano/envigado/alto-de-las-palmas,barrio,envigado/alto-de-las-palmas,Alto de las Palmas,,0.3407,63333,89,60 a 80 m²:75077:12|80 a 120 m²:63333:13|Más de 120 m²:56000:61
+arriendo-m2-tamano/envigado/otraparte,barrio,envigado/otraparte,Otraparte,,0.3207,50605,226,60 a 80 m²:53378:73|80 a 120 m²:50272:112|Más de 120 m²:40417:39
+arriendo-m2-tamano/envigado/villagrande,barrio,envigado/villagrande,Villagrande,,0.3129,46782,96,60 a 80 m²:50667:15|80 a 120 m²:47724:50|Más de 120 m²:38590:24
+arriendo-m2-tamano/envigado/escobero,barrio,envigado/escobero,Escobero,,0.2809,50000,313,60 a 80 m²:57692:60|80 a 120 m²:50510:115|Más de 120 m²:45040:132
+arriendo-m2-tamano/envigado/las-antillas,barrio,envigado/las-antillas,Las Antillas,,0.2727,41729,224,60 a 80 m²:43453:84|80 a 120 m²:41667:99|Más de 120 m²:34143:40
+arriendo-m2-tamano/envigado/el-esmeraldal,barrio,envigado/el-esmeraldal,El Esmeraldal,,0.2507,51212,390,60 a 80 m²:53947:119|80 a 120 m²:51190:213|Más de 120 m²:43132:56
+arriendo-m2-tamano/envigado/loma-del-chocho,barrio,envigado/loma-del-chocho,Loma del Chocho,,0.2371,51317,516,60 a 80 m²:55769:71|80 a 120 m²:52222:211|Más de 120 m²:45082:231
+arriendo-m2-tamano/envigado/mesa,barrio,envigado/mesa,Mesa,,0.2190,40268,327,60 a 80 m²:45714:55|80 a 120 m²:39565:140|Más de 120 m²:37500:117
+arriendo-m2-tamano/envigado/la-mina,barrio,envigado/la-mina,La Mina,,0.1897,37097,190,40 a 60 m²:39655:56|60 a 80 m²:37097:58|80 a 120 m²:35227:12|Más de 120 m²:33333:64
+arriendo-m2-tamano/envigado/la-mesa,barrio,envigado/la-mesa,La Mesa,,0.1816,46132,84,60 a 80 m²:51167:18|80 a 120 m²:43333:35|Más de 120 m²:43301:30
+arriendo-m2-tamano/envigado/las-brujas,barrio,envigado/las-brujas,Las Brujas,,0.1579,49786,148,60 a 80 m²:56410:17|80 a 120 m²:49573:53|Más de 120 m²:48716:78
+arriendo-m2-tamano/envigado/la-pradera,barrio,envigado/la-pradera,La Pradera,,0.1442,48639,135,60 a 80 m²:50671:28|80 a 120 m²:47739:50|Más de 120 m²:44286:57
+arriendo-m2-tamano/envigado/camino-verde,barrio,envigado/camino-verde,Camino Verde,,0.1290,47222,517,60 a 80 m²:48387:195|80 a 120 m²:47000:278|Más de 120 m²:42857:39
+arriendo-m2-tamano/envigado/loma-de-las-brujas,barrio,envigado/loma-de-las-brujas,Loma de las Brujas,,0.1104,51250,808,60 a 80 m²:54286:128|80 a 120 m²:51293:329|Más de 120 m²:48889:351
+arriendo-m2-tamano/envigado/loma-benedictinos,barrio,envigado/loma-benedictinos,Loma Benedictinos,,0.1074,48658,276,60 a 80 m²:52174:35|80 a 120 m²:48824:107|Más de 120 m²:47115:132
+arriendo-m2-tamano/envigado/loma-del-esmeraldal,barrio,envigado/loma-del-esmeraldal,Loma del Esmeraldal,,0.0909,52222,806,60 a 80 m²:54545:206|80 a 120 m²:51190:482|Más de 120 m²:50000:116
+arriendo-m2-tamano/envigado/alto-de-misael,barrio,envigado/alto-de-misael,Alto de Misael,,0.0456,45455,57,60 a 80 m²:44000:16|80 a 120 m²:47500:25|Más de 120 m²:42079:15
+arriendo-m2-tamano/envigado/cumbres,barrio,envigado/cumbres,Cumbres,,0.0218,50000,933,60 a 80 m²:50667:209|80 a 120 m²:48863:578|Más de 120 m²:49587:143
+arriendo-m2-tamano/envigado/la-inmaculada,barrio,envigado/la-inmaculada,La Inmaculada,,-0.0308,50000,170,60 a 80 m²:49989:24|80 a 120 m²:50000:111|Más de 120 m²:51576:32
+arriendo-m2-tamano/envigado/loma-del-atravesado,barrio,envigado/loma-del-atravesado,Loma del Atravesado,,-0.0467,51282,99,60 a 80 m²:51274:16|80 a 120 m²:48824:23|Más de 120 m²:53786:60
+arriendo-m2-tamano/envigado/pontevedra,barrio,envigado/pontevedra,Pontevedra,,-0.0929,49569,97,60 a 80 m²:48052:46|80 a 120 m²:51402:37|Más de 120 m²:52972:14

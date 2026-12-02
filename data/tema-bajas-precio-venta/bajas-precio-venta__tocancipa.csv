@@ -1,0 +1,4 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/tocancipa,ciudad,tocancipa,Tocancipá,,0.0319,0.0392,0.0035,282,9
+bajas-precio-venta/tocancipa/apartamentos,ciudad,tocancipa,Tocancipá,apartamentos,0.0409,0.0392,0.0045,220,9
+bajas-precio-venta/tocancipa/verganzo,barrio,tocancipa/verganzo,Verganzo,,0.0650,0.0382,0.0000,123,8

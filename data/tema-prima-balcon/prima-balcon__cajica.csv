@@ -1,0 +1,14 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/cajica,ciudad,cajica,Cajicá,,0.0625,0.4225,3700000,5500000,1309,553,756
+prima-balcon/cajica/apartamentos,ciudad,cajica,Cajicá,apartamentos,0.1077,0.4910,2430000,1800000,558,274,284
+prima-balcon/cajica/casas,ciudad,cajica,Cajicá,casas,0.0143,0.3745,7200000,7000000,721,270,451
+prima-balcon/cajica/2-habitaciones,ciudad,cajica,Cajicá,2-habitaciones,0.1077,0.4917,2300000,1700000,301,148,153
+prima-balcon/cajica/3-habitaciones,ciudad,cajica,Cajicá,3-habitaciones,0.1111,0.5263,2825000,2500000,209,110,99
+prima-balcon/cajica/estrato-3,ciudad,cajica,Cajicá,estrato-3,0.0759,0.3465,1800000,1600000,127,44,83
+prima-balcon/cajica/estrato-4,ciudad,cajica,Cajicá,estrato-4,0.0000,0.5536,2700000,2400000,457,253,204
+prima-balcon/cajica/estrato-5,ciudad,cajica,Cajicá,estrato-5,0.0866,0.4347,6593000,6300000,398,173,225
+prima-balcon/cajica/estrato-6,ciudad,cajica,Cajicá,estrato-6,0.1429,0.3944,11617500,10000000,142,56,86
+prima-balcon/cajica/calahorra,barrio,cajica/calahorra,Calahorra,,0.1795,0.3434,3800000,3200000,198,68,130
+prima-balcon/cajica/canelon,barrio,cajica/canelon,Canelon,,0.0224,0.4615,5500000,6550000,130,60,70
+prima-balcon/cajica/chuntame,barrio,cajica/chuntame,Chuntame,,0.0000,0.4793,5435000,6000000,121,58,63
+prima-balcon/cajica/centro,barrio,cajica/centro,Centro,,-0.0631,0.3492,3100000,1800000,63,22,41

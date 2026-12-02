@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/mosquera,ciudad,mosquera,Mosquera,,0.1754,0.3421,2000000,1400000,266,91,175
+prima-balcon/mosquera/apartamentos,ciudad,mosquera,Mosquera,apartamentos,0.1754,0.3402,1870000,1350000,244,83,161
+prima-balcon/mosquera/3-habitaciones,ciudad,mosquera,Mosquera,3-habitaciones,0.1754,0.4348,2000000,1400000,161,70,91
+prima-balcon/mosquera/estrato-4,ciudad,mosquera,Mosquera,estrato-4,0.1727,0.5231,2075000,1525000,130,68,62

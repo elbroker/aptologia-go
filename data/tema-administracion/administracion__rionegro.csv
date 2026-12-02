@@ -1,0 +1,11 @@
+estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos
+administracion/rionegro,ciudad,rionegro,Rionegro,,450000,0.0625,10000000,355
+administracion/rionegro/apartamentos,ciudad,rionegro,Rionegro,apartamentos,300000,0.1200,2500000,133
+administracion/rionegro/casas,ciudad,rionegro,Rionegro,casas,600000,0.0419,15000000,221
+administracion/rionegro/2-habitaciones,ciudad,rionegro,Rionegro,2-habitaciones,280000,0.1212,2400000,67
+administracion/rionegro/3-habitaciones,ciudad,rionegro,Rionegro,3-habitaciones,335000,0.1200,2700000,49
+administracion/rionegro/estrato-4,ciudad,rionegro,Rionegro,estrato-4,282000,0.0952,2500000,83
+administracion/rionegro/estrato-5,ciudad,rionegro,Rionegro,estrato-5,500000,0.0568,10400000,138
+administracion/rionegro/estrato-6,ciudad,rionegro,Rionegro,estrato-6,855000,0.0446,19000000,106
+administracion/rionegro/llanogrande,barrio,rionegro/llanogrande,Llanogrande,,800000,0.0512,15000000,62
+administracion/rionegro/llano-grande,barrio,rionegro/llano-grande,Llano Grande,,795000,0.0470,17500000,74

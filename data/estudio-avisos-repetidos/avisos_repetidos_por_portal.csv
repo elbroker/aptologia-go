@@ -1,0 +1,56 @@
+fecha,ciudad_id,ciudad,portal,avisos_analizados,tambien_en_otro_portal,pct
+2026-09-03,barranquilla,Barranquilla,Metrocuadrado,1264,42,3.3
+2026-09-03,barranquilla,Barranquilla,Rentola,1730,42,2.4
+2026-09-03,bogota,Bogotá,Houm,308,298,96.8
+2026-09-03,bogota,Bogotá,DOMUS Red (MLS),294,228,77.6
+2026-09-03,bogota,Bogotá,Ciencuadras,4323,2177,50.4
+2026-09-03,bogota,Bogotá,DOMUS (plantilla),692,223,32.2
+2026-09-03,bogota,Bogotá,Fincaraíz,10261,3280,32
+2026-09-03,bogota,Bogotá,Rentola,12154,3687,30.3
+2026-09-03,bogota,Bogotá,Punto Propiedad,2950,566,19.2
+2026-09-03,bogota,Bogotá,Coninsa Ramón H.,146,27,18.5
+2026-09-03,bogota,Bogotá,Red de sitios Wasi,295,54,18.3
+2026-09-03,bogota,Bogotá,Metrocuadrado,12296,1971,16
+2026-09-03,bogota,Bogotá,Wasi (plantilla),1067,151,14.2
+2026-09-03,bogota,Bogotá,MercadoLibre,3040,320,10.5
+2026-09-03,bogota,Bogotá,AptUno,171,4,2.3
+2026-09-03,bogota,Bogotá,Wasi Red Inmobiliaria,293,0,0
+2026-09-03,bucaramanga,Bucaramanga,Rentola,867,401,46.3
+2026-09-03,bucaramanga,Bucaramanga,Ciencuadras,896,385,43
+2026-09-03,bucaramanga,Bucaramanga,Fincaraíz,1776,292,16.4
+2026-09-03,bucaramanga,Bucaramanga,Metrocuadrado,348,40,11.5
+2026-09-03,bucaramanga,Bucaramanga,Punto Propiedad,338,39,11.5
+2026-09-03,cali,Cali,Ciencuadras,1720,726,42.2
+2026-09-03,cali,Cali,Rentola,1809,694,38.4
+2026-09-03,cali,Cali,Fincaraíz,2949,699,23.7
+2026-09-03,cali,Cali,Punto Propiedad,1419,243,17.1
+2026-09-03,cali,Cali,Wasi (plantilla),129,17,13.2
+2026-09-03,cali,Cali,Metrocuadrado,1824,204,11.2
+2026-09-03,chia,Chía,Ciencuadras,375,168,44.8
+2026-09-03,chia,Chía,Rentola,386,99,25.6
+2026-09-03,chia,Chía,Fincaraíz,1353,214,15.8
+2026-09-03,chia,Chía,Punto Propiedad,255,36,14.1
+2026-09-03,chia,Chía,Wasi (plantilla),184,19,10.3
+2026-09-03,chia,Chía,Metrocuadrado,691,64,9.3
+2026-09-03,manizales,Manizales,Rentola,793,0,0
+2026-09-03,medellin,Medellín,Rentola,13190,4290,32.5
+2026-09-03,medellin,Medellín,Fincaraíz,28386,8682,30.6
+2026-09-03,medellin,Medellín,Ciencuadras,35147,9753,27.7
+2026-09-03,medellin,Medellín,Coninsa Ramón H.,423,85,20.1
+2026-09-03,medellin,Medellín,Punto Propiedad,9398,1862,19.8
+2026-09-03,medellin,Medellín,Metrocuadrado,15755,2534,16.1
+2026-09-03,medellin,Medellín,Wasi (plantilla),1612,217,13.5
+2026-09-03,medellin,Medellín,Red de sitios Wasi,353,40,11.3
+2026-09-03,medellin,Medellín,Wasi Red Inmobiliaria,890,0,0
+2026-09-03,neiva,Neiva,Rentola,382,41,10.7
+2026-09-03,neiva,Neiva,Punto Propiedad,109,11,10.1
+2026-09-03,rionegro,Rionegro,Ciencuadras,2770,1549,55.9
+2026-09-03,rionegro,Rionegro,Rentola,2808,1482,52.8
+2026-09-03,rionegro,Rionegro,Fincaraíz,5161,1103,21.4
+2026-09-03,rionegro,Rionegro,Wasi (plantilla),186,28,15.1
+2026-09-03,rionegro,Rionegro,Metrocuadrado,1672,246,14.7
+2026-09-03,rionegro,Rionegro,Red de sitios Wasi,114,5,4.4
+2026-09-03,soacha,Soacha,Rentola,112,42,37.5
+2026-09-03,soacha,Soacha,Fincaraíz,200,64,32
+2026-09-03,soacha,Soacha,Punto Propiedad,177,26,14.7
+2026-09-03,soacha,Soacha,Metrocuadrado,144,16,11.1

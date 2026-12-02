@@ -1,0 +1,4 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-arriendo/ibague,ciudad,ibague,Ibagué,,0.0618,0.0909,0.0145,275,17
+bajas-precio-arriendo/ibague/apartamentos,ciudad,ibague,Ibagué,apartamentos,0.0565,0.0909,0.0174,230,13
+bajas-precio-arriendo/ibague/3-habitaciones,ciudad,ibague,Ibagué,3-habitaciones,0.0638,0.1114,0.0213,141,9

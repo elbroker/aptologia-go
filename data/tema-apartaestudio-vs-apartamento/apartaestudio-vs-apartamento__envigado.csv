@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,ahorro_apartaestudio,mediana_apartaestudio,mediana_apartamento_1_2,m2_apartaestudio,m2_apartamento,avisos_apartaestudio,avisos_apartamento
+apartaestudio-vs-apartamento/envigado,ciudad,envigado,Envigado,,0.5952,1700000,4200000,75000,52830,570,5793
+apartaestudio-vs-apartamento/envigado/zona-centro,barrio,envigado/zona-centro,Zona Centro,,0.5143,1700000,3500000,51429,49412,21,46
+apartaestudio-vs-apartamento/envigado/alcala,barrio,envigado/alcala,Alcala,,0.4188,1700000,2925000,113333,45000,19,24
+apartaestudio-vs-apartamento/envigado/loma-del-escobero,barrio,envigado/loma-del-escobero,Loma del Escobero,,0.1395,3700000,4300000,58462,54762,58,282

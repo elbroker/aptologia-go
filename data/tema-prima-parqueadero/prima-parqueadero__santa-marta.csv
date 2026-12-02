@@ -1,0 +1,6 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-parqueadero/santa-marta,ciudad,santa-marta,Santa Marta,,-0.1034,0.8637,3150000,2500000,954,824,130
+prima-parqueadero/santa-marta/apartamentos,ciudad,santa-marta,Santa Marta,apartamentos,-0.1034,0.8739,3050000,2500000,785,686,99
+prima-parqueadero/santa-marta/1-habitacion,ciudad,santa-marta,Santa Marta,1-habitacion,-0.1034,0.7745,2625000,2500000,235,182,53
+prima-parqueadero/santa-marta/estrato-6,ciudad,santa-marta,Santa Marta,estrato-6,-0.0603,0.8723,4000000,3475000,470,410,60
+prima-parqueadero/santa-marta/pozos-colorados,barrio,santa-marta/pozos-colorados,Pozos Colorados,,-0.1034,0.8144,3500000,2900000,97,79,18

@@ -1,0 +1,7 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-mascotas/zipaquira,ciudad,zipaquira,Zipaquirá,,-0.0500,0.2478,1150000,1400000,569,141,428
+prima-mascotas/zipaquira/apartamentos,ciudad,zipaquira,Zipaquirá,apartamentos,-0.0500,0.2495,1133831,1350000,529,132,397
+prima-mascotas/zipaquira/3-habitaciones,ciudad,zipaquira,Zipaquirá,3-habitaciones,-0.0500,0.2592,1150000,1300000,436,113,323
+prima-mascotas/zipaquira/estrato-3,ciudad,zipaquira,Zipaquirá,estrato-3,0.0000,0.3948,1100000,1100000,233,92,141
+prima-mascotas/zipaquira/san-rafael,barrio,zipaquira/san-rafael,San Rafael,,0.0000,0.3919,1000000,1000000,74,29,45
+prima-mascotas/zipaquira/las-villas,barrio,zipaquira/las-villas,Las Villas,,-0.0870,0.3485,1200000,1314300,66,23,43

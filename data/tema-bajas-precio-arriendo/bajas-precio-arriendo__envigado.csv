@@ -1,0 +1,19 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-arriendo/envigado,ciudad,envigado,Envigado,,0.0272,0.0541,0.0051,9578,261
+bajas-precio-arriendo/envigado/apartamentos,ciudad,envigado,Envigado,apartamentos,0.0292,0.0526,0.0054,7185,210
+bajas-precio-arriendo/envigado/apartaestudios,ciudad,envigado,Envigado,apartaestudios,0.0293,0.0600,0.0033,307,9
+bajas-precio-arriendo/envigado/casas,ciudad,envigado,Envigado,casas,0.0201,0.0787,0.0043,2086,42
+bajas-precio-arriendo/envigado/2-habitaciones,ciudad,envigado,Envigado,2-habitaciones,0.0354,0.0500,0.0052,2516,89
+bajas-precio-arriendo/envigado/3-habitaciones,ciudad,envigado,Envigado,3-habitaciones,0.0266,0.0536,0.0057,4180,111
+bajas-precio-arriendo/envigado/estrato-3,ciudad,envigado,Envigado,estrato-3,0.0502,0.0538,0.0031,637,32
+bajas-precio-arriendo/envigado/estrato-4,ciudad,envigado,Envigado,estrato-4,0.0302,0.0533,0.0028,1788,54
+bajas-precio-arriendo/envigado/estrato-5,ciudad,envigado,Envigado,estrato-5,0.0261,0.0517,0.0056,5514,144
+bajas-precio-arriendo/envigado/estrato-6,ciudad,envigado,Envigado,estrato-6,0.0165,0.0667,0.0059,1513,25
+bajas-precio-arriendo/envigado/la-mina,barrio,envigado/la-mina,La Mina,,0.1139,0.0476,0.0000,79,9
+bajas-precio-arriendo/envigado/la-inmaculada,barrio,envigado/la-inmaculada,La Inmaculada,,0.0920,0.0370,0.0115,87,8
+bajas-precio-arriendo/envigado/zuniga,barrio,envigado/zuniga,Zuñiga,,0.0843,0.0816,0.0120,249,21
+bajas-precio-arriendo/envigado/el-esmeraldal,barrio,envigado/el-esmeraldal,El Esmeraldal,,0.0645,0.0667,0.0092,217,14
+bajas-precio-arriendo/envigado/loma-de-las-brujas,barrio,envigado/loma-de-las-brujas,Loma de las Brujas,,0.0526,0.0522,0.0000,418,22
+bajas-precio-arriendo/envigado/loma-del-escobero,barrio,envigado/loma-del-escobero,Loma del Escobero,,0.0498,0.0476,0.0022,462,23
+bajas-precio-arriendo/envigado/cumbres,barrio,envigado/cumbres,Cumbres,,0.0267,0.0789,0.0018,562,15
+bajas-precio-arriendo/envigado/loma-del-esmeraldal,barrio,envigado/loma-del-esmeraldal,Loma del Esmeraldal,,0.0253,0.0400,0.0046,434,11

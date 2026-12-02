@@ -1,0 +1,10 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-amoblado/sabaneta,ciudad,sabaneta,Sabaneta,,0.4474,0.0498,4000000,3100000,8763,436,8327
+prima-amoblado/sabaneta/apartamentos,ciudad,sabaneta,Sabaneta,apartamentos,0.4474,0.0489,4000000,3100000,8327,407,7920
+prima-amoblado/sabaneta/1-habitacion,ciudad,sabaneta,Sabaneta,1-habitacion,0.4948,0.1694,3600000,2500000,248,42,206
+prima-amoblado/sabaneta/2-habitaciones,ciudad,sabaneta,Sabaneta,2-habitaciones,0.4231,0.0547,3950000,2850000,2595,142,2453
+prima-amoblado/sabaneta/3-habitaciones,ciudad,sabaneta,Sabaneta,3-habitaciones,0.4571,0.0407,4300000,3200000,5384,219,5165
+prima-amoblado/sabaneta/estrato-3,ciudad,sabaneta,Sabaneta,estrato-3,0.8407,0.0373,3500000,2400000,1098,41,1057
+prima-amoblado/sabaneta/estrato-4,ciudad,sabaneta,Sabaneta,estrato-4,0.3071,0.0572,4000000,3200000,5179,296,4883
+prima-amoblado/sabaneta/aves-maria,barrio,sabaneta/aves-maria,Aves Maria,,0.0000,0.0327,3800000,3400000,612,20,592
+prima-amoblado/sabaneta/las-lomitas,barrio,sabaneta/las-lomitas,Las Lomitas,,-0.0882,0.0822,3350000,3300000,669,55,614

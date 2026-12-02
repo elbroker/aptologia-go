@@ -1,0 +1,11 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-arriendo/sabaneta,ciudad,sabaneta,Sabaneta,,0.0305,0.0571,0.0035,3667,112
+bajas-precio-arriendo/sabaneta/apartamentos,ciudad,sabaneta,Sabaneta,apartamentos,0.0312,0.0571,0.0038,3466,108
+bajas-precio-arriendo/sabaneta/2-habitaciones,ciudad,sabaneta,Sabaneta,2-habitaciones,0.0192,0.0619,0.0086,1042,20
+bajas-precio-arriendo/sabaneta/3-habitaciones,ciudad,sabaneta,Sabaneta,3-habitaciones,0.0378,0.0571,0.0018,2275,86
+bajas-precio-arriendo/sabaneta/estrato-3,ciudad,sabaneta,Sabaneta,estrato-3,0.0356,0.0636,0.0020,506,18
+bajas-precio-arriendo/sabaneta/estrato-4,ciudad,sabaneta,Sabaneta,estrato-4,0.0303,0.0556,0.0031,2868,87
+bajas-precio-arriendo/sabaneta/prados-de-sabaneta,barrio,sabaneta/prados-de-sabaneta,Prados de Sabaneta,,0.0530,0.0513,0.0066,151,8
+bajas-precio-arriendo/sabaneta/san-jose,barrio,sabaneta/san-jose,San Jose,,0.0483,0.0381,0.0000,290,14
+bajas-precio-arriendo/sabaneta/aves-maria,barrio,sabaneta/aves-maria,Aves Maria,,0.0424,0.0714,0.0000,283,12
+bajas-precio-arriendo/sabaneta/las-lomitas,barrio,sabaneta/las-lomitas,Las Lomitas,,0.0299,0.0782,0.0090,334,10

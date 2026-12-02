@@ -1,0 +1,13 @@
+estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos
+administracion/chia,ciudad,chia,Chía,,833000,0.1545,6100000,646
+administracion/chia/apartamentos,ciudad,chia,Chía,apartamentos,264000,0.1570,1650000,222
+administracion/chia/casas,ciudad,chia,Chía,casas,1400000,0.1553,10000000,385
+administracion/chia/1-habitacion,ciudad,chia,Chía,1-habitacion,270000,0.1957,1850000,51
+administracion/chia/2-habitaciones,ciudad,chia,Chía,2-habitaciones,220000,0.1538,1411900,103
+administracion/chia/3-habitaciones,ciudad,chia,Chía,3-habitaciones,350000,0.1379,2500000,57
+administracion/chia/estrato-3,ciudad,chia,Chía,estrato-3,200000,0.1419,1400000,136
+administracion/chia/estrato-4,ciudad,chia,Chía,estrato-4,545000,0.1525,3200000,137
+administracion/chia/estrato-5,ciudad,chia,Chía,estrato-5,900000,0.1636,6050000,115
+administracion/chia/estrato-6,ciudad,chia,Chía,estrato-6,1900000,0.1667,12000000,217
+administracion/chia/hacienda-fontanar,barrio,chia/hacienda-fontanar,Hacienda Fontanar,,1350000,0.1846,8700000,35
+administracion/chia/vereda-la-balsa,barrio,chia/vereda-la-balsa,Vereda la Balsa,,778000,0.1948,3030000,24

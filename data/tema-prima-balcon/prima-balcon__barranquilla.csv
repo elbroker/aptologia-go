@@ -1,0 +1,47 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/barranquilla,ciudad,barranquilla,Barranquilla,,0.1356,0.3094,3420000,2700000,11454,3544,7910
+prima-balcon/barranquilla/apartamentos,ciudad,barranquilla,Barranquilla,apartamentos,0.1673,0.3321,3324001,2450000,8908,2958,5950
+prima-balcon/barranquilla/apartaestudios,ciudad,barranquilla,Barranquilla,apartaestudios,0.0553,0.3030,2300000,1800000,769,233,536
+prima-balcon/barranquilla/casas,ciudad,barranquilla,Barranquilla,casas,0.0182,0.1986,8500000,8000000,1777,353,1424
+prima-balcon/barranquilla/1-habitacion,ciudad,barranquilla,Barranquilla,1-habitacion,0.0732,0.1860,2592000,2127000,941,175,766
+prima-balcon/barranquilla/2-habitaciones,ciudad,barranquilla,Barranquilla,2-habitaciones,0.1128,0.2882,2915000,1900000,3341,963,2378
+prima-balcon/barranquilla/3-habitaciones,ciudad,barranquilla,Barranquilla,3-habitaciones,0.1818,0.3965,3600000,3000000,4345,1723,2622
+prima-balcon/barranquilla/estrato-3,ciudad,barranquilla,Barranquilla,estrato-3,0.0000,0.2424,1741525,1500000,1254,304,950
+prima-balcon/barranquilla/estrato-4,ciudad,barranquilla,Barranquilla,estrato-4,0.2000,0.3837,2900000,2350000,2588,993,1595
+prima-balcon/barranquilla/estrato-5,ciudad,barranquilla,Barranquilla,estrato-5,0.1719,0.4693,3500000,2990000,2636,1237,1399
+prima-balcon/barranquilla/estrato-6,ciudad,barranquilla,Barranquilla,estrato-6,0.1493,0.4689,5450000,4300000,1947,913,1034
+prima-balcon/barranquilla/el-golf,barrio,barranquilla/el-golf,El Golf,,0.9079,0.1905,10000000,2950000,189,36,153
+prima-balcon/barranquilla/la-concepcion,barrio,barranquilla/la-concepcion,La Concepcion,,0.7147,0.1429,4000000,1800000,133,19,114
+prima-balcon/barranquilla/altos-del-prado,barrio,barranquilla/altos-del-prado,Altos del Prado,,0.5229,0.4881,4700000,3300000,379,185,194
+prima-balcon/barranquilla/altos-de-riomar,barrio,barranquilla/altos-de-riomar,Altos de Riomar,,0.4686,0.2865,4941000,3500000,698,200,498
+prima-balcon/barranquilla/alameda-del-rio,barrio,barranquilla/alameda-del-rio,Alameda del Rio,,0.4074,0.2539,1651000,1340700,382,97,285
+prima-balcon/barranquilla/altos-del-limon,barrio,barranquilla/altos-del-limon,Altos del Limon,,0.4001,0.4521,3900000,3200000,146,66,80
+prima-balcon/barranquilla/villa-campestre,barrio,barranquilla/villa-campestre,Villa Campestre,,0.3852,0.7360,3700000,3200000,250,184,66
+prima-balcon/barranquilla/miramar,barrio,barranquilla/miramar,Miramar,,0.2655,0.5393,2300000,2000000,280,151,129
+prima-balcon/barranquilla/boston,barrio,barranquilla/boston,Boston,,0.2533,0.1712,2400000,2030000,146,25,121
+prima-balcon/barranquilla/los-alpes,barrio,barranquilla/los-alpes,Los Alpes,,0.2292,0.3028,2900000,2150000,142,43,99
+prima-balcon/barranquilla/buenavista,barrio,barranquilla/buenavista,Buenavista,,0.1818,0.5333,5750000,5000000,120,64,56
+prima-balcon/barranquilla/villa-country,barrio,barranquilla/villa-country,Villa Country,,0.1818,0.3125,3725000,3300000,224,70,154
+prima-balcon/barranquilla/riomar,barrio,barranquilla/riomar,Riomar,,0.1795,0.3880,4500000,3500000,482,187,295
+prima-balcon/barranquilla/conjunto-residencial-villa-campestre,barrio,barranquilla/conjunto-residencial-villa-campestre,Conjunto Residencial Villa Campestre,,0.1594,0.7000,2430350,1966500,60,42,18
+prima-balcon/barranquilla/villa-santos,barrio,barranquilla/villa-santos,Villa Santos,,0.1356,0.3616,3650000,3200000,755,273,482
+prima-balcon/barranquilla/ub-altos-de-parque,barrio,barranquilla/ub-altos-de-parque,Ub. Altos de Parque,,0.1163,0.5741,4500000,4500000,54,31,23
+prima-balcon/barranquilla/altamira,barrio,barranquilla/altamira,Altamira,,0.1111,0.3694,3000000,2700000,111,41,70
+prima-balcon/barranquilla/san-vicente,barrio,barranquilla/san-vicente,San Vicente,,0.0896,0.2308,2393500,2500000,312,72,240
+prima-balcon/barranquilla/el-recreo,barrio,barranquilla/el-recreo,El Recreo,,0.0714,0.2407,1500000,1500000,108,26,82
+prima-balcon/barranquilla/el-porvenir,barrio,barranquilla/el-porvenir,El Porvenir,,0.0714,0.2435,2800000,2349500,230,56,174
+prima-balcon/barranquilla/el-tabor,barrio,barranquilla/el-tabor,El Tabor,,0.0667,0.3842,3250000,3000000,203,78,125
+prima-balcon/barranquilla/ciudad-jardin,barrio,barranquilla/ciudad-jardin,Ciudad Jardin,,0.0609,0.2882,2650000,2300000,406,117,289
+prima-balcon/barranquilla/andalucia,barrio,barranquilla/andalucia,Andalucia,,0.0558,0.2754,3275000,2615000,138,38,100
+prima-balcon/barranquilla/el-poblado,barrio,barranquilla/el-poblado,El Poblado,,0.0553,0.2941,2825000,3400000,136,40,96
+prima-balcon/barranquilla/la-castellana,barrio,barranquilla/la-castellana,La Castellana,,0.0492,0.5493,5500000,5000000,71,39,32
+prima-balcon/barranquilla/el-prado,barrio,barranquilla/el-prado,El Prado,,0.0490,0.1901,6000000,8000000,363,69,294
+prima-balcon/barranquilla/granadillo,barrio,barranquilla/granadillo,Granadillo,,0.0435,0.2176,2400000,2686000,170,37,133
+prima-balcon/barranquilla/nuevo-horizonte,barrio,barranquilla/nuevo-horizonte,Nuevo Horizonte,,0.0400,0.3056,2500000,2550000,108,33,75
+prima-balcon/barranquilla/santa-monica,barrio,barranquilla/santa-monica,Santa Monica,,0.0345,0.4308,3560500,2700000,65,28,37
+prima-balcon/barranquilla/rio-alto,barrio,barranquilla/rio-alto,Rio Alto,,0.0141,0.6561,3500000,3400000,157,103,54
+prima-balcon/barranquilla/ciudad-mallorquin,barrio,barranquilla/ciudad-mallorquin,Ciudad Mallorquin,,0.0000,0.2838,1700000,1700000,222,63,159
+prima-balcon/barranquilla/alto-prado,barrio,barranquilla/alto-prado,Alto Prado,,0.0000,0.1848,3500000,3725000,633,117,516
+prima-balcon/barranquilla/paraiso,barrio,barranquilla/paraiso,Paraiso,,0.0000,0.2311,2690000,2300000,251,58,193
+prima-balcon/barranquilla/villa-carolina,barrio,barranquilla/villa-carolina,Villa Carolina,,-0.0545,0.3774,2500000,2500000,257,97,160
+prima-balcon/barranquilla/la-campina,barrio,barranquilla/la-campina,La Campiña,,-0.1093,0.3617,2800000,3215000,141,51,90

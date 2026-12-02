@@ -1,0 +1,21 @@
+lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante
+La ceja,La ceja,2026-11-30,foto_diaria,indice_aptologia_apartamentos,2329,2400000,,
+La ceja,La ceja,2026-10,mes,todos,662,3000000,35300,34600
+La ceja,La ceja,2026-10,mes,apartamento,387,2600000,37000,
+La ceja,La ceja,2026-10,mes,casa,237,5000000,29600,
+La ceja,La ceja,2026-10,mes,apartaestudio,38,2000000,40300,
+La ceja,La ceja,2026-10,mes,1-habitaciones,25,2800000,38300,
+La ceja,La ceja,2026-10,mes,2-habitaciones,194,2500000,36100,
+La ceja,La ceja,2026-10,mes,3+-habitaciones,405,3500000,34300,
+La ceja,La ceja,2026-11,mes,todos,708,2800000,34400,34100
+La ceja,La ceja,2026-11,mes,apartamento,384,2500000,36000,
+La ceja,La ceja,2026-11,mes,casa,280,5000000,29500,
+La ceja,La ceja,2026-11,mes,apartaestudio,44,1925000,40000,
+La ceja,La ceja,2026-11,mes,1-habitaciones,35,2400000,36900,
+La ceja,La ceja,2026-11,mes,2-habitaciones,203,2400000,35900,
+La ceja,La ceja,2026-11,mes,3+-habitaciones,426,3500000,32900,
+La ceja,La ceja,2026-10-12,semana,todos,602,3000000,35700,34700
+La ceja,La ceja,2026-10-19,semana,todos,606,3000000,35700,34700
+La ceja,La ceja,2026-10-26,semana,todos,624,3000000,35700,34800
+La ceja,La ceja,2026-11-02,semana,todos,673,2800000,34500,34100
+La ceja,La ceja,2026-11-09,semana,todos,582,3000000,34700,34400

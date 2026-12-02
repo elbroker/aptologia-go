@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/los-patios,ciudad,los-patios,Los Patios,,6666667,3.81,2000000,249
+ingreso-para-arrendar/los-patios/apartamentos,ciudad,los-patios,Los Patios,apartamentos,6133333,3.50,1840000,178
+ingreso-para-arrendar/los-patios/casas,ciudad,los-patios,Los Patios,casas,8333333,4.76,2500000,69
+ingreso-para-arrendar/los-patios/3-habitaciones,ciudad,los-patios,Los Patios,3-habitaciones,6133333,3.50,1840000,126

@@ -1,0 +1,6 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-piso-alto/bello,ciudad,bello,Bello,,0.1111,0.8463,2100000,1800000,657,556,101
+prima-piso-alto/bello/apartamentos,ciudad,bello,Bello,apartamentos,0.1111,0.8463,2100000,1800000,657,556,101
+prima-piso-alto/bello/2-habitaciones,ciudad,bello,Bello,2-habitaciones,0.1111,0.7273,1900000,1700000,165,120,45
+prima-piso-alto/bello/3-habitaciones,ciudad,bello,Bello,3-habitaciones,0.0778,0.9055,2200000,2000000,476,431,45
+prima-piso-alto/bello/estrato-3,ciudad,bello,Bello,estrato-3,0.0000,0.8075,1900000,1800000,348,281,67

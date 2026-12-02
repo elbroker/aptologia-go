@@ -1,0 +1,27 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/pereira,ciudad,pereira,Pereira,,1.1039,30556,6054,Menos de 40 m²:51351:158|40 a 60 m²:36000:824|60 a 80 m²:33923:1266|80 a 120 m²:33333:1487|Más de 120 m²:24408:2319
+arriendo-m2-tamano/pereira/apartamentos,ciudad,pereira,Pereira,apartamentos,0.8016,33333,3991,Menos de 40 m²:51724:71|40 a 60 m²:33894:588|60 a 80 m²:33871:1191|80 a 120 m²:34379:1330|Más de 120 m²:28710:811
+arriendo-m2-tamano/pereira/apartaestudios,ciudad,pereira,Pereira,apartaestudios,0.5000,41667,383,Menos de 40 m²:50000:87|40 a 60 m²:42000:231|60 a 80 m²:33333:58
+arriendo-m2-tamano/pereira/1-habitacion,ciudad,pereira,Pereira,1-habitacion,0.5000,40022,290,Menos de 40 m²:50000:58|40 a 60 m²:40741:175|60 a 80 m²:33333:54
+arriendo-m2-tamano/pereira/2-habitaciones,ciudad,pereira,Pereira,2-habitaciones,0.2980,35897,1287,40 a 60 m²:33636:269|60 a 80 m²:36765:571|80 a 120 m²:37222:383|Más de 120 m²:25915:51
+arriendo-m2-tamano/pereira/3-habitaciones,ciudad,pereira,Pereira,3-habitaciones,-0.0349,31452,2237,40 a 60 m²:28571:136|60 a 80 m²:30000:549|80 a 120 m²:33182:928|Más de 120 m²:29605:624
+arriendo-m2-tamano/pereira/estrato-3,ciudad,pereira,Pereira,estrato-3,0.2273,25245,118,40 a 60 m²:27000:30|60 a 80 m²:25000:25|80 a 120 m²:24375:25|Más de 120 m²:22000:27
+arriendo-m2-tamano/pereira/estrato-4,ciudad,pereira,Pereira,estrato-4,0.5168,27407,579,40 a 60 m²:29825:174|60 a 80 m²:27596:180|80 a 120 m²:24375:99|Más de 120 m²:19663:107
+arriendo-m2-tamano/pereira/estrato-5,ciudad,pereira,Pereira,estrato-5,1.4136,29167,1359,Menos de 40 m²:54545:34|40 a 60 m²:34615:146|60 a 80 m²:32639:365|80 a 120 m²:31791:324|Más de 120 m²:22599:490
+arriendo-m2-tamano/pereira/estrato-6,ciudad,pereira,Pereira,estrato-6,1.0304,33182,2223,Menos de 40 m²:53846:53|40 a 60 m²:44000:238|60 a 80 m²:37821:333|80 a 120 m²:35294:619|Más de 120 m²:26521:980
+arriendo-m2-tamano/pereira/alamos,barrio,pereira/alamos,Alamos,,1.1940,32143,339,Menos de 40 m²:50000:15|40 a 60 m²:43250:38|60 a 80 m²:37243:76|80 a 120 m²:31111:103|Más de 120 m²:22789:107
+arriendo-m2-tamano/pereira/pinares,barrio,pereira/pinares,Pinares,,1.0342,34634,696,Menos de 40 m²:53846:23|40 a 60 m²:43406:118|60 a 80 m²:37879:99|80 a 120 m²:35625:205|Más de 120 m²:26471:251
+arriendo-m2-tamano/pereira/los-alamos,barrio,pereira/los-alamos,Los Alamos,,0.8604,32530,523,Menos de 40 m²:50676:12|40 a 60 m²:47595:64|60 a 80 m²:38013:90|80 a 120 m²:31977:163|Más de 120 m²:27239:194
+arriendo-m2-tamano/pereira/pinares-alto,barrio,pereira/pinares-alto,Pinares Alto,,0.7043,38021,159,40 a 60 m²:52808:20|60 a 80 m²:38516:20|80 a 120 m²:43444:44|Más de 120 m²:30986:69
+arriendo-m2-tamano/pereira/galicia,barrio,pereira/galicia,Galicia,,0.6934,27500,239,40 a 60 m²:40000:12|60 a 80 m²:28571:103|80 a 120 m²:27143:92|Más de 120 m²:23622:32
+arriendo-m2-tamano/pereira/centro,barrio,pereira/centro,Centro,,0.6727,30000,508,Menos de 40 m²:38636:33|40 a 60 m²:37500:92|60 a 80 m²:34667:77|80 a 120 m²:32203:126|Más de 120 m²:23098:180
+arriendo-m2-tamano/pereira/jardin-ii,barrio,pereira/jardin-ii,Jardín Ii,,0.6092,30882,61,60 a 80 m²:34783:19|80 a 120 m²:33661:18|Más de 120 m²:21615:20
+arriendo-m2-tamano/pereira/los-alpes,barrio,pereira/los-alpes,Los Alpes,,0.6000,33333,247,40 a 60 m²:40000:33|60 a 80 m²:34921:62|80 a 120 m²:35294:75|Más de 120 m²:25000:74
+arriendo-m2-tamano/pereira/pinares-de-san-martin,barrio,pereira/pinares-de-san-martin,Pinares de San Martin,,0.5470,34649,203,40 a 60 m²:41000:32|60 a 80 m²:37143:25|80 a 120 m²:36364:52|Más de 120 m²:26503:83
+arriendo-m2-tamano/pereira/maraya,barrio,pereira/maraya,Maraya,,0.5404,24576,146,60 a 80 m²:34423:36|80 a 120 m²:17500:17|Más de 120 m²:22346:84
+arriendo-m2-tamano/pereira/los-angeles,barrio,pereira/los-angeles,Los Angeles,,0.5181,33164,56,60 a 80 m²:40806:12|80 a 120 m²:32020:20|Más de 120 m²:26879:19
+arriendo-m2-tamano/pereira/circunvalar,barrio,pereira/circunvalar,Circunvalar,,0.5075,28070,64,60 a 80 m²:33784:13|80 a 120 m²:28070:20|Más de 120 m²:22411:26
+arriendo-m2-tamano/pereira/jardin-de-velez-y-velez,barrio,pereira/jardin-de-velez-y-velez,Jardin de Velez y Velez,,0.3736,32379,84,40 a 60 m²:31500:18|60 a 80 m²:34677:21|80 a 120 m²:32702:24|Más de 120 m²:22933:20
+arriendo-m2-tamano/pereira/cuba-cuba,barrio,pereira/cuba-cuba,Cuba Cuba,,0.3688,28226,73,40 a 60 m²:29091:25|60 a 80 m²:28226:19|Más de 120 m²:21253:22
+arriendo-m2-tamano/pereira/condina,barrio,pereira/condina,Condina,,0.2769,28571,134,40 a 60 m²:29245:73|60 a 80 m²:27004:30|Más de 120 m²:22903:19
+arriendo-m2-tamano/pereira/cerritos,barrio,pereira/cerritos,Cerritos,,0.0766,32857,953,40 a 60 m²:30839:84|60 a 80 m²:34929:166|80 a 120 m²:40816:240|Más de 120 m²:28646:458

@@ -1,0 +1,11 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/soacha,ciudad,soacha,Soacha,,2875000,1.64,862500,636
+ingreso-para-arrendar/soacha/apartamentos,ciudad,soacha,Soacha,apartamentos,2833333,1.62,850000,594
+ingreso-para-arrendar/soacha/2-habitaciones,ciudad,soacha,Soacha,2-habitaciones,2666667,1.52,800000,301
+ingreso-para-arrendar/soacha/3-habitaciones,ciudad,soacha,Soacha,3-habitaciones,3000000,1.71,900000,286
+ingreso-para-arrendar/soacha/estrato-2,ciudad,soacha,Soacha,estrato-2,3000000,1.71,900000,113
+ingreso-para-arrendar/soacha/estrato-3,ciudad,soacha,Soacha,estrato-3,3000000,1.71,900000,310
+ingreso-para-arrendar/soacha/san-mateo,barrio,soacha/san-mateo,San Mateo,,3000000,1.71,900000,30
+ingreso-para-arrendar/soacha/ciudad-verde,barrio,soacha/ciudad-verde,Ciudad Verde,,2833333,1.62,850000,159
+ingreso-para-arrendar/soacha/uaecd-007,barrio,soacha/uaecd-007,Uaecd 007,,2666667,1.52,800000,32
+ingreso-para-arrendar/soacha/compartir,barrio,soacha/compartir,Compartir,,2500000,1.43,750000,34

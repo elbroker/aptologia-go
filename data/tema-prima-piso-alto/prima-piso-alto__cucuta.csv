@@ -1,0 +1,4 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-piso-alto/cucuta,ciudad,cucuta,Cúcuta,,0.2444,0.3827,1425000,1200000,162,62,100
+prima-piso-alto/cucuta/apartamentos,ciudad,cucuta,Cúcuta,apartamentos,0.2444,0.3827,1425000,1200000,162,62,100
+prima-piso-alto/cucuta/3-habitaciones,ciudad,cucuta,Cúcuta,3-habitaciones,0.2444,0.4216,1540000,1359000,102,43,59

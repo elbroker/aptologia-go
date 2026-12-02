@@ -1,0 +1,15 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/floridablanca,ciudad,floridablanca,Floridablanca,,9333333,5.33,2800000,768
+ingreso-para-arrendar/floridablanca/apartamentos,ciudad,floridablanca,Floridablanca,apartamentos,9150000,5.23,2745000,639
+ingreso-para-arrendar/floridablanca/casas,ciudad,floridablanca,Floridablanca,casas,15000000,8.57,4500000,116
+ingreso-para-arrendar/floridablanca/2-habitaciones,ciudad,floridablanca,Floridablanca,2-habitaciones,8664333,4.95,2599300,134
+ingreso-para-arrendar/floridablanca/3-habitaciones,ciudad,floridablanca,Floridablanca,3-habitaciones,9333333,5.33,2800000,447
+ingreso-para-arrendar/floridablanca/estrato-3,ciudad,floridablanca,Floridablanca,estrato-3,5833333,3.33,1750000,79
+ingreso-para-arrendar/floridablanca/estrato-4,ciudad,floridablanca,Floridablanca,estrato-4,8751667,5.00,2625500,154
+ingreso-para-arrendar/floridablanca/estrato-5,ciudad,floridablanca,Floridablanca,estrato-5,10586667,6.05,3176000,187
+ingreso-para-arrendar/floridablanca/anillo-vial,barrio,floridablanca/anillo-vial,Anillo Vial,,10533333,6.02,3160000,43
+ingreso-para-arrendar/floridablanca/canaveral,barrio,floridablanca/canaveral,Cañaveral,,9833333,5.62,2950000,312
+ingreso-para-arrendar/floridablanca/el-bosque,barrio,floridablanca/el-bosque,El Bosque,,9533333,5.44,2860000,28
+ingreso-para-arrendar/floridablanca/rio-frio,barrio,floridablanca/rio-frio,Rio Frio,,9506667,5.43,2852000,29
+ingreso-para-arrendar/floridablanca/sin-datos,barrio,floridablanca/sin-datos,Sin Datos,,8666667,4.95,2600000,29
+ingreso-para-arrendar/floridablanca/ruitoque,barrio,floridablanca/ruitoque,Ruitoque,,8333333,4.76,2500000,26

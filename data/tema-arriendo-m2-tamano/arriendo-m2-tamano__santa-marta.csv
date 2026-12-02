@@ -1,0 +1,15 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/santa-marta,ciudad,santa-marta,Santa Marta,,1.0627,41176,1445,Menos de 40 m²:66667:179|40 a 60 m²:45346:282|60 a 80 m²:39474:355|80 a 120 m²:38043:319|Más de 120 m²:32321:310
+arriendo-m2-tamano/santa-marta/apartamentos,ciudad,santa-marta,Santa Marta,apartamentos,0.7987,42986,1211,Menos de 40 m²:67117:136|40 a 60 m²:44670:252|60 a 80 m²:40000:345|80 a 120 m²:40803:284|Más de 120 m²:37313:194
+arriendo-m2-tamano/santa-marta/1-habitacion,ciudad,santa-marta,Santa Marta,1-habitacion,0.3718,54286,379,Menos de 40 m²:66667:133|40 a 60 m²:53333:149|60 a 80 m²:48600:83
+arriendo-m2-tamano/santa-marta/2-habitaciones,ciudad,santa-marta,Santa Marta,2-habitaciones,-0.2808,40351,469,40 a 60 m²:31043:91|60 a 80 m²:42188:173|80 a 120 m²:46610:165|Más de 120 m²:43165:40
+arriendo-m2-tamano/santa-marta/3-habitaciones,ciudad,santa-marta,Santa Marta,3-habitaciones,-0.2021,33827,334,60 a 80 m²:29333:85|80 a 120 m²:34483:104|Más de 120 m²:36765:133
+arriendo-m2-tamano/santa-marta/estrato-3,ciudad,santa-marta,Santa Marta,estrato-3,1.7289,26667,175,Menos de 40 m²:51167:23|40 a 60 m²:26852:53|60 a 80 m²:26563:61|80 a 120 m²:18750:27
+arriendo-m2-tamano/santa-marta/estrato-4,ciudad,santa-marta,Santa Marta,estrato-4,1.5333,36275,187,Menos de 40 m²:54286:31|40 a 60 m²:43909:42|60 a 80 m²:31545:46|80 a 120 m²:30110:43|Más de 120 m²:21429:25
+arriendo-m2-tamano/santa-marta/estrato-5,ciudad,santa-marta,Santa Marta,estrato-5,1.7079,41935,181,Menos de 40 m²:70206:28|40 a 60 m²:52083:34|60 a 80 m²:42188:41|80 a 120 m²:38043:35|Más de 120 m²:25926:43
+arriendo-m2-tamano/santa-marta/estrato-6,ciudad,santa-marta,Santa Marta,estrato-6,0.9294,49091,533,Menos de 40 m²:71875:57|40 a 60 m²:55556:89|60 a 80 m²:50000:109|80 a 120 m²:48997:128|Más de 120 m²:37252:150
+arriendo-m2-tamano/santa-marta/rodadero-sur,barrio,santa-marta/rodadero-sur,Rodadero Sur,,1.2159,45166,80,Menos de 40 m²:63687:16|40 a 60 m²:45690:15|60 a 80 m²:50000:16|80 a 120 m²:40000:15|Más de 120 m²:28742:18
+arriendo-m2-tamano/santa-marta/pozos-colorados,barrio,santa-marta/pozos-colorados,Pozos Colorados,,0.7712,53835,126,Menos de 40 m²:66667:21|40 a 60 m²:58021:44|60 a 80 m²:46154:23|80 a 120 m²:49573:26|Más de 120 m²:37639:12
+arriendo-m2-tamano/santa-marta/rodadero-tradicional,barrio,santa-marta/rodadero-tradicional,Rodadero Tradicional,,0.6305,37688,167,Menos de 40 m²:53125:21|40 a 60 m²:39286:24|60 a 80 m²:40000:49|80 a 120 m²:33645:43|Más de 120 m²:32582:30
+arriendo-m2-tamano/santa-marta/bello-horizonte,barrio,santa-marta/bello-horizonte,Bello Horizonte,,0.4706,54354,102,40 a 60 m²:69694:20|60 a 80 m²:54861:23|80 a 120 m²:52467:33|Más de 120 m²:47392:22
+arriendo-m2-tamano/santa-marta/rodadero,barrio,santa-marta/rodadero,Rodadero,,0.3437,35714,71,40 a 60 m²:40630:16|60 a 80 m²:34055:18|80 a 120 m²:34322:14|Más de 120 m²:30238:20

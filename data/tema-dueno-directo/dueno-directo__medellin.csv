@@ -1,0 +1,8 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+dueno-directo/medellin,ciudad,medellin,Medellín,,-0.0952,0.0052,3800000,4950000,37031,194,36837
+dueno-directo/medellin/apartamentos,ciudad,medellin,Medellín,apartamentos,-0.1033,0.0053,3990000,4900000,29786,157,29629
+dueno-directo/medellin/2-habitaciones,ciudad,medellin,Medellín,2-habitaciones,-0.1346,0.0065,3995000,4400000,9587,62,9525
+dueno-directo/medellin/3-habitaciones,ciudad,medellin,Medellín,3-habitaciones,-0.1613,0.0040,4000000,5400000,15400,61,15339
+dueno-directo/medellin/estrato-5,ciudad,medellin,Medellín,estrato-5,-0.1220,0.0078,3600000,4500000,10136,79,10057
+dueno-directo/medellin/estrato-6,ciudad,medellin,Medellín,estrato-6,-0.0182,0.0033,5100000,6500000,18463,61,18402
+dueno-directo/medellin/el-poblado,barrio,medellin/el-poblado,El Poblado,,-0.1346,0.0038,4500000,5850000,6620,25,6595

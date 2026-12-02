@@ -1,0 +1,48 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-mascotas/bogota,ciudad,bogota,Bogotá,,-0.0370,0.1065,3100000,3200000,29424,3133,26291
+prima-mascotas/bogota/apartamentos,ciudad,bogota,Bogotá,apartamentos,-0.0431,0.1157,3000000,3300000,21729,2515,19214
+prima-mascotas/bogota/apartaestudios,ciudad,bogota,Bogotá,apartaestudios,0.0556,0.0711,2000000,1900000,4236,301,3935
+prima-mascotas/bogota/casas,ciudad,bogota,Bogotá,casas,-0.0400,0.0916,10000000,10500000,3459,317,3142
+prima-mascotas/bogota/1-habitacion,ciudad,bogota,Bogotá,1-habitacion,-0.0459,0.1401,2050000,2420000,5946,833,5113
+prima-mascotas/bogota/2-habitaciones,ciudad,bogota,Bogotá,2-habitaciones,0.0000,0.1105,2500000,2421000,7359,813,6546
+prima-mascotas/bogota/3-habitaciones,ciudad,bogota,Bogotá,3-habitaciones,-0.0500,0.1054,7800000,6500000,6819,719,6100
+prima-mascotas/bogota/estrato-3,ciudad,bogota,Bogotá,estrato-3,0.0000,0.1083,1500000,1600000,5550,601,4949
+prima-mascotas/bogota/estrato-4,ciudad,bogota,Bogotá,estrato-4,-0.0370,0.1140,2300000,2500000,6509,742,5767
+prima-mascotas/bogota/estrato-5,ciudad,bogota,Bogotá,estrato-5,-0.0765,0.1250,4400000,4590000,3464,433,3031
+prima-mascotas/bogota/estrato-6,ciudad,bogota,Bogotá,estrato-6,-0.0444,0.1259,8500000,9500000,8373,1054,7319
+prima-mascotas/bogota/la-carolina,barrio,bogota/la-carolina,La Carolina,,0.2000,0.1453,11500000,8300000,172,25,147
+prima-mascotas/bogota/ciudad-salitre,barrio,bogota/ciudad-salitre,Ciudad Salitre,,0.1756,0.1548,3599535,2901000,168,26,142
+prima-mascotas/bogota/engativa,barrio,bogota/engativa,Engativá,,0.1563,0.1429,2250000,1700000,175,25,150
+prima-mascotas/bogota/san-jose-de-bavaria,barrio,bogota/san-jose-de-bavaria,San Jose de Bavaria,,0.1379,0.1213,12500000,8400000,272,33,239
+prima-mascotas/bogota/suba,barrio,bogota/suba,Suba,,0.1344,0.4935,1905000,1806500,77,38,39
+prima-mascotas/bogota/chapinero,barrio,bogota/chapinero,Chapinero,,0.1325,0.1139,2399303,2500000,764,87,677
+prima-mascotas/bogota/chapinero-central,barrio,bogota/chapinero-central,Chapinero Central,,0.1250,0.0672,1775000,1800000,357,24,333
+prima-mascotas/bogota/santa-ana-oriental,barrio,bogota/santa-ana-oriental,Santa Ana Oriental,,0.0509,0.2014,11500000,16000000,144,29,115
+prima-mascotas/bogota/chico,barrio,bogota/chico,Chico,,0.0460,0.1261,6500000,6550000,579,73,506
+prima-mascotas/bogota/las-nieves,barrio,bogota/las-nieves,Las Nieves,,0.0457,0.1298,1844000,1800000,262,34,228
+prima-mascotas/bogota/lagos-de-torca,barrio,bogota/lagos-de-torca,Lagos de Torca,,0.0000,0.1309,1650000,1610000,275,36,239
+prima-mascotas/bogota/santa-barbara-alta,barrio,bogota/santa-barbara-alta,Santa Barbara Alta,,-0.0167,0.1272,14500000,18500000,173,22,151
+prima-mascotas/bogota/chapinero-alto,barrio,bogota/chapinero-alto,Chapinero Alto,,-0.0370,0.0529,3182000,3000000,473,25,448
+prima-mascotas/bogota/la-cabrera,barrio,bogota/la-cabrera,La Cabrera,,-0.0483,0.0911,14800000,15000000,571,52,519
+prima-mascotas/bogota/chico-norte,barrio,bogota/chico-norte,Chico Norte,,-0.0500,0.0872,5000000,5410000,1330,116,1214
+prima-mascotas/bogota/chico-reservado,barrio,bogota/chico-reservado,Chicó Reservado,,-0.0625,0.1064,9619300,11500000,451,48,403
+prima-mascotas/bogota/colina-campestre,barrio,bogota/colina-campestre,Colina Campestre,,-0.0682,0.1317,1970000,2400000,334,44,290
+prima-mascotas/bogota/santa-barbara-occidental,barrio,bogota/santa-barbara-occidental,Santa Barbara Occidental,,-0.0859,0.1484,4000000,4750000,155,23,132
+prima-mascotas/bogota/santa-paula,barrio,bogota/santa-paula,Santa Paula,,-0.0874,0.0989,5700000,4825000,273,27,246
+prima-mascotas/bogota/los-rosales,barrio,bogota/los-rosales,Los Rosales,,-0.0877,0.0816,10350000,11000000,637,52,585
+prima-mascotas/bogota/chico-navarra,barrio,bogota/chico-navarra,Chicó Navarra,,-0.0912,0.1095,5850000,6000000,274,30,244
+prima-mascotas/bogota/el-nogal,barrio,bogota/el-nogal,El Nogal,,-0.0917,0.0898,6524500,9000000,334,30,304
+prima-mascotas/bogota/santa-barbara,barrio,bogota/santa-barbara,Santa Barbara,,-0.0982,0.0889,4500000,4600000,619,55,564
+prima-mascotas/bogota/bella-suiza,barrio,bogota/bella-suiza,Bella Suiza,,-0.1019,0.1058,5028850,3975000,208,22,186
+prima-mascotas/bogota/rosales,barrio,bogota/rosales,Rosales,,-0.1220,0.2667,10000000,10800000,165,44,121
+prima-mascotas/bogota/el-redil,barrio,bogota/el-redil,El Redil,,-0.1250,0.2390,1100000,1400000,205,49,156
+prima-mascotas/bogota/pasadena,barrio,bogota/pasadena,Pasadena,,-0.1372,0.1304,3106200,3250000,207,27,180
+prima-mascotas/bogota/teusaquillo,barrio,bogota/teusaquillo,Teusaquillo,,-0.1500,0.1207,1951000,2399950,232,28,204
+prima-mascotas/bogota/fontibon,barrio,bogota/fontibon,Fontibon,,-0.1534,0.1303,1530000,1535000,399,52,347
+prima-mascotas/bogota/centro-internacional,barrio,bogota/centro-internacional,Centro Internacional,,-0.1555,0.0815,2325000,2400000,270,22,248
+prima-mascotas/bogota/barrios-unidos,barrio,bogota/barrios-unidos,Barrios Unidos,,-0.1781,0.3348,1500000,2000000,221,74,147
+prima-mascotas/bogota/mirandela,barrio,bogota/mirandela,Mirandela,,-0.1801,0.2308,1380000,1725000,78,18,60
+prima-mascotas/bogota/cedritos,barrio,bogota/cedritos,Cedritos,,-0.2391,0.1248,2500000,2685000,745,93,652
+prima-mascotas/bogota/santa-barbara-central,barrio,bogota/santa-barbara-central,Santa Barbara Central,,-0.2551,0.1518,4099998,5000000,224,34,190
+prima-mascotas/bogota/antiguo-country,barrio,bogota/antiguo-country,Antiguo Country,,-0.3333,0.1163,4450000,5200000,172,20,152
+prima-mascotas/bogota/usaquen,barrio,bogota/usaquen,Usaquen,,-0.3492,0.2087,3710000,5400000,230,48,182

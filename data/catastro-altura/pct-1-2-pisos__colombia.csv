@@ -1,0 +1,772 @@
+lugar,nivel,metrica,segmento,periodo,valor,n,fuente
+Colombia,pais,pct-1-2-pisos,,2026,99.55,770,UAECD/IGAC
+Mahates,dentro de Colombia,pct-1-2-pisos,,2026,100,5340,UAECD/IGAC
+Santa Catalina,dentro de Colombia,pct-1-2-pisos,,2026,100,3105,UAECD/IGAC
+San Pedro de Cartago,dentro de Colombia,pct-1-2-pisos,,2026,100,261,UAECD/IGAC
+Cubará,dentro de Colombia,pct-1-2-pisos,,2026,100,995,UAECD/IGAC
+Iza,dentro de Colombia,pct-1-2-pisos,,2026,100,556,UAECD/IGAC
+Gualmatán,dentro de Colombia,pct-1-2-pisos,,2026,100,590,UAECD/IGAC
+La Unión,dentro de Colombia,pct-1-2-pisos,,2026,100,1635,UAECD/IGAC
+Valencia,dentro de Colombia,pct-1-2-pisos,,2026,100,6036,UAECD/IGAC
+Concordia,dentro de Colombia,pct-1-2-pisos,,2026,100,2840,UAECD/IGAC
+Cicuco,dentro de Colombia,pct-1-2-pisos,,2026,100,3079,UAECD/IGAC
+Bajo Baudó,dentro de Colombia,pct-1-2-pisos,,2026,100,479,UAECD/IGAC
+Elías,dentro de Colombia,pct-1-2-pisos,,2026,100,613,UAECD/IGAC
+San Sebastián de Buenavista,dentro de Colombia,pct-1-2-pisos,,2026,100,4499,UAECD/IGAC
+Monguí,dentro de Colombia,pct-1-2-pisos,,2026,100,851,UAECD/IGAC
+Río Quito,dentro de Colombia,pct-1-2-pisos,,2026,100,419,UAECD/IGAC
+Unguía,dentro de Colombia,pct-1-2-pisos,,2026,100,1034,UAECD/IGAC
+Becerril,dentro de Colombia,pct-1-2-pisos,,2026,100,4328,UAECD/IGAC
+Topaipí,dentro de Colombia,pct-1-2-pisos,,2026,100,388,UAECD/IGAC
+Pijiño del Carmen,dentro de Colombia,pct-1-2-pisos,,2026,100,2548,UAECD/IGAC
+Cabuyaro,dentro de Colombia,pct-1-2-pisos,,2026,100,851,UAECD/IGAC
+El Roble,dentro de Colombia,pct-1-2-pisos,,2026,100,1825,UAECD/IGAC
+Coper,dentro de Colombia,pct-1-2-pisos,,2026,100,260,UAECD/IGAC
+Pisba,dentro de Colombia,pct-1-2-pisos,,2026,100,232,UAECD/IGAC
+Belén de Los Andaquíes,dentro de Colombia,pct-1-2-pisos,,2026,100,2254,UAECD/IGAC
+Lejanías,dentro de Colombia,pct-1-2-pisos,,2026,100,2020,UAECD/IGAC
+Albania,dentro de Colombia,pct-1-2-pisos,,2026,100,255,UAECD/IGAC
+San Fernando,dentro de Colombia,pct-1-2-pisos,,2026,100,1297,UAECD/IGAC
+Ayapel,dentro de Colombia,pct-1-2-pisos,,2026,100,9114,UAECD/IGAC
+Murillo,dentro de Colombia,pct-1-2-pisos,,2026,100,1108,UAECD/IGAC
+El Cantón del San Pablo,dentro de Colombia,pct-1-2-pisos,,2026,100,307,UAECD/IGAC
+Nóvita,dentro de Colombia,pct-1-2-pisos,,2026,100,302,UAECD/IGAC
+El Castillo,dentro de Colombia,pct-1-2-pisos,,2026,100,1919,UAECD/IGAC
+San Carlos de Guaroa,dentro de Colombia,pct-1-2-pisos,,2026,100,1570,UAECD/IGAC
+Contadero,dentro de Colombia,pct-1-2-pisos,,2026,100,254,UAECD/IGAC
+Galeras,dentro de Colombia,pct-1-2-pisos,,2026,100,4688,UAECD/IGAC
+La Gloria,dentro de Colombia,pct-1-2-pisos,,2026,100,4089,UAECD/IGAC
+Bagadó,dentro de Colombia,pct-1-2-pisos,,2026,100,444,UAECD/IGAC
+Providencia,dentro de Colombia,pct-1-2-pisos,,2026,100,292,UAECD/IGAC
+Usiacurí,dentro de Colombia,pct-1-2-pisos,,2026,100,2986,UAECD/IGAC
+Chinavita,dentro de Colombia,pct-1-2-pisos,,2026,100,474,UAECD/IGAC
+Pedraza,dentro de Colombia,pct-1-2-pisos,,2026,100,2218,UAECD/IGAC
+El Rosario,dentro de Colombia,pct-1-2-pisos,,2026,100,441,UAECD/IGAC
+San Pedro,dentro de Colombia,pct-1-2-pisos,,2026,100,4622,UAECD/IGAC
+Cantagallo,dentro de Colombia,pct-1-2-pisos,,2026,100,1431,UAECD/IGAC
+Córdoba,dentro de Colombia,pct-1-2-pisos,,2026,100,810,UAECD/IGAC
+Jambaló,dentro de Colombia,pct-1-2-pisos,,2026,100,313,UAECD/IGAC
+Barranca de Upía,dentro de Colombia,pct-1-2-pisos,,2026,100,1834,UAECD/IGAC
+Tangua,dentro de Colombia,pct-1-2-pisos,,2026,100,763,UAECD/IGAC
+Taraira,dentro de Colombia,pct-1-2-pisos,,2026,100,227,UAECD/IGAC
+Guataquí,dentro de Colombia,pct-1-2-pisos,,2026,100,721,UAECD/IGAC
+Villavieja,dentro de Colombia,pct-1-2-pisos,,2026,100,2968,UAECD/IGAC
+La Jagua del Pilar,dentro de Colombia,pct-1-2-pisos,,2026,100,612,UAECD/IGAC
+Mapiripán,dentro de Colombia,pct-1-2-pisos,,2026,100,1915,UAECD/IGAC
+Ancuya,dentro de Colombia,pct-1-2-pisos,,2026,100,572,UAECD/IGAC
+Los Santos,dentro de Colombia,pct-1-2-pisos,,2026,100,357,UAECD/IGAC
+Coloso,dentro de Colombia,pct-1-2-pisos,,2026,100,743,UAECD/IGAC
+Suárez,dentro de Colombia,pct-1-2-pisos,,2026,100,772,UAECD/IGAC
+Ulloa,dentro de Colombia,pct-1-2-pisos,,2026,100,922,UAECD/IGAC
+Regidor,dentro de Colombia,pct-1-2-pisos,,2026,100,1143,UAECD/IGAC
+Labranzagrande,dentro de Colombia,pct-1-2-pisos,,2026,100,352,UAECD/IGAC
+González,dentro de Colombia,pct-1-2-pisos,,2026,100,600,UAECD/IGAC
+Paicol,dentro de Colombia,pct-1-2-pisos,,2026,100,859,UAECD/IGAC
+Santa Bárbara de Pinto,dentro de Colombia,pct-1-2-pisos,,2026,100,2203,UAECD/IGAC
+Olaya Herrera,dentro de Colombia,pct-1-2-pisos,,2026,100,908,UAECD/IGAC
+Ospina,dentro de Colombia,pct-1-2-pisos,,2026,100,374,UAECD/IGAC
+Carurú,dentro de Colombia,pct-1-2-pisos,,2026,100,300,UAECD/IGAC
+San Jacinto del Cauca,dentro de Colombia,pct-1-2-pisos,,2026,100,1304,UAECD/IGAC
+Algarrobo,dentro de Colombia,pct-1-2-pisos,,2026,100,1847,UAECD/IGAC
+Aldana,dentro de Colombia,pct-1-2-pisos,,2026,100,307,UAECD/IGAC
+Buenavista,dentro de Colombia,pct-1-2-pisos,,2026,100,2803,UAECD/IGAC
+San Benito Abad,dentro de Colombia,pct-1-2-pisos,,2026,100,3447,UAECD/IGAC
+Bahía Solano,dentro de Colombia,pct-1-2-pisos,,2026,100,895,UAECD/IGAC
+San Juan de Arama,dentro de Colombia,pct-1-2-pisos,,2026,100,1915,UAECD/IGAC
+Piedras,dentro de Colombia,pct-1-2-pisos,,2026,100,1127,UAECD/IGAC
+Nunchía,dentro de Colombia,pct-1-2-pisos,,2026,100,1140,UAECD/IGAC
+Sabanalarga,dentro de Colombia,pct-1-2-pisos,,2026,100,703,UAECD/IGAC
+Sotaquirá,dentro de Colombia,pct-1-2-pisos,,2026,100,416,UAECD/IGAC
+San Carlos,dentro de Colombia,pct-1-2-pisos,,2026,100,2394,UAECD/IGAC
+Urumita,dentro de Colombia,pct-1-2-pisos,,2026,100,2876,UAECD/IGAC
+San Zenón,dentro de Colombia,pct-1-2-pisos,,2026,100,1265,UAECD/IGAC
+San Juanito,dentro de Colombia,pct-1-2-pisos,,2026,100,269,UAECD/IGAC
+El Guacamayo,dentro de Colombia,pct-1-2-pisos,,2026,100,205,UAECD/IGAC
+Margarita,dentro de Colombia,pct-1-2-pisos,,2026,100,2571,UAECD/IGAC
+Pinillos,dentro de Colombia,pct-1-2-pisos,,2026,100,2107,UAECD/IGAC
+Astrea,dentro de Colombia,pct-1-2-pisos,,2026,100,5088,UAECD/IGAC
+Beltrán,dentro de Colombia,pct-1-2-pisos,,2026,100,402,UAECD/IGAC
+Lloró,dentro de Colombia,pct-1-2-pisos,,2026,100,713,UAECD/IGAC
+Achí,dentro de Colombia,pct-1-2-pisos,,2026,100,2855,UAECD/IGAC
+Guamal,dentro de Colombia,pct-1-2-pisos,,2026,100,4698,UAECD/IGAC
+Salamina,dentro de Colombia,pct-1-2-pisos,,2026,100,3435,UAECD/IGAC
+San Cristóbal,dentro de Colombia,pct-1-2-pisos,,2026,100,2770,UAECD/IGAC
+Puerto Escondido,dentro de Colombia,pct-1-2-pisos,,2026,100,1583,UAECD/IGAC
+Francisco Pizarro,dentro de Colombia,pct-1-2-pisos,,2026,100,629,UAECD/IGAC
+Coromoro,dentro de Colombia,pct-1-2-pisos,,2026,100,338,UAECD/IGAC
+Valle de San Juan,dentro de Colombia,pct-1-2-pisos,,2026,100,796,UAECD/IGAC
+Polonuevo,dentro de Colombia,pct-1-2-pisos,,2026,100,4504,UAECD/IGAC
+Boyacá,dentro de Colombia,pct-1-2-pisos,,2026,100,214,UAECD/IGAC
+Remolino,dentro de Colombia,pct-1-2-pisos,,2026,100,2159,UAECD/IGAC
+Labateca,dentro de Colombia,pct-1-2-pisos,,2026,100,503,UAECD/IGAC
+Roncesvalles,dentro de Colombia,pct-1-2-pisos,,2026,100,863,UAECD/IGAC
+Talaigua Nuevo,dentro de Colombia,pct-1-2-pisos,,2026,100,1327,UAECD/IGAC
+El Copey,dentro de Colombia,pct-1-2-pisos,,2026,100,4000,UAECD/IGAC
+San Bernardo del Viento,dentro de Colombia,pct-1-2-pisos,,2026,100,3435,UAECD/IGAC
+San Bernardo,dentro de Colombia,pct-1-2-pisos,,2026,100,379,UAECD/IGAC
+Tolú Viejo,dentro de Colombia,pct-1-2-pisos,,2026,100,3636,UAECD/IGAC
+Suan,dentro de Colombia,pct-1-2-pisos,,2026,100,3341,UAECD/IGAC
+Barranco de Loba,dentro de Colombia,pct-1-2-pisos,,2026,100,2644,UAECD/IGAC
+Sotará Paispamba,dentro de Colombia,pct-1-2-pisos,,2026,100,705,UAECD/IGAC
+Tamalameque,dentro de Colombia,pct-1-2-pisos,,2026,100,4002,UAECD/IGAC
+Teruel,dentro de Colombia,pct-1-2-pisos,,2026,100,1182,UAECD/IGAC
+Mosquera,dentro de Colombia,pct-1-2-pisos,,2026,100,261,UAECD/IGAC
+Chimá,dentro de Colombia,pct-1-2-pisos,,2026,100,303,UAECD/IGAC
+Guapotá,dentro de Colombia,pct-1-2-pisos,,2026,100,212,UAECD/IGAC
+Hato Corozal,dentro de Colombia,pct-1-2-pisos,,2026,100,2353,UAECD/IGAC
+Cerinza,dentro de Colombia,pct-1-2-pisos,,2026,100,397,UAECD/IGAC
+La Sierra,dentro de Colombia,pct-1-2-pisos,,2026,100,349,UAECD/IGAC
+Uribia,dentro de Colombia,pct-1-2-pisos,,2026,100,1846,UAECD/IGAC
+Tenerife,dentro de Colombia,pct-1-2-pisos,,2026,100,2819,UAECD/IGAC
+San Luis de Palenque,dentro de Colombia,pct-1-2-pisos,,2026,100,541,UAECD/IGAC
+Altos del Rosario,dentro de Colombia,pct-1-2-pisos,,2026,100,247,UAECD/IGAC
+Saboyá,dentro de Colombia,pct-1-2-pisos,,2026,100,322,UAECD/IGAC
+Chalán,dentro de Colombia,pct-1-2-pisos,,2026,100,258,UAECD/IGAC
+Hatillo de Loba,dentro de Colombia,pct-1-2-pisos,,2026,100,2205,UAECD/IGAC
+Caldono,dentro de Colombia,pct-1-2-pisos,,2026,100,804,UAECD/IGAC
+Villa Caro,dentro de Colombia,pct-1-2-pisos,,2026,100,400,UAECD/IGAC
+Dolores,dentro de Colombia,pct-1-2-pisos,,2026,100,2063,UAECD/IGAC
+El Guamo,dentro de Colombia,pct-1-2-pisos,,2026,100,1349,UAECD/IGAC
+Mercaderes,dentro de Colombia,pct-1-2-pisos,,2026,100,1930,UAECD/IGAC
+Villanueva,dentro de Colombia,pct-1-2-pisos,,2026,100,5243,UAECD/IGAC
+Imués,dentro de Colombia,pct-1-2-pisos,,2026,100,293,UAECD/IGAC
+Candelaria,dentro de Colombia,pct-1-2-pisos,,2026,100,4885,UAECD/IGAC
+Ponedera,dentro de Colombia,pct-1-2-pisos,,2026,100,4997,UAECD/IGAC
+Arroyohondo,dentro de Colombia,pct-1-2-pisos,,2026,100,1602,UAECD/IGAC
+Chimá,dentro de Colombia,pct-1-2-pisos,,2026,100,1581,UAECD/IGAC
+Chibolo,dentro de Colombia,pct-1-2-pisos,,2026,100,4388,UAECD/IGAC
+El Piñón,dentro de Colombia,pct-1-2-pisos,,2026,100,3179,UAECD/IGAC
+Consacá,dentro de Colombia,pct-1-2-pisos,,2026,100,842,UAECD/IGAC
+Coello,dentro de Colombia,pct-1-2-pisos,,2026,100,1396,UAECD/IGAC
+Ortega,dentro de Colombia,pct-1-2-pisos,,2026,100,3481,UAECD/IGAC
+Puerto Rondón,dentro de Colombia,pct-1-2-pisos,,2026,100,364,UAECD/IGAC
+Tiquisio,dentro de Colombia,pct-1-2-pisos,,2026,100,3326,UAECD/IGAC
+Canalete,dentro de Colombia,pct-1-2-pisos,,2026,100,1318,UAECD/IGAC
+San Pelayo,dentro de Colombia,pct-1-2-pisos,,2026,100,3357,UAECD/IGAC
+Íquira,dentro de Colombia,pct-1-2-pisos,,2026,100,1292,UAECD/IGAC
+Cerro de San Antonio,dentro de Colombia,pct-1-2-pisos,,2026,100,2248,UAECD/IGAC
+Colón,dentro de Colombia,pct-1-2-pisos,,2026,100,338,UAECD/IGAC
+Cácota,dentro de Colombia,pct-1-2-pisos,,2026,100,256,UAECD/IGAC
+Zambrano,dentro de Colombia,pct-1-2-pisos,,2026,100,1650,UAECD/IGAC
+Sabanas de San Ángel,dentro de Colombia,pct-1-2-pisos,,2026,100,2330,UAECD/IGAC
+Zapayán,dentro de Colombia,pct-1-2-pisos,,2026,100,888,UAECD/IGAC
+Herrán,dentro de Colombia,pct-1-2-pisos,,2026,100,289,UAECD/IGAC
+Morroa,dentro de Colombia,pct-1-2-pisos,,2026,100,3329,UAECD/IGAC
+Alpujarra,dentro de Colombia,pct-1-2-pisos,,2026,100,1961,UAECD/IGAC
+Cravo Norte,dentro de Colombia,pct-1-2-pisos,,2026,100,213,UAECD/IGAC
+Clemencia,dentro de Colombia,pct-1-2-pisos,,2026,100,2535,UAECD/IGAC
+San Sebastián,dentro de Colombia,pct-1-2-pisos,,2026,100,940,UAECD/IGAC
+La Esperanza,dentro de Colombia,pct-1-2-pisos,,2026,100,654,UAECD/IGAC
+El Peñón,dentro de Colombia,pct-1-2-pisos,,2026,100,1397,UAECD/IGAC
+San Andrés Sotavento,dentro de Colombia,pct-1-2-pisos,,2026,100,1873,UAECD/IGAC
+Unión Panamericana,dentro de Colombia,pct-1-2-pisos,,2026,100,396,UAECD/IGAC
+Caimito,dentro de Colombia,pct-1-2-pisos,,2026,100,3465,UAECD/IGAC
+Los Palmitos,dentro de Colombia,pct-1-2-pisos,,2026,100,3532,UAECD/IGAC
+Majagual,dentro de Colombia,pct-1-2-pisos,,2026,100,3364,UAECD/IGAC
+Ciénaga de Oro,dentro de Colombia,pct-1-2-pisos,,2026,99.99,8643,UAECD/IGAC
+Palmar de Varela,dentro de Colombia,pct-1-2-pisos,,2026,99.99,7878,UAECD/IGAC
+Pelaya,dentro de Colombia,pct-1-2-pisos,,2026,99.99,6919,UAECD/IGAC
+Nueva Granada,dentro de Colombia,pct-1-2-pisos,,2026,99.98,4926,UAECD/IGAC
+Zona Bananera,dentro de Colombia,pct-1-2-pisos,,2026,99.98,12261,UAECD/IGAC
+Puebloviejo,dentro de Colombia,pct-1-2-pisos,,2026,99.98,4405,UAECD/IGAC
+Manatí,dentro de Colombia,pct-1-2-pisos,,2026,99.98,5743,UAECD/IGAC
+San Onofre,dentro de Colombia,pct-1-2-pisos,,2026,99.98,11298,UAECD/IGAC
+Curumaní,dentro de Colombia,pct-1-2-pisos,,2026,99.98,8900,UAECD/IGAC
+Lérida,dentro de Colombia,pct-1-2-pisos,,2026,99.98,9812,UAECD/IGAC
+Villanueva,dentro de Colombia,pct-1-2-pisos,,2026,99.97,3276,UAECD/IGAC
+Puerto Wilches,dentro de Colombia,pct-1-2-pisos,,2026,99.97,7332,UAECD/IGAC
+Buenavista,dentro de Colombia,pct-1-2-pisos,,2026,99.97,3677,UAECD/IGAC
+El Paso,dentro de Colombia,pct-1-2-pisos,,2026,99.97,10924,UAECD/IGAC
+Sampués,dentro de Colombia,pct-1-2-pisos,,2026,99.97,6085,UAECD/IGAC
+Chimichagua,dentro de Colombia,pct-1-2-pisos,,2026,99.97,7516,UAECD/IGAC
+San Martín de Loba,dentro de Colombia,pct-1-2-pisos,,2026,99.96,2563,UAECD/IGAC
+Bojayá,dentro de Colombia,pct-1-2-pisos,,2026,99.96,2361,UAECD/IGAC
+Pueblo Bello,dentro de Colombia,pct-1-2-pisos,,2026,99.96,2256,UAECD/IGAC
+Purísima de La Concepción,dentro de Colombia,pct-1-2-pisos,,2026,99.96,2548,UAECD/IGAC
+San Juan Nepomuceno,dentro de Colombia,pct-1-2-pisos,,2026,99.96,10207,UAECD/IGAC
+Tuchín,dentro de Colombia,pct-1-2-pisos,,2026,99.95,1985,UAECD/IGAC
+Agustín Codazzi,dentro de Colombia,pct-1-2-pisos,,2026,99.95,16029,UAECD/IGAC
+Pivijay,dentro de Colombia,pct-1-2-pisos,,2026,99.95,9149,UAECD/IGAC
+San Luis de Sincé,dentro de Colombia,pct-1-2-pisos,,2026,99.95,7418,UAECD/IGAC
+Campo de La Cruz,dentro de Colombia,pct-1-2-pisos,,2026,99.95,8114,UAECD/IGAC
+San José de Uré,dentro de Colombia,pct-1-2-pisos,,2026,99.95,2065,UAECD/IGAC
+Luruaco,dentro de Colombia,pct-1-2-pisos,,2026,99.95,6626,UAECD/IGAC
+Tello,dentro de Colombia,pct-1-2-pisos,,2026,99.95,2202,UAECD/IGAC
+Santa Lucía,dentro de Colombia,pct-1-2-pisos,,2026,99.95,4252,UAECD/IGAC
+Aracataca,dentro de Colombia,pct-1-2-pisos,,2026,99.95,5506,UAECD/IGAC
+San Marcos,dentro de Colombia,pct-1-2-pisos,,2026,99.95,11687,UAECD/IGAC
+El Retorno,dentro de Colombia,pct-1-2-pisos,,2026,99.95,2009,UAECD/IGAC
+Soplaviento,dentro de Colombia,pct-1-2-pisos,,2026,99.95,2083,UAECD/IGAC
+Baraya,dentro de Colombia,pct-1-2-pisos,,2026,99.94,1671,UAECD/IGAC
+Pailitas,dentro de Colombia,pct-1-2-pisos,,2026,99.94,5065,UAECD/IGAC
+Acandí,dentro de Colombia,pct-1-2-pisos,,2026,99.94,3421,UAECD/IGAC
+Río Viejo,dentro de Colombia,pct-1-2-pisos,,2026,99.94,1737,UAECD/IGAC
+Guadalupe,dentro de Colombia,pct-1-2-pisos,,2026,99.94,1818,UAECD/IGAC
+Puerto Rico,dentro de Colombia,pct-1-2-pisos,,2026,99.94,1617,UAECD/IGAC
+Morales,dentro de Colombia,pct-1-2-pisos,,2026,99.93,2785,UAECD/IGAC
+El Molino,dentro de Colombia,pct-1-2-pisos,,2026,99.93,1475,UAECD/IGAC
+Tesalia,dentro de Colombia,pct-1-2-pisos,,2026,99.93,2974,UAECD/IGAC
+Momil,dentro de Colombia,pct-1-2-pisos,,2026,99.93,2702,UAECD/IGAC
+Orocué,dentro de Colombia,pct-1-2-pisos,,2026,99.93,1413,UAECD/IGAC
+Natagaima,dentro de Colombia,pct-1-2-pisos,,2026,99.93,5596,UAECD/IGAC
+Sitionuevo,dentro de Colombia,pct-1-2-pisos,,2026,99.93,4050,UAECD/IGAC
+San Martín,dentro de Colombia,pct-1-2-pisos,,2026,99.93,5356,UAECD/IGAC
+Pueblo Nuevo,dentro de Colombia,pct-1-2-pisos,,2026,99.92,5316,UAECD/IGAC
+Arenal,dentro de Colombia,pct-1-2-pisos,,2026,99.92,1251,UAECD/IGAC
+Santa Rosalía,dentro de Colombia,pct-1-2-pisos,,2026,99.92,1197,UAECD/IGAC
+Durania,dentro de Colombia,pct-1-2-pisos,,2026,99.92,1281,UAECD/IGAC
+Manaure,dentro de Colombia,pct-1-2-pisos,,2026,99.92,2547,UAECD/IGAC
+Uribe,dentro de Colombia,pct-1-2-pisos,,2026,99.92,1254,UAECD/IGAC
+San Luis,dentro de Colombia,pct-1-2-pisos,,2026,99.92,3682,UAECD/IGAC
+Guamo,dentro de Colombia,pct-1-2-pisos,,2026,99.91,7821,UAECD/IGAC
+Valparaíso,dentro de Colombia,pct-1-2-pisos,,2026,99.91,1067,UAECD/IGAC
+Albania,dentro de Colombia,pct-1-2-pisos,,2026,99.91,3348,UAECD/IGAC
+La Montañita,dentro de Colombia,pct-1-2-pisos,,2026,99.91,1174,UAECD/IGAC
+El Dorado,dentro de Colombia,pct-1-2-pisos,,2026,99.91,1075,UAECD/IGAC
+Repelón,dentro de Colombia,pct-1-2-pisos,,2026,99.91,3353,UAECD/IGAC
+Prado,dentro de Colombia,pct-1-2-pisos,,2026,99.91,2187,UAECD/IGAC
+Los Córdobas,dentro de Colombia,pct-1-2-pisos,,2026,99.91,1174,UAECD/IGAC
+San Estanislao,dentro de Colombia,pct-1-2-pisos,,2026,99.9,2007,UAECD/IGAC
+Hobo,dentro de Colombia,pct-1-2-pisos,,2026,99.9,1953,UAECD/IGAC
+Palmito,dentro de Colombia,pct-1-2-pisos,,2026,99.9,1012,UAECD/IGAC
+Moñitos,dentro de Colombia,pct-1-2-pisos,,2026,99.9,2000,UAECD/IGAC
+Coyaima,dentro de Colombia,pct-1-2-pisos,,2026,99.9,1986,UAECD/IGAC
+San Francisco,dentro de Colombia,pct-1-2-pisos,,2026,99.9,988,UAECD/IGAC
+Silvia,dentro de Colombia,pct-1-2-pisos,,2026,99.9,2910,UAECD/IGAC
+Distracción,dentro de Colombia,pct-1-2-pisos,,2026,99.9,3076,UAECD/IGAC
+Miraflores,dentro de Colombia,pct-1-2-pisos,,2026,99.9,983,UAECD/IGAC
+Riosucio,dentro de Colombia,pct-1-2-pisos,,2026,99.9,2880,UAECD/IGAC
+Solano,dentro de Colombia,pct-1-2-pisos,,2026,99.9,1041,UAECD/IGAC
+Mompós,dentro de Colombia,pct-1-2-pisos,,2026,99.89,14134,UAECD/IGAC
+Santo Tomás,dentro de Colombia,pct-1-2-pisos,,2026,99.89,8080,UAECD/IGAC
+Sabana de Torres,dentro de Colombia,pct-1-2-pisos,,2026,99.89,5486,UAECD/IGAC
+Altamira,dentro de Colombia,pct-1-2-pisos,,2026,99.89,938,UAECD/IGAC
+Guamal,dentro de Colombia,pct-1-2-pisos,,2026,99.89,2719,UAECD/IGAC
+El Tablón de Gómez,dentro de Colombia,pct-1-2-pisos,,2026,99.89,910,UAECD/IGAC
+Vistahermosa,dentro de Colombia,pct-1-2-pisos,,2026,99.89,6378,UAECD/IGAC
+Turbaná,dentro de Colombia,pct-1-2-pisos,,2026,99.88,3369,UAECD/IGAC
+El Doncello,dentro de Colombia,pct-1-2-pisos,,2026,99.88,4812,UAECD/IGAC
+Colón,dentro de Colombia,pct-1-2-pisos,,2026,99.88,810,UAECD/IGAC
+La Tola,dentro de Colombia,pct-1-2-pisos,,2026,99.88,837,UAECD/IGAC
+Arjona,dentro de Colombia,pct-1-2-pisos,,2026,99.88,16046,UAECD/IGAC
+Milán,dentro de Colombia,pct-1-2-pisos,,2026,99.88,803,UAECD/IGAC
+San Juan de Betulia,dentro de Colombia,pct-1-2-pisos,,2026,99.88,2457,UAECD/IGAC
+Santa Ana,dentro de Colombia,pct-1-2-pisos,,2026,99.88,4239,UAECD/IGAC
+Cotorra,dentro de Colombia,pct-1-2-pisos,,2026,99.88,1731,UAECD/IGAC
+Montecristo,dentro de Colombia,pct-1-2-pisos,,2026,99.88,1717,UAECD/IGAC
+Trinidad,dentro de Colombia,pct-1-2-pisos,,2026,99.87,2365,UAECD/IGAC
+Sabanagrande,dentro de Colombia,pct-1-2-pisos,,2026,99.87,6711,UAECD/IGAC
+Los Andes,dentro de Colombia,pct-1-2-pisos,,2026,99.87,756,UAECD/IGAC
+El Retén,dentro de Colombia,pct-1-2-pisos,,2026,99.87,1521,UAECD/IGAC
+Santa Rosa,dentro de Colombia,pct-1-2-pisos,,2026,99.87,3882,UAECD/IGAC
+Venadillo,dentro de Colombia,pct-1-2-pisos,,2026,99.87,5563,UAECD/IGAC
+Tarqui,dentro de Colombia,pct-1-2-pisos,,2026,99.87,2969,UAECD/IGAC
+Puerres,dentro de Colombia,pct-1-2-pisos,,2026,99.87,754,UAECD/IGAC
+Nátaga,dentro de Colombia,pct-1-2-pisos,,2026,99.86,690,UAECD/IGAC
+La Macarena,dentro de Colombia,pct-1-2-pisos,,2026,99.86,1469,UAECD/IGAC
+Ovejas,dentro de Colombia,pct-1-2-pisos,,2026,99.86,7016,UAECD/IGAC
+Sucre,dentro de Colombia,pct-1-2-pisos,,2026,99.86,2191,UAECD/IGAC
+Santiago,dentro de Colombia,pct-1-2-pisos,,2026,99.86,698,UAECD/IGAC
+Siachoque,dentro de Colombia,pct-1-2-pisos,,2026,99.85,675,UAECD/IGAC
+Medio San Juan,dentro de Colombia,pct-1-2-pisos,,2026,99.85,658,UAECD/IGAC
+Ambalema,dentro de Colombia,pct-1-2-pisos,,2026,99.85,2012,UAECD/IGAC
+Sucre,dentro de Colombia,pct-1-2-pisos,,2026,99.84,640,UAECD/IGAC
+Villanueva,dentro de Colombia,pct-1-2-pisos,,2026,99.84,617,UAECD/IGAC
+La Primavera,dentro de Colombia,pct-1-2-pisos,,2026,99.84,3164,UAECD/IGAC
+Rosas,dentro de Colombia,pct-1-2-pisos,,2026,99.84,634,UAECD/IGAC
+Policarpa,dentro de Colombia,pct-1-2-pisos,,2026,99.83,599,UAECD/IGAC
+Palocabildo,dentro de Colombia,pct-1-2-pisos,,2026,99.83,1197,UAECD/IGAC
+Pinchote,dentro de Colombia,pct-1-2-pisos,,2026,99.83,577,UAECD/IGAC
+Villahermosa,dentro de Colombia,pct-1-2-pisos,,2026,99.83,1151,UAECD/IGAC
+Plato,dentro de Colombia,pct-1-2-pisos,,2026,99.82,13035,UAECD/IGAC
+Chita,dentro de Colombia,pct-1-2-pisos,,2026,99.82,1122,UAECD/IGAC
+Pore,dentro de Colombia,pct-1-2-pisos,,2026,99.82,1622,UAECD/IGAC
+San Bernardo,dentro de Colombia,pct-1-2-pisos,,2026,99.82,1141,UAECD/IGAC
+Silos,dentro de Colombia,pct-1-2-pisos,,2026,99.82,546,UAECD/IGAC
+La Llanada,dentro de Colombia,pct-1-2-pisos,,2026,99.82,551,UAECD/IGAC
+Cereté,dentro de Colombia,pct-1-2-pisos,,2026,99.82,13674,UAECD/IGAC
+Puerto Rico,dentro de Colombia,pct-1-2-pisos,,2026,99.82,6509,UAECD/IGAC
+Santa María,dentro de Colombia,pct-1-2-pisos,,2026,99.81,1033,UAECD/IGAC
+Salazar,dentro de Colombia,pct-1-2-pisos,,2026,99.81,2082,UAECD/IGAC
+Corozal,dentro de Colombia,pct-1-2-pisos,,2026,99.81,15637,UAECD/IGAC
+Yacuanquer,dentro de Colombia,pct-1-2-pisos,,2026,99.81,539,UAECD/IGAC
+Gramalote,dentro de Colombia,pct-1-2-pisos,,2026,99.81,2089,UAECD/IGAC
+Atrato,dentro de Colombia,pct-1-2-pisos,,2026,99.8,501,UAECD/IGAC
+Ariguaní,dentro de Colombia,pct-1-2-pisos,,2026,99.8,6523,UAECD/IGAC
+San Cayetano,dentro de Colombia,pct-1-2-pisos,,2026,99.8,2942,UAECD/IGAC
+Hatonuevo,dentro de Colombia,pct-1-2-pisos,,2026,99.8,3007,UAECD/IGAC
+San Pedro,dentro de Colombia,pct-1-2-pisos,,2026,99.79,3355,UAECD/IGAC
+La Vega,dentro de Colombia,pct-1-2-pisos,,2026,99.79,957,UAECD/IGAC
+San Alberto,dentro de Colombia,pct-1-2-pisos,,2026,99.79,6110,UAECD/IGAC
+Fuente de Oro,dentro de Colombia,pct-1-2-pisos,,2026,99.79,3282,UAECD/IGAC
+Puerto Carreño,dentro de Colombia,pct-1-2-pisos,,2026,99.79,9159,UAECD/IGAC
+Puerto Parra,dentro de Colombia,pct-1-2-pisos,,2026,99.79,932,UAECD/IGAC
+San Vicente del Caguán,dentro de Colombia,pct-1-2-pisos,,2026,99.79,7306,UAECD/IGAC
+Gamarra,dentro de Colombia,pct-1-2-pisos,,2026,99.78,2724,UAECD/IGAC
+Albania,dentro de Colombia,pct-1-2-pisos,,2026,99.78,925,UAECD/IGAC
+Palermo,dentro de Colombia,pct-1-2-pisos,,2026,99.78,9746,UAECD/IGAC
+Caparrapí,dentro de Colombia,pct-1-2-pisos,,2026,99.78,1373,UAECD/IGAC
+Barbacoas,dentro de Colombia,pct-1-2-pisos,,2026,99.78,902,UAECD/IGAC
+Arauca,dentro de Colombia,pct-1-2-pisos,,2026,99.77,15846,UAECD/IGAC
+Manaure Balcón del Cesar,dentro de Colombia,pct-1-2-pisos,,2026,99.77,3879,UAECD/IGAC
+Guadalupe,dentro de Colombia,pct-1-2-pisos,,2026,99.77,871,UAECD/IGAC
+Campoalegre,dentro de Colombia,pct-1-2-pisos,,2026,99.77,9942,UAECD/IGAC
+Norosí,dentro de Colombia,pct-1-2-pisos,,2026,99.76,836,UAECD/IGAC
+Puerto Santander,dentro de Colombia,pct-1-2-pisos,,2026,99.76,2095,UAECD/IGAC
+Campohermoso,dentro de Colombia,pct-1-2-pisos,,2026,99.76,414,UAECD/IGAC
+Tierralta,dentro de Colombia,pct-1-2-pisos,,2026,99.76,13580,UAECD/IGAC
+El Paujíl,dentro de Colombia,pct-1-2-pisos,,2026,99.76,3295,UAECD/IGAC
+Linares,dentro de Colombia,pct-1-2-pisos,,2026,99.75,816,UAECD/IGAC
+Alvarado,dentro de Colombia,pct-1-2-pisos,,2026,99.74,1944,UAECD/IGAC
+Cunday,dentro de Colombia,pct-1-2-pisos,,2026,99.74,2298,UAECD/IGAC
+San Jacinto,dentro de Colombia,pct-1-2-pisos,,2026,99.74,7383,UAECD/IGAC
+El Playón,dentro de Colombia,pct-1-2-pisos,,2026,99.74,1918,UAECD/IGAC
+Alto Baudó,dentro de Colombia,pct-1-2-pisos,,2026,99.74,384,UAECD/IGAC
+San Luis de Gaceno,dentro de Colombia,pct-1-2-pisos,,2026,99.73,1117,UAECD/IGAC
+Arboledas,dentro de Colombia,pct-1-2-pisos,,2026,99.73,1121,UAECD/IGAC
+Cumbitara,dentro de Colombia,pct-1-2-pisos,,2026,99.73,377,UAECD/IGAC
+Juradó,dentro de Colombia,pct-1-2-pisos,,2026,99.73,364,UAECD/IGAC
+Maní,dentro de Colombia,pct-1-2-pisos,,2026,99.73,3646,UAECD/IGAC
+Barrancas,dentro de Colombia,pct-1-2-pisos,,2026,99.72,5704,UAECD/IGAC
+Falan,dentro de Colombia,pct-1-2-pisos,,2026,99.72,713,UAECD/IGAC
+Floresta,dentro de Colombia,pct-1-2-pisos,,2026,99.72,362,UAECD/IGAC
+Morelia,dentro de Colombia,pct-1-2-pisos,,2026,99.71,690,UAECD/IGAC
+Armero,dentro de Colombia,pct-1-2-pisos,,2026,99.71,3846,UAECD/IGAC
+Saldaña,dentro de Colombia,pct-1-2-pisos,,2026,99.7,3001,UAECD/IGAC
+San Diego,dentro de Colombia,pct-1-2-pisos,,2026,99.7,6581,UAECD/IGAC
+Calamar,dentro de Colombia,pct-1-2-pisos,,2026,99.7,1326,UAECD/IGAC
+Chámeza,dentro de Colombia,pct-1-2-pisos,,2026,99.7,328,UAECD/IGAC
+Calamar,dentro de Colombia,pct-1-2-pisos,,2026,99.7,1677,UAECD/IGAC
+Villanueva,dentro de Colombia,pct-1-2-pisos,,2026,99.69,1929,UAECD/IGAC
+Anzoátegui,dentro de Colombia,pct-1-2-pisos,,2026,99.69,649,UAECD/IGAC
+Barichara,dentro de Colombia,pct-1-2-pisos,,2026,99.69,1945,UAECD/IGAC
+Cumaribo,dentro de Colombia,pct-1-2-pisos,,2026,99.69,2587,UAECD/IGAC
+Argelia,dentro de Colombia,pct-1-2-pisos,,2026,99.69,1306,UAECD/IGAC
+Lourdes,dentro de Colombia,pct-1-2-pisos,,2026,99.68,629,UAECD/IGAC
+Santa María,dentro de Colombia,pct-1-2-pisos,,2026,99.68,618,UAECD/IGAC
+El Peñol,dentro de Colombia,pct-1-2-pisos,,2026,99.68,310,UAECD/IGAC
+El Banco,dentro de Colombia,pct-1-2-pisos,,2026,99.68,12889,UAECD/IGAC
+Mitú,dentro de Colombia,pct-1-2-pisos,,2026,99.67,2410,UAECD/IGAC
+Yaguará,dentro de Colombia,pct-1-2-pisos,,2026,99.67,2989,UAECD/IGAC
+Marulanda,dentro de Colombia,pct-1-2-pisos,,2026,99.67,613,UAECD/IGAC
+Sutatenza,dentro de Colombia,pct-1-2-pisos,,2026,99.67,302,UAECD/IGAC
+Baranoa,dentro de Colombia,pct-1-2-pisos,,2026,99.67,17120,UAECD/IGAC
+Bolívar,dentro de Colombia,pct-1-2-pisos,,2026,99.67,2999,UAECD/IGAC
+San Antonio,dentro de Colombia,pct-1-2-pisos,,2026,99.66,2354,UAECD/IGAC
+Santa Bárbara,dentro de Colombia,pct-1-2-pisos,,2026,99.66,296,UAECD/IGAC
+Lorica,dentro de Colombia,pct-1-2-pisos,,2026,99.66,14325,UAECD/IGAC
+Arboleda,dentro de Colombia,pct-1-2-pisos,,2026,99.66,294,UAECD/IGAC
+Nariño,dentro de Colombia,pct-1-2-pisos,,2026,99.66,584,UAECD/IGAC
+Gámbita,dentro de Colombia,pct-1-2-pisos,,2026,99.65,286,UAECD/IGAC
+Sibundoy,dentro de Colombia,pct-1-2-pisos,,2026,99.64,2236,UAECD/IGAC
+Santa Rosa,dentro de Colombia,pct-1-2-pisos,,2026,99.64,552,UAECD/IGAC
+Bosconia,dentro de Colombia,pct-1-2-pisos,,2026,99.64,10398,UAECD/IGAC
+Guaitarilla,dentro de Colombia,pct-1-2-pisos,,2026,99.63,1071,UAECD/IGAC
+Guacamayas,dentro de Colombia,pct-1-2-pisos,,2026,99.63,270,UAECD/IGAC
+Mongua,dentro de Colombia,pct-1-2-pisos,,2026,99.63,807,UAECD/IGAC
+Útica,dentro de Colombia,pct-1-2-pisos,,2026,99.63,1884,UAECD/IGAC
+Córdoba,dentro de Colombia,pct-1-2-pisos,,2026,99.63,546,UAECD/IGAC
+La Paz,dentro de Colombia,pct-1-2-pisos,,2026,99.63,8024,UAECD/IGAC
+Sativanorte,dentro de Colombia,pct-1-2-pisos,,2026,99.62,526,UAECD/IGAC
+El Zulia,dentro de Colombia,pct-1-2-pisos,,2026,99.62,7927,UAECD/IGAC
+La Jagua de Ibirico,dentro de Colombia,pct-1-2-pisos,,2026,99.62,5829,UAECD/IGAC
+El Tambo,dentro de Colombia,pct-1-2-pisos,,2026,99.62,1307,UAECD/IGAC
+San Lorenzo,dentro de Colombia,pct-1-2-pisos,,2026,99.62,780,UAECD/IGAC
+Sapuyes,dentro de Colombia,pct-1-2-pisos,,2026,99.61,774,UAECD/IGAC
+Ragonvalia,dentro de Colombia,pct-1-2-pisos,,2026,99.61,1031,UAECD/IGAC
+Aipe,dentro de Colombia,pct-1-2-pisos,,2026,99.6,5303,UAECD/IGAC
+Arauquita,dentro de Colombia,pct-1-2-pisos,,2026,99.6,5222,UAECD/IGAC
+San Mateo,dentro de Colombia,pct-1-2-pisos,,2026,99.59,492,UAECD/IGAC
+Toribío,dentro de Colombia,pct-1-2-pisos,,2026,99.59,966,UAECD/IGAC
+Guaranda,dentro de Colombia,pct-1-2-pisos,,2026,99.58,1195,UAECD/IGAC
+Puerto Lleras,dentro de Colombia,pct-1-2-pisos,,2026,99.58,1915,UAECD/IGAC
+Timaná,dentro de Colombia,pct-1-2-pisos,,2026,99.57,3275,UAECD/IGAC
+Páez,dentro de Colombia,pct-1-2-pisos,,2026,99.56,1132,UAECD/IGAC
+Puerto Libertador,dentro de Colombia,pct-1-2-pisos,,2026,99.56,5487,UAECD/IGAC
+Santa Isabel,dentro de Colombia,pct-1-2-pisos,,2026,99.56,689,UAECD/IGAC
+Yotoco,dentro de Colombia,pct-1-2-pisos,,2026,99.55,3336,UAECD/IGAC
+Aguachica,dentro de Colombia,pct-1-2-pisos,,2026,99.55,28940,UAECD/IGAC
+Gutiérrez,dentro de Colombia,pct-1-2-pisos,,2026,99.54,432,UAECD/IGAC
+Chitagá,dentro de Colombia,pct-1-2-pisos,,2026,99.54,1519,UAECD/IGAC
+Tame,dentro de Colombia,pct-1-2-pisos,,2026,99.54,16960,UAECD/IGAC
+Saravena,dentro de Colombia,pct-1-2-pisos,,2026,99.53,17484,UAECD/IGAC
+Sucre,dentro de Colombia,pct-1-2-pisos,,2026,99.53,853,UAECD/IGAC
+San Juan del Cesar,dentro de Colombia,pct-1-2-pisos,,2026,99.52,12837,UAECD/IGAC
+Iles,dentro de Colombia,pct-1-2-pisos,,2026,99.52,621,UAECD/IGAC
+Zapatoca,dentro de Colombia,pct-1-2-pisos,,2026,99.51,3075,UAECD/IGAC
+Ricaurte,dentro de Colombia,pct-1-2-pisos,,2026,99.51,406,UAECD/IGAC
+Villa del Rosario,dentro de Colombia,pct-1-2-pisos,,2026,99.51,31067,UAECD/IGAC
+Panqueba,dentro de Colombia,pct-1-2-pisos,,2026,99.5,200,UAECD/IGAC
+El Charco,dentro de Colombia,pct-1-2-pisos,,2026,99.5,1601,UAECD/IGAC
+Ciénaga,dentro de Colombia,pct-1-2-pisos,,2026,99.49,17197,UAECD/IGAC
+Purificación,dentro de Colombia,pct-1-2-pisos,,2026,99.49,9230,UAECD/IGAC
+Florencia,dentro de Colombia,pct-1-2-pisos,,2026,99.49,583,UAECD/IGAC
+El Carmen de Bolívar,dentro de Colombia,pct-1-2-pisos,,2026,99.49,7886,UAECD/IGAC
+Funes,dentro de Colombia,pct-1-2-pisos,,2026,99.49,585,UAECD/IGAC
+El Calvario,dentro de Colombia,pct-1-2-pisos,,2026,99.47,377,UAECD/IGAC
+Sutamarchán,dentro de Colombia,pct-1-2-pisos,,2026,99.46,556,UAECD/IGAC
+San José del Fragua,dentro de Colombia,pct-1-2-pisos,,2026,99.46,2219,UAECD/IGAC
+Monterrey,dentro de Colombia,pct-1-2-pisos,,2026,99.46,4291,UAECD/IGAC
+Nuquí,dentro de Colombia,pct-1-2-pisos,,2026,99.44,1428,UAECD/IGAC
+Dibulla,dentro de Colombia,pct-1-2-pisos,,2026,99.43,3166,UAECD/IGAC
+Fonseca,dentro de Colombia,pct-1-2-pisos,,2026,99.43,9393,UAECD/IGAC
+Bochalema,dentro de Colombia,pct-1-2-pisos,,2026,99.43,2820,UAECD/IGAC
+Cumbal,dentro de Colombia,pct-1-2-pisos,,2026,99.42,1560,UAECD/IGAC
+Planeta Rica,dentro de Colombia,pct-1-2-pisos,,2026,99.42,13025,UAECD/IGAC
+Oporapa,dentro de Colombia,pct-1-2-pisos,,2026,99.42,1043,UAECD/IGAC
+Vijes,dentro de Colombia,pct-1-2-pisos,,2026,99.42,3432,UAECD/IGAC
+San Pablo,dentro de Colombia,pct-1-2-pisos,,2026,99.42,1202,UAECD/IGAC
+Guachucal,dentro de Colombia,pct-1-2-pisos,,2026,99.41,854,UAECD/IGAC
+Capitanejo,dentro de Colombia,pct-1-2-pisos,,2026,99.41,1528,UAECD/IGAC
+Suaita,dentro de Colombia,pct-1-2-pisos,,2026,99.4,1511,UAECD/IGAC
+Rovira,dentro de Colombia,pct-1-2-pisos,,2026,99.4,5505,UAECD/IGAC
+Puerto Nariño,dentro de Colombia,pct-1-2-pisos,,2026,99.39,661,UAECD/IGAC
+Chinácota,dentro de Colombia,pct-1-2-pisos,,2026,99.38,8714,UAECD/IGAC
+Galán,dentro de Colombia,pct-1-2-pisos,,2026,99.38,484,UAECD/IGAC
+Toca,dentro de Colombia,pct-1-2-pisos,,2026,99.36,1412,UAECD/IGAC
+Pesca,dentro de Colombia,pct-1-2-pisos,,2026,99.34,754,UAECD/IGAC
+Buenos Aires,dentro de Colombia,pct-1-2-pisos,,2026,99.34,1360,UAECD/IGAC
+Tadó,dentro de Colombia,pct-1-2-pisos,,2026,99.34,1981,UAECD/IGAC
+Pachavita,dentro de Colombia,pct-1-2-pisos,,2026,99.34,304,UAECD/IGAC
+Bojacá,dentro de Colombia,pct-1-2-pisos,,2026,99.34,2282,UAECD/IGAC
+Puerto López,dentro de Colombia,pct-1-2-pisos,,2026,99.34,12730,UAECD/IGAC
+Timbiquí,dentro de Colombia,pct-1-2-pisos,,2026,99.33,3713,UAECD/IGAC
+Chinú,dentro de Colombia,pct-1-2-pisos,,2026,99.32,7304,UAECD/IGAC
+Puerto Salgar,dentro de Colombia,pct-1-2-pisos,,2026,99.32,5841,UAECD/IGAC
+Mariquita,dentro de Colombia,pct-1-2-pisos,,2026,99.31,12718,UAECD/IGAC
+Casabianca,dentro de Colombia,pct-1-2-pisos,,2026,99.31,1453,UAECD/IGAC
+Herveo,dentro de Colombia,pct-1-2-pisos,,2026,99.31,1166,UAECD/IGAC
+Páramo,dentro de Colombia,pct-1-2-pisos,,2026,99.3,430,UAECD/IGAC
+Simití,dentro de Colombia,pct-1-2-pisos,,2026,99.29,3516,UAECD/IGAC
+Toledo,dentro de Colombia,pct-1-2-pisos,,2026,99.29,2258,UAECD/IGAC
+Palestina,dentro de Colombia,pct-1-2-pisos,,2026,99.29,847,UAECD/IGAC
+San Martín,dentro de Colombia,pct-1-2-pisos,,2026,99.28,9783,UAECD/IGAC
+Cubarral,dentro de Colombia,pct-1-2-pisos,,2026,99.28,1520,UAECD/IGAC
+Bugalagrande,dentro de Colombia,pct-1-2-pisos,,2026,99.28,3318,UAECD/IGAC
+El Cocuy,dentro de Colombia,pct-1-2-pisos,,2026,99.26,949,UAECD/IGAC
+Belén,dentro de Colombia,pct-1-2-pisos,,2026,99.26,1896,UAECD/IGAC
+Rivera,dentro de Colombia,pct-1-2-pisos,,2026,99.26,9372,UAECD/IGAC
+Montelíbano,dentro de Colombia,pct-1-2-pisos,,2026,99.24,16477,UAECD/IGAC
+Ocamonte,dentro de Colombia,pct-1-2-pisos,,2026,99.24,397,UAECD/IGAC
+Riohacha,dentro de Colombia,pct-1-2-pisos,,2026,99.24,41159,UAECD/IGAC
+María La Baja,dentro de Colombia,pct-1-2-pisos,,2026,99.23,1291,UAECD/IGAC
+Contratación,dentro de Colombia,pct-1-2-pisos,,2026,99.22,1408,UAECD/IGAC
+Mesetas,dentro de Colombia,pct-1-2-pisos,,2026,99.21,1271,UAECD/IGAC
+Flandes,dentro de Colombia,pct-1-2-pisos,,2026,99.21,19823,UAECD/IGAC
+Taminango,dentro de Colombia,pct-1-2-pisos,,2026,99.18,2922,UAECD/IGAC
+Cumaral,dentro de Colombia,pct-1-2-pisos,,2026,99.18,4747,UAECD/IGAC
+Solita,dentro de Colombia,pct-1-2-pisos,,2026,99.17,1446,UAECD/IGAC
+Santa Helena del Opón,dentro de Colombia,pct-1-2-pisos,,2026,99.16,478,UAECD/IGAC
+Riofrío,dentro de Colombia,pct-1-2-pisos,,2026,99.15,5279,UAECD/IGAC
+Los Patios,dentro de Colombia,pct-1-2-pisos,,2026,99.14,35535,UAECD/IGAC
+El Peñón,dentro de Colombia,pct-1-2-pisos,,2026,99.13,459,UAECD/IGAC
+Belén,dentro de Colombia,pct-1-2-pisos,,2026,99.13,575,UAECD/IGAC
+Ginebra,dentro de Colombia,pct-1-2-pisos,,2026,99.13,5393,UAECD/IGAC
+San José del Palmar,dentro de Colombia,pct-1-2-pisos,,2026,99.13,805,UAECD/IGAC
+Briceño,dentro de Colombia,pct-1-2-pisos,,2026,99.12,228,UAECD/IGAC
+Tona,dentro de Colombia,pct-1-2-pisos,,2026,99.12,452,UAECD/IGAC
+Santa Sofía,dentro de Colombia,pct-1-2-pisos,,2026,99.12,341,UAECD/IGAC
+San Miguel,dentro de Colombia,pct-1-2-pisos,,2026,99.12,226,UAECD/IGAC
+La Apartada,dentro de Colombia,pct-1-2-pisos,,2026,99.1,1226,UAECD/IGAC
+El Espino,dentro de Colombia,pct-1-2-pisos,,2026,99.07,536,UAECD/IGAC
+Tauramena,dentro de Colombia,pct-1-2-pisos,,2026,99.07,10116,UAECD/IGAC
+Fresno,dentro de Colombia,pct-1-2-pisos,,2026,99.07,3566,UAECD/IGAC
+Cartagena del Chairá,dentro de Colombia,pct-1-2-pisos,,2026,99.06,3185,UAECD/IGAC
+Nobsa,dentro de Colombia,pct-1-2-pisos,,2026,99.05,2108,UAECD/IGAC
+Tinjacá,dentro de Colombia,pct-1-2-pisos,,2026,99.05,316,UAECD/IGAC
+Valle de San José,dentro de Colombia,pct-1-2-pisos,,2026,99.05,840,UAECD/IGAC
+Agrado,dentro de Colombia,pct-1-2-pisos,,2026,99.04,2608,UAECD/IGAC
+Pamplonita,dentro de Colombia,pct-1-2-pisos,,2026,99.03,821,UAECD/IGAC
+López de Micay,dentro de Colombia,pct-1-2-pisos,,2026,99.01,1419,UAECD/IGAC
+Fundación,dentro de Colombia,pct-1-2-pisos,,2026,98.99,11624,UAECD/IGAC
+Leticia,dentro de Colombia,pct-1-2-pisos,,2026,98.96,10057,UAECD/IGAC
+Betulia,dentro de Colombia,pct-1-2-pisos,,2026,98.95,1899,UAECD/IGAC
+Paz de Ariporo,dentro de Colombia,pct-1-2-pisos,,2026,98.93,14136,UAECD/IGAC
+La Argentina,dentro de Colombia,pct-1-2-pisos,,2026,98.92,2130,UAECD/IGAC
+Buenavista,dentro de Colombia,pct-1-2-pisos,,2026,98.92,278,UAECD/IGAC
+Honda,dentro de Colombia,pct-1-2-pisos,,2026,98.91,10756,UAECD/IGAC
+Arcabuco,dentro de Colombia,pct-1-2-pisos,,2026,98.91,736,UAECD/IGAC
+Saladoblanco,dentro de Colombia,pct-1-2-pisos,,2026,98.9,996,UAECD/IGAC
+Buesaco,dentro de Colombia,pct-1-2-pisos,,2026,98.86,1661,UAECD/IGAC
+Güepsa,dentro de Colombia,pct-1-2-pisos,,2026,98.85,955,UAECD/IGAC
+La Cruz,dentro de Colombia,pct-1-2-pisos,,2026,98.85,1819,UAECD/IGAC
+Cajamarca,dentro de Colombia,pct-1-2-pisos,,2026,98.84,2579,UAECD/IGAC
+Gigante,dentro de Colombia,pct-1-2-pisos,,2026,98.84,5972,UAECD/IGAC
+Guavatá,dentro de Colombia,pct-1-2-pisos,,2026,98.84,431,UAECD/IGAC
+Espinal,dentro de Colombia,pct-1-2-pisos,,2026,98.83,27709,UAECD/IGAC
+Ataco,dentro de Colombia,pct-1-2-pisos,,2026,98.82,2798,UAECD/IGAC
+Tota,dentro de Colombia,pct-1-2-pisos,,2026,98.8,333,UAECD/IGAC
+La Florida,dentro de Colombia,pct-1-2-pisos,,2026,98.8,1414,UAECD/IGAC
+Cuaspud Carlosama,dentro de Colombia,pct-1-2-pisos,,2026,98.8,415,UAECD/IGAC
+Fortul,dentro de Colombia,pct-1-2-pisos,,2026,98.79,3564,UAECD/IGAC
+Cimitarra,dentro de Colombia,pct-1-2-pisos,,2026,98.78,3866,UAECD/IGAC
+Andalucía,dentro de Colombia,pct-1-2-pisos,,2026,98.78,5745,UAECD/IGAC
+Matanza,dentro de Colombia,pct-1-2-pisos,,2026,98.77,487,UAECD/IGAC
+Magangué,dentro de Colombia,pct-1-2-pisos,,2026,98.74,32053,UAECD/IGAC
+Castilla la Nueva,dentro de Colombia,pct-1-2-pisos,,2026,98.74,2062,UAECD/IGAC
+Suaza,dentro de Colombia,pct-1-2-pisos,,2026,98.71,2091,UAECD/IGAC
+Inírida,dentro de Colombia,pct-1-2-pisos,,2026,98.69,5021,UAECD/IGAC
+San Joaquín,dentro de Colombia,pct-1-2-pisos,,2026,98.68,453,UAECD/IGAC
+Boavita,dentro de Colombia,pct-1-2-pisos,,2026,98.68,835,UAECD/IGAC
+San Eduardo,dentro de Colombia,pct-1-2-pisos,,2026,98.67,452,UAECD/IGAC
+Maicao,dentro de Colombia,pct-1-2-pisos,,2026,98.66,26293,UAECD/IGAC
+San Agustín,dentro de Colombia,pct-1-2-pisos,,2026,98.65,4655,UAECD/IGAC
+Miraflores,dentro de Colombia,pct-1-2-pisos,,2026,98.65,1561,UAECD/IGAC
+San Antero,dentro de Colombia,pct-1-2-pisos,,2026,98.65,2879,UAECD/IGAC
+Carmen de Apicalá,dentro de Colombia,pct-1-2-pisos,,2026,98.64,7053,UAECD/IGAC
+Chachagüí,dentro de Colombia,pct-1-2-pisos,,2026,98.64,1031,UAECD/IGAC
+Guaca,dentro de Colombia,pct-1-2-pisos,,2026,98.57,628,UAECD/IGAC
+Macanal,dentro de Colombia,pct-1-2-pisos,,2026,98.57,349,UAECD/IGAC
+San José de Miranda,dentro de Colombia,pct-1-2-pisos,,2026,98.57,350,UAECD/IGAC
+Guateque,dentro de Colombia,pct-1-2-pisos,,2026,98.56,2428,UAECD/IGAC
+Piamonte,dentro de Colombia,pct-1-2-pisos,,2026,98.55,483,UAECD/IGAC
+Landázuri,dentro de Colombia,pct-1-2-pisos,,2026,98.55,1520,UAECD/IGAC
+Acacías,dentro de Colombia,pct-1-2-pisos,,2026,98.53,33721,UAECD/IGAC
+Cucaita,dentro de Colombia,pct-1-2-pisos,,2026,98.52,474,UAECD/IGAC
+Sáchica,dentro de Colombia,pct-1-2-pisos,,2026,98.51,940,UAECD/IGAC
+Pijao,dentro de Colombia,pct-1-2-pisos,,2026,98.5,1731,UAECD/IGAC
+Corinto,dentro de Colombia,pct-1-2-pisos,,2026,98.49,5379,UAECD/IGAC
+Cerrito,dentro de Colombia,pct-1-2-pisos,,2026,98.49,992,UAECD/IGAC
+Güicán de La Sierra,dentro de Colombia,pct-1-2-pisos,,2026,98.48,657,UAECD/IGAC
+Condoto,dentro de Colombia,pct-1-2-pisos,,2026,98.47,2682,UAECD/IGAC
+Páez,dentro de Colombia,pct-1-2-pisos,,2026,98.47,589,UAECD/IGAC
+Villa Rica,dentro de Colombia,pct-1-2-pisos,,2026,98.46,4674,UAECD/IGAC
+Patía,dentro de Colombia,pct-1-2-pisos,,2026,98.44,7373,UAECD/IGAC
+Tibú,dentro de Colombia,pct-1-2-pisos,,2026,98.42,4742,UAECD/IGAC
+Curití,dentro de Colombia,pct-1-2-pisos,,2026,98.41,1254,UAECD/IGAC
+Covarachía,dentro de Colombia,pct-1-2-pisos,,2026,98.41,251,UAECD/IGAC
+Chiscas,dentro de Colombia,pct-1-2-pisos,,2026,98.39,558,UAECD/IGAC
+Puerto Leguízamo,dentro de Colombia,pct-1-2-pisos,,2026,98.37,2646,UAECD/IGAC
+Algeciras,dentro de Colombia,pct-1-2-pisos,,2026,98.34,5589,UAECD/IGAC
+Cértegui,dentro de Colombia,pct-1-2-pisos,,2026,98.34,721,UAECD/IGAC
+Carcasí,dentro de Colombia,pct-1-2-pisos,,2026,98.33,420,UAECD/IGAC
+Palmas del Socorro,dentro de Colombia,pct-1-2-pisos,,2026,98.32,238,UAECD/IGAC
+Simijaca,dentro de Colombia,pct-1-2-pisos,,2026,98.31,3078,UAECD/IGAC
+Enciso,dentro de Colombia,pct-1-2-pisos,,2026,98.3,412,UAECD/IGAC
+Acevedo,dentro de Colombia,pct-1-2-pisos,,2026,98.28,2030,UAECD/IGAC
+Charta,dentro de Colombia,pct-1-2-pisos,,2026,98.19,332,UAECD/IGAC
+La Unión,dentro de Colombia,pct-1-2-pisos,,2026,98.18,10342,UAECD/IGAC
+Villa de Leyva,dentro de Colombia,pct-1-2-pisos,,2026,98.13,4445,UAECD/IGAC
+Nilo,dentro de Colombia,pct-1-2-pisos,,2026,98.13,1815,UAECD/IGAC
+Motavita,dentro de Colombia,pct-1-2-pisos,,2026,98.12,213,UAECD/IGAC
+Suratá,dentro de Colombia,pct-1-2-pisos,,2026,98.12,533,UAECD/IGAC
+Túquerres,dentro de Colombia,pct-1-2-pisos,,2026,98.08,4951,UAECD/IGAC
+Machetá,dentro de Colombia,pct-1-2-pisos,,2026,98.06,566,UAECD/IGAC
+Cajibío,dentro de Colombia,pct-1-2-pisos,,2026,98.05,1182,UAECD/IGAC
+Puerto Tejada,dentro de Colombia,pct-1-2-pisos,,2026,98.05,12782,UAECD/IGAC
+Pajarito,dentro de Colombia,pct-1-2-pisos,,2026,98.05,307,UAECD/IGAC
+Pupiales,dentro de Colombia,pct-1-2-pisos,,2026,98.04,1685,UAECD/IGAC
+San Andrés,dentro de Colombia,pct-1-2-pisos,,2026,98.04,1425,UAECD/IGAC
+Santiago de Tolú,dentro de Colombia,pct-1-2-pisos,,2026,98.04,9370,UAECD/IGAC
+Potosí,dentro de Colombia,pct-1-2-pisos,,2026,98.02,504,UAECD/IGAC
+Viterbo,dentro de Colombia,pct-1-2-pisos,,2026,98.01,3717,UAECD/IGAC
+El Carmen de Atrato,dentro de Colombia,pct-1-2-pisos,,2026,97.97,838,UAECD/IGAC
+La Tebaida,dentro de Colombia,pct-1-2-pisos,,2026,97.96,10486,UAECD/IGAC
+Concepción,dentro de Colombia,pct-1-2-pisos,,2026,97.95,1123,UAECD/IGAC
+Granada,dentro de Colombia,pct-1-2-pisos,,2026,97.95,16684,UAECD/IGAC
+Aguazul,dentro de Colombia,pct-1-2-pisos,,2026,97.89,13750,UAECD/IGAC
+Mogotes,dentro de Colombia,pct-1-2-pisos,,2026,97.86,1588,UAECD/IGAC
+Génova,dentro de Colombia,pct-1-2-pisos,,2026,97.84,2962,UAECD/IGAC
+Villagarzón,dentro de Colombia,pct-1-2-pisos,,2026,97.83,3545,UAECD/IGAC
+Curillo,dentro de Colombia,pct-1-2-pisos,,2026,97.82,1744,UAECD/IGAC
+Támara,dentro de Colombia,pct-1-2-pisos,,2026,97.8,499,UAECD/IGAC
+La Paz,dentro de Colombia,pct-1-2-pisos,,2026,97.8,500,UAECD/IGAC
+Cucutilla,dentro de Colombia,pct-1-2-pisos,,2026,97.79,542,UAECD/IGAC
+Caloto,dentro de Colombia,pct-1-2-pisos,,2026,97.77,1746,UAECD/IGAC
+Oiba,dentro de Colombia,pct-1-2-pisos,,2026,97.77,1612,UAECD/IGAC
+Charalá,dentro de Colombia,pct-1-2-pisos,,2026,97.74,3278,UAECD/IGAC
+Villarrica,dentro de Colombia,pct-1-2-pisos,,2026,97.72,878,UAECD/IGAC
+San José del Guaviare,dentro de Colombia,pct-1-2-pisos,,2026,97.69,16727,UAECD/IGAC
+Timbío,dentro de Colombia,pct-1-2-pisos,,2026,97.68,5725,UAECD/IGAC
+Inzá,dentro de Colombia,pct-1-2-pisos,,2026,97.68,1250,UAECD/IGAC
+Aratoca,dentro de Colombia,pct-1-2-pisos,,2026,97.65,681,UAECD/IGAC
+Mistrató,dentro de Colombia,pct-1-2-pisos,,2026,97.64,1611,UAECD/IGAC
+San Andrés de Tumaco,dentro de Colombia,pct-1-2-pisos,,2026,97.64,27442,UAECD/IGAC
+Santiago,dentro de Colombia,pct-1-2-pisos,,2026,97.63,253,UAECD/IGAC
+Samaná,dentro de Colombia,pct-1-2-pisos,,2026,97.63,3034,UAECD/IGAC
+Florián,dentro de Colombia,pct-1-2-pisos,,2026,97.63,675,UAECD/IGAC
+La Dorada,dentro de Colombia,pct-1-2-pisos,,2026,97.61,21817,UAECD/IGAC
+Maripí,dentro de Colombia,pct-1-2-pisos,,2026,97.6,292,UAECD/IGAC
+San Pablo de Borbur,dentro de Colombia,pct-1-2-pisos,,2026,97.6,417,UAECD/IGAC
+Firavitoba,dentro de Colombia,pct-1-2-pisos,,2026,97.58,1116,UAECD/IGAC
+Confines,dentro de Colombia,pct-1-2-pisos,,2026,97.57,206,UAECD/IGAC
+Piendamó - Tunía,dentro de Colombia,pct-1-2-pisos,,2026,97.55,5426,UAECD/IGAC
+Morales,dentro de Colombia,pct-1-2-pisos,,2026,97.44,704,UAECD/IGAC
+Totoró,dentro de Colombia,pct-1-2-pisos,,2026,97.44,861,UAECD/IGAC
+Molagavita,dentro de Colombia,pct-1-2-pisos,,2026,97.44,391,UAECD/IGAC
+Zetaquira,dentro de Colombia,pct-1-2-pisos,,2026,97.38,420,UAECD/IGAC
+Agua de Dios,dentro de Colombia,pct-1-2-pisos,,2026,97.33,3598,UAECD/IGAC
+Ipiales,dentro de Colombia,pct-1-2-pisos,,2026,97.33,19340,UAECD/IGAC
+San Vicente de Chucurí,dentro de Colombia,pct-1-2-pisos,,2026,97.31,5938,UAECD/IGAC
+Mutiscua,dentro de Colombia,pct-1-2-pisos,,2026,97.27,293,UAECD/IGAC
+La Unión,dentro de Colombia,pct-1-2-pisos,,2026,97.23,2130,UAECD/IGAC
+La Belleza,dentro de Colombia,pct-1-2-pisos,,2026,97.16,670,UAECD/IGAC
+Vetas,dentro de Colombia,pct-1-2-pisos,,2026,97.16,352,UAECD/IGAC
+Istmina,dentro de Colombia,pct-1-2-pisos,,2026,97.07,4916,UAECD/IGAC
+Suárez,dentro de Colombia,pct-1-2-pisos,,2026,97.04,1827,UAECD/IGAC
+Pitalito,dentro de Colombia,pct-1-2-pisos,,2026,97.03,29348,UAECD/IGAC
+Samaniego,dentro de Colombia,pct-1-2-pisos,,2026,97.02,1679,UAECD/IGAC
+Puente Nacional,dentro de Colombia,pct-1-2-pisos,,2026,96.98,2252,UAECD/IGAC
+Otanche,dentro de Colombia,pct-1-2-pisos,,2026,96.98,1293,UAECD/IGAC
+Salamina,dentro de Colombia,pct-1-2-pisos,,2026,96.96,4471,UAECD/IGAC
+Salento,dentro de Colombia,pct-1-2-pisos,,2026,96.9,3001,UAECD/IGAC
+Guasca,dentro de Colombia,pct-1-2-pisos,,2026,96.88,1700,UAECD/IGAC
+Risaralda,dentro de Colombia,pct-1-2-pisos,,2026,96.86,1306,UAECD/IGAC
+Puerto Guzmán,dentro de Colombia,pct-1-2-pisos,,2026,96.82,1604,UAECD/IGAC
+Isnos,dentro de Colombia,pct-1-2-pisos,,2026,96.81,2448,UAECD/IGAC
+La Merced,dentro de Colombia,pct-1-2-pisos,,2026,96.79,1091,UAECD/IGAC
+Simacota,dentro de Colombia,pct-1-2-pisos,,2026,96.79,1121,UAECD/IGAC
+Almaguer,dentro de Colombia,pct-1-2-pisos,,2026,96.78,1864,UAECD/IGAC
+Victoria,dentro de Colombia,pct-1-2-pisos,,2026,96.77,1671,UAECD/IGAC
+Calima,dentro de Colombia,pct-1-2-pisos,,2026,96.77,5078,UAECD/IGAC
+Cartagena de Indias,dentro de Colombia,pct-1-2-pisos,,2026,96.75,192419,UAECD/IGAC
+Pital,dentro de Colombia,pct-1-2-pisos,,2026,96.63,1334,UAECD/IGAC
+Zarzal,dentro de Colombia,pct-1-2-pisos,,2026,96.59,16709,UAECD/IGAC
+Gámeza,dentro de Colombia,pct-1-2-pisos,,2026,96.59,352,UAECD/IGAC
+Guapi,dentro de Colombia,pct-1-2-pisos,,2026,96.57,4289,UAECD/IGAC
+Rionegro,dentro de Colombia,pct-1-2-pisos,,2026,96.56,2678,UAECD/IGAC
+Líbano,dentro de Colombia,pct-1-2-pisos,,2026,96.54,9829,UAECD/IGAC
+La Uvita,dentro de Colombia,pct-1-2-pisos,,2026,96.51,659,UAECD/IGAC
+Ocaña,dentro de Colombia,pct-1-2-pisos,,2026,96.28,28093,UAECD/IGAC
+Marmato,dentro de Colombia,pct-1-2-pisos,,2026,96.27,697,UAECD/IGAC
+Chaparral,dentro de Colombia,pct-1-2-pisos,,2026,96.17,10718,UAECD/IGAC
+Norcasia,dentro de Colombia,pct-1-2-pisos,,2026,96.17,1462,UAECD/IGAC
+Pácora,dentro de Colombia,pct-1-2-pisos,,2026,96.15,3401,UAECD/IGAC
+Puracé,dentro de Colombia,pct-1-2-pisos,,2026,96.12,619,UAECD/IGAC
+Caicedonia,dentro de Colombia,pct-1-2-pisos,,2026,96.11,10304,UAECD/IGAC
+Pueblo Rico,dentro de Colombia,pct-1-2-pisos,,2026,96.1,1307,UAECD/IGAC
+Restrepo,dentro de Colombia,pct-1-2-pisos,,2026,96.1,6519,UAECD/IGAC
+Ráquira,dentro de Colombia,pct-1-2-pisos,,2026,96.07,433,UAECD/IGAC
+Coveñas,dentro de Colombia,pct-1-2-pisos,,2026,96.05,4857,UAECD/IGAC
+Calarcá,dentro de Colombia,pct-1-2-pisos,,2026,96.04,29490,UAECD/IGAC
+Tenza,dentro de Colombia,pct-1-2-pisos,,2026,96.04,808,UAECD/IGAC
+Ricaurte,dentro de Colombia,pct-1-2-pisos,,2026,95.95,11050,UAECD/IGAC
+Guachené,dentro de Colombia,pct-1-2-pisos,,2026,95.95,1063,UAECD/IGAC
+Mocoa,dentro de Colombia,pct-1-2-pisos,,2026,95.93,13760,UAECD/IGAC
+Puerto Boyacá,dentro de Colombia,pct-1-2-pisos,,2026,95.89,9919,UAECD/IGAC
+Tubará,dentro de Colombia,pct-1-2-pisos,,2026,95.7,1862,UAECD/IGAC
+El Cerrito,dentro de Colombia,pct-1-2-pisos,,2026,95.69,14234,UAECD/IGAC
+Jesús María,dentro de Colombia,pct-1-2-pisos,,2026,95.55,247,UAECD/IGAC
+Rondón,dentro de Colombia,pct-1-2-pisos,,2026,95.54,202,UAECD/IGAC
+Filadelfia,dentro de Colombia,pct-1-2-pisos,,2026,95.49,2084,UAECD/IGAC
+Tuta,dentro de Colombia,pct-1-2-pisos,,2026,95.36,1250,UAECD/IGAC
+Circasia,dentro de Colombia,pct-1-2-pisos,,2026,95.35,8498,UAECD/IGAC
+Orito,dentro de Colombia,pct-1-2-pisos,,2026,95.34,9661,UAECD/IGAC
+Onzaga,dentro de Colombia,pct-1-2-pisos,,2026,95.26,675,UAECD/IGAC
+Pauna,dentro de Colombia,pct-1-2-pisos,,2026,95.25,1243,UAECD/IGAC
+Sandoná,dentro de Colombia,pct-1-2-pisos,,2026,95.24,4835,UAECD/IGAC
+Guadalajara de Buga,dentro de Colombia,pct-1-2-pisos,,2026,95.14,44776,UAECD/IGAC
+Quinchía,dentro de Colombia,pct-1-2-pisos,,2026,95.13,4619,UAECD/IGAC
+Manzanares,dentro de Colombia,pct-1-2-pisos,,2026,95.1,3670,UAECD/IGAC
+Santander de Quilichao,dentro de Colombia,pct-1-2-pisos,,2026,95.02,23192,UAECD/IGAC
+Puerto Caicedo,dentro de Colombia,pct-1-2-pisos,,2026,94.82,1679,UAECD/IGAC
+La Plata,dentro de Colombia,pct-1-2-pisos,,2026,94.72,8326,UAECD/IGAC
+Sibaté,dentro de Colombia,pct-1-2-pisos,,2026,94.54,6335,UAECD/IGAC
+El Tambo,dentro de Colombia,pct-1-2-pisos,,2026,94.53,1444,UAECD/IGAC
+Puerto Asís,dentro de Colombia,pct-1-2-pisos,,2026,94.51,19372,UAECD/IGAC
+Encino,dentro de Colombia,pct-1-2-pisos,,2026,94.49,272,UAECD/IGAC
+Chivor,dentro de Colombia,pct-1-2-pisos,,2026,94.47,235,UAECD/IGAC
+Belalcázar,dentro de Colombia,pct-1-2-pisos,,2026,94.35,1610,UAECD/IGAC
+La Celia,dentro de Colombia,pct-1-2-pisos,,2026,94.33,706,UAECD/IGAC
+San José,dentro de Colombia,pct-1-2-pisos,,2026,94.33,600,UAECD/IGAC
+La Vega,dentro de Colombia,pct-1-2-pisos,,2026,94.18,4688,UAECD/IGAC
+Chipatá,dentro de Colombia,pct-1-2-pisos,,2026,94.07,337,UAECD/IGAC
+Barbosa,dentro de Colombia,pct-1-2-pisos,,2026,94.05,8548,UAECD/IGAC
+Icononzo,dentro de Colombia,pct-1-2-pisos,,2026,94.03,1925,UAECD/IGAC
+San Andrés,dentro de Colombia,pct-1-2-pisos,,2026,94.02,10817,UAECD/IGAC
+San Francisco,dentro de Colombia,pct-1-2-pisos,,2026,93.92,2616,UAECD/IGAC
+Puerto Gaitán,dentro de Colombia,pct-1-2-pisos,,2026,93.82,4677,UAECD/IGAC
+Somondoco,dentro de Colombia,pct-1-2-pisos,,2026,93.68,459,UAECD/IGAC
+Rioblanco,dentro de Colombia,pct-1-2-pisos,,2026,93.56,1553,UAECD/IGAC
+San Miguel,dentro de Colombia,pct-1-2-pisos,,2026,93.53,2536,UAECD/IGAC
+Turbaco,dentro de Colombia,pct-1-2-pisos,,2026,93.42,33398,UAECD/IGAC
+Viracachá,dentro de Colombia,pct-1-2-pisos,,2026,93.13,320,UAECD/IGAC
+Valle del Guamuez,dentro de Colombia,pct-1-2-pisos,,2026,93.01,6638,UAECD/IGAC
+Pensilvania,dentro de Colombia,pct-1-2-pisos,,2026,92.91,3566,UAECD/IGAC
+Quípama,dentro de Colombia,pct-1-2-pisos,,2026,92.89,380,UAECD/IGAC
+Tibasosa,dentro de Colombia,pct-1-2-pisos,,2026,92.78,2548,UAECD/IGAC
+Quibdó,dentro de Colombia,pct-1-2-pisos,,2026,92.65,37713,UAECD/IGAC
+Padilla,dentro de Colombia,pct-1-2-pisos,,2026,92.56,1384,UAECD/IGAC
+Aranzazu,dentro de Colombia,pct-1-2-pisos,,2026,92.52,1765,UAECD/IGAC
+La Capilla,dentro de Colombia,pct-1-2-pisos,,2026,92.39,775,UAECD/IGAC
+Marsella,dentro de Colombia,pct-1-2-pisos,,2026,92.19,3059,UAECD/IGAC
+Togüí,dentro de Colombia,pct-1-2-pisos,,2026,91.71,374,UAECD/IGAC
+Santa Rosa de Cabal,dentro de Colombia,pct-1-2-pisos,,2026,91.71,25524,UAECD/IGAC
+Madrid,dentro de Colombia,pct-1-2-pisos,,2026,91.7,26842,UAECD/IGAC
+Nuevo Colón,dentro de Colombia,pct-1-2-pisos,,2026,91.59,559,UAECD/IGAC
+Tópaga,dentro de Colombia,pct-1-2-pisos,,2026,91.55,355,UAECD/IGAC
+El Carmen de Chucurí,dentro de Colombia,pct-1-2-pisos,,2026,91.52,825,UAECD/IGAC
+California,dentro de Colombia,pct-1-2-pisos,,2026,91.46,246,UAECD/IGAC
+Buenaventura,dentro de Colombia,pct-1-2-pisos,,2026,91.45,64492,UAECD/IGAC
+Melgar,dentro de Colombia,pct-1-2-pisos,,2026,91.29,22136,UAECD/IGAC
+Balboa,dentro de Colombia,pct-1-2-pisos,,2026,91.2,443,UAECD/IGAC
+Bolívar,dentro de Colombia,pct-1-2-pisos,,2026,91.17,691,UAECD/IGAC
+Planadas,dentro de Colombia,pct-1-2-pisos,,2026,91.01,3414,UAECD/IGAC
+San José de Pare,dentro de Colombia,pct-1-2-pisos,,2026,90.68,397,UAECD/IGAC
+Cabrera,dentro de Colombia,pct-1-2-pisos,,2026,90.59,372,UAECD/IGAC
+Palmira,dentro de Colombia,pct-1-2-pisos,,2026,90.52,120589,UAECD/IGAC
+Pacho,dentro de Colombia,pct-1-2-pisos,,2026,90.51,6541,UAECD/IGAC
+Miranda,dentro de Colombia,pct-1-2-pisos,,2026,90.34,7684,UAECD/IGAC
+Villamaría,dentro de Colombia,pct-1-2-pisos,,2026,90.33,18276,UAECD/IGAC
+Aquitania,dentro de Colombia,pct-1-2-pisos,,2026,90.32,2325,UAECD/IGAC
+Palestina,dentro de Colombia,pct-1-2-pisos,,2026,90.27,3412,UAECD/IGAC
+Paipa,dentro de Colombia,pct-1-2-pisos,,2026,90.22,7921,UAECD/IGAC
+Choachí,dentro de Colombia,pct-1-2-pisos,,2026,90.2,1837,UAECD/IGAC
+Tenjo,dentro de Colombia,pct-1-2-pisos,,2026,90.15,5136,UAECD/IGAC
+Guática,dentro de Colombia,pct-1-2-pisos,,2026,90.03,1725,UAECD/IGAC
+Supía,dentro de Colombia,pct-1-2-pisos,,2026,89.67,4229,UAECD/IGAC
+Chitaraque,dentro de Colombia,pct-1-2-pisos,,2026,89.64,357,UAECD/IGAC
+Popayán,dentro de Colombia,pct-1-2-pisos,,2026,89.5,104607,UAECD/IGAC
+Santa Rosa del Sur,dentro de Colombia,pct-1-2-pisos,,2026,89.49,4433,UAECD/IGAC
+Ventaquemada,dentro de Colombia,pct-1-2-pisos,,2026,88.81,867,UAECD/IGAC
+Corrales,dentro de Colombia,pct-1-2-pisos,,2026,88.46,650,UAECD/IGAC
+Tasco,dentro de Colombia,pct-1-2-pisos,,2026,88.27,1040,UAECD/IGAC
+Albán,dentro de Colombia,pct-1-2-pisos,,2026,88.16,684,UAECD/IGAC
+Neira,dentro de Colombia,pct-1-2-pisos,,2026,87.67,5361,UAECD/IGAC
+Turmequé,dentro de Colombia,pct-1-2-pisos,,2026,87.63,1043,UAECD/IGAC
+Santuario,dentro de Colombia,pct-1-2-pisos,,2026,87.59,1434,UAECD/IGAC
+Pasto,dentro de Colombia,pct-1-2-pisos,,2026,87.49,168312,UAECD/IGAC
+Samacá,dentro de Colombia,pct-1-2-pisos,,2026,87.19,1920,UAECD/IGAC
+Jenesano,dentro de Colombia,pct-1-2-pisos,,2026,86.8,1371,UAECD/IGAC
+Socorro,dentro de Colombia,pct-1-2-pisos,,2026,86.61,8170,UAECD/IGAC
+San Gil,dentro de Colombia,pct-1-2-pisos,,2026,86.49,10235,UAECD/IGAC
+Soatá,dentro de Colombia,pct-1-2-pisos,,2026,86.47,2483,UAECD/IGAC
+Chocontá,dentro de Colombia,pct-1-2-pisos,,2026,86.42,3652,UAECD/IGAC
+Aguadas,dentro de Colombia,pct-1-2-pisos,,2026,86.29,3960,UAECD/IGAC
+Vélez,dentro de Colombia,pct-1-2-pisos,,2026,86.26,4113,UAECD/IGAC
+Tabio,dentro de Colombia,pct-1-2-pisos,,2026,86.22,3504,UAECD/IGAC
+Anserma,dentro de Colombia,pct-1-2-pisos,,2026,86.12,9639,UAECD/IGAC
+Cómbita,dentro de Colombia,pct-1-2-pisos,,2026,86.1,705,UAECD/IGAC
+Lebrija,dentro de Colombia,pct-1-2-pisos,,2026,85.81,4434,UAECD/IGAC
+Funza,dentro de Colombia,pct-1-2-pisos,,2026,85.72,21995,UAECD/IGAC
+Ramiriquí,dentro de Colombia,pct-1-2-pisos,,2026,85.01,1421,UAECD/IGAC
+Tibaná,dentro de Colombia,pct-1-2-pisos,,2026,84.76,958,UAECD/IGAC
+Ciénega,dentro de Colombia,pct-1-2-pisos,,2026,84.53,653,UAECD/IGAC
+Gachantivá,dentro de Colombia,pct-1-2-pisos,,2026,84.3,223,UAECD/IGAC
+Belén de Umbría,dentro de Colombia,pct-1-2-pisos,,2026,84.02,3566,UAECD/IGAC
+Duitama,dentro de Colombia,pct-1-2-pisos,,2026,83.96,50049,UAECD/IGAC
+Leiva,dentro de Colombia,pct-1-2-pisos,,2026,83.69,509,UAECD/IGAC
+Apía,dentro de Colombia,pct-1-2-pisos,,2026,83.16,1372,UAECD/IGAC
+Balboa,dentro de Colombia,pct-1-2-pisos,,2026,82.86,1348,UAECD/IGAC
+Riosucio,dentro de Colombia,pct-1-2-pisos,,2026,82.68,6393,UAECD/IGAC
+Chinchiná,dentro de Colombia,pct-1-2-pisos,,2026,82.16,10726,UAECD/IGAC
+Soracá,dentro de Colombia,pct-1-2-pisos,,2026,81.34,670,UAECD/IGAC
+Úmbita,dentro de Colombia,pct-1-2-pisos,,2026,81.33,557,UAECD/IGAC
+Socha,dentro de Colombia,pct-1-2-pisos,,2026,81.27,1639,UAECD/IGAC
+Socotá,dentro de Colombia,pct-1-2-pisos,,2026,81.02,453,UAECD/IGAC
+Garagoa,dentro de Colombia,pct-1-2-pisos,,2026,80.95,4110,UAECD/IGAC
+Paz de Río,dentro de Colombia,pct-1-2-pisos,,2026,80.8,1349,UAECD/IGAC
+Guayatá,dentro de Colombia,pct-1-2-pisos,,2026,78.65,684,UAECD/IGAC
+Santana,dentro de Colombia,pct-1-2-pisos,,2026,78.57,840,UAECD/IGAC
+Suesca,dentro de Colombia,pct-1-2-pisos,,2026,77.8,1824,UAECD/IGAC
+Pamplona,dentro de Colombia,pct-1-2-pisos,,2026,76.51,12496,UAECD/IGAC
+Sogamoso,dentro de Colombia,pct-1-2-pisos,,2026,76.01,24008,UAECD/IGAC
+Gachancipá,dentro de Colombia,pct-1-2-pisos,,2026,74.52,1601,UAECD/IGAC
+Marquetalia,dentro de Colombia,pct-1-2-pisos,,2026,74.35,1263,UAECD/IGAC
+Medellín,dentro de Colombia,pct-1-2-pisos,,2026,73.6,1939201,UAECD/IGAC
+Moniquirá,dentro de Colombia,pct-1-2-pisos,,2026,72.48,3289,UAECD/IGAC
+La Calera,dentro de Colombia,pct-1-2-pisos,,2026,71.12,4276,UAECD/IGAC
+Tocancipá,dentro de Colombia,pct-1-2-pisos,,2026,70.7,8093,UAECD/IGAC
+Bogotá,dentro de Colombia,pct-1-2-pisos,,2026,68.28,2405912,UAECD/IGAC
+Chía,dentro de Colombia,pct-1-2-pisos,,2026,48.05,54077,UAECD/IGAC
+Mosquera,dentro de Colombia,pct-1-2-pisos,,2026,38.26,22313,UAECD/IGAC

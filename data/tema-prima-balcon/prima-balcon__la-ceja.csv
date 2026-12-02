@@ -1,0 +1,11 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/la-ceja,ciudad,la-ceja,La Ceja,,0.0769,0.3867,2700000,2800000,1125,435,690
+prima-balcon/la-ceja/apartamentos,ciudad,la-ceja,La Ceja,apartamentos,0.0889,0.4458,2500000,2400000,664,296,368
+prima-balcon/la-ceja/casas,ciudad,la-ceja,La Ceja,casas,-0.0714,0.2847,6000000,6000000,425,121,304
+prima-balcon/la-ceja/2-habitaciones,ciudad,la-ceja,La Ceja,2-habitaciones,0.1628,0.4272,2500000,2000000,302,129,173
+prima-balcon/la-ceja/3-habitaciones,ciudad,la-ceja,La Ceja,3-habitaciones,0.0769,0.4760,2600000,2600000,313,149,164
+prima-balcon/la-ceja/estrato-3,ciudad,la-ceja,La Ceja,estrato-3,0.3235,0.4928,1900000,1725000,138,68,70
+prima-balcon/la-ceja/estrato-4,ciudad,la-ceja,La Ceja,estrato-4,0.0000,0.6491,2700000,3300000,322,209,113
+prima-balcon/la-ceja/estrato-5,ciudad,la-ceja,La Ceja,estrato-5,-0.0385,0.5650,3200000,6000000,200,113,87
+prima-balcon/la-ceja/san-nicolas,barrio,la-ceja/san-nicolas,San Nicolas,,0.3824,0.6316,2600000,2500000,95,60,35
+prima-balcon/la-ceja/el-tambo,barrio,la-ceja/el-tambo,El Tambo,,-0.0133,0.4516,2750000,3150000,62,28,34

@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-mascotas/la-ceja,ciudad,la-ceja,La Ceja,,0.0833,0.0782,2800000,2700000,1125,88,1037
+prima-mascotas/la-ceja/apartamentos,ciudad,la-ceja,La Ceja,apartamentos,0.0833,0.0934,2600000,2500000,664,62,602
+prima-mascotas/la-ceja/2-habitaciones,ciudad,la-ceja,La Ceja,2-habitaciones,0.0833,0.1093,2600000,2300000,302,33,269
+prima-mascotas/la-ceja/estrato-4,ciudad,la-ceja,La Ceja,estrato-4,0.0000,0.1522,2800000,2800000,322,49,273

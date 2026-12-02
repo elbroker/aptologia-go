@@ -1,0 +1,10 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/el-retiro,ciudad,el-retiro,El Retiro,,0.2785,47778,1987,40 a 60 m²:52830:155|60 a 80 m²:50696:428|80 a 120 m²:50000:565|Más de 120 m²:41321:834
+arriendo-m2-tamano/el-retiro/apartamentos,ciudad,el-retiro,El Retiro,apartamentos,0.1637,50000,1100,40 a 60 m²:53191:120|60 a 80 m²:50000:387|80 a 120 m²:50000:529|Más de 120 m²:45711:64
+arriendo-m2-tamano/el-retiro/2-habitaciones,ciudad,el-retiro,El Retiro,2-habitaciones,0.0947,50000,684,40 a 60 m²:52632:33|60 a 80 m²:47619:215|80 a 120 m²:52941:397|Más de 120 m²:48077:39
+arriendo-m2-tamano/el-retiro/estrato-4,ciudad,el-retiro,El Retiro,estrato-4,0.3783,44810,158,40 a 60 m²:53846:27|60 a 80 m²:48387:39|80 a 120 m²:46504:34|Más de 120 m²:39068:58
+arriendo-m2-tamano/el-retiro/estrato-5,ciudad,el-retiro,El Retiro,estrato-5,0.2648,48749,958,40 a 60 m²:53191:57|60 a 80 m²:51781:216|80 a 120 m²:51190:281|Más de 120 m²:42056:403
+arriendo-m2-tamano/el-retiro/los-salados,barrio,el-retiro/los-salados,Los Salados,,0.4088,55000,263,60 a 80 m²:61227:72|80 a 120 m²:58140:91|Más de 120 m²:43462:91
+arriendo-m2-tamano/el-retiro/santa-elena,barrio,el-retiro/santa-elena,Santa Elena,,0.3125,46954,156,60 a 80 m²:50000:50|80 a 120 m²:49425:37|Más de 120 m²:38095:58
+arriendo-m2-tamano/el-retiro/el-carmen,barrio,el-retiro/el-carmen,El Carmen,,0.2196,51471,51,40 a 60 m²:55437:14|60 a 80 m²:53731:13|Más de 120 m²:45455:13
+arriendo-m2-tamano/el-retiro/pantanillo,barrio,el-retiro/pantanillo,Pantanillo,,-0.0057,44392,150,60 a 80 m²:43750:35|80 a 120 m²:40474:26|Más de 120 m²:44000:79

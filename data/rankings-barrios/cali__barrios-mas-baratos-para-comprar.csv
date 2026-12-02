@@ -1,0 +1,26 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,Cali,Chiminangos,2420000,,,2420000,,,,,,3,13,24,
+2,Cali,Prados de Oriente,2720000,,,2720000,,,,,,3,2,20,
+3,Cali,Alcázares,2800000,2540000,41000,2800000,17.6,,1000000,48,0,3,41,37,34
+4,Cali,La Base,3180000,,,3180000,,,,,,3,5,26,
+5,Cali,Las Granjas,3190000,,,3190000,,,,,,3,5,42,
+6,Cali,El Lido,3200000,,,3200000,,,,,,4,10,64,
+7,Cali,Torres de Comfandi,3210000,2380000,35600,3210000,13.3,,2350000,37,0,4,42,180,38
+8,Cali,Belisario Caicedo,3220000,,,3220000,,,,,,3,0,25,
+9,Cali,Flora Industrial,3230000,,,3230000,,,,,,5,0,24,
+10,Cali,Departamental,3240000,1720000,27600,3240000,10.2,950000,2200000,39,0,4,61,53,58
+11,Cali,Pacará,3250000,,,3250000,,,,,,4,3,42,
+12,Cali,Barranquilla,3250000,,,3250000,,,,,,3,2,31,
+13,Cali,Nápoles,3250000,,,3250000,,,,,,3,1,42,
+14,Cali,Versalles,3260000,3300000,32000,3260000,11.8,1500000,4000000,61,0,5,78,237,71
+15,Cali,Cristóbal Colón,3270000,1840000,35300,3270000,13,1320000,,45,0,3,43,22,37
+16,Cali,Los parques - barranquilla,3270000,,,3270000,,,,,,3,4,27,
+17,Cali,Bella Suiza,3290000,,,3290000,,,,,,5,0,27,
+18,Cali,Manzanares,3300000,,,3300000,,,,,,3,8,37,
+19,Cali,Santa Rosa,3310000,,,3310000,,,,,,3,8,31,
+20,Cali,Buenos Aires,3310000,,,3310000,,,,,,3,0,26,
+21,Cali,Metropolitano del Norte,3330000,,,3330000,,,,,,3,9,64,
+22,Cali,San Vicente,3410000,2790000,30500,3410000,10.7,1250000,3500000,56,3.7,5,54,101,71
+23,Cali,La Cascada,3460000,,,3460000,,,,,,4,1,21,
+24,Cali,3 de Julio,3480000,,,3480000,,,,,,4,4,24,
+25,Cali,Los Guaduales,3510000,,,3510000,,,,,,3,8,39,

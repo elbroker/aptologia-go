@@ -1,0 +1,8 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/tocancipa,ciudad,tocancipa,Tocancipá,,3941000,2.25,1182300,216
+ingreso-para-arrendar/tocancipa/apartamentos,ciudad,tocancipa,Tocancipá,apartamentos,3833333,2.19,1150000,205
+ingreso-para-arrendar/tocancipa/2-habitaciones,ciudad,tocancipa,Tocancipá,2-habitaciones,3833333,2.19,1150000,55
+ingreso-para-arrendar/tocancipa/3-habitaciones,ciudad,tocancipa,Tocancipá,3-habitaciones,3833333,2.19,1150000,149
+ingreso-para-arrendar/tocancipa/estrato-3,ciudad,tocancipa,Tocancipá,estrato-3,4000000,2.28,1200000,78
+ingreso-para-arrendar/tocancipa/estrato-4,ciudad,tocancipa,Tocancipá,estrato-4,4126667,2.36,1238000,53
+ingreso-para-arrendar/tocancipa/verganzo,barrio,tocancipa/verganzo,Verganzo,,4000000,2.28,1200000,57

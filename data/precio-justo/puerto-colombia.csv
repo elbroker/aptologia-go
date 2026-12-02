@@ -1,0 +1,60 @@
+﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos
+Puerto Colombia,,casa,,,3466000,4583000,5742000,303
+Puerto Colombia,,apartamento,,,4590000,5568000,6271000,575
+Puerto Colombia,Altos de los Rosales,apartamento,,,5843000,6053000,6982000,25
+Puerto Colombia,Altos de los Rosales,apartamento,3,,5876000,6053000,6982000,21
+Puerto Colombia,,casa,,6,4082000,4814000,6400000,49
+Puerto Colombia,,casa,,5,4333000,6000000,6468000,23
+Puerto Colombia,,casa,,4,3498000,4642000,5684000,34
+Puerto Colombia,,casa,,3,2290000,3113000,3500000,29
+Puerto Colombia,,casa,,2,2125000,2657000,3244000,8
+Puerto Colombia,,apartamento,,5,5795000,6346000,6980000,42
+Puerto Colombia,Ciudad Mallorquin,apartamento,,,4544000,4828000,5260000,57
+Puerto Colombia,Ciudad Mallorquin,apartamento,2,,4483000,4768000,5102000,49
+Puerto Colombia,Ciudad Mallorquin,apartamento,3,,5145000,5989000,6140000,8
+Puerto Colombia,,apartamento,,3,4172000,4749000,5445000,56
+Puerto Colombia,,apartamento,,4,4904000,5900000,6456000,84
+Puerto Colombia,,apartaestudio,,,5766000,6544000,7127000,43
+Puerto Colombia,Conjunto Residencial Villa Campestre,apartamento,,,4825000,5875000,6952000,29
+Puerto Colombia,Conjunto Residencial Villa Campestre,apartamento,2,,4721000,5283000,6569000,15
+Puerto Colombia,Conjunto Residencial Villa Campestre,apartamento,3,,5488000,6000000,6891000,14
+Puerto Colombia,Conjunto Residencial Villa Campestre,casa,,,4473000,4828000,5922000,19
+Puerto Colombia,Conjunto Residencial Villa Campestre,casa,4 o más,,4049000,4828000,5271000,11
+Puerto Colombia,,apartamento,,6,5200000,6047000,6250000,13
+Puerto Colombia,Mallorquin,apartamento,,,4518000,4828000,5605000,15
+Puerto Colombia,Mallorquin,apartamento,2,,4467000,4737000,4917000,13
+Puerto Colombia,Norte I,casa,,,2678000,3186000,4233000,8
+Puerto Colombia,Portal de Genoves,apartaestudio,,,6589000,6850000,8505000,20
+Puerto Colombia,Portal de Genoves,apartaestudio,1,,6607000,6950000,8532000,18
+Puerto Colombia,Portal de Genoves,apartamento,,,5698000,6355000,7098000,71
+Puerto Colombia,Portal de Genoves,apartamento,2,,5488000,5877000,7124000,24
+Puerto Colombia,Portal de Genoves,apartamento,3,,5745000,6397000,7103000,40
+Puerto Colombia,Pradomar,apartamento,,,3023000,3401000,4500000,11
+Puerto Colombia,Pradomar,casa,,,3265000,3829000,4657000,21
+Puerto Colombia,Pradomar,casa,3,,3200000,3500000,4561000,13
+Puerto Colombia,Pradomar,casa,4 o más,,3550000,4183000,4961000,8
+Puerto Colombia,Pto Colombia,apartamento,,,2247000,2259000,2392000,8
+Puerto Colombia,Pto Colombia,apartamento,2,,2247000,2259000,2392000,8
+Puerto Colombia,Puerto Colombia,apartamento,,,4604000,6058000,6347000,23
+Puerto Colombia,Puerto Colombia,apartamento,2,,5242000,6184000,6536000,11
+Puerto Colombia,Puerto Colombia,apartamento,3,,4604000,6058000,6250000,11
+Puerto Colombia,Puerto Colombia,casa,,,3027000,4066000,5000000,9
+Puerto Colombia,Punta Roca,apartamento,,,5591000,5989000,6397000,29
+Puerto Colombia,Punta Roca,apartamento,2,,5428000,6167000,6583000,8
+Puerto Colombia,Punta Roca,apartamento,3,,5591000,5896000,6329000,17
+Puerto Colombia,Rural,casa,,,4710000,5263000,5971000,11
+Puerto Colombia,Sabanilla,apartamento,,,5175000,5867000,6576000,42
+Puerto Colombia,Sabanilla,apartamento,3,,5282000,6052000,6743000,28
+Puerto Colombia,Sabanilla,casa,,,3500000,5000000,7436000,13
+Puerto Colombia,Salgar,apartamento,,,5000000,5882000,6500000,59
+Puerto Colombia,Salgar,apartamento,2,,5268000,6159000,6486000,21
+Puerto Colombia,Salgar,apartamento,3,,4762000,5670000,6538000,33
+Puerto Colombia,Salgar,casa,,,2381000,3853000,6250000,41
+Puerto Colombia,Salgar,casa,3,,2310000,3853000,5922000,19
+Puerto Colombia,Salgar,casa,4 o más,,2390000,3790000,6146000,22
+Puerto Colombia,Villa Campestre,apartamento,,,3984000,4639000,5535000,124
+Puerto Colombia,Villa Campestre,apartamento,2,,4211000,5172000,5725000,25
+Puerto Colombia,Villa Campestre,apartamento,3,,3968000,4548000,5316000,94
+Puerto Colombia,Villa Campestre,casa,,,4089000,5057000,6243000,116
+Puerto Colombia,Villa Campestre,casa,3,,4161000,5252000,6243000,64
+Puerto Colombia,Villa Campestre,casa,4 o más,,3991000,4708000,6401000,48

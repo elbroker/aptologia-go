@@ -1,0 +1,3 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-piso-alto/manizales,ciudad,manizales,Manizales,,0.1852,0.4505,2200000,1530000,222,100,122
+prima-piso-alto/manizales/apartamentos,ciudad,manizales,Manizales,apartamentos,0.1852,0.4505,2200000,1530000,222,100,122

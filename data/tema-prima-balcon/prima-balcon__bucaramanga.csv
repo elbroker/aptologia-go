@@ -1,0 +1,12 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/bucaramanga,ciudad,bucaramanga,Bucaramanga,,0.0263,0.2441,2985000,2500000,1319,322,997
+prima-balcon/bucaramanga/apartamentos,ciudad,bucaramanga,Bucaramanga,apartamentos,0.0263,0.2989,2800000,2200000,853,255,598
+prima-balcon/bucaramanga/casas,ciudad,bucaramanga,Bucaramanga,casas,-0.1111,0.1441,6000000,4900000,354,51,303
+prima-balcon/bucaramanga/2-habitaciones,ciudad,bucaramanga,Bucaramanga,2-habitaciones,0.0000,0.3239,2480000,1586500,213,69,144
+prima-balcon/bucaramanga/3-habitaciones,ciudad,bucaramanga,Bucaramanga,3-habitaciones,0.0263,0.3103,3000000,2350000,477,148,329
+prima-balcon/bucaramanga/estrato-4,ciudad,bucaramanga,Bucaramanga,estrato-4,0.0938,0.3764,2530000,2205000,356,134,222
+prima-balcon/bucaramanga/estrato-5,ciudad,bucaramanga,Bucaramanga,estrato-5,-0.1667,0.5075,3500000,3500000,134,68,66
+prima-balcon/bucaramanga/estrato-6,ciudad,bucaramanga,Bucaramanga,estrato-6,0.1064,0.4038,4200000,6800000,156,63,93
+prima-balcon/bucaramanga/sotomayor,barrio,bucaramanga/sotomayor,Sotomayor,,0.1477,0.2353,3350000,3300000,85,20,65
+prima-balcon/bucaramanga/cabecera-del-llano,barrio,bucaramanga/cabecera-del-llano,Cabecera del Llano,,0.0263,0.3228,4000000,4295000,189,61,128
+prima-balcon/bucaramanga/mejoras-publicas,barrio,bucaramanga/mejoras-publicas,Mejoras Publicas,,0.0000,0.4063,3000000,2875000,64,26,38

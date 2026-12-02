@@ -1,0 +1,12 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/madrid,ciudad,madrid,Madrid,,4000000,2.28,1200000,585
+ingreso-para-arrendar/madrid/apartamentos,ciudad,madrid,Madrid,apartamentos,4000000,2.28,1200000,577
+ingreso-para-arrendar/madrid/2-habitaciones,ciudad,madrid,Madrid,2-habitaciones,4000000,2.28,1200000,111
+ingreso-para-arrendar/madrid/3-habitaciones,ciudad,madrid,Madrid,3-habitaciones,4000000,2.28,1200000,465
+ingreso-para-arrendar/madrid/estrato-3,ciudad,madrid,Madrid,estrato-3,4000000,2.28,1200000,152
+ingreso-para-arrendar/madrid/estrato-4,ciudad,madrid,Madrid,estrato-4,4100000,2.34,1230000,185
+ingreso-para-arrendar/madrid/fac,barrio,madrid/fac,Fac,,4250000,2.43,1275000,26
+ingreso-para-arrendar/madrid/san-pedro,barrio,madrid/san-pedro,San Pedro,,4166667,2.38,1250000,40
+ingreso-para-arrendar/madrid/la-prosperidad,barrio,madrid/la-prosperidad,La Prosperidad,,4000000,2.28,1200000,181
+ingreso-para-arrendar/madrid/sosiego,barrio,madrid/sosiego,Sosiego,,3666667,2.09,1100000,125
+ingreso-para-arrendar/madrid/urbanizacion-el-pinar,barrio,madrid/urbanizacion-el-pinar,Urbanización el Pinar,,3666667,2.09,1100000,25

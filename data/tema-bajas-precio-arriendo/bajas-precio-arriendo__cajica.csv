@@ -1,0 +1,9 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-arriendo/cajica,ciudad,cajica,Cajicá,,0.0666,0.0588,0.0261,766,51
+bajas-precio-arriendo/cajica/apartamentos,ciudad,cajica,Cajicá,apartamentos,0.0868,0.0602,0.0313,288,25
+bajas-precio-arriendo/cajica/casas,ciudad,cajica,Cajicá,casas,0.0565,0.0521,0.0239,460,26
+bajas-precio-arriendo/cajica/2-habitaciones,ciudad,cajica,Cajicá,2-habitaciones,0.1039,0.0572,0.0519,154,16
+bajas-precio-arriendo/cajica/3-habitaciones,ciudad,cajica,Cajicá,3-habitaciones,0.0804,0.0625,0.0089,112,9
+bajas-precio-arriendo/cajica/estrato-4,ciudad,cajica,Cajicá,estrato-4,0.1049,0.0556,0.0350,286,30
+bajas-precio-arriendo/cajica/estrato-5,ciudad,cajica,Cajicá,estrato-5,0.0403,0.0455,0.0293,273,11
+bajas-precio-arriendo/cajica/chuntame,barrio,cajica/chuntame,Chuntame,,0.1139,0.0429,0.0253,79,9

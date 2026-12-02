@@ -1,0 +1,7 @@
+estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos
+administracion/manizales,ciudad,manizales,Manizales,,210000,0.1331,1571500,200
+administracion/manizales/apartamentos,ciudad,manizales,Manizales,apartamentos,210000,0.1486,1500000,143
+administracion/manizales/2-habitaciones,ciudad,manizales,Manizales,2-habitaciones,200000,0.1396,1439085,62
+administracion/manizales/3-habitaciones,ciudad,manizales,Manizales,3-habitaciones,200000,0.1442,1556000,68
+administracion/manizales/estrato-6,ciudad,manizales,Manizales,estrato-6,663000,0.1675,4000000,56
+administracion/manizales/palermo,barrio,manizales/palermo,Palermo,,617000,0.2000,3100000,25

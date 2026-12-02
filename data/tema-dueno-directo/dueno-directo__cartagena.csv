@@ -1,0 +1,7 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+dueno-directo/cartagena,ciudad,cartagena,Cartagena,,0.0333,0.0531,3500000,3800000,2616,139,2477
+dueno-directo/cartagena/apartamentos,ciudad,cartagena,Cartagena,apartamentos,0.0333,0.0564,3500000,3600000,2286,129,2157
+dueno-directo/cartagena/2-habitaciones,ciudad,cartagena,Cartagena,2-habitaciones,0.0333,0.0652,3400000,3300000,1119,73,1046
+dueno-directo/cartagena/estrato-5,ciudad,cartagena,Cartagena,estrato-5,-0.0296,0.0584,3600000,4000000,1010,59,951
+dueno-directo/cartagena/estrato-6,ciudad,cartagena,Cartagena,estrato-6,-0.2079,0.0525,4400000,5500000,800,42,758
+dueno-directo/cartagena/serena-del-mar,barrio,cartagena/serena-del-mar,Serena del Mar,,0.0333,0.0629,2800000,3000000,493,31,462

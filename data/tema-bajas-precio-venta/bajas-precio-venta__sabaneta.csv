@@ -1,0 +1,10 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/sabaneta,ciudad,sabaneta,Sabaneta,,0.0233,0.0364,0.0088,4798,112
+bajas-precio-venta/sabaneta/apartamentos,ciudad,sabaneta,Sabaneta,apartamentos,0.0246,0.0364,0.0098,4192,103
+bajas-precio-venta/sabaneta/casas,ciudad,sabaneta,Sabaneta,casas,0.0165,0.0481,0.0021,486,8
+bajas-precio-venta/sabaneta/2-habitaciones,ciudad,sabaneta,Sabaneta,2-habitaciones,0.0197,0.0364,0.0118,1267,25
+bajas-precio-venta/sabaneta/3-habitaciones,ciudad,sabaneta,Sabaneta,3-habitaciones,0.0277,0.0345,0.0090,2669,74
+bajas-precio-venta/sabaneta/estrato-3,ciudad,sabaneta,Sabaneta,estrato-3,0.0276,0.0333,0.0145,761,21
+bajas-precio-venta/sabaneta/estrato-4,ciudad,sabaneta,Sabaneta,estrato-4,0.0250,0.0364,0.0078,3194,80
+bajas-precio-venta/sabaneta/la-doctora,barrio,sabaneta/la-doctora,La Doctora,,0.0415,0.0345,0.0024,410,17
+bajas-precio-venta/sabaneta/san-jose,barrio,sabaneta/san-jose,San Jose,,0.0257,0.0745,0.0051,389,10

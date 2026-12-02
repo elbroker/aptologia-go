@@ -1,0 +1,313 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/armenia,ciudad,armenia,Armenia,,0.0149,0.0588,0.0147,4024,60
+bajas-precio-venta/armenia/2-habitaciones,ciudad,armenia,Armenia,2-habitaciones,0.0116,0.0500,0.0180,776,9
+bajas-precio-venta/armenia/3-habitaciones,ciudad,armenia,Armenia,3-habitaciones,0.0104,0.0479,0.0172,1340,14
+bajas-precio-venta/armenia/apartamentos,ciudad,armenia,Armenia,apartamentos,0.0111,0.0479,0.0167,2337,26
+bajas-precio-venta/armenia/casas,ciudad,armenia,Armenia,casas,0.0192,0.0909,0.0106,1409,27
+bajas-precio-venta/armenia/estrato-3,ciudad,armenia,Armenia,estrato-3,0.0095,0.0358,0.0143,839,8
+bajas-precio-venta/armenia/estrato-4,ciudad,armenia,Armenia,estrato-4,0.0112,0.0475,0.0084,716,8
+bajas-precio-venta/armenia/estrato-5,ciudad,armenia,Armenia,estrato-5,0.0191,0.0593,0.0152,1778,34
+bajas-precio-venta/barranquilla,ciudad,barranquilla,Barranquilla,,0.0149,0.0509,0.0130,13426,200
+bajas-precio-venta/barranquilla/2-habitaciones,ciudad,barranquilla,Barranquilla,2-habitaciones,0.0207,0.0469,0.0112,2223,46
+bajas-precio-venta/barranquilla/3-habitaciones,ciudad,barranquilla,Barranquilla,3-habitaciones,0.0160,0.0476,0.0145,5881,94
+bajas-precio-venta/barranquilla/alameda-del-rio,barrio,barranquilla/alameda-del-rio,"Alameda del Rio, Barranquilla",,0.0203,0.0448,0.0110,543,11
+bajas-precio-venta/barranquilla/apartamentos,ciudad,barranquilla,Barranquilla,apartamentos,0.0172,0.0476,0.0135,9096,156
+bajas-precio-venta/barranquilla/casas,ciudad,barranquilla,Barranquilla,casas,0.0096,0.0580,0.0118,4066,39
+bajas-precio-venta/barranquilla/ciudad-jardin,barrio,barranquilla/ciudad-jardin,"Ciudad Jardin, Barranquilla",,0.0230,0.0517,0.0153,652,15
+bajas-precio-venta/barranquilla/ciudad-mallorquin,barrio,barranquilla/ciudad-mallorquin,"Ciudad Mallorquin, Barranquilla",,0.0637,0.0361,0.0064,157,10
+bajas-precio-venta/barranquilla/estrato-3,ciudad,barranquilla,Barranquilla,estrato-3,0.0187,0.0554,0.0104,1928,36
+bajas-precio-venta/barranquilla/estrato-4,ciudad,barranquilla,Barranquilla,estrato-4,0.0200,0.0500,0.0114,3959,79
+bajas-precio-venta/barranquilla/estrato-5,ciudad,barranquilla,Barranquilla,estrato-5,0.0128,0.0533,0.0157,3503,45
+bajas-precio-venta/barranquilla/estrato-6,ciudad,barranquilla,Barranquilla,estrato-6,0.0089,0.0451,0.0131,3367,30
+bajas-precio-venta/barranquilla/miramar,barrio,barranquilla/miramar,"Miramar, Barranquilla",,0.0341,0.0390,0.0170,411,14
+bajas-precio-venta/barranquilla/villa-santos,barrio,barranquilla/villa-santos,"Villa Santos, Barranquilla",,0.0150,0.0800,0.0190,735,11
+bajas-precio-venta/bello,ciudad,bello,Bello,,0.0257,0.0374,0.0166,2408,62
+bajas-precio-venta/bello/2-habitaciones,ciudad,bello,Bello,2-habitaciones,0.0364,0.0500,0.0260,577,21
+bajas-precio-venta/bello/3-habitaciones,ciudad,bello,Bello,3-habitaciones,0.0226,0.0378,0.0124,1372,31
+bajas-precio-venta/bello/apartamentos,ciudad,bello,Bello,apartamentos,0.0257,0.0385,0.0160,2060,53
+bajas-precio-venta/bello/estrato-3,ciudad,bello,Bello,estrato-3,0.0313,0.0355,0.0129,1085,34
+bajas-precio-venta/bello/estrato-4,ciudad,bello,Bello,estrato-4,0.0237,0.0378,0.0257,971,23
+bajas-precio-venta/bucaramanga,ciudad,bucaramanga,Bucaramanga,,0.0288,0.0500,0.0148,3507,101
+bajas-precio-venta/bucaramanga/3-habitaciones,ciudad,bucaramanga,Bucaramanga,3-habitaciones,0.0323,0.0390,0.0152,1517,49
+bajas-precio-venta/bucaramanga/apartamentos,ciudad,bucaramanga,Bucaramanga,apartamentos,0.0311,0.0441,0.0186,2474,77
+bajas-precio-venta/bucaramanga/cabecera-del-llano,barrio,bucaramanga/cabecera-del-llano,"Cabecera del Llano, Bucaramanga",,0.0373,0.0420,0.0187,482,18
+bajas-precio-venta/bucaramanga/casas,ciudad,bucaramanga,Bucaramanga,casas,0.0221,0.0882,0.0063,950,21
+bajas-precio-venta/bucaramanga/estrato-3,ciudad,bucaramanga,Bucaramanga,estrato-3,0.0215,0.0400,0.0090,557,12
+bajas-precio-venta/bucaramanga/estrato-4,ciudad,bucaramanga,Bucaramanga,estrato-4,0.0266,0.0556,0.0184,1468,39
+bajas-precio-venta/bucaramanga/estrato-5,ciudad,bucaramanga,Bucaramanga,estrato-5,0.0340,0.0441,0.0085,589,20
+bajas-precio-venta/bucaramanga/estrato-6,ciudad,bucaramanga,Bucaramanga,estrato-6,0.0338,0.0538,0.0175,798,27
+bajas-precio-venta/cajica,ciudad,cajica,Cajicá,,0.0284,0.0286,0.0172,3662,104
+bajas-precio-venta/cajica/2-habitaciones,ciudad,cajica,Cajicá,2-habitaciones,0.0305,0.0429,0.0095,524,16
+bajas-precio-venta/cajica/3-habitaciones,ciudad,cajica,Cajicá,3-habitaciones,0.0400,0.0209,0.0182,825,33
+bajas-precio-venta/cajica/apartamentos,ciudad,cajica,Cajicá,apartamentos,0.0372,0.0281,0.0143,1398,52
+bajas-precio-venta/cajica/calahorra,barrio,cajica/calahorra,"Calahorra, Cajicá",,0.0455,0.0185,0.0245,286,13
+bajas-precio-venta/cajica/canelon,barrio,cajica/canelon,"Canelon, Cajicá",,0.0336,0.0588,0.0306,327,11
+bajas-precio-venta/cajica/casas,ciudad,cajica,Cajicá,casas,0.0230,0.0295,0.0180,2222,51
+bajas-precio-venta/cajica/chuntame,barrio,cajica/chuntame,"Chuntame, Cajicá",,0.0259,0.0332,0.0155,386,10
+bajas-precio-venta/cajica/estrato-3,ciudad,cajica,Cajicá,estrato-3,0.0302,0.0462,0.0101,398,12
+bajas-precio-venta/cajica/estrato-4,ciudad,cajica,Cajicá,estrato-4,0.0344,0.0286,0.0217,1336,46
+bajas-precio-venta/cajica/estrato-5,ciudad,cajica,Cajicá,estrato-5,0.0266,0.0260,0.0137,1314,35
+bajas-precio-venta/cajica/estrato-6,ciudad,cajica,Cajicá,estrato-6,0.0218,0.0267,0.0240,459,10
+bajas-precio-venta/cali,ciudad,cali,Cali,,0.0304,0.0402,0.0196,16477,501
+bajas-precio-venta/cali/1-habitacion,ciudad,cali,Cali,1-habitacion,0.0422,0.0372,0.0181,332,14
+bajas-precio-venta/cali/2-habitaciones,ciudad,cali,Cali,2-habitaciones,0.0380,0.0374,0.0153,2738,104
+bajas-precio-venta/cali/3-habitaciones,ciudad,cali,Cali,3-habitaciones,0.0347,0.0336,0.0214,6251,217
+bajas-precio-venta/cali/apartaestudios,ciudad,cali,Cali,apartaestudios,0.0208,0.0268,0.0208,385,8
+bajas-precio-venta/cali/apartamentos,ciudad,cali,Cali,apartamentos,0.0340,0.0351,0.0198,10466,356
+bajas-precio-venta/cali/bochalema,barrio,cali/bochalema,"Bochalema, Cali",,0.0445,0.0402,0.0167,719,32
+bajas-precio-venta/cali/caney,barrio,cali/caney,"Caney, Cali",,0.0316,0.0475,0.0198,253,8
+bajas-precio-venta/cali/casas,ciudad,cali,Cali,casas,0.0244,0.0536,0.0192,5626,137
+bajas-precio-venta/cali/ciudad-jardin,barrio,cali/ciudad-jardin,"Ciudad Jardin, Cali",,0.0235,0.0362,0.0190,895,21
+bajas-precio-venta/cali/ciudad-melendez,barrio,cali/ciudad-melendez,"Ciudad Melendez, Cali",,0.0514,0.0299,0.0229,350,18
+bajas-precio-venta/cali/ciudad-pacifica,barrio,cali/ciudad-pacifica,"Ciudad Pacifica, Cali",,0.0544,0.0346,0.0136,294,16
+bajas-precio-venta/cali/el-ingenio,barrio,cali/el-ingenio,"El Ingenio, Cali",,0.0386,0.0526,0.0257,389,15
+bajas-precio-venta/cali/estrato-2,ciudad,cali,Cali,estrato-2,0.0526,0.0328,0.0175,399,21
+bajas-precio-venta/cali/estrato-3,ciudad,cali,Cali,estrato-3,0.0332,0.0345,0.0215,1719,57
+bajas-precio-venta/cali/estrato-4,ciudad,cali,Cali,estrato-4,0.0370,0.0415,0.0160,4378,162
+bajas-precio-venta/cali/estrato-5,ciudad,cali,Cali,estrato-5,0.0282,0.0396,0.0176,4546,128
+bajas-precio-venta/cali/estrato-6,ciudad,cali,Cali,estrato-6,0.0242,0.0411,0.0240,5297,128
+bajas-precio-venta/cali/la-flora,barrio,cali/la-flora,"La Flora, Cali",,0.0387,0.0526,0.0141,284,11
+bajas-precio-venta/cali/pance,barrio,cali/pance,"Pance, Cali",,0.0242,0.0485,0.0236,1654,40
+bajas-precio-venta/cali/santa-monica,barrio,cali/santa-monica,"Santa Monica, Cali",,0.0437,0.0333,0.0243,206,9
+bajas-precio-venta/cali/santa-teresita,barrio,cali/santa-teresita,"Santa Teresita, Cali",,0.0306,0.0449,0.0342,555,17
+bajas-precio-venta/cali/valle-del-lili,barrio,cali/valle-del-lili,"Valle del Lili, Cali",,0.0320,0.0299,0.0174,1095,35
+bajas-precio-venta/cali/vegas-de-comfandi,barrio,cali/vegas-de-comfandi,"Vegas de Comfandi, Cali",,0.1667,0.0329,0.0833,48,8
+bajas-precio-venta/cali/villa-fatima,barrio,cali/villa-fatima,"Villa Fatima, Cali",,0.1633,0.0602,0.0000,49,8
+bajas-precio-venta/cartagena,ciudad,cartagena,Cartagena,,0.0225,0.0597,0.0129,7921,178
+bajas-precio-venta/cartagena/1-habitacion,ciudad,cartagena,Cartagena,1-habitacion,0.0307,0.0502,0.0099,911,28
+bajas-precio-venta/cartagena/2-habitaciones,ciudad,cartagena,Cartagena,2-habitaciones,0.0305,0.0500,0.0119,2430,74
+bajas-precio-venta/cartagena/3-habitaciones,ciudad,cartagena,Cartagena,3-habitaciones,0.0179,0.0769,0.0155,2575,46
+bajas-precio-venta/cartagena/apartamentos,ciudad,cartagena,Cartagena,apartamentos,0.0252,0.0597,0.0127,6310,159
+bajas-precio-venta/cartagena/bocagrande,barrio,cartagena/bocagrande,"Bocagrande, Cartagena",,0.0273,0.0690,0.0071,989,27
+bajas-precio-venta/cartagena/cartagena-de-indias,barrio,cartagena/cartagena-de-indias,"Cartagena de Indias, Cartagena",,0.0290,0.0932,0.0097,310,9
+bajas-precio-venta/cartagena/casas,ciudad,cartagena,Cartagena,casas,0.0125,0.0577,0.0132,1517,19
+bajas-precio-venta/cartagena/castillogrande,barrio,cartagena/castillogrande,"Castillogrande, Cartagena",,0.0246,0.0833,0.0277,325,8
+bajas-precio-venta/cartagena/el-cabrero,barrio,cartagena/el-cabrero,"El Cabrero, Cartagena",,0.0602,0.0612,0.0150,133,8
+bajas-precio-venta/cartagena/estrato-3,ciudad,cartagena,Cartagena,estrato-3,0.0280,0.0385,0.0202,892,25
+bajas-precio-venta/cartagena/estrato-4,ciudad,cartagena,Cartagena,estrato-4,0.0185,0.0526,0.0176,1136,21
+bajas-precio-venta/cartagena/estrato-5,ciudad,cartagena,Cartagena,estrato-5,0.0203,0.0625,0.0107,2419,49
+bajas-precio-venta/cartagena/estrato-6,ciudad,cartagena,Cartagena,estrato-6,0.0243,0.0560,0.0120,3173,77
+bajas-precio-venta/cartagena/la-boquilla,barrio,cartagena/la-boquilla,"La Boquilla, Cartagena",,0.0192,0.0788,0.0048,417,8
+bajas-precio-venta/cartagena/manga,barrio,cartagena/manga,"Manga, Cartagena",,0.0156,0.0769,0.0087,577,9
+bajas-precio-venta/cartagena/serena-del-mar,barrio,cartagena/serena-del-mar,"Serena del Mar, Cartagena",,0.0252,0.0500,0.0252,555,14
+bajas-precio-venta/cartagena/torices,barrio,cartagena/torices,"Torices, Cartagena",,0.0610,0.0339,0.0183,164,10
+bajas-precio-venta/chia,ciudad,chia,Chía,,0.0267,0.0360,0.0126,5384,144
+bajas-precio-venta/chia/2-habitaciones,ciudad,chia,Chía,2-habitaciones,0.0320,0.0164,0.0152,593,19
+bajas-precio-venta/chia/3-habitaciones,ciudad,chia,Chía,3-habitaciones,0.0383,0.0367,0.0087,574,22
+bajas-precio-venta/chia/apartamentos,ciudad,chia,Chía,apartamentos,0.0341,0.0233,0.0138,1380,47
+bajas-precio-venta/chia/casas,ciudad,chia,Chía,casas,0.0239,0.0441,0.0126,3891,93
+bajas-precio-venta/chia/estrato-3,ciudad,chia,Chía,estrato-3,0.0322,0.0328,0.0107,1210,39
+bajas-precio-venta/chia/estrato-4,ciudad,chia,Chía,estrato-4,0.0315,0.0375,0.0135,2003,63
+bajas-precio-venta/chia/estrato-5,ciudad,chia,Chía,estrato-5,0.0212,0.0370,0.0134,898,19
+bajas-precio-venta/chia/estrato-6,ciudad,chia,Chía,estrato-6,0.0188,0.0294,0.0136,956,18
+bajas-precio-venta/chia/hacienda-fontanar,barrio,chia/hacienda-fontanar,"Hacienda Fontanar, Chía",,0.0657,0.0237,0.0000,137,9
+bajas-precio-venta/chia/vereda-la-balsa,barrio,chia/vereda-la-balsa,"Vereda la Balsa, Chía",,0.0491,0.0294,0.0075,265,13
+bajas-precio-venta/colombia,pais,colombia,Colombia,,0.0204,0.0449,0.0122,163682,3345
+bajas-precio-venta/colombia/1-habitacion,pais,colombia,Colombia,1-habitacion,0.0278,0.0411,0.0098,5214,145
+bajas-precio-venta/colombia/2-habitaciones,pais,colombia,Colombia,2-habitaciones,0.0232,0.0400,0.0118,27890,646
+bajas-precio-venta/colombia/3-habitaciones,pais,colombia,Colombia,3-habitaciones,0.0228,0.0405,0.0130,57480,1313
+bajas-precio-venta/colombia/apartaestudios,pais,colombia,Colombia,apartaestudios,0.0274,0.0371,0.0109,3870,106
+bajas-precio-venta/colombia/apartamentos,pais,colombia,Colombia,apartamentos,0.0228,0.0412,0.0120,99952,2276
+bajas-precio-venta/colombia/casas,pais,colombia,Colombia,casas,0.0161,0.0560,0.0128,59860,963
+bajas-precio-venta/colombia/estrato-2,pais,colombia,Colombia,estrato-2,0.0219,0.0588,0.0137,5245,115
+bajas-precio-venta/colombia/estrato-3,pais,colombia,Colombia,estrato-3,0.0233,0.0426,0.0141,26902,628
+bajas-precio-venta/colombia/estrato-4,pais,colombia,Colombia,estrato-4,0.0246,0.0429,0.0135,42321,1042
+bajas-precio-venta/colombia/estrato-5,pais,colombia,Colombia,estrato-5,0.0190,0.0426,0.0117,41273,783
+bajas-precio-venta/colombia/estrato-6,pais,colombia,Colombia,estrato-6,0.0162,0.0500,0.0109,41856,676
+bajas-precio-venta/cota,ciudad,cota,Cota,,0.0326,0.0664,0.0348,460,15
+bajas-precio-venta/cota/casas,ciudad,cota,Cota,casas,0.0344,0.0664,0.0367,436,15
+bajas-precio-venta/cucuta,ciudad,cucuta,Cúcuta,,0.0101,0.0870,0.0092,1091,11
+bajas-precio-venta/cucuta/casas,ciudad,cucuta,Cúcuta,casas,0.0128,0.1010,0.0064,627,8
+bajas-precio-venta/el-retiro,ciudad,el-retiro,El Retiro,,0.0121,0.0656,0.0063,1741,21
+bajas-precio-venta/el-retiro/casas,ciudad,el-retiro,El Retiro,casas,0.0127,0.0656,0.0072,1106,14
+bajas-precio-venta/el-retiro/estrato-5,ciudad,el-retiro,El Retiro,estrato-5,0.0121,0.0547,0.0065,1073,13
+bajas-precio-venta/el-retiro/pantanillo,barrio,el-retiro/pantanillo,"Pantanillo, El Retiro",,0.0304,0.0634,0.0122,329,10
+bajas-precio-venta/envigado,ciudad,envigado,Envigado,,0.0158,0.0364,0.0079,9919,157
+bajas-precio-venta/envigado/2-habitaciones,ciudad,envigado,Envigado,2-habitaciones,0.0224,0.0260,0.0116,1471,33
+bajas-precio-venta/envigado/3-habitaciones,ciudad,envigado,Envigado,3-habitaciones,0.0214,0.0358,0.0092,3917,84
+bajas-precio-venta/envigado/apartamentos,ciudad,envigado,Envigado,apartamentos,0.0220,0.0351,0.0093,6129,135
+bajas-precio-venta/envigado/camino-verde,barrio,envigado/camino-verde,"Camino Verde, Envigado",,0.0239,0.0339,0.0072,419,10
+bajas-precio-venta/envigado/casas,ciudad,envigado,Envigado,casas,0.0059,0.0483,0.0054,3702,22
+bajas-precio-venta/envigado/cumbres,barrio,envigado/cumbres,"Cumbres, Envigado",,0.0210,0.0388,0.0079,381,8
+bajas-precio-venta/envigado/estrato-3,ciudad,envigado,Envigado,estrato-3,0.0141,0.0565,0.0124,566,8
+bajas-precio-venta/envigado/estrato-4,ciudad,envigado,Envigado,estrato-4,0.0263,0.0303,0.0086,2088,55
+bajas-precio-venta/envigado/estrato-5,ciudad,envigado,Envigado,estrato-5,0.0148,0.0375,0.0071,5064,75
+bajas-precio-venta/envigado/estrato-6,ciudad,envigado,Envigado,estrato-6,0.0077,0.0472,0.0065,1696,13
+bajas-precio-venta/envigado/loma-de-las-brujas,barrio,envigado/loma-de-las-brujas,"Loma de las Brujas, Envigado",,0.0136,0.0322,0.0119,589,8
+bajas-precio-venta/envigado/loma-del-escobero,barrio,envigado/loma-del-escobero,"Loma del Escobero, Envigado",,0.0149,0.0231,0.0017,603,9
+bajas-precio-venta/floridablanca,ciudad,floridablanca,Floridablanca,,0.0256,0.0385,0.0215,1444,37
+bajas-precio-venta/floridablanca/3-habitaciones,ciudad,floridablanca,Floridablanca,3-habitaciones,0.0295,0.0354,0.0268,746,22
+bajas-precio-venta/floridablanca/apartamentos,ciudad,floridablanca,Floridablanca,apartamentos,0.0303,0.0354,0.0249,924,28
+bajas-precio-venta/floridablanca/canaveral,barrio,floridablanca/canaveral,"Cañaveral, Floridablanca",,0.0229,0.0625,0.0271,480,11
+bajas-precio-venta/floridablanca/casas,ciudad,floridablanca,Floridablanca,casas,0.0178,0.0532,0.0158,505,9
+bajas-precio-venta/floridablanca/estrato-3,ciudad,floridablanca,Floridablanca,estrato-3,0.0484,0.0324,0.0269,186,9
+bajas-precio-venta/floridablanca/estrato-4,ciudad,floridablanca,Floridablanca,estrato-4,0.0212,0.0444,0.0192,520,11
+bajas-precio-venta/floridablanca/estrato-5,ciudad,floridablanca,Floridablanca,estrato-5,0.0264,0.0308,0.0264,531,14
+bajas-precio-venta/funza,ciudad,funza,Funza,,0.0348,0.0484,0.0274,402,14
+bajas-precio-venta/funza/3-habitaciones,ciudad,funza,Funza,3-habitaciones,0.0556,0.0449,0.0208,144,8
+bajas-precio-venta/funza/apartamentos,ciudad,funza,Funza,apartamentos,0.0460,0.0449,0.0172,174,8
+bajas-precio-venta/funza/estrato-3,ciudad,funza,Funza,estrato-3,0.0449,0.0484,0.0353,312,14
+bajas-precio-venta/fusagasuga,ciudad,fusagasuga,Fusagasugá,,0.0226,0.0476,0.0264,530,12
+bajas-precio-venta/girardot,ciudad,girardot,Girardot,,0.0248,0.0769,0.0094,848,21
+bajas-precio-venta/girardot/3-habitaciones,ciudad,girardot,Girardot,3-habitaciones,0.0862,0.1220,0.0086,116,10
+bajas-precio-venta/girardot/apartamentos,ciudad,girardot,Girardot,apartamentos,0.0451,0.1220,0.0041,244,11
+bajas-precio-venta/girardot/casas,ciudad,girardot,Girardot,casas,0.0166,0.0556,0.0116,603,10
+bajas-precio-venta/girardot/estrato-4,ciudad,girardot,Girardot,estrato-4,0.0526,0.0721,0.0075,266,14
+bajas-precio-venta/ibague,ciudad,ibague,Ibagué,,0.0276,0.0435,0.0125,1920,53
+bajas-precio-venta/ibague/2-habitaciones,ciudad,ibague,Ibagué,2-habitaciones,0.0391,0.0714,0.0174,230,9
+bajas-precio-venta/ibague/3-habitaciones,ciudad,ibague,Ibagué,3-habitaciones,0.0278,0.0435,0.0134,971,27
+bajas-precio-venta/ibague/apartamentos,ciudad,ibague,Ibagué,apartamentos,0.0280,0.0471,0.0132,1287,36
+bajas-precio-venta/ibague/casas,ciudad,ibague,Ibagué,casas,0.0234,0.0432,0.0117,599,14
+bajas-precio-venta/ibague/estrato-2,ciudad,ibague,Ibagué,estrato-2,0.0633,0.0513,0.0090,221,14
+bajas-precio-venta/ibague/estrato-3,ciudad,ibague,Ibagué,estrato-3,0.0247,0.0435,0.0082,607,15
+bajas-precio-venta/ibague/estrato-4,ciudad,ibague,Ibagué,estrato-4,0.0167,0.0386,0.0167,720,12
+bajas-precio-venta/itagui,ciudad,itagui,Itagüí,,0.0218,0.0333,0.0111,2247,49
+bajas-precio-venta/itagui/2-habitaciones,ciudad,itagui,Itagüí,2-habitaciones,0.0210,0.0286,0.0134,524,11
+bajas-precio-venta/itagui/3-habitaciones,ciudad,itagui,Itagüí,3-habitaciones,0.0217,0.0368,0.0101,1385,30
+bajas-precio-venta/itagui/apartamentos,ciudad,itagui,Itagüí,apartamentos,0.0220,0.0323,0.0110,2003,44
+bajas-precio-venta/itagui/estrato-3,ciudad,itagui,Itagüí,estrato-3,0.0293,0.0323,0.0152,921,27
+bajas-precio-venta/itagui/estrato-4,ciudad,itagui,Itagüí,estrato-4,0.0187,0.0417,0.0075,1072,20
+bajas-precio-venta/itagui/suramerica,barrio,itagui/suramerica,"Suramerica, Itagüí",,0.0203,0.0287,0.0074,543,11
+bajas-precio-venta/itagui/viviendas-del-sur,barrio,itagui/viviendas-del-sur,"Viviendas del Sur, Itagüí",,0.0565,0.0293,0.0226,177,10
+bajas-precio-venta/jamundi,ciudad,jamundi,Jamundí,,0.0191,0.0615,0.0203,1724,33
+bajas-precio-venta/jamundi/casas,ciudad,jamundi,Jamundí,casas,0.0205,0.0641,0.0230,1220,25
+bajas-precio-venta/jamundi/estrato-4,ciudad,jamundi,Jamundí,estrato-4,0.0165,0.0588,0.0210,668,11
+bajas-precio-venta/jamundi/estrato-5,ciudad,jamundi,Jamundí,estrato-5,0.0178,0.0625,0.0258,619,11
+bajas-precio-venta/la-calera,ciudad,la-calera,La Calera,,0.0160,0.0761,0.0116,1379,22
+bajas-precio-venta/la-calera/apartamentos,ciudad,la-calera,La Calera,apartamentos,0.0794,0.0524,0.0317,126,10
+bajas-precio-venta/la-calera/casas,ciudad,la-calera,La Calera,casas,0.0096,0.1088,0.0096,1249,12
+bajas-precio-venta/la-calera/estrato-4,ciudad,la-calera,La Calera,estrato-4,0.0435,0.0559,0.0217,230,10
+bajas-precio-venta/la-ceja,ciudad,la-ceja,La Ceja,,0.0175,0.0366,0.0146,1026,18
+bajas-precio-venta/la-ceja/apartamentos,ciudad,la-ceja,La Ceja,apartamentos,0.0288,0.0370,0.0192,313,9
+bajas-precio-venta/la-ceja/casas,ciudad,la-ceja,La Ceja,casas,0.0128,0.0362,0.0128,703,9
+bajas-precio-venta/la-ceja/estrato-4,ciudad,la-ceja,La Ceja,estrato-4,0.0251,0.0362,0.0195,359,9
+bajas-precio-venta/la-estrella,ciudad,la-estrella,La Estrella,,0.0266,0.0505,0.0109,640,17
+bajas-precio-venta/la-estrella/3-habitaciones,ciudad,la-estrella,La Estrella,3-habitaciones,0.0321,0.0505,0.0179,280,9
+bajas-precio-venta/la-estrella/apartamentos,ciudad,la-estrella,La Estrella,apartamentos,0.0269,0.0475,0.0115,520,14
+bajas-precio-venta/la-estrella/estrato-4,ciudad,la-estrella,La Estrella,estrato-4,0.0364,0.0475,0.0030,330,12
+bajas-precio-venta/la-mesa,ciudad,la-mesa,La Mesa,,0.0563,0.0651,0.0094,213,12
+bajas-precio-venta/la-mesa/casas,ciudad,la-mesa,La Mesa,casas,0.0549,0.0672,0.0110,182,10
+bajas-precio-venta/madrid,ciudad,madrid,Madrid,,0.0502,0.0595,0.0186,538,27
+bajas-precio-venta/madrid/3-habitaciones,ciudad,madrid,Madrid,3-habitaciones,0.0628,0.0595,0.0226,398,25
+bajas-precio-venta/madrid/apartamentos,ciudad,madrid,Madrid,apartamentos,0.0540,0.0595,0.0194,463,25
+bajas-precio-venta/madrid/estrato-3,ciudad,madrid,Madrid,estrato-3,0.0417,0.0294,0.0125,240,10
+bajas-precio-venta/madrid/estrato-4,ciudad,madrid,Madrid,estrato-4,0.0652,0.0601,0.0304,230,15
+bajas-precio-venta/madrid/la-prosperidad,barrio,madrid/la-prosperidad,"La Prosperidad, Madrid",,0.0431,0.0610,0.0259,232,10
+bajas-precio-venta/manizales,ciudad,manizales,Manizales,,0.0086,0.0455,0.0131,6389,55
+bajas-precio-venta/manizales/3-habitaciones,ciudad,manizales,Manizales,3-habitaciones,0.0103,0.0538,0.0157,2037,21
+bajas-precio-venta/manizales/apartamentos,ciudad,manizales,Manizales,apartamentos,0.0075,0.0468,0.0112,3479,26
+bajas-precio-venta/manizales/casas,ciudad,manizales,Manizales,casas,0.0084,0.0449,0.0169,2610,22
+bajas-precio-venta/manizales/estrato-3,ciudad,manizales,Manizales,estrato-3,0.0077,0.0417,0.0167,1434,11
+bajas-precio-venta/manizales/estrato-4,ciudad,manizales,Manizales,estrato-4,0.0098,0.0494,0.0147,1427,14
+bajas-precio-venta/manizales/estrato-5,ciudad,manizales,Manizales,estrato-5,0.0127,0.0412,0.0076,787,10
+bajas-precio-venta/manizales/estrato-6,ciudad,manizales,Manizales,estrato-6,0.0070,0.0495,0.0111,2442,17
+bajas-precio-venta/medellin,ciudad,medellin,Medellín,,0.0195,0.0443,0.0069,30657,598
+bajas-precio-venta/medellin/1-habitacion,ciudad,medellin,Medellín,1-habitacion,0.0244,0.0308,0.0042,1190,29
+bajas-precio-venta/medellin/2-habitaciones,ciudad,medellin,Medellín,2-habitaciones,0.0222,0.0400,0.0067,5094,113
+bajas-precio-venta/medellin/3-habitaciones,ciudad,medellin,Medellín,3-habitaciones,0.0191,0.0435,0.0077,13424,256
+bajas-precio-venta/medellin/altos-del-poblado,barrio,medellin/altos-del-poblado,"Altos del Poblado, Medellín",,0.0182,0.0519,0.0036,549,10
+bajas-precio-venta/medellin/apartaestudios,ciudad,medellin,Medellín,apartaestudios,0.0353,0.0345,0.0064,935,33
+bajas-precio-venta/medellin/apartamentos,ciudad,medellin,Medellín,apartamentos,0.0199,0.0417,0.0067,23375,464
+bajas-precio-venta/medellin/belen,barrio,medellin/belen,"Belén, Medellín",,0.0245,0.0671,0.0107,654,16
+bajas-precio-venta/medellin/belen-la-palma,barrio,medellin/belen-la-palma,"Belen la Palma, Medellín",,0.0593,0.0870,0.0074,135,8
+bajas-precio-venta/medellin/calasanz,barrio,medellin/calasanz,"Calasanz, Medellín",,0.0209,0.0716,0.0090,669,14
+bajas-precio-venta/medellin/casas,ciudad,medellin,Medellín,casas,0.0159,0.0571,0.0080,6347,101
+bajas-precio-venta/medellin/castropol,barrio,medellin/castropol,"Castropol, Medellín",,0.0156,0.0332,0.0026,769,12
+bajas-precio-venta/medellin/ciudad-del-rio,barrio,medellin/ciudad-del-rio,"Ciudad del Rio, Medellín",,0.0390,0.0206,0.0111,359,14
+bajas-precio-venta/medellin/el-poblado,barrio,medellin/el-poblado,"El Poblado, Medellín",,0.0156,0.0481,0.0043,4423,69
+bajas-precio-venta/medellin/el-tesoro,barrio,medellin/el-tesoro,"El Tesoro, Medellín",,0.0149,0.0440,0.0057,872,13
+bajas-precio-venta/medellin/estrato-2,ciudad,medellin,Medellín,estrato-2,0.0301,0.0617,0.0125,399,12
+bajas-precio-venta/medellin/estrato-3,ciudad,medellin,Medellín,estrato-3,0.0215,0.0492,0.0106,2648,57
+bajas-precio-venta/medellin/estrato-4,ciudad,medellin,Medellín,estrato-4,0.0238,0.0417,0.0089,4964,118
+bajas-precio-venta/medellin/estrato-5,ciudad,medellin,Medellín,estrato-5,0.0209,0.0410,0.0077,8745,183
+bajas-precio-venta/medellin/estrato-6,ciudad,medellin,Medellín,estrato-6,0.0165,0.0481,0.0052,12656,209
+bajas-precio-venta/medellin/la-castellana,barrio,medellin/la-castellana,"La Castellana, Medellín",,0.0229,0.0374,0.0076,393,9
+bajas-precio-venta/medellin/la-florida,barrio,medellin/la-florida,"La Florida, Medellín",,0.0191,0.0504,0.0043,470,9
+bajas-precio-venta/medellin/lalinde,barrio,medellin/lalinde,"Lalinde, Medellín",,0.0526,0.0345,0.0096,209,11
+bajas-precio-venta/medellin/las-palmas,barrio,medellin/las-palmas,"Las Palmas, Medellín",,0.0142,0.0494,0.0113,706,10
+bajas-precio-venta/medellin/laureles,barrio,medellin/laureles,"Laureles, Medellín",,0.0144,0.0441,0.0072,2497,36
+bajas-precio-venta/medellin/los-colores,barrio,medellin/los-colores,"Los Colores, Medellín",,0.0222,0.0268,0.0166,361,8
+bajas-precio-venta/medellin/patio-bonito,barrio,medellin/patio-bonito,"Patio Bonito, Medellín",,0.0428,0.0435,0.0117,257,11
+bajas-precio-venta/medellin/poblado,barrio,medellin/poblado,"Poblado, Medellín",,0.0220,0.0337,0.0037,546,12
+bajas-precio-venta/medellin/provenza,barrio,medellin/provenza,"Provenza, Medellín",,0.0530,0.0500,0.0066,151,8
+bajas-precio-venta/medellin/san-lucas,barrio,medellin/san-lucas,"San Lucas, Medellín",,0.0190,0.0365,0.0111,630,12
+bajas-precio-venta/mosquera,ciudad,mosquera,Mosquera,,0.0559,0.0311,0.0236,1144,64
+bajas-precio-venta/mosquera/2-habitaciones,ciudad,mosquera,Mosquera,2-habitaciones,0.1204,0.0305,0.0278,108,13
+bajas-precio-venta/mosquera/3-habitaciones,ciudad,mosquera,Mosquera,3-habitaciones,0.0665,0.0314,0.0162,556,37
+bajas-precio-venta/mosquera/apartamentos,ciudad,mosquera,Mosquera,apartamentos,0.0761,0.0311,0.0179,670,51
+bajas-precio-venta/mosquera/casas,ciudad,mosquera,Mosquera,casas,0.0275,0.0327,0.0317,473,13
+bajas-precio-venta/mosquera/estrato-3,ciudad,mosquera,Mosquera,estrato-3,0.0897,0.0312,0.0314,446,40
+bajas-precio-venta/mosquera/estrato-4,ciudad,mosquera,Mosquera,estrato-4,0.0358,0.0303,0.0187,587,21
+bajas-precio-venta/palmira,ciudad,palmira,Palmira,,0.0347,0.0611,0.0162,432,15
+bajas-precio-venta/palmira/casas,ciudad,palmira,Palmira,casas,0.0342,0.0611,0.0062,322,11
+bajas-precio-venta/pasto,ciudad,pasto,Pasto,,0.0769,0.0667,0.0000,130,10
+bajas-precio-venta/pereira,ciudad,pereira,Pereira,,0.0052,0.0714,0.0111,9110,47
+bajas-precio-venta/pereira/3-habitaciones,ciudad,pereira,Pereira,3-habitaciones,0.0043,0.0411,0.0065,2766,12
+bajas-precio-venta/pereira/apartamentos,ciudad,pereira,Pereira,apartamentos,0.0045,0.0571,0.0064,4686,21
+bajas-precio-venta/pereira/casas,ciudad,pereira,Pereira,casas,0.0057,0.0714,0.0152,4068,23
+bajas-precio-venta/pereira/cerritos,barrio,pereira/cerritos,"Cerritos, Pereira",,0.0138,0.0800,0.0095,1372,19
+bajas-precio-venta/pereira/estrato-4,ciudad,pereira,Pereira,estrato-4,0.0067,0.0402,0.0140,1502,10
+bajas-precio-venta/pereira/estrato-5,ciudad,pereira,Pereira,estrato-5,0.0076,0.0571,0.0091,2515,19
+bajas-precio-venta/pereira/estrato-6,ciudad,pereira,Pereira,estrato-6,0.0040,0.1056,0.0100,4014,16
+bajas-precio-venta/ricaurte,ciudad,ricaurte,Ricaurte,,0.0422,0.0513,0.0051,593,25
+bajas-precio-venta/ricaurte/apartamentos,ciudad,ricaurte,Ricaurte,apartamentos,0.0399,0.0441,0.0031,326,13
+bajas-precio-venta/ricaurte/casas,ciudad,ricaurte,Ricaurte,casas,0.0451,0.0624,0.0075,266,12
+bajas-precio-venta/ricaurte/estrato-4,ciudad,ricaurte,Ricaurte,estrato-4,0.0464,0.0513,0.0055,366,17
+bajas-precio-venta/rionegro,ciudad,rionegro,Rionegro,,0.0114,0.0408,0.0102,6061,69
+bajas-precio-venta/rionegro/2-habitaciones,ciudad,rionegro,Rionegro,2-habitaciones,0.0129,0.0323,0.0134,1787,23
+bajas-precio-venta/rionegro/3-habitaciones,ciudad,rionegro,Rionegro,3-habitaciones,0.0193,0.0317,0.0093,1294,25
+bajas-precio-venta/rionegro/apartamentos,ciudad,rionegro,Rionegro,apartamentos,0.0149,0.0323,0.0118,3297,49
+bajas-precio-venta/rionegro/barro-blanco,barrio,rionegro/barro-blanco,"Barro Blanco, Rionegro",,0.0205,0.0169,0.0179,390,8
+bajas-precio-venta/rionegro/casas,ciudad,rionegro,Rionegro,casas,0.0071,0.0719,0.0085,2691,19
+bajas-precio-venta/rionegro/estrato-3,ciudad,rionegro,Rionegro,estrato-3,0.0159,0.0527,0.0111,628,10
+bajas-precio-venta/rionegro/estrato-4,ciudad,rionegro,Rionegro,estrato-4,0.0113,0.0317,0.0167,1854,21
+bajas-precio-venta/rionegro/estrato-5,ciudad,rionegro,Rionegro,estrato-5,0.0106,0.0526,0.0064,2356,25
+bajas-precio-venta/rionegro/estrato-6,ciudad,rionegro,Rionegro,estrato-6,0.0087,0.0559,0.0076,916,8
+bajas-precio-venta/sabaneta,ciudad,sabaneta,Sabaneta,,0.0233,0.0364,0.0088,4798,112
+bajas-precio-venta/sabaneta/2-habitaciones,ciudad,sabaneta,Sabaneta,2-habitaciones,0.0197,0.0364,0.0118,1267,25
+bajas-precio-venta/sabaneta/3-habitaciones,ciudad,sabaneta,Sabaneta,3-habitaciones,0.0277,0.0345,0.0090,2669,74
+bajas-precio-venta/sabaneta/apartamentos,ciudad,sabaneta,Sabaneta,apartamentos,0.0246,0.0364,0.0098,4192,103
+bajas-precio-venta/sabaneta/casas,ciudad,sabaneta,Sabaneta,casas,0.0165,0.0481,0.0021,486,8
+bajas-precio-venta/sabaneta/estrato-3,ciudad,sabaneta,Sabaneta,estrato-3,0.0276,0.0333,0.0145,761,21
+bajas-precio-venta/sabaneta/estrato-4,ciudad,sabaneta,Sabaneta,estrato-4,0.0250,0.0364,0.0078,3194,80
+bajas-precio-venta/sabaneta/la-doctora,barrio,sabaneta/la-doctora,"La Doctora, Sabaneta",,0.0415,0.0345,0.0024,410,17
+bajas-precio-venta/sabaneta/san-jose,barrio,sabaneta/san-jose,"San Jose, Sabaneta",,0.0257,0.0745,0.0051,389,10
+bajas-precio-venta/santa-marta,ciudad,santa-marta,Santa Marta,,0.0297,0.0588,0.0103,5145,153
+bajas-precio-venta/santa-marta/1-habitacion,ciudad,santa-marta,Santa Marta,1-habitacion,0.0376,0.0417,0.0064,1090,41
+bajas-precio-venta/santa-marta/2-habitaciones,ciudad,santa-marta,Santa Marta,2-habitaciones,0.0279,0.0594,0.0103,1361,38
+bajas-precio-venta/santa-marta/3-habitaciones,ciudad,santa-marta,Santa Marta,3-habitaciones,0.0239,0.0815,0.0150,1131,27
+bajas-precio-venta/santa-marta/apartaestudios,ciudad,santa-marta,Santa Marta,apartaestudios,0.0646,0.0469,0.0000,325,21
+bajas-precio-venta/santa-marta/apartamentos,ciudad,santa-marta,Santa Marta,apartamentos,0.0292,0.0577,0.0102,3833,112
+bajas-precio-venta/santa-marta/bello-horizonte,barrio,santa-marta/bello-horizonte,"Bello Horizonte, Santa Marta",,0.0438,0.0800,0.0158,571,25
+bajas-precio-venta/santa-marta/casas,ciudad,santa-marta,Santa Marta,casas,0.0203,0.1055,0.0142,987,20
+bajas-precio-venta/santa-marta/estrato-3,ciudad,santa-marta,Santa Marta,estrato-3,0.0244,0.0645,0.0067,451,11
+bajas-precio-venta/santa-marta/estrato-4,ciudad,santa-marta,Santa Marta,estrato-4,0.0331,0.0549,0.0132,756,25
+bajas-precio-venta/santa-marta/estrato-5,ciudad,santa-marta,Santa Marta,estrato-5,0.0317,0.0435,0.0141,853,27
+bajas-precio-venta/santa-marta/estrato-6,ciudad,santa-marta,Santa Marta,estrato-6,0.0309,0.0645,0.0092,2811,87
+bajas-precio-venta/santa-marta/playa-salguero,barrio,santa-marta/playa-salguero,"Playa Salguero, Santa Marta",,0.0336,0.0420,0.0042,238,8
+bajas-precio-venta/santa-marta/pozos-colorados,barrio,santa-marta/pozos-colorados,"Pozos Colorados, Santa Marta",,0.0287,0.0556,0.0045,663,19
+bajas-precio-venta/santa-marta/rodadero,barrio,santa-marta/rodadero,"Rodadero, Santa Marta",,0.0202,0.0536,0.0020,495,10
+bajas-precio-venta/santa-marta/rodadero-sur,barrio,santa-marta/rodadero-sur,"Rodadero Sur, Santa Marta",,0.0411,0.0938,0.0127,316,13
+bajas-precio-venta/santa-marta/urbanizacion-salguero,barrio,santa-marta/urbanizacion-salguero,"Urbanizacion Salguero, Santa Marta",,0.0386,0.0404,0.0215,233,9
+bajas-precio-venta/soacha,ciudad,soacha,Soacha,,0.0211,0.0406,0.0153,1044,22
+bajas-precio-venta/soacha/3-habitaciones,ciudad,soacha,Soacha,3-habitaciones,0.0221,0.0309,0.0161,497,11
+bajas-precio-venta/soacha/apartamentos,ciudad,soacha,Soacha,apartamentos,0.0226,0.0323,0.0200,751,17
+bajas-precio-venta/soacha/estrato-3,ciudad,soacha,Soacha,estrato-3,0.0254,0.0345,0.0194,670,17
+bajas-precio-venta/tocancipa,ciudad,tocancipa,Tocancipá,,0.0319,0.0392,0.0035,282,9
+bajas-precio-venta/tocancipa/apartamentos,ciudad,tocancipa,Tocancipá,apartamentos,0.0409,0.0392,0.0045,220,9
+bajas-precio-venta/tocancipa/verganzo,barrio,tocancipa/verganzo,"Verganzo, Tocancipá",,0.0650,0.0382,0.0000,123,8
+bajas-precio-venta/tunja,ciudad,tunja,Tunja,,0.0148,0.0984,0.0130,539,8
+bajas-precio-venta/villavicencio,ciudad,villavicencio,Villavicencio,,0.0233,0.0670,0.0169,946,22
+bajas-precio-venta/villavicencio/3-habitaciones,ciudad,villavicencio,Villavicencio,3-habitaciones,0.0422,0.0851,0.0211,237,10
+bajas-precio-venta/villavicencio/apartamentos,ciudad,villavicencio,Villavicencio,apartamentos,0.0387,0.0589,0.0193,362,14
+bajas-precio-venta/villavicencio/casas,ciudad,villavicencio,Villavicencio,casas,0.0138,0.0691,0.0155,581,8
+bajas-precio-venta/villavicencio/estrato-3,ciudad,villavicencio,Villavicencio,estrato-3,0.0177,0.0774,0.0177,453,8
+bajas-precio-venta/villeta,ciudad,villeta,Villeta,,0.0372,0.0847,0.0279,215,8
+bajas-precio-venta/yumbo,ciudad,yumbo,Yumbo,,0.0395,0.1042,0.0119,253,10
+bajas-precio-venta/zipaquira,ciudad,zipaquira,Zipaquirá,,0.0573,0.0364,0.0265,942,54
+bajas-precio-venta/zipaquira/3-habitaciones,ciudad,zipaquira,Zipaquirá,3-habitaciones,0.0573,0.0410,0.0213,611,35
+bajas-precio-venta/zipaquira/apartamentos,ciudad,zipaquira,Zipaquirá,apartamentos,0.0559,0.0410,0.0286,734,41
+bajas-precio-venta/zipaquira/casas,ciudad,zipaquira,Zipaquirá,casas,0.0609,0.0274,0.0203,197,12
+bajas-precio-venta/zipaquira/estrato-3,ciudad,zipaquira,Zipaquirá,estrato-3,0.0567,0.0417,0.0307,423,24
+bajas-precio-venta/zipaquira/estrato-4,ciudad,zipaquira,Zipaquirá,estrato-4,0.0682,0.0354,0.0262,381,26
+bajas-precio-venta/zipaquira/las-villas,barrio,zipaquira/las-villas,"Las Villas, Zipaquirá",,0.0855,0.0345,0.0256,117,10

@@ -1,0 +1,11 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/armenia,ciudad,armenia,Armenia,,0.5952,31401,1010,Menos de 40 m²:42424:109|40 a 60 m²:31481:261|60 a 80 m²:32813:255|80 a 120 m²:30863:180|Más de 120 m²:26596:205
+arriendo-m2-tamano/armenia/apartamentos,ciudad,armenia,Armenia,apartamentos,0.0462,31209,712,40 a 60 m²:30104:200|60 a 80 m²:32560:244|80 a 120 m²:31765:163|Más de 120 m²:28774:90
+arriendo-m2-tamano/armenia/2-habitaciones,ciudad,armenia,Armenia,2-habitaciones,-0.1505,35231,290,40 a 60 m²:30769:119|60 a 80 m²:36007:111|80 a 120 m²:36220:53
+arriendo-m2-tamano/armenia/3-habitaciones,ciudad,armenia,Armenia,3-habitaciones,-0.1298,27750,343,40 a 60 m²:24138:47|60 a 80 m²:27273:126|80 a 120 m²:29825:103|Más de 120 m²:27737:67
+arriendo-m2-tamano/armenia/estrato-4,ciudad,armenia,Armenia,estrato-4,0.4667,30667,129,Menos de 40 m²:37750:24|40 a 60 m²:30672:34|60 a 80 m²:30667:37|80 a 120 m²:25738:22
+arriendo-m2-tamano/armenia/estrato-5,ciudad,armenia,Armenia,estrato-5,0.7906,34286,363,Menos de 40 m²:47700:54|40 a 60 m²:37322:79|60 a 80 m²:36002:84|80 a 120 m²:33003:70|Más de 120 m²:26640:76
+arriendo-m2-tamano/armenia/laureles,barrio,armenia/laureles,Laureles,,0.5788,30179,52,40 a 60 m²:41444:12|60 a 80 m²:32292:14|80 a 120 m²:26250:15
+arriendo-m2-tamano/armenia/la-castellana,barrio,armenia/la-castellana,La Castellana,,0.2913,35231,72,40 a 60 m²:36049:18|60 a 80 m²:36923:19|Más de 120 m²:27918:20
+arriendo-m2-tamano/armenia/sector-centro,barrio,armenia/sector-centro,Sector Centro,,0.2062,29333,77,40 a 60 m²:29583:26|60 a 80 m²:30306:18|80 a 120 m²:24525:15
+arriendo-m2-tamano/armenia/conjunto-residencial-coinca,barrio,armenia/conjunto-residencial-coinca,Conjunto Residencial Coinca,,0.0189,35065,69,40 a 60 m²:34483:21|60 a 80 m²:36239:26|80 a 120 m²:33842:14

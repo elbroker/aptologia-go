@@ -1,0 +1,26 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/chia,ciudad,chia,Chía,,13333333,7.62,4000000,1724
+ingreso-para-arrendar/chia/apartamentos,ciudad,chia,Chía,apartamentos,5963500,3.41,1789050,718
+ingreso-para-arrendar/chia/apartaestudios,ciudad,chia,Chía,apartaestudios,5866667,3.35,1760000,108
+ingreso-para-arrendar/chia/casas,ciudad,chia,Chía,casas,28583333,16.32,8575000,898
+ingreso-para-arrendar/chia/1-habitacion,ciudad,chia,Chía,1-habitacion,6000000,3.43,1800000,178
+ingreso-para-arrendar/chia/2-habitaciones,ciudad,chia,Chía,2-habitaciones,5333333,3.05,1600000,335
+ingreso-para-arrendar/chia/3-habitaciones,ciudad,chia,Chía,3-habitaciones,9333333,5.33,2800000,187
+ingreso-para-arrendar/chia/estrato-3,ciudad,chia,Chía,estrato-3,5333333,3.05,1600000,438
+ingreso-para-arrendar/chia/estrato-4,ciudad,chia,Chía,estrato-4,11633333,6.64,3490000,434
+ingreso-para-arrendar/chia/estrato-5,ciudad,chia,Chía,estrato-5,23333333,13.33,7000000,231
+ingreso-para-arrendar/chia/estrato-6,ciudad,chia,Chía,estrato-6,44333333,25.32,13300000,308
+ingreso-para-arrendar/chia/fusca,barrio,chia/fusca,Fusca,,53333333,30.46,16000000,29
+ingreso-para-arrendar/chia/yerbabuena,barrio,chia/yerbabuena,Yerbabuena,,40000000,22.85,12000000,69
+ingreso-para-arrendar/chia/guaymaral,barrio,chia/guaymaral,Guaymaral,,40000000,22.85,12000000,30
+ingreso-para-arrendar/chia/hacienda-fontanar,barrio,chia/hacienda-fontanar,Hacienda Fontanar,,36333333,20.75,10900000,95
+ingreso-para-arrendar/chia/fonqueta,barrio,chia/fonqueta,Fonquetá,,20333333,11.61,6100000,25
+ingreso-para-arrendar/chia/vereda-la-balsa,barrio,chia/vereda-la-balsa,Vereda la Balsa,,12693333,7.25,3808000,102
+ingreso-para-arrendar/chia/bojaca,barrio,chia/bojaca,Bojaca,,10166667,5.81,3050000,44
+ingreso-para-arrendar/chia/la-balsa,barrio,chia/la-balsa,La Balsa,,9333333,5.33,2800000,31
+ingreso-para-arrendar/chia/aleros-de-la-sabana,barrio,chia/aleros-de-la-sabana,Aleros de la Sabana,,8333333,4.76,2500000,32
+ingreso-para-arrendar/chia/delicias-norte,barrio,chia/delicias-norte,Delicias Norte,,8300000,4.74,2490000,51
+ingreso-para-arrendar/chia/sin-datos,barrio,chia/sin-datos,Sin Datos,,6500000,3.71,1950000,32
+ingreso-para-arrendar/chia/centro-historico,barrio,chia/centro-historico,Centro Historico,,6283333,3.59,1885000,26
+ingreso-para-arrendar/chia/el-cairo,barrio,chia/el-cairo,El Cairo,,5666667,3.24,1700000,41
+ingreso-para-arrendar/chia/chia-centro,barrio,chia/chia-centro,Chía Centro,,5250000,3.00,1575000,26

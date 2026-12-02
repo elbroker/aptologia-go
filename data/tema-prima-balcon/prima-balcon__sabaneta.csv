@@ -1,0 +1,29 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/sabaneta,ciudad,sabaneta,Sabaneta,,0.0526,0.6550,3100000,3000000,8763,5740,3023
+prima-balcon/sabaneta/apartamentos,ciudad,sabaneta,Sabaneta,apartamentos,0.0526,0.6594,3100000,3000000,8327,5491,2836
+prima-balcon/sabaneta/apartaestudios,ciudad,sabaneta,Sabaneta,apartaestudios,0.0526,0.5024,2490000,1750000,211,106,105
+prima-balcon/sabaneta/casas,ciudad,sabaneta,Sabaneta,casas,0.0071,0.6356,6700000,6300000,225,143,82
+prima-balcon/sabaneta/1-habitacion,ciudad,sabaneta,Sabaneta,1-habitacion,0.0000,0.4677,2600000,2500000,248,116,132
+prima-balcon/sabaneta/2-habitaciones,ciudad,sabaneta,Sabaneta,2-habitaciones,0.0526,0.6605,2900000,2800000,2595,1714,881
+prima-balcon/sabaneta/3-habitaciones,ciudad,sabaneta,Sabaneta,3-habitaciones,0.0566,0.6664,3300000,3200000,5384,3588,1796
+prima-balcon/sabaneta/estrato-2,ciudad,sabaneta,Sabaneta,estrato-2,0.0270,0.7381,2000000,1900000,252,186,66
+prima-balcon/sabaneta/estrato-3,ciudad,sabaneta,Sabaneta,estrato-3,0.0270,0.6639,2500000,2100000,1098,729,369
+prima-balcon/sabaneta/estrato-4,ciudad,sabaneta,Sabaneta,estrato-4,0.0141,0.8108,3200000,3200000,5179,4199,980
+prima-balcon/sabaneta/pan-de-azucar,barrio,sabaneta/pan-de-azucar,Pan de Azucar,,0.3043,0.8026,3100000,2500000,304,244,60
+prima-balcon/sabaneta/santa-ana,barrio,sabaneta/santa-ana,Santa Ana,,0.2632,0.5763,2600000,2000000,59,34,25
+prima-balcon/sabaneta/prados-de-sabaneta,barrio,sabaneta/prados-de-sabaneta,Prados de Sabaneta,,0.1000,0.7534,3132000,2900000,296,223,73
+prima-balcon/sabaneta/entreamigos,barrio,sabaneta/entreamigos,Entreamigos,,0.1000,0.8200,2950000,2500000,150,123,27
+prima-balcon/sabaneta/maria-auxiliadora,barrio,sabaneta/maria-auxiliadora,Maria Auxiliadora,,0.0811,0.5786,2000000,1850000,280,162,118
+prima-balcon/sabaneta/vereda-san-jose,barrio,sabaneta/vereda-san-jose,Vereda San Jose,,0.0625,0.7305,3200000,3200000,167,122,45
+prima-balcon/sabaneta/calle-larga,barrio,sabaneta/calle-larga,Calle Larga,,0.0505,0.7198,2600000,2500000,232,167,65
+prima-balcon/sabaneta/la-florida,barrio,sabaneta/la-florida,La Florida,,0.0345,0.7669,2900000,2100000,163,125,38
+prima-balcon/sabaneta/monteazul,barrio,sabaneta/monteazul,Monteazul,,0.0313,0.8092,3000000,2900000,173,140,33
+prima-balcon/sabaneta/san-jose,barrio,sabaneta/san-jose,San Jose,,0.0303,0.7830,3200000,3200000,424,332,92
+prima-balcon/sabaneta/aves-maria,barrio,sabaneta/aves-maria,Aves Maria,,0.0101,0.7418,3500000,3425000,612,454,158
+prima-balcon/sabaneta/el-carmelo,barrio,sabaneta/el-carmelo,El Carmelo,,0.0000,0.8359,3200000,3000000,128,107,21
+prima-balcon/sabaneta/asdesillas,barrio,sabaneta/asdesillas,Asdesillas,,0.0000,0.7778,3200000,3200000,90,70,20
+prima-balcon/sabaneta/las-lomitas,barrio,sabaneta/las-lomitas,Las Lomitas,,-0.0145,0.8535,3300000,3300000,669,571,98
+prima-balcon/sabaneta/canaveralejo,barrio,sabaneta/canaveralejo,Cañaveralejo,,-0.0234,0.8619,2900000,3000000,181,156,25
+prima-balcon/sabaneta/mayorca,barrio,sabaneta/mayorca,Mayorca,,-0.0313,0.7500,3000000,3200000,260,195,65
+prima-balcon/sabaneta/la-doctora,barrio,sabaneta/la-doctora,La Doctora,,-0.0476,0.7621,3100000,3200000,391,298,93
+prima-balcon/sabaneta/restrepo-naranjo,barrio,sabaneta/restrepo-naranjo,Restrepo Naranjo,,-0.0508,0.7121,2800000,2800000,66,47,19

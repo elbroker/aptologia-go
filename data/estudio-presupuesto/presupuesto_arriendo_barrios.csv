@@ -1,0 +1,1377 @@
+fecha,ciudad_id,ciudad,barrio_id,barrio,avisos,p25,mediana,avisos_2,mediana_2,mediana_2_valida,mediana_2alc_hasta_1000k,p25_hasta_1000k,mediana_2alc_hasta_1500k,p25_hasta_1500k,mediana_2alc_hasta_2000k,p25_hasta_2000k,mediana_2alc_hasta_3000k,p25_hasta_3000k
+2026-10-05,medellin,Medellín,laureles,Laureles,6722,3000000,4000000,1385,3400000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,castropol,Castropol,2788,4180000,5350000,828,4550000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,el-tesoro,El Tesoro,2680,5250000,7500000,545,6600000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,santa-maria-de-los-angeles,Santa Maria de los Angeles,2321,4000000,5500000,679,4700000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,calasanz,Calasanz,2281,2200000,2600000,788,2400000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,ciudad-del-rio,Ciudad del Rio,2008,4000000,4500000,564,4500000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,los-balsos,Los Balsos,2002,4800000,6000000,470,5800000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,las-palmas,Las Palmas,1941,3900000,4300000,838,4350000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,altos-del-poblado,Altos del Poblado,1825,4400000,5500000,640,5000000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,san-lucas,San Lucas,1617,5450000,6700000,439,7500000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,loma-de-los-bernal,Loma de los Bernal,1314,2800000,3300000,314,3100000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,via-las-palmas,Via las Palmas,1310,4100000,5175000,507,5000000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,patio-bonito,Patio Bonito,1079,3800000,4500000,357,4000000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,los-naranjos,Los Naranjos,1055,4250000,5700000,265,5200000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,alejandria,Alejandria,1036,4937500,6500000,276,6000000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,cumbres,Cumbres,967,3800000,4500000,382,4300000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,la-florida,La Florida,948,3650000,5600000,195,4500000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,san-diego,San Diego,881,3000000,3600000,308,3200000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,simesa,Simesa,856,3800000,4400000,291,4500000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,loma-del-indio,Loma del Indio,850,3100000,3800000,301,3700000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,la-castellana,La Castellana,846,2800000,3600000,161,2800000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,camino-verde,Camino Verde,786,3200000,3650000,186,3500000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,conquistadores,Conquistadores,773,3000000,3800000,188,3200000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,loma-del-esmeraldal,Loma del Esmeraldal,765,3900000,4500000,455,4300000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,loma-de-las-brujas,Loma de las Brujas,749,4200000,5000000,293,4300000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,la-linde,La Linde,722,5200000,6500000,293,6100000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,loma-del-escobero,Loma del Escobero,685,4000000,4500000,220,4300000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,lalinde,Lalinde,676,4500000,6150000,314,6150000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,las-vegas,Las Vegas,672,3600000,4000000,241,3600000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,los-colores,Los Colores,649,2750000,3400000,127,3400000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,san-joaquin,San Joaquin,640,2000000,2700000,155,2700000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,medellin,Medellín,simon-bolivar,Simon Bolivar,634,2400000,3100000,139,2600000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,boston,Boston,619,1500000,1850000,182,1850000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,medellin,Medellín,rodeo-alto,Rodeo Alto,607,2200000,2400000,95,2200000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,el-campestre,El Campestre,598,5500000,7000000,160,5950000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,aves-maria,Aves Maria,590,2900000,3400000,117,3300000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,san-german,San German,546,2850000,3300000,179,3000000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,estadio,Estadio,545,2400000,2900000,98,2700000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,la-aldea,La Aldea,537,2400000,2600000,221,2500000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,loma-de-los-gonzalez,Loma de los Gonzalez,536,4500000,5200000,114,5000000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,provenza,Provenza,534,4812500,7000000,126,7100000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,san-antonio-de-prado,San Antonio de Prado,514,1300000,1400000,285,1400000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,medellin,Medellín,florida-nueva,Florida Nueva,469,2300000,3200000,118,3000000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,san-jose,San Jose,468,2650000,3050000,131,2750000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,centro,Centro,451,1600000,2300000,104,2300000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,medellin,Medellín,zuniga,Zuniga,442,4400000,5000000,110,4700000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,la-doctora,La Doctora,435,2500000,3000000,148,3000000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,loma-los-gonzalez,Loma los Gonzalez,435,4500000,5000000,108,4950000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,suramerica,Suramerica,423,2600000,2900000,135,2800000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,loma-benedictinos,Loma Benedictinos,421,4200000,5000000,122,4650000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,santa-monica,Santa Monica,419,1900000,2300000,140,2240000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,medellin,Medellín,loma-de-los-parra,Loma de los Parra,415,6000000,6900000,71,7200000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,pan-de-azucar,Pan de Azucar,412,2700000,3000000,240,2900000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,la-frontera,La Frontera,399,3900000,4800000,79,3900000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,los-balsos-no-1,Los Balsos No 1,397,4500000,5500000,117,5400000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,villa-carlota,Villa Carlota,397,3900000,4500000,99,4300000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,la-calera,La Calera,396,7800000,12000000,68,7000000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,las-lomitas,Las Lomitas,387,2700000,3200000,115,2700000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,loma-del-chocho,Loma del Chocho,385,4250000,4650000,193,4500000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,astorga,Astorga,374,4200000,6500000,90,4250000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,prados-de-sabaneta,Prados de Sabaneta,373,2700000,3000000,114,2825000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,la-aguacatala,La Aguacatala,370,3550000,4475000,114,4425000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,el-esmeraldal,El Esmeraldal,360,3750000,4300000,229,4150000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,milla-de-oro,Milla de Oro,345,5500000,6800000,76,5800000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,las-lomas,Las Lomas,334,4400000,5550000,66,5500000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,barrio-cristobal,Barrio Cristobal,332,1800000,1900000,185,1900000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,medellin,Medellín,la-abadia,La Abadia,328,3900000,4300000,101,4000000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,vizcaya,Vizcaya,322,4612500,6300000,58,5100000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,los-parra,Los Parra,319,6000000,6800000,60,7650000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,jardines,Jardines,318,3800000,4225000,61,3800000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,fatima,Fatima,311,2500000,2700000,91,2600000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,los-balsos-no-2,Los Balsos No 2,310,4750000,6000000,61,5500000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,el-dorado,El Dorado,307,1600000,1700000,18,,False,False,False,False,False,False,True,False,True
+2026-10-05,medellin,Medellín,escobero,Escobero,302,3800000,4500000,104,4250000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,vegas-de-san-jose,Vegas de San Jose,301,2900000,3100000,75,2900000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,la-palma,La Palma,298,2500000,3000000,120,2900000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,monteazul,Monteazul,295,2700000,3000000,124,2825000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,la-inmaculada,La Inmaculada,292,3500000,4325000,129,4000000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,otraparte,Otraparte,292,3850000,4300000,64,3850000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,rosales,Rosales,276,2400000,2900000,106,2840000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,la-floresta,La Floresta,275,2100000,2650000,75,2210000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,vegas-de-la-doctora,Vegas de la Doctora,272,2900000,3500000,62,3375000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,santa-ana,Santa Ana,271,1900000,2200000,102,2250000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,medellin,Medellín,santa-fe,Santa Fe,270,2850000,3200000,63,3400000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,lorena,Lorena,263,2200000,3300000,30,2600000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,prado,Prado,262,1400000,1800000,55,1600000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,medellin,Medellín,oviedo,Oviedo,259,3900000,5000000,71,4650000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,velodromo,Velodromo,254,2500000,3200000,39,3100000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,cola-del-zorro,Cola del Zorro,251,5200000,7000000,101,7000000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,bosques-de-zuniga,Bosques de Zuniga,250,4500000,5000000,57,4750000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,belen-la-palma,Belen la Palma,250,2700000,3100000,81,2900000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,maria-auxiliadora,Maria Auxiliadora,249,1800000,1900000,66,1900000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,medellin,Medellín,la-cuenca,La Cuenca,247,2800000,3000000,42,3100000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,las-antillas,Las Antillas,247,2900000,3400000,65,3000000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,loma-del-barro,Loma del Barro,236,2700000,3000000,47,3150000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,calle-larga,Calle Larga,235,2500000,2650000,91,2600000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,la-milagrosa,La Milagrosa,231,1200000,1500000,90,1400000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,medellin,Medellín,ditaires,Ditaires,229,2400000,2700000,64,2500000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,loma-de-san-julian,Loma de San Julian,226,3225000,3800000,56,3200000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,calasanz-parte-alta,Calasanz Parte Alta,223,2100000,2450000,85,2200000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,la-pradera,La Pradera,221,3700000,4500000,89,4200000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,pilarica,Pilarica,221,2050000,2500000,54,2020000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,el-trianon,El Trianon,219,2900000,3200000,70,3425000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,pajarito,Pajarito,213,1600000,1800000,23,1600000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,medellin,Medellín,mesa,Mesa,213,3000000,4050000,56,4125000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,el-chingui,El Chingui,213,3300000,3500000,70,3300000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,manila,Manila,212,3000000,3900000,67,4000000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,santa-teresita,Santa Teresita,202,3000000,3500000,34,3000000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,tres-esquinas,Tres Esquinas,202,2800000,3000000,68,2850000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,asomadera-no-2,Asomadera No 2,201,3600000,4200000,92,3950000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,el-diamante-no-2,El Diamante No 2,199,4025000,5000000,48,4525000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,transversal-inferior,Transversal Inferior,189,4300000,6300000,41,4600000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,loma-del-campestre,Loma del Campestre,183,5150000,6700000,68,6500000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,alcala,Alcala,179,1750000,2800000,35,2950000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,medellin,Medellín,el-portal,El Portal,179,3600000,4000000,28,3625000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,el-rincon,El Rincon,177,1800000,2500000,42,2200000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,medellin,Medellín,transversal-superior,Transversal Superior,177,4650000,7000000,30,6650000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,el-salvador,El Salvador,177,1100000,1500000,55,1600000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,medellin,Medellín,canaveralejo,Canaveralejo,172,2700000,3050000,60,2450000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,el-castillo,El Castillo,171,4750000,5650000,72,5400000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,mayorca,Mayorca,167,2600000,3100000,54,3200000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,la-tomatera,La Tomatera,166,5950000,8000000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,la-mota,La Mota,165,2700000,3000000,29,2800000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,suramericana,Suramericana,164,2800000,3500000,25,3245000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,san-bernardo,San Bernardo,159,2000000,2570000,68,2341000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,medellin,Medellín,candelaria-centro,Candelaria Centro,153,3340000,4600000,44,4350000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,las-casitas,Las Casitas,147,3125000,3500000,82,3500000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,bolivariana,Bolivariana,146,2600000,3300000,28,3250000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,la-ferreria,La Ferreria,144,2300000,2450000,77,2350000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,belen-las-mercedes,Belen las Mercedes,144,1290000,1290000,17,,False,False,False,False,True,False,True,False,True
+2026-10-05,medellin,Medellín,entre-amigos,Entre Amigos,143,2100000,2700000,48,2725000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,toledo,Toledo,142,2600000,2800000,76,2700000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,los-alcazares,Los Alcazares,135,2700000,3200000,44,3000000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,las-lomas-no-2,Las Lomas No 2,135,5150000,6800000,22,5500000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,las-brujas,Las Brujas,134,4400000,5800000,39,4400000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,almeria,Almeria,133,3000000,3200000,20,1950000.0,True,False,False,False,False,True,False,True,True
+2026-10-05,medellin,Medellín,las-lomas-no-1,Las Lomas No 1,133,4500000,5800000,27,5700000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,la-ferreira,La Ferreira,132,2300000,2500000,61,2500000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,la-mina,La Mina,132,2100000,2900000,47,3000000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,belen-san-bernardo,Belen San Bernardo,131,1800000,2200000,47,2000000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,medellin,Medellín,el-salado,El Salado,130,2225000,3500000,25,3300000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,alto-de-misael,Alto de Misael,130,3612500,4350000,44,3900000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,loma-del-atravesado,Loma del Atravesado,129,3750000,4200000,59,4050000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,cristo-rey,Cristo Rey,129,1729580,2000000,36,2300000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,medellin,Medellín,belen-rosales,Belen Rosales,128,2475000,3500000,28,2800000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,andalucia,Andalucia,127,1645000,1900000,40,1800000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,medellin,Medellín,san-rafael,San Rafael,127,2500000,3150000,57,3200000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,belen-loma-de-los-bernal,Belen Loma de los Bernal,126,2862500,3200000,37,3100000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,las-acacias,Las Acacias,126,2825000,3500000,27,3100000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,el-carmelo,El Carmelo,123,2800000,3200000,28,3125000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,los-alpes,Los Alpes,122,1800000,2500000,18,,False,False,False,False,False,False,True,False,True
+2026-10-05,medellin,Medellín,belen-los-alpes,Belen los Alpes,122,1725000,2450000,11,,False,False,False,False,False,False,True,False,True
+2026-10-05,medellin,Medellín,zona-centro,Zona Centro,113,2750000,3650000,20,3475000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,belen-las-playas,Belen las Playas,110,1700000,2400000,23,2140000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,medellin,Medellín,el-nogal-los-almendros,El Nogal los Almendros,108,2387500,2875000,9,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,la-barquerena,La Barquerena,106,2862500,3600000,29,3150000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,alto-de-las-palmas,Alto de las Palmas,104,4500000,5900000,47,5800000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,santa-lucia,Santa Lucia,103,1800000,2200000,25,2100000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,medellin,Medellín,cabanas,Cabanas,103,1775000,2100000,21,1800000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,medellin,Medellín,niquia,Niquia,102,1800000,2050000,19,,False,False,False,False,False,False,True,False,True
+2026-10-05,medellin,Medellín,la-paz,La Paz,102,2800000,3250000,25,3200000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,uribe-angel,Uribe Angel,101,3200000,3700000,23,3500000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,prado-centro,Prado Centro,101,1400000,2000000,28,1725000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,medellin,Medellín,la-concha,La Concha,101,6000000,7500000,15,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,loreto,Loreto,100,1400000,1500000,57,1500000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,medellin,Medellín,bucaros,Bucaros,99,1800000,1950000,33,1800000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,medellin,Medellín,pontevedra,Pontevedra,99,3700000,4500000,50,4500000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,belen-fatima,Belen Fatima,94,2700000,3150000,15,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,holanda,Holanda,94,2400000,2900000,36,2850000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,loma-san-jose,Loma San Jose,93,2800000,3100000,22,2700000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,asomadera-no-1,Asomadera No 1,93,3500000,3950000,36,3775000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,bombona,Bombona,92,1600000,2175000,41,2300000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,medellin,Medellín,campo-valdes,Campo Valdes,91,1100000,1340000,29,1400000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,medellin,Medellín,belen-aliadas,Belen Aliadas,90,1800000,2600000,23,2600000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,medellin,Medellín,ub-cortijo-de-san-jose,Ub Cortijo de San Jose,89,3000000,3200000,17,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,la-tablaza,La Tablaza,89,1550000,1700000,59,1700000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,medellin,Medellín,la-gloria,La Gloria,89,1800000,2300000,31,2500000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,medellin,Medellín,zona-industrial-no-1,Zona Industrial No 1,89,2600000,3000000,29,2400000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,san-gabriel,San Gabriel,89,1600000,1700000,23,1800000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,medellin,Medellín,la-gabriela,La Gabriela,87,1900000,2000000,11,,False,False,False,False,False,False,True,False,True
+2026-10-05,medellin,Medellín,caqueta,Caqueta,87,2375000,2600000,42,2500000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,primavera,Primavera,86,3000000,3600000,32,3250000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,santa-rosa-de-lima,Santa Rosa de Lima,86,2100000,2400000,37,2400000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,belen-la-gloria,Belen la Gloria,86,1800000,2300000,32,2325000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,medellin,Medellín,belen-parque,Belen Parque,85,2030000,2400000,21,2240000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,betania,Betania,84,2900000,3650000,12,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,los-gonzalez,Los Gonzalez,84,4700000,5500000,23,5400000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,aldea-verde,Aldea Verde,83,2850000,3000000,35,3000000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,el-chagualo,El Chagualo,83,1600000,1700000,55,1700000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,medellin,Medellín,urbanizacion-villa-paula,Urbanizacion Villa Paula,82,4162500,5425000,14,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,las-mercedes,Las Mercedes,82,1290000,1290000,17,,False,False,False,False,True,False,True,False,True
+2026-10-05,medellin,Medellín,el-diamante,El Diamante,80,1950000,3200000,16,,False,False,False,False,False,False,True,False,True
+2026-10-05,medellin,Medellín,calle-nueva,Calle Nueva,79,3200000,4000000,26,4100000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,el-trapiche,El Trapiche,78,1500000,1800000,25,2100000.0,True,False,False,False,True,False,True,True,True
+2026-10-05,medellin,Medellín,los-angeles,Los Angeles,78,1650000,1900000,26,1850000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,medellin,Medellín,ancon-sur,Ancon Sur,78,1975000,2902550,31,1900000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,medellin,Medellín,los-almendros,Los Almendros,78,2875000,3350000,9,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,el-chocho,El Chocho,77,4200000,4800000,30,4500000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,la-visitacion,La Visitacion,77,4500000,5500000,14,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,san-remo,San Remo,77,2800000,3200000,17,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,villagrande,Villagrande,75,3800000,4400000,12,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,viviendas-del-sur,Viviendas del Sur,75,2100000,2300000,11,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,las-playas,Las Playas,75,1700000,2250000,17,,False,False,False,False,False,False,True,False,True
+2026-10-05,medellin,Medellín,colon,Colon,72,1350000,1850000,28,1750000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,medellin,Medellín,sabaneta-real,Sabaneta Real,71,2675000,3000000,21,2800000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,el-robledo,El Robledo,70,1201500,1550000,20,1425000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,medellin,Medellín,loma-san-julian,Loma San Julian,69,3400000,3900000,14,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,enciso,Enciso,68,915000,1300000,28,1350000.0,True,False,True,True,True,True,True,True,True
+2026-10-05,medellin,Medellín,granada,Granada,66,1600000,2050000,14,,False,False,False,False,False,False,True,False,True
+2026-10-05,medellin,Medellín,el-rodeo,El Rodeo,66,2200000,2500000,14,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,san-marcos,San Marcos,66,3138750,3950000,11,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,santa-maria,Santa Maria,65,2000000,2200000,31,2100000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,medellin,Medellín,senorial,Senorial,65,3000000,3500000,13,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,santa-catalina,Santa Catalina,64,2500000,2975000,22,2700000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,medellin,Medellín,el-danubio,El Danubio,63,1750000,2200000,15,,False,False,False,False,False,False,True,False,True
+2026-10-05,medellin,Medellín,miravalle,Miravalle,63,2800000,3260000,15,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,ceramica,Ceramica,62,1625000,2300000,20,1825000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,medellin,Medellín,alto-de-las-flores,Alto de las Flores,62,2125000,2700000,10,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,loma-de-los-benedictinos,Loma de los Benedictinos,61,4600000,5100000,16,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,shellmar,Shellmar,61,3000000,3500000,13,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,perpetuo-socorro,Perpetuo Socorro,61,3000000,3800000,17,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,las-cometas,Las Cometas,59,2500000,3250000,8,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,restrepo-naranjo,Restrepo Naranjo,59,2600000,3100000,9,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,bombona-no-1,Bombona No 1,58,1525000,1925000,16,,False,False,False,False,False,False,True,False,True
+2026-10-05,medellin,Medellín,el-nogal,El Nogal,58,3100000,3900000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,altos-del-poblado-cola-del-zorro,Altos del Poblado Cola del Zorro,58,4600000,5500000,16,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,navarra,Navarra,57,1650000,1800000,24,1675000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,medellin,Medellín,belen-malibu,Belen Malibu,57,2600000,3250000,12,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,san-jose-obrero,San Jose Obrero,57,2000000,2800000,21,2200000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,medellin,Medellín,urbanizacion-villa-linda,Urbanizacion Villa Linda,56,4150000,5450000,11,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,san-julian,San Julian,56,3500000,4000000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,campo-amor,Campo Amor,54,1800000,2125000,22,1900000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,medellin,Medellín,corazon-de-jesus,Corazon de Jesus,54,2562500,3800000,13,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,villanueva,Villanueva,53,2300000,3500000,14,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,bosques-de-san-pablo,Bosques de San Pablo,53,1800000,2750000,18,,False,False,False,False,False,False,True,False,True
+2026-10-05,medellin,Medellín,la-hondonada,La Hondonada,52,2200000,2400000,13,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,poblado-altos-del-poblado,Poblado Altos del Poblado,51,4200000,4700000,18,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,la-visitacion-los-gonzalez,La Visitacion los Gonzalez,50,4800000,5700000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,la-magnolia,La Magnolia,50,2200000,3000000,14,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,urbanizacion-serramonte,Urbanizacion Serramonte,50,1700000,1800000,17,,False,False,False,False,False,False,True,False,True
+2026-10-05,medellin,Medellín,belen-rincon,Belen Rincon,50,1330000,1775000,17,,False,False,False,False,True,False,True,False,True
+2026-10-05,medellin,Medellín,ciudad-niquia,Ciudad Niquia,49,1550000,1800000,16,,False,False,False,False,False,False,True,False,True
+2026-10-05,medellin,Medellín,los-pinos,Los Pinos,49,2300000,2500000,8,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,carlos-e-restrepo,Carlos E Restrepo,48,3300000,3500000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,robledo-pajarito,Robledo Pajarito,48,1700000,1825000,0,,False,False,False,False,False,False,True,False,True
+2026-10-05,medellin,Medellín,san-cristobal,San Cristobal,48,1050000,1675000,22,1525000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,medellin,Medellín,la-inferior,La Inferior,48,4162500,5800000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,poblado-los-balsos,Poblado los Balsos,46,5500000,6300000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,poblado-san-lucas,Poblado San Lucas,46,6400000,10250000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,loma-de-san-jose,Loma de San Jose,46,2300000,2800000,15,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,vallano,Vallano,45,1400000,2950000,14,,False,False,False,False,True,False,True,False,True
+2026-10-05,medellin,Medellín,manrique-central,Manrique Central,45,1300000,1500000,18,,False,False,False,False,True,False,True,False,True
+2026-10-05,medellin,Medellín,diego-echavarria,Diego Echavarria,44,2200000,3000000,10,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,las-brisas,Las Brisas,44,1975000,2300000,15,,False,False,False,False,False,False,True,False,True
+2026-10-05,medellin,Medellín,la-orquidea,La Orquidea,44,3700000,4500000,19,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,alto-las-flores,Alto las Flores,44,2300000,2650000,14,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,transversal-intermedia,Transversal Intermedia,44,5650000,6250000,19,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,barrio-colombia,Barrio Colombia,43,1850000,4300000,21,4800000.0,True,False,False,False,False,False,True,False,True
+2026-10-05,medellin,Medellín,la-nubia,La Nubia,43,2600000,2700000,13,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,trinidad,Trinidad,43,1300000,1500000,11,,False,False,False,False,True,False,True,False,True
+2026-10-05,medellin,Medellín,portal-norte,Portal Norte,42,3575000,4350000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,santa-elena,Santa Elena,42,2000000,2775000,12,,False,False,False,False,False,False,True,False,True
+2026-10-05,medellin,Medellín,la-colina,La Colina,41,1700000,2250000,11,,False,False,False,False,False,False,True,False,True
+2026-10-05,medellin,Medellín,virgen-del-carmen,Virgen del Carmen,41,2500000,2700000,11,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,belen-alameda,Belen Alameda,40,2500000,3520000,0,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,los-balsos-no,Los Balsos No,40,5800000,6750000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,el-campestre-la-frontera,El Campestre la Frontera,40,4900000,5500000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,las-orquideas,Las Orquideas,40,3500000,3875000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,poblado-ciudad-del-rio,Poblado Ciudad del Rio,39,4200000,4500000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,caicedo,Caicedo,39,1100000,1290000,26,1200000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,medellin,Medellín,villas-del-carmen,Villas del Carmen,39,2500000,2700000,12,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,av-las-palmas,Av las Palmas,39,3950000,4200000,20,4250000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,san-joaquin-laureles,San Joaquin Laureles,39,2050000,2800000,2,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,bellavista,Bellavista,38,1562500,1800000,12,,False,False,False,False,False,False,True,False,True
+2026-10-05,medellin,Medellín,la-inmaculada-1,La Inmaculada 1,38,1700000,1700000,33,1700000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,medellin,Medellín,poblado-del-sur,Poblado del Sur,37,2500000,2500000,13,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,sector-belvedere,Sector Belvedere,37,1800000,1900000,8,,False,False,False,False,False,False,True,False,True
+2026-10-05,medellin,Medellín,la-sebastiana,La Sebastiana,37,2200000,2500000,13,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,urbanizacion-palmar-de-serramonte,Urbanizacion Palmar de Serramonte,36,1700000,1775000,19,,False,False,False,False,False,False,True,False,True
+2026-10-05,medellin,Medellín,la-florida-el-poblado,La Florida el Poblado,36,6925000,8500000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,villa-del-parque,Villa del Parque,36,2087500,2300000,12,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,loma-el-encierro,Loma el Encierro,36,4500000,4800000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,sevilla,Sevilla,36,1337500,1600000,21,1600000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,medellin,Medellín,altavista,Altavista,35,1450000,2350000,8,,False,False,False,False,True,False,True,False,True
+2026-10-05,medellin,Medellín,urbanizacion-arcoiris,Urbanizacion Arcoiris,35,6150000,8000000,12,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,el-carmelo-ii,El Carmelo II,35,2600000,3100000,19,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,lopez-de-mesa,Lopez de Mesa,34,1450000,1750000,8,,False,False,False,False,True,False,True,False,True
+2026-10-05,medellin,Medellín,santa-maria-1-el-guayabo,Santa Maria 1 el Guayabo,34,1825000,2200000,10,,False,False,False,False,False,False,True,False,True
+2026-10-05,medellin,Medellín,florencia,Florencia,34,1000000,1100000,10,,False,False,True,False,True,False,True,False,True
+2026-10-05,medellin,Medellín,quebrada-grande,Quebrada Grande,34,2400000,2600000,17,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,pedregal,Pedregal,34,1200000,1300000,9,,False,False,False,False,True,False,True,False,True
+2026-10-05,medellin,Medellín,las-flores,Las Flores,34,2500000,3050000,6,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,madera,Madera,34,1800000,2175000,3,,False,False,False,False,False,False,True,False,True
+2026-10-05,medellin,Medellín,el-porvenir,El Porvenir,33,2200000,2600000,7,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,belen-la-nubia,Belen la Nubia,33,2461800,2600000,17,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,san-isidro,San Isidro,33,1769043,2400000,14,,False,False,False,False,False,False,True,False,True
+2026-10-05,medellin,Medellín,parque-residencial-la-sabana,Parque Residencial la Sabana,33,2950000,3200000,19,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,manrique-central-1,Manrique Central 1,32,1300000,1600000,12,,False,False,False,False,True,False,True,False,True
+2026-10-05,medellin,Medellín,san-agustin-suramerica,San Agustin Suramerica,32,2575000,3000000,12,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,el-poblado-castropol,El Poblado Castropol,32,4600000,5600000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,escobar,Escobar,32,2762500,3050000,9,,False,False,False,False,False,False,False,False,True
+2026-10-05,medellin,Medellín,las-santas,Las Santas,30,6250000,7500000,11,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,amazonia,Amazonia,30,1907500,2300000,10,,False,False,False,False,False,False,True,False,True
+2026-10-05,medellin,Medellín,belen-granada,Belen Granada,30,1700000,2050000,8,,False,False,False,False,False,False,True,False,True
+2026-10-05,medellin,Medellín,san-pablo,San Pablo,29,2200000,2500000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,envigado-zuniga,Envigado Zuniga,29,4100000,4650000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,calle-del-banco,Calle del Banco,29,1700000,2000000,12,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,san-miguel,San Miguel,29,1300000,1980000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,parque-principal,Parque Principal,29,2500000,3000000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,altos-de-niquia,Altos de Niquia,29,1650000,1800000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,dona-maria,Dona Maria,28,3687500,4600000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,belencito,Belencito,28,915000,1500000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,sucre,Sucre,28,1150000,1500000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,los-balsos-ii,Los Balsos II,28,5675000,6300000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,caminos-de-la-romeria,Caminos de la Romeria,28,3200000,3400000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,loma-de-la-doctora,Loma de la Doctora,28,2775000,3050000,13,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,antonio-narino,Antonio Narino,28,1100000,1425000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,cucaracho,Cucaracho,28,1200000,1475000,16,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,la-cabana,La Cabana,27,1850000,2280000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,santa-maria-et-iii,Santa Maria Et III,27,2100000,2200000,17,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,obrero,Obrero,27,2250000,2900000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,alto-de-palmas,Alto de Palmas,27,3700000,4000000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,parque-tulio-ospina,Parque Tulio Ospina,26,2300000,2500000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,la-asomadera,La Asomadera,26,3825000,4200000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,belen-miravalle,Belen Miravalle,26,2362500,2590000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,nazareth,Nazareth,26,1362500,1800000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,villa-ventura,Villa Ventura,26,2162500,2300000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,fuente-clara,Fuente Clara,25,1800000,2000000,17,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,cabanitas,Cabanitas,25,1500000,1850000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,naranjitos,Naranjitos,25,1400000,3500000,13,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,zona-rural,Zona Rural,25,2000000,2300000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,urbanizacion-palmacia,Urbanizacion Palmacia,25,2200000,2300000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,alameda,Alameda,25,2800000,3520000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,aliadas-del-sur,Aliadas del Sur,25,2100000,2800000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,belen-altavista,Belen Altavista,25,920000,2300000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,lagos-de-la-doctora,Lagos de la Doctora,25,2900000,3150000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,san-antonio-del-prado,San Antonio del Prado,24,1300000,1450000,13,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,san-jose-de-manzanillo,San Jose de Manzanillo,24,2100000,2300000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,loma-linda,Loma Linda,24,3375000,4100000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,el-poblado-el-tesoro,El Poblado el Tesoro,24,4700000,6000000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,colina-campestre,Colina Campestre,23,4550000,5000000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,pueblo-viejo,Pueblo Viejo,23,1750000,1800000,16,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,malibu,Malibu,23,3000000,3200000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,poblado-las-palmas,Poblado las Palmas,23,4025000,6500000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,cuarta-brigada,Cuarta Brigada,23,2622620,4000000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,loma-del-escobero-envigado,Loma del Escobero Envigado,23,3700000,4500000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,loma-el-atravesado,Loma el Atravesado,23,3775000,4600000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,san-javier-no-2,San Javier No 2,23,1450000,1550000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,la-ospina,La Ospina,23,2550000,2800000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,cordoba,Cordoba,23,1600000,1930000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,manrique-oriental,Manrique Oriental,23,1550000,1600000,14,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,san-sebastian,San Sebastian,23,4275000,4450000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,san-fernando,San Fernando,22,2300000,2750000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,mt-villa-grande,Mt Villa Grande,22,4537500,4975000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,las-violetas,Las Violetas,22,1225000,1575000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,robledo-pilarica,Robledo Pilarica,22,2000000,2200000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,ciudadela-del-norte,Ciudadela del Norte,22,1812500,2150000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,panamericano,Panamericano,22,2025000,2323000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,belen-las-violetas,Belén las Violetas,22,1332000,1700000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,urbanizacion-villa-jardin-i-etapa,Urbanizacion Villa Jardin I Etapa,22,3700000,4350000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,san-javier-1,San Javier 1,22,1057500,1275000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,manchester,Manchester,22,1537500,2650000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,la-aldea-la-estrella,La Aldea la Estrella,21,2400000,2600000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,el-guayabo,El Guayabo,21,2150000,2300000,13,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,guaduales-de-la-abadia,Guaduales de la Abadia,21,3500000,4200000,17,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,intercontinental,Intercontinental,21,4300000,4600000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,loma-de-escobero,Loma de Escobero,21,4150000,4300000,12,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,naranjal,Naranjal,21,2500000,2800000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,parque,Parque,21,2399500,2700000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,perez,Perez,21,1500000,1800000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,santa-maria-i,Santa Maria I,21,2100000,2250000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,el-rosario,El Rosario,20,1200000,1997910,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,el-mirador,El Mirador,20,1550000,1675000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,camparola,Camparola,20,2075000,2600000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,itag-i,Itag I,20,1775000,1945000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,la-estacion,La Estacion,20,1675000,2250000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,el-diamante-ii,El Diamante II,20,3900000,5125000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,campo-alegre,Campo Alegre,20,2250000,2500000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,la-pola,La Pola,20,1250000,1465000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,laureles-1er-parque,Laureles 1er Parque,20,3000000,4500000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,calazans,Calazans,20,2300000,2800000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,barichara,Barichara,19,1200000,1300000,11,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,urbanizacion-palma-30,Urbanizacion Palma 30,19,2150000,3350000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,gerona,Gerona,19,1400000,1900000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,puertas-del-sol,Puertas del Sol,19,1600000,1700000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,asturias,Asturias,18,1612500,1850000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,san-francisco,San Francisco,18,1585000,2250000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,belen-la-mota,Belen la Mota,18,2425000,2625000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,poblado-milla-de-oro,Poblado Milla de Oro,18,4400000,6500000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,pantanillo,Pantanillo,18,3850000,5650000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,palenque,Palenque,18,1312500,1550000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,nuevo,Nuevo,18,1785000,1925000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,los-horizontes,Los Horizontes,18,2600000,3025000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,blanquizal,Blanquizal,18,2512500,2925000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,urbanizacion-el-futuro,Urbanizacion el Futuro,18,3825000,4150000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,casa-jardin,Casa Jardin,18,2450000,2650000,14,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,cataluna,Cataluna,18,1150000,1525000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,coltejer,Coltejer,18,3025000,3250000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,comuna-7-robledo,Comuna 7 Robledo,18,1050000,1400000,11,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,zuniga-otra-parte,Zuniga Otra Parte,18,3800000,3900000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,la-frontera-campestre,La Frontera Campestre,18,3400000,3500000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,la-esmeralda,La Esmeralda,18,2800000,3150000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,villa-santa-teresa,Villa Santa Teresa,18,3775000,4375000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,el-poblado-loma-del-indio,El Poblado Loma del Indio,18,2775000,3350000,11,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,granizal,Granizal,18,1900000,4100000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,el-pedrero,El Pedrero,18,1662500,1700000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,las-margaritas,Las Margaritas,17,1850000,2300000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,el-dorado-envigado,El Dorado Envigado,17,1600000,1700000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,altos-de-maria-auxiliadora,Altos de Maria Auxiliadora,17,1800000,1850000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,belen-rodeo-alto,Belen Rodeo Alto,17,2100000,2600000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,la-campina,La Campina,17,1350000,1600000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,aliada,Aliada,17,2500000,2800000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,la-cabanita,La Cabanita,17,1800000,2150000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,belalcazar,Belalcazar,17,650000,1200000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,laureles-nogal,Laureles Nogal,17,2480000,3500000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,laureles-2do-parque,Laureles 2do Parque,17,3000000,4300000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,la-aurora,La Aurora,16,1150000,1200000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,los-bernal,Los Bernal,16,3500000,4000000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,ferreni,Ferreni,16,2225000,3450000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,el-poblado-medellin,El Poblado Medellin,16,4900000,6100000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,campo-valdes-1,Campo Valdes 1,16,1462500,1550000,11,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,miraflores,Miraflores,16,1150000,1275000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,zona-comercial-puerta-del-norte-1-y-2,Zona Comercial Puerta del Norte 1 y 2,16,2175000,2500000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,urbanizacion-bucaros-1,Urbanizacion Bucaros 1,16,1837500,1925000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,ecoparque-cerro-el-volador,Ecoparque Cerro el Volador,16,1730000,3125000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,claraval,Claraval,15,4500000,5500000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,poblado-la-calera,Poblado la Calera,15,14000000,14500000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,urbanizacion-nuevo-horizonte,Urbanizacion Nuevo Horizonte,15,2500000,3800000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,buenos-aires-medellin,Buenos Aires Medellin,15,1500000,1550000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,girardot,Girardot,15,1050000,1350000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,cerro-nutibara,Cerro Nutibara,15,2775000,3200000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,vegas-del-poblado,Vegas del Poblado,15,3250000,3600000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,comuneros-1-la-frontera-,Comuneros 1 la Frontera ,15,2350000,4000000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,urbanizacion-barcelona,Urbanizacion Barcelona,15,2675000,3550000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,medellin,Medellín,artex,Artex,15,2300000,2450000,11,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,chico-norte,Chico Norte,1958,3644225,5500000,476,7500000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,chico,Chico,1173,4500000,7000000,309,7850000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,la-cabrera,La Cabrera,1093,8500000,13000000,214,11000000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,chico-reservado,Chico Reservado,1044,5950000,9500000,257,8791000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,cedritos,Cedritos,967,2200000,2750000,236,2990000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,bogota,Bogotá,los-rosales,Los Rosales,855,7200000,10500000,178,8000000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,chapinero-alto,Chapinero Alto,732,1990000,2800000,148,3500000.0,True,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,santa-barbara,Santa Barbara,722,3202500,4500000,179,4500000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,chapinero-central,Chapinero Central,576,1508875,1850000,82,3200000.0,True,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,el-nogal,El Nogal,553,5500000,9000000,139,8600000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,santa-barbara-central,Santa Barbara Central,522,3590000,5000000,174,4297000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,santa-paula,Santa Paula,505,3500000,5500000,121,5200000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,las-nieves,Las Nieves,468,1600000,1800000,31,2100000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,bogota,Bogotá,santa-barbara-occidental,Santa Barbara Occidental,444,3620000,4800000,109,4500000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,san-patricio,San Patricio,426,3800000,5500000,117,5500000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,chico-navarra,Chico Navarra,418,4000000,5975000,117,5500000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,bella-suiza,Bella Suiza,395,2850000,4500000,123,5000000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,colina-campestre,Colina Campestre,372,1900000,2400000,116,1988500.0,True,False,False,False,False,True,True,True,True
+2026-10-05,bogota,Bogotá,centro-internacional,Centro Internacional,353,2000000,2600000,55,3900000.0,True,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,lagos-de-torca,Lagos de Torca,342,1450000,1600000,274,1600000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,bogota,Bogotá,la-carolina,La Carolina,332,5000000,8125000,91,5500000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,antiguo-country,Antiguo Country,291,4000000,5300000,117,6000000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,el-virrey,El Virrey,281,4600000,7800000,86,6900000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,modelia,Modelia,274,1700000,2000000,34,2175000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,bogota,Bogotá,el-redil,El Redil,274,1150000,1443000,78,1600000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,bogota,Bogotá,la-felicidad,La Felicidad,262,1800000,2700000,104,2250000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,bogota,Bogotá,ciudad-salitre,Ciudad Salitre,255,2428000,3185600,63,3800000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,santa-barbara-oriental,Santa Barbara Oriental,252,3000000,3600000,66,4161500.0,True,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,rincon-del-chico,Rincon del Chico,247,3600000,5500000,34,4900000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,castilla,Castilla,245,1350000,1500000,124,1415000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,bogota,Bogotá,la-calleja,La Calleja,242,3400000,5200000,70,4862500.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,santa-barbara-alta,Santa Barbara Alta,238,5923000,14250000,23,5923000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,la-castellana,La Castellana,237,1610000,2100000,15,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,el-refugio,El Refugio,236,8343250,11000000,52,8500000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,galerias,Galerias,222,1500000,1900000,54,2100000.0,True,False,False,False,True,False,True,True,True
+2026-10-05,bogota,Bogotá,la-macarena,La Macarena,217,2200000,2561000,31,3570000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,chico-alto,Chico Alto,194,8500000,13000000,27,8500000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,pasadena,Pasadena,194,2500000,3100000,46,3700000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,chico-norte-iii,Chico Norte III,192,3850000,4450000,35,5600000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,san-jose-de-bavaria,San Jose de Bavaria,185,1800000,2100000,116,2000000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,bogota,Bogotá,mirandela,Mirandela,184,1512416,1800000,141,1800000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,bogota,Bogotá,hayuelos,Hayuelos,183,1600000,1836100,100,1700000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,bogota,Bogotá,santa-ana-oriental,Santa Ana Oriental,182,9350000,14000000,13,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,madelena,Madelena,167,1200000,1301600,118,1300000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,bogota,Bogotá,santa-bibiana,Santa Bibiana,164,3637500,6400000,33,6500000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,nicolas-de-federman,Nicolas de Federman,159,2210000,3350000,39,3430000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,quinta-paredes,Quinta Paredes,157,1836000,2600000,44,2614000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,bogota,Bogotá,bellavista,Bellavista,154,5300000,9000000,34,8250000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,salitre,Salitre,148,2612500,3278900,39,4200000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,montevideo,Montevideo,147,1800000,1900000,104,1800000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,bogota,Bogotá,navarra,Navarra,146,3500000,5750000,37,5350000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,quinta-camacho,Quinta Camacho,135,2850000,3800000,22,4215000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,mazuren,Mazuren,135,2175000,2750000,13,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,normandia,Normandia,134,1800000,2600000,17,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,marly,Marly,132,1578513,1850000,17,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,ciudad-la-salle,Ciudad la Salle,132,1680000,1800000,76,1780000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,bogota,Bogotá,santa-teresa,Santa Teresa,129,1800000,2200000,32,2200000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,bogota,Bogotá,polo-club,Polo Club,128,1698000,2300000,18,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,las-aguas,Las Aguas,128,1500000,1700000,13,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,el-recuerdo,El Recuerdo,128,1750000,2000000,9,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,molinos-norte,Molinos Norte,127,3550000,5188000,22,5000000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,belmira,Belmira,125,2300000,3300000,11,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,santa-ana,Santa Ana,122,7325000,12050000,15,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,paloquemao,Paloquemao,120,1500000,1600000,72,1599310.0,True,False,False,False,True,True,True,True,True
+2026-10-05,bogota,Bogotá,nueva-zelandia,Nueva Zelandia,120,1500000,1640386,49,1653000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,bogota,Bogotá,san-martin,San Martin,118,1911000,2723000,15,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,san-felipe,San Felipe,116,1750000,1800000,6,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,altos-de-bella-suiza,Altos de Bella Suiza,115,2888000,4450000,32,4375000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,guaymaral,Guaymaral,112,1450000,1500000,85,1500000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,bogota,Bogotá,parque-del-virrey,Parque del Virrey,112,5725000,7500000,45,7000000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,chico-norte-ii,Chico Norte II,112,4575000,7400000,27,8500000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,gran-america,Gran America,112,1450000,1600000,5,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,los-rosales-norte,Los Rosales Norte,111,4800000,10000000,34,6000000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,lisboa,Lisboa,110,2000000,2750000,17,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,bosque-medina,Bosque Medina,110,10000000,12500000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,prado-veraniego,Prado Veraniego,109,1650000,2000000,35,2600000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,bogota,Bogotá,pardo-rubio,Pardo Rubio,109,1650000,2240000,24,3210000.0,True,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,villas-de-granada,Villas de Granada,107,1150000,1350000,28,1200000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,bogota,Bogotá,torca,Torca,105,1500000,1650000,59,1600000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,bogota,Bogotá,la-veracruz,La Veracruz,105,1550000,1700000,5,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,chico-virrey,Chico Virrey,104,6200000,7850000,35,7500000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,santa-barbara-norte,Santa Barbara Norte,104,3200000,4375000,32,4582500.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,niza,Niza,100,1915750,3000000,15,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,la-soledad,La Soledad,99,2066500,3000000,18,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,alameda,Alameda,98,1600000,1850000,47,1800000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,bogota,Bogotá,el-contador,El Contador,98,2200000,2590850,23,2913100.0,True,False,False,False,False,False,False,True,True
+2026-10-05,bogota,Bogotá,jose-joaquin-vargas,Jose Joaquin Vargas,97,1600000,1850000,1,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,el-tintal,El Tintal,95,1168400,1250000,43,1250000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,bogota,Bogotá,la-granja-norte,La Granja Norte,93,1450000,1550000,9,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,la-salle,La Salle,93,1700000,2081000,52,1800000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,bogota,Bogotá,chapinero-norte,Chapinero Norte,91,2100000,3500000,6,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,san-cristobal-norte,San Cristobal Norte,90,1436700,1650000,38,1650000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,bogota,Bogotá,san-jose-de-usaquen,San Jose de Usaquen,88,1698750,1926954,57,1800000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,bogota,Bogotá,chico-museo,Chico Museo,88,10500000,13150000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,veramonte-macana,Veramonte Macana,88,1802951,1900000,51,1900000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,bogota,Bogotá,maria-cristina,Maria Cristina,87,2250000,3000000,17,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,alhambra,Alhambra,87,2800000,3500000,26,2950000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,bogota,Bogotá,sucre,Sucre,85,1600000,2100000,9,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,el-retiro,El Retiro,84,3653000,10500000,12,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,casa-blanca,Casa Blanca,84,1450000,1600000,73,1600000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,bogota,Bogotá,gratamira,Gratamira,80,2430000,4600000,11,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,samper-mendoza,Samper Mendoza,80,1350000,1539448,18,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,puente-largo,Puente Largo,80,2508000,3200000,12,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,acacias-usaquen,Acacias Usaquen,79,2350000,2640000,19,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,los-monjes,Los Monjes,79,1675000,1770000,0,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,batan,Batan,78,1972250,2890000,24,3050000.0,True,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,restrepo,Restrepo,78,1300000,1400000,36,1400000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,bogota,Bogotá,nueva-castilla,Nueva Castilla,78,1325000,1500000,41,1400000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,bogota,Bogotá,las-brisas,Las Brisas,77,1284400,1450000,41,1450000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,bogota,Bogotá,bosque-de-pinos,Bosque de Pinos,75,2101000,7300000,9,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,gran-granada,Gran Granada,75,1700000,1900000,0,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,ciudad-salitre-occidental,Ciudad Salitre Occidental,73,2500000,3600000,11,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,nuevo-country,Nuevo Country,73,2600000,3200000,29,4500000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,el-liston,El Liston,73,1431606,1566490,51,1566490.0,True,False,False,False,True,True,True,True,True
+2026-10-05,bogota,Bogotá,emaus,Emaus,72,3170000,4229404,16,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,salitre-noroccidental,Salitre Noroccidental,72,2800000,3400000,43,3400000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,samper,Samper,72,2000000,2400000,8,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,barrancas,Barrancas,71,1450000,1700000,28,1700000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,bogota,Bogotá,cerros-de-suba,Cerros de Suba,71,3815000,8000000,12,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,industrial-centenario,Industrial Centenario,71,1502250,1700000,23,1980000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,bogota,Bogotá,colinas-de-suba,Colinas de Suba,71,2000000,9000000,15,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,palermo,Palermo,71,1400000,1650000,12,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,siete-de-agosto,Siete de Agosto,71,1280000,1500000,17,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,los-cedros,Los Cedros,70,2025000,2500000,17,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,chico-norte-et-iii,Chico Norte Et III,68,3275000,4475000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,cedro-golf,Cedro Golf,68,2150000,2500000,20,2200000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,bogota,Bogotá,las-acacias,Las Acacias,68,5837500,8800000,13,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,san-cristobal-sur,San Cristobal Sur,66,650000,1100000,16,,False,False,True,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,san-antonio-norte,San Antonio Norte,66,1500000,1583200,20,1583200.0,True,False,False,False,True,True,True,True,True
+2026-10-05,bogota,Bogotá,sagrado-corazon,Sagrado Corazon,64,2078675,2350000,4,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,santa-cecilia,Santa Cecilia,62,1800000,1900000,6,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,santa-ana-occidental,Santa Ana Occidental,61,3600000,4500000,25,3735000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,salazar-gomez,Salazar Gomez,60,1700000,1750000,22,1700000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,bogota,Bogotá,belalcazar,Belalcazar,59,1880000,2000000,2,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,villa-del-prado,Villa del Prado,59,1500000,1750000,14,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,galan,Galan,58,1150000,1200000,30,1300000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,bogota,Bogotá,puente-grande,Puente Grande,58,1169750,1300000,32,1242500.0,True,False,False,True,True,True,True,True,True
+2026-10-05,bogota,Bogotá,chico-la-cabrera,Chico la Cabrera,57,10000000,13500000,13,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,el-vergel,El Vergel,57,1200000,1500000,33,1500000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,bogota,Bogotá,ilarco,Ilarco,57,2200000,3300000,9,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,pontevedra,Pontevedra,57,2278000,3000000,13,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,caobos-salazar,Caobos Salazar,56,2465250,3000000,7,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,lagos-de-cordoba,Lagos de Cordoba,56,3200000,3550000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,tintala,Tintala,56,1073450,1500000,26,1550000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,bogota,Bogotá,juan-xxiii,Juan Xxiii,55,1500000,1600000,3,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,parque-central-bavaria,Parque Central Bavaria,55,2100000,2500000,7,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,monaco,Monaco,55,2600000,3200000,5,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,quesada,Quesada,55,1442740,1700000,4,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,belen,Belen,54,1400000,1700000,8,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,san-diego,San Diego,54,1603800,1978000,18,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,britalia,Britalia,53,1600000,2200000,13,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,toberin,Toberin,52,1600000,1750000,23,1650000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,bogota,Bogotá,montevideo-occidente,Montevideo Occidente,52,1850000,1850000,37,1850000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,bogota,Bogotá,los-alcazares,Los Alcazares,50,1700000,1969000,2,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,timiza,Timiza,50,1200000,1400000,24,1375000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,bogota,Bogotá,nueva-autopista,Nueva Autopista,50,2562500,3039000,9,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,el-centro,El Centro,50,1650000,1700000,7,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,san-luis,San Luis,50,1407750,1650000,13,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,villemar,Villemar,50,1440500,1650000,16,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,atlantico,Atlantico,50,1500000,2500000,4,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,lisboa-usaquen,Lisboa Usaquen,49,2200000,3000000,10,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,ciudad-salitre-occidente,Ciudad Salitre Occidente,48,3350000,4150000,14,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,parque-el-virrey,Parque el Virrey,48,6032500,8700000,23,8500000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,los-rosales-emaus,Los Rosales Emaus,47,5621000,9500000,13,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,ricaurte,Ricaurte,47,1400000,1500000,30,1500000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,bogota,Bogotá,ciudadela-colsubsidio,Ciudadela Colsubsidio,47,1462500,1600000,4,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,ciudad-jardin-norte,Ciudad Jardin Norte,47,1450000,1800000,10,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,los-andes,Los Andes,46,2800000,2995000,9,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,el-refugio-i,El Refugio I,46,5855000,11700000,13,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,usatama,Usatama,46,1633000,1800000,21,1950000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,bogota,Bogotá,estoril,Estoril,45,2440000,3100000,10,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,eduardo-santos,Eduardo Santos,45,1200000,1320000,15,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,20-de-julio,20 de Julio,44,1100000,1250000,11,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,el-dorado,El Dorado,44,1862500,2124500,6,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,norte-de-bogota,Norte de Bogota,44,1637500,2150000,21,2600000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,bogota,Bogotá,san-pablo,San Pablo,44,1157500,1289000,30,1300000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,bogota,Bogotá,lago-gaitan,Lago Gaitan,43,1750000,2800000,9,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,ciudad-salitre-oriental,Ciudad Salitre Oriental,43,3000000,3700000,12,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,gilmar,Gilmar,43,1775000,2042600,12,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,barrancas-norte,Barrancas Norte,43,1400000,1700000,23,1800000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,bogota,Bogotá,niza-norte,Niza Norte,43,1887950,3100000,6,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,fontibon-centro,Fontibon Centro,43,1275000,1400000,23,1400000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,bogota,Bogotá,alcala,Alcala,43,1575000,1950000,22,1650000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,bogota,Bogotá,el-tuno,El Tuno,43,626978,800000,11,,False,False,True,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,chico-san-patricio,Chico San Patricio,43,3650000,6500000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,centro-industrial,Centro Industrial,42,2880000,3580000,14,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,la-granja,La Granja,41,1250000,1900000,12,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,rosales-bajo,Rosales Bajo,41,10350000,13600000,11,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,corferias,Corferias,41,1802000,2501000,3,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,cantalejo,Cantalejo,41,1900000,2200000,10,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,la-campina,La Campina,41,1400000,1600000,20,1551500.0,True,False,False,False,True,True,True,True,True
+2026-10-05,bogota,Bogotá,bosque-de-maria,Bosque de Maria,41,1578000,1800000,3,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,ismael-perdomo,Ismael Perdomo,41,1044500,1153800,23,1236000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,bogota,Bogotá,primavera,Primavera,40,1359175,1500000,22,1400000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,bogota,Bogotá,las-ferias,Las Ferias,40,1400000,1550000,9,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,chico-santa-barbara,Chico Santa Barbara,40,6875000,9000000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,metropolis,Metropolis,40,1150000,1787200,10,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,carvajal,Carvajal,40,1375000,1700000,17,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,ciudad-kennedy-central,Ciudad Kennedy Central,40,1299274,1450000,23,1500000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,bogota,Bogotá,bonanza,Bonanza,40,1487500,1625000,23,1600000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,bogota,Bogotá,la-esperanza-norte,La Esperanza Norte,39,2300000,3200000,5,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,la-catedral,La Catedral,39,1580000,1800000,7,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,chico-norte-et-ii,Chico Norte Et II,39,3700000,8000000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,santa-isabel,Santa Isabel,39,1275000,1600000,27,1600000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,bogota,Bogotá,parques-de-bogota,Parques de Bogota,38,850000,900000,17,,False,False,True,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,villa-alsacia,Villa Alsacia,38,1377800,1573000,14,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,portales-del-norte,Portales del Norte,38,2141575,2425000,7,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,risaralda,Risaralda,37,1600000,1600000,0,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,alamos,Alamos,37,1400000,1582000,16,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,sierras-del-moral,Sierras del Moral,37,10000000,12000000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,la-espanola,La Espanola,37,1400000,1800000,8,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,bosque-izquierdo,Bosque Izquierdo,37,2000000,2600000,12,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,multicentro,Multicentro,36,4525000,6000000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,rafael-uribe,Rafael Uribe,36,1300000,1500000,1,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,bella-suiza-usaquen,Bella Suiza Usaquen,36,2770750,3878850,4,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,ciudad-montes,Ciudad Montes,36,1250000,1502250,9,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,la-estancia,La Estancia,35,1112000,1153800,18,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,nuevo-kennedy,Nuevo Kennedy,35,1350000,1350000,29,1400000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,bogota,Bogotá,rincon-de-suba,Rincon de Suba,35,950000,1100000,12,,False,False,True,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,recodo-del-country,Recodo del Country,35,4150000,8000000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,centro-comercial-parque-la-colina,Centro Comercial Parque la Colina,35,2491000,3450000,4,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,normandia-occidental,Normandia Occidental,34,1525000,2500000,3,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,chapinero-marly,Chapinero Marly,34,1692500,1900000,3,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,el-verbenal,El Verbenal,34,1160000,1485040,18,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,centro-internacional-de-bogota,Centro Internacional de Bogota,34,1950000,2050000,3,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,ciudad-salitre-nor-oriental,Ciudad Salitre Nor Oriental,34,2400000,2800000,12,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,carrera-68d,Carrera 68d,34,1850000,1900000,34,1900000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,bogota,Bogotá,balcones-del-salitre,Balcones del Salitre,33,2352000,2800000,6,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,alamos-norte,Alamos Norte,33,1300000,1350000,15,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,san-rafael,San Rafael,33,1300000,1470000,4,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,puerta-de-teja,Puerta de Teja,33,1700000,1850000,1,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,bogota-colombia,Bogota Colombia,33,1320000,2200000,12,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,la-floresta,La Floresta,33,2100000,2600000,7,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,prado-veraniego-norte,Prado Veraniego Norte,33,1760000,2000000,14,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,marsella,Marsella,33,1300000,2000000,10,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,colina,Colina,33,1842000,1940000,12,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,el-plan,El Plan,32,1868250,2235000,9,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,san-gabriel-norte,San Gabriel Norte,32,3050000,4225000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,victoria-norte,Victoria Norte,32,1767500,2300000,15,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,el-pinar,El Pinar,32,842500,1073537,22,1073537.0,True,False,True,True,True,True,True,True,True
+2026-10-05,bogota,Bogotá,country-club,Country Club,32,3354800,6600000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,los-rosales-chico,Los Rosales Chico,32,2475000,6600000,4,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,museo-del-chico,Museo del Chico,32,8200000,9000000,11,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,bochica,Bochica,32,1300000,1400000,9,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,porciuncula,Porciuncula,32,2500000,2983350,2,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,prado-pinzon,Prado Pinzon,32,1345000,1480000,8,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,cedritos-usaquen,Cedritos Usaquen,32,1893750,2600000,11,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,bella-suiza-alta,Bella Suiza Alta,31,3675000,5800000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,montearroyo,Montearroyo,31,12800000,14500000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,suba-centro,Suba Centro,31,934500,1298200,15,,False,False,True,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,capellania,Capellania,31,1706500,1813000,5,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,veraguas,Veraguas,31,1475000,1500000,19,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,chapinero-occidental,Chapinero Occidental,31,1521000,1800000,5,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,la-perla,La Perla,31,1200000,1400000,23,1311300.0,True,False,False,True,True,True,True,True,True
+2026-10-05,bogota,Bogotá,san-miguel,San Miguel,30,1925000,2231000,9,,False,False,False,False,False,False,True,False,True
+2026-10-05,bogota,Bogotá,santa-barbara-central-usaquen,Santa Barbara Central Usaquen,30,3000000,3525000,9,,False,False,False,False,False,False,False,False,True
+2026-10-05,bogota,Bogotá,florida-blanca,Florida Blanca,30,1312500,1500000,7,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,sears,Sears,30,1500000,1625000,8,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,el-cortijo,El Cortijo,30,938044,1400000,11,,False,False,True,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,la-estrada,La Estrada,30,1030000,1410000,15,,False,False,False,False,True,False,True,False,True
+2026-10-05,bogota,Bogotá,andes-norte,Andes Norte,29,1800000,2300000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,bosque-calderon,Bosque Calderon,29,2431000,2800000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,cedro-salazar,Cedro Salazar,29,2400000,2600000,11,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,zona-industrial,Zona Industrial,29,1650000,1900000,13,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,molinos-del-norte,Molinos del Norte,28,4500000,6000000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,cedritos-contador,Cedritos Contador,28,2000000,2200000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,north-point,North Point,28,1760000,2035000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,venecia,Venecia,28,1100000,1550000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,escuela-de-infanteria,Escuela de Infanteria,28,3445000,3975500,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,verbenal-san-antonio,Verbenal San Antonio,28,1575000,1600000,16,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,pradera-norte,Pradera Norte,28,1832500,2475000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,villa-del-rio,Villa del Rio,28,1100000,1300000,21,1267880.0,True,False,False,True,False,True,False,True,False
+2026-10-05,bogota,Bogotá,rafael-nunez,Rafael Nunez,28,3000000,3350000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,el-recodo,El Recodo,27,1225000,1300000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,cauca,Cauca,27,700000,700000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,portal-norte,Portal Norte,27,1546000,1800000,14,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,aeropuerto-el-dorado,Aeropuerto el Dorado,26,1600000,1800000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,el-lago,El Lago,26,2000000,3400000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,pinar-de-suba,Pinar de Suba,26,1250000,1288000,17,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,san-antonio,San Antonio,26,1270000,1336100,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,tibabita,Tibabita,26,1300250,1508900,15,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,parque-virrey,Parque Virrey,26,3900000,5050000,11,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,ciudad-salitre-suroriental,Ciudad Salitre Suroriental,25,3200000,3630000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,el-porvenir,El Porvenir,25,920000,1100000,14,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,iberia,Iberia,25,2208000,2600000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,las-orquideas,Las Orquideas,25,1400000,1900000,11,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,tierra-buena,Tierra Buena,25,909000,1000000,12,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,san-jose-del-prado,San Jose del Prado,25,2200000,2900000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,sotileza,Sotileza,25,2950000,9044000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,san-fernando,San Fernando,25,1550000,1685000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,canodromo,Canodromo,25,1550000,1600000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,las-cruces,Las Cruces,25,800000,1165000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,cedritos-alcala,Cedritos Alcala,24,2500000,2850000,11,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,florencia,Florencia,24,1286975,1300000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,centro-narino,Centro Nariño,24,1700000,2110000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,cerros-de-los-alpes,Cerros de los Alpes,24,17000000,20500000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,el-porvenir-ii-etapa,El Porvenir II Etapa,24,844000,850000,17,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,san-antonio-noroccidental,San Antonio Noroccidental,24,1600000,1800000,18,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,san-patricio-usaquen,San Patricio Usaquen,24,3075000,4150000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,bosques-del-marques,Bosques del Marques,24,14392000,15800000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,granjas-de-techo,Granjas de Techo,24,1850000,1850000,18,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,zona-franca,Zona Franca,24,1400000,1400000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,antiguo-contry,Antiguo Contry,23,4500000,5800000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,modelia-occidental,Modelia Occidental,23,1650000,1900000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,santa-barbara-usaquen,Santa Barbara Usaquén,23,2750000,3500000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,chico-iii,Chico III,23,4000000,5957300,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,mirandela-1,Mirandela 1,23,1000000,1100000,19,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,parque-popular-salitre,Parque Popular Salitre,23,1770000,1850000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,perdomo,Perdomo,23,1100000,1200000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,la-candelaria-centro,La Candelaria Centro,23,1500000,2000000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,rosales-chapinero,Rosales Chapinero,23,6585000,9800000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,garces-navas,Garces Navas,23,1100000,1200000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,la-asuncion,La Asuncion,22,1400000,1400000,14,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,armenia,Armenia,22,1550000,2203000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,villas-de-aranjuez,Villas de Aranjuez,22,1550000,1800000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,espinos,Espinos,22,1000000,1000000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,la-igualdad,La Igualdad,22,2062500,2242550,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,el-vergel-occidental,El Vergel Occidental,22,1316000,1450000,18,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,egipto,Egipto,22,2300000,2500000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,villa-gladys,Villa Gladys,22,900000,1150000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,las-villas,Las Villas,21,1450000,2200000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,santa-matilde,Santa Matilde,21,1700000,3200000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,santa-teresita,Santa Teresita,21,1600000,1809000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,boyaca-real,Boyaca Real,21,950000,1400000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,centro-las-nieves,Centro las Nieves,21,1500000,1700000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,la-fragua,La Fragua,21,1400000,1450000,17,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,alameda-170,Alameda 170,21,2600000,3400000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,santa-helena,Santa Helena,21,1600000,1780000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,mochuelo-norte,Mochuelo Norte,21,3200000,4800000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,villa-magdala,Villa Magdala,21,1800000,2050000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,danubio-azul,Danubio Azul,21,1100000,1110000,16,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,islandia,Islandia,20,1089500,1200000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,franco,Franco,20,1737500,1875000,18,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,la-aurora,La Aurora,20,850000,1028050,11,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,la-carolina-country,La Carolina Country,20,5275000,7500000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,engativa-centro,Engativa Centro,20,987500,1126250,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,la-perseverancia,La Perseverancia,20,1500000,1745000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,la-uribe,La Uribe,20,1450000,1800000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,las-americas,Las Américas,20,1375000,1600000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,los-cedros-oriental,Los Cedros Oriental,20,2443000,3200000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,pablo-vi,Pablo VI,20,1803000,3200000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,centromayor,Centromayor,20,717500,902250,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,quindio,Quindio,20,1700000,1800000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,remanso,Remanso,20,1500000,1600000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,san-cipriano,San Cipriano,20,1688000,1850000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,santa-rita,Santa Rita,20,1662500,1800000,11,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,tuna-baja,Tuna Baja,20,1300000,1400000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,usminia,Usminia,20,720000,750000,15,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,acevedo-tejada,Acevedo Tejada,20,1750000,1850000,11,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,parkway,Parkway,19,2175000,4500000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,cerros-de-niza,Cerros de Niza,19,8000000,8500000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,bosque-popular,Bosque Popular,19,1450000,1800000,13,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,las-americas-occidente,Las Americas Occidente,19,1915000,2050000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,las-margaritas,Las Margaritas,19,2005500,2900000,13,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,hipotecho,Hipotecho,19,1588750,1750000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,concepcion-norte,Concepción Norte,19,3000000,3000000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,jazmin,Jazmin,19,1450000,1800000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,lijaca,Lijaca,18,1062500,1375000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,cataluna,Cataluna,18,1962500,2230000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,san-marcos,San Marcos,18,1387500,1800000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,plazuelas-del-virrey,Plazuelas del Virrey,18,2541250,6250000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,chapinero-sur-occidental,Chapinero Sur Occidental,18,1212500,1420000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,santa-helenita,Santa Helenita,18,975000,1300000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,santa-maria-del-lago,Santa Maria del Lago,18,1712500,2200000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,santa-rosita,Santa Rosita,18,1525000,2100000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,modelo-norte,Modelo Norte,18,1950000,2150000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,santafe,Santafe,18,1562500,2000000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,club-los-lagartos,Club los Lagartos,18,2993750,4594525,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,el-ensueno,El Ensueno,18,1212500,1338450,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,lisboa-nuevo-country,Lisboa Nuevo Country,18,2562500,3300000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,la-fraguita,La Fraguita,18,1450000,1500000,12,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,la-faena,La Faena,18,1025000,1100000,12,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,la-esmeralda,La Esmeralda,18,3500000,4350000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,ferrocaja,Ferrocaja,18,1782275,1875000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,corredor-ferreo-del-sur,Corredor Ferreo del Sur,17,1500000,1550000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,alfonso-lopez,Alfonso López,17,1500000,1650000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,ciudad-kennedy,Ciudad Kennedy,17,1200000,1200000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,altos-de-suba,Altos de Suba,17,4894000,8800000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,germania,Germania,17,1650000,2250000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,altos-del-refugio,Altos del Refugio,17,7500000,10000000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,bosa-la-paz,Bosa la Paz,17,1500000,1500000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,ciudad-jardin-sur,Ciudad Jardin Sur,17,1400000,1500000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,centro-internacional-bavaria,Centro Internacional Bavaria,17,2200000,2600000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,quiroga,Quiroga,17,1200000,1250000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,cantagallo,Cantagallo,17,2200000,2800000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,la-libertad,La Libertad,17,839500,900000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,ciudad-bachue,Ciudad Bachue,17,1250000,1300000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,la-cabrera-chico,La Cabrera Chico,17,11000000,18000000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,benjamin-herrera,Benjamin Herrera,17,1450000,1580000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,villa-luz,Villa Luz,17,1350000,1600000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,chapinero-chapinero-central,Chapinero Chapinero Central,17,1525065,1817000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,la-soledad-teusaquillo,La Soledad Teusaquillo,17,1950000,2350000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,carrera-96c,Carrera 96c,17,1500000,1500000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,ciudad-alsacia,Ciudad Alsacia,16,2182500,2900000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,niza-suba,Niza Suba,16,5625000,7175000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,estacion-central,Estación Central,16,1576000,1850000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,morato,Morato,16,1891000,2032000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,campo-alegre,Campo Alegre,16,1550000,2500000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,ciudadela-la-felicidad,Ciudadela la Felicidad,16,1954275,2800000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,maipore-soacha,Maipore Soacha,16,600000,700000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,bravo-paez,Bravo Paez,16,1145000,1210000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,tibabuyes,Tibabuyes,16,1286587,1336174,11,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,el-refugio-fontibon-san-pablo,El Refugio Fontibon San Pablo,16,1400000,1500000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,alsacia,Alsacia,16,1935296,2525000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,la-renta,La Renta,16,1500000,1500000,14,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,san-bernardino,San Bernardino,16,937500,1000000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,quintas-de-santa-barbara,Quintas de Santa Barbara,16,3750000,4350000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,centro-historico,Centro Historico,16,1475000,1800000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,la-esperanza,La Esperanza,16,1937500,2300000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,plaza-de-las-americas,Plaza de las Américas,16,1041000,1500000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,restrepo-occidental,Restrepo Occidental,16,1187500,1450000,12,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,parque-del-chico,Parque del Chico,16,5500000,11000000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,paramo,Paramo,16,3700000,13250000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,bosques-del-marquez,Bosques del Marquez,16,14392000,17000000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,la-pradera,La Pradera,15,1430000,1900000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,el-vervenal,El Vervenal,15,1160000,1160000,12,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,gustavo-restrepo,Gustavo Restrepo,15,1050000,1300000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,valladolid,Valladolid,15,1270000,1500000,13,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,ciudad-salitre-reservado,Ciudad Salitre Reservado,15,13500000,13500000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,la-capuchina,La Capuchina,15,1550000,1566490,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,abraham-lincoln,Abraham Lincoln,15,2561470,2561470,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,villemar-fontibon,Villemar Fontibon,15,1228880,1358300,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,santa-lucia,Santa Lucía,15,1056500,1300000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,suba-urbano,Suba Urbano,15,1425000,1710000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,calle-128c-47-43,Calle 128c 47 43,15,1400000,1550000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,el-polo,El Polo,15,1750000,2600000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,santa-helena-noroccidente,Santa Helena Noroccidente,15,643977,800000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,teusaquillo-teusaquillo,Teusaquillo Teusaquillo,15,1600000,1980000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,rosales-bella-vista,Rosales Bella Vista,15,5550000,11500000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,bosque-medina-usaquen,Bosque Medina Usaquen,15,7300000,12000000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,arriendo,Arriendo,15,1750000,2900000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,primavera-occidental-puente-aranda,Primavera Occidental Puente Aranda,15,1425000,1675000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,bogota,Bogotá,carrera-18,Carrera 18,15,4400000,7300000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,valle-del-lili,Valle del Lili,1054,1420000,1700000,533,1600000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,cali,Cali,pance,Pance,597,2500000,3900000,41,4500000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,cali,Cali,ciudad-jardin,Ciudad Jardin,389,2100000,3800000,49,5000000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,cali,Cali,bochalema,Bochalema,378,1400000,1600000,232,1500000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,cali,Cali,parcelaciones-pance,Parcelaciones Pance,317,1520000,2500000,106,1475000.0,True,False,False,True,False,True,True,True,True
+2026-10-05,cali,Cali,santa-teresita,Santa Teresita,305,4000000,5800000,56,4850000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,bellavista,Bellavista,276,3887500,5500000,62,3850000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,la-flora,La Flora,255,1500000,1800000,42,2200000.0,True,False,False,False,True,False,True,True,True
+2026-10-05,cali,Cali,normandia,Normandia,200,5500000,7925000,17,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,prados-del-norte,Prados del Norte,188,1300000,1700000,74,1850000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,cali,Cali,ciudad-pacifica,Ciudad Pacifica,186,1200000,1400000,139,1350000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,cali,Cali,el-penon,El Penon,178,2325000,4500000,72,5500000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,cali,Cali,chipichape,Chipichape,167,1800000,2020000,16,,False,False,False,False,False,False,True,False,True
+2026-10-05,cali,Cali,cristales,Cristales,166,1962500,3200000,29,3200000.0,True,False,False,False,False,False,True,False,True
+2026-10-05,cali,Cali,santa-monica,Santa Monica,163,1750000,2300000,25,2000000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,cali,Cali,el-ingenio,El Ingenio,160,1200000,1800000,34,1800000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,cali,Cali,caney,Caney,152,1200000,1400000,65,1300000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,cali,Cali,santa-rita,Santa Rita,143,2800000,4500000,38,3300000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,cali,Cali,aguacatal,Aguacatal,142,1500000,7213000,48,1425000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,cali,Cali,juanambu,Juanambu,137,3600000,5000000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,san-vicente,San Vicente,137,1100000,1700000,23,1800000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,cali,Cali,granada,Granada,133,1590000,2000000,25,2000000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,cali,Cali,el-refugio,El Refugio,133,1600000,1800000,24,1600000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,cali,Cali,el-jardin,El Jardin,131,850000,900000,72,930000.0,True,True,True,True,True,True,True,True,True
+2026-10-05,cali,Cali,ciudad-melendez,Ciudad Melendez,129,1480000,1550000,83,1500000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,cali,Cali,ciudad-2000,Ciudad 2000,122,1125000,1360000,37,1500000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,cali,Cali,parque-natura,Parque Natura,120,1037500,1250000,92,1200000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,cali,Cali,versalles,Versalles,115,1500000,2700000,11,,False,False,False,False,True,False,True,False,True
+2026-10-05,cali,Cali,san-fernando,San Fernando,115,1400000,1600000,13,,False,False,False,False,True,False,True,False,True
+2026-10-05,cali,Cali,lili,Lili,111,1375000,2000000,46,1725000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,cali,Cali,miraflores,Miraflores,107,1131000,1600000,21,1500000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,cali,Cali,melendez,Melendez,101,1070000,1200000,28,1360000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,cali,Cali,brisas-de-los-alamos,Brisas de los Alamos,94,950000,1290000,44,1350000.0,True,False,True,True,True,True,True,True,True
+2026-10-05,cali,Cali,vipasa,Vipasa,90,1000000,1200000,11,,False,False,True,False,True,False,True,False,True
+2026-10-05,cali,Cali,kachipay,Kachipay,85,1350000,1500000,65,1450000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,cali,Cali,el-bosque,El Bosque,82,946250,1100000,13,,False,False,True,False,True,False,True,False,True
+2026-10-05,cali,Cali,san-fernando-viejo,San Fernando Viejo,76,1300000,1975000,9,,False,False,False,False,True,False,True,False,True
+2026-10-05,cali,Cali,bretana,Bretana,71,900000,1200000,18,,False,False,True,False,True,False,True,False,True
+2026-10-05,cali,Cali,cachipay,Cachipay,68,1300000,1445000,57,1440000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,cali,Cali,arboledas,Arboledas,66,4000000,8000000,12,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,el-cedro,El Cedro,65,900000,1050000,11,,False,False,True,False,True,False,True,False,True
+2026-10-05,cali,Cali,la-selva,La Selva,63,1650000,1800000,20,1950000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,cali,Cali,centenario,Centenario,60,1600000,2400000,11,,False,False,False,False,False,False,True,False,True
+2026-10-05,cali,Cali,santa-monica-residencial,Santa Monica Residencial,60,2525000,5000000,6,,False,False,False,False,False,False,False,False,True
+2026-10-05,cali,Cali,ciudad-cordoba,Ciudad Cordoba,60,777500,850000,25,850000.0,True,True,True,True,True,True,True,True,True
+2026-10-05,cali,Cali,menga,Menga,60,2600000,3500000,12,,False,False,False,False,False,False,False,False,True
+2026-10-05,cali,Cali,san-antonio,San Antonio,59,1000000,1700000,16,,False,False,True,False,True,False,True,False,True
+2026-10-05,cali,Cali,los-cambulos,Los Cambulos,58,880000,970000,10,,False,False,True,False,True,False,True,False,True
+2026-10-05,cali,Cali,el-limonar,El Limonar,57,1250000,1600000,8,,False,False,False,False,True,False,True,False,True
+2026-10-05,cali,Cali,alameda,Alameda,56,1000000,1200000,12,,False,False,True,False,True,False,True,False,True
+2026-10-05,cali,Cali,santa-isabel,Santa Isabel,55,1200000,3350000,15,,False,False,False,False,True,False,True,False,True
+2026-10-05,cali,Cali,parcelacion-piedra-grande,Parcelacion Piedra Grande,55,1400000,1600000,38,1600000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,cali,Cali,departamental,Departamental,54,1025000,1300000,17,,False,False,False,False,True,False,True,False,True
+2026-10-05,cali,Cali,cristobal-colon,Cristobal Colon,53,850000,1000000,24,945000.0,True,True,True,True,True,True,True,True,True
+2026-10-05,cali,Cali,la-arboleda,La Arboleda,51,4500000,6500000,14,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,guayaquil,Guayaquil,51,795000,890000,14,,False,False,True,False,True,False,True,False,True
+2026-10-05,cali,Cali,las-vegas-de-comfandi,Las Vegas de Comfandi,50,1025000,1300000,26,1250000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,cali,Cali,torres-de-comfandi,Torres de Comfandi,50,1000000,1100000,2,,False,False,True,False,True,False,True,False,True
+2026-10-05,cali,Cali,valle-de-lili,Valle de Lili,50,1385000,1650000,19,,False,False,False,False,True,False,True,False,True
+2026-10-05,cali,Cali,san-pedro,San Pedro,48,1275000,1820000,16,,False,False,False,False,True,False,True,False,True
+2026-10-05,cali,Cali,las-delicias,Las Delicias,44,750000,840000,12,,False,False,True,False,True,False,True,False,True
+2026-10-05,cali,Cali,urbanizacion-la-merced,Urbanizacion la Merced,44,765000,1000000,11,,False,False,True,False,True,False,True,False,True
+2026-10-05,cali,Cali,el-guabal,El Guabal,43,870000,950000,27,900000.0,True,True,True,True,True,True,True,True,True
+2026-10-05,cali,Cali,santa-anita,Santa Anita,43,1075000,1500000,8,,False,False,False,False,True,False,True,False,True
+2026-10-05,cali,Cali,zona-industrial,Zona Industrial,42,1100000,1235000,24,1200000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,cali,Cali,brisas-del-limonar,Brisas del Limonar,42,1462500,1985000,19,,False,False,False,False,True,False,True,False,True
+2026-10-05,cali,Cali,salomia,Salomia,41,800000,850000,17,,False,False,True,False,True,False,True,False,True
+2026-10-05,cali,Cali,ciudad-los-alamos,Ciudad los Alamos,40,1100000,1300000,10,,False,False,False,False,True,False,True,False,True
+2026-10-05,cali,Cali,nueva-floresta,Nueva Floresta,40,800000,860000,26,905000.0,True,True,True,True,True,True,True,True,True
+2026-10-05,cali,Cali,junin,Junin,40,687500,940000,11,,False,False,True,False,True,False,True,False,True
+2026-10-05,cali,Cali,urbanizacion-rio-lili,Urbanizacion Rio Lili,39,2375000,3500000,5,,False,False,False,False,False,False,False,False,True
+2026-10-05,cali,Cali,la-campina,La Campina,39,1250000,2000000,11,,False,False,False,False,True,False,True,False,True
+2026-10-05,cali,Cali,atanasio-girardot,Atanasio Girardot,39,735000,800000,18,,False,False,True,False,True,False,True,False,True
+2026-10-05,cali,Cali,obrero,Obrero,38,700000,780000,24,780000.0,True,True,True,True,True,True,True,True,True
+2026-10-05,cali,Cali,panamericano,Panamericano,38,900000,1075000,10,,False,False,True,False,True,False,True,False,True
+2026-10-05,cali,Cali,cuarto-de-legua,Cuarto de Legua,37,1100000,1800000,1,,False,False,False,False,True,False,True,False,True
+2026-10-05,cali,Cali,primero-de-mayo,Primero de Mayo,37,1400000,1500000,14,,False,False,False,False,True,False,True,False,True
+2026-10-05,cali,Cali,las-americas,Las Américas,37,750000,760000,6,,False,False,True,False,True,False,True,False,True
+2026-10-05,cali,Cali,santa-teresita-oeste,Santa Teresita Oeste,36,3900000,5000000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,villa-colombia,Villa Colombia,36,800000,925000,9,,False,False,True,False,True,False,True,False,True
+2026-10-05,cali,Cali,eucaristico,Eucaristico,36,1000000,1550000,7,,False,False,True,False,True,False,True,False,True
+2026-10-05,cali,Cali,la-hacienda,La Hacienda,35,2000000,2200000,13,,False,False,False,False,False,False,True,False,True
+2026-10-05,cali,Cali,ciudad-bochalema,Ciudad Bochalema,35,1300000,1400000,21,1400000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,cali,Cali,ciudad-modelo,Ciudad Modelo,35,685000,800000,7,,False,False,True,False,True,False,True,False,True
+2026-10-05,cali,Cali,los-alcazares,Los Alcazares,35,800000,850000,1,,False,False,True,False,True,False,True,False,True
+2026-10-05,cali,Cali,san-fernando-nuevo,San Fernando Nuevo,35,1500000,2500000,4,,False,False,False,False,True,False,True,False,True
+2026-10-05,cali,Cali,tequendama,Tequendama,34,1075000,1650000,8,,False,False,False,False,True,False,True,False,True
+2026-10-05,cali,Cali,benjamin-herrera,Benjamin Herrera,32,800000,1000000,22,1000000.0,True,True,True,True,True,True,True,True,True
+2026-10-05,cali,Cali,villa-fatima,Villa Fatima,31,1300000,1450000,23,1400000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,cali,Cali,ciudadela-comfandi,Ciudadela Comfandi,31,800000,980000,11,,False,False,True,False,True,False,True,False,True
+2026-10-05,cali,Cali,pampalinda,Pampalinda,31,1720000,2200000,12,,False,False,False,False,False,False,True,False,True
+2026-10-05,cali,Cali,hacienda-kachipay,Hacienda Kachipay,31,1400000,1600000,27,1600000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,cali,Cali,el-lido,El Lido,30,1000000,1300000,5,,False,False,True,False,True,False,True,False,True
+2026-10-05,cali,Cali,flora-industrial,Flora Industrial,29,1200000,1200000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,nueva-tequendama,Nueva Tequendama,29,1100000,1800000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,san-nicolas,San Nicolas,29,900000,1400000,13,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,capri,Capri,29,1000000,1300000,12,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,calipso,Calipso,28,660000,800000,18,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,colseguros-andes,Colseguros Andes,28,980000,1100000,11,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,saavedra-galindo,Saavedra Galindo,28,700000,825000,11,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,ciudad-guabinas,Ciudad Guabinas,27,965000,1250000,22,1265000.0,True,False,False,True,False,True,False,True,False
+2026-10-05,cali,Cali,aranjuez,Aranjuez,27,750000,950000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,ciudad-real,Ciudad Real,27,1175000,1350000,15,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,alfaguara,Alfaguara,26,1225000,1600000,14,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,san-cayetano,San Cayetano,26,962500,1350000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,las-mercedes,Las Mercedes,26,1017500,1300000,15,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,mayapan-las-vegas,Mayapan las Vegas,25,1000000,1200000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,chiminangos,Chiminangos,25,800000,900000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,laureano-gomez,Laureano Gomez,25,900000,900000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,san-juan-bosco,San Juan Bosco,25,800000,900000,13,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,antonio-narino,Antonio Narino,25,800000,1050000,19,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,arroyohondo,Arroyohondo,25,1100000,1350000,20,1300000.0,True,False,False,True,False,True,False,True,False
+2026-10-05,cali,Cali,camino-real,Camino Real,25,1400000,1980000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,canaverales,Canaverales,25,1200000,1230000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,nueva-floresta-del-ict,Nueva Floresta del Ict,24,800000,930000,14,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,los-guayacanes,Los Guayacanes,24,850000,1225000,11,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,simon-bolivar,Simon Bolivar,24,837500,950000,12,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,cuarto-de-legua-guadalupe,Cuarto de Legua Guadalupe,24,1792500,2000000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,olimpico,Olimpico,23,870000,1000000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,valle-grande,Valle Grande,23,650000,650000,19,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,la-fortaleza,La Fortaleza,23,800000,900000,18,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,el-gran-limonar,El Gran Limonar,23,1100000,1600000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,poblado-campestre,Poblado Campestre,23,800000,800000,21,800000.0,True,True,False,True,False,True,False,True,False
+2026-10-05,cali,Cali,la-base,La Base,22,812500,950000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,santa-rosa,Santa Rosa,22,1200000,1300000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,alfonso-lopez-i-etapa,Alfonso Lopez I Etapa,22,1020000,1050000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,la-floresta,La Floresta,22,830000,920000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,alfonso-lopez,Alfonso Lopez,22,600000,650000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,ciudad-pangola,Ciudad Pangola,22,1100000,1200000,18,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,paso-del-comercio,Paso del Comercio,22,1070000,1120000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,libertadores,Libertadores,22,887500,1060000,18,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,ciudad-capri,Ciudad Capri,22,1220000,1675000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,santa-elena,Santa Elena,21,600000,750000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,el-trebol,El Trebol,21,900000,1200000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,san-bosco,San Bosco,21,1200000,1200000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,las-granjas,Las Granjas,21,910000,1200000,11,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,santa-teresita-norte,Santa Teresita Norte,21,3500000,6700000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,villa-del-sur,Villa del Sur,21,750000,850000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,guabinas,Guabinas,21,1100000,1300000,14,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,las-ceibas,Las Ceibas,21,850000,900000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,quintas-de-don-simon,Quintas de Don Simon,20,1850000,2675000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,santa-fe,Santa Fe,20,937500,1200000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,calima,Calima,20,900000,1000000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,cr-los-naranjos,Cr los Naranjos,20,995000,1100000,17,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,san-carlos,San Carlos,20,750000,775000,12,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,la-independencia,La Independencia,20,500000,690000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,sameco,Sameco,20,1275000,1600000,12,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,tejares-cristales,Tejares Cristales,19,2850000,4500000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,jorge-eliecer-gaitan,Jorge Eliecer Gaitan,19,850000,900000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,prados-del-limonar,Prados del Limonar,19,1150000,1460000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,chapinero,Chapinero,19,780000,820000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,tierra-linda,Tierra Linda,18,1462500,1550000,12,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,aguablanca,Aguablanca,18,762500,950000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,la-esmeralda,La Esmeralda,18,747500,850000,12,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,ciudad-country,Ciudad Country,17,1450000,1650000,15,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,calicanto,Calicanto,17,900000,1200000,14,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,20-de-julio,20 de Julio,17,800000,1200000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,sindical,Sindical,17,1100000,1150000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,el-dorado,El Dorado,17,950000,1100000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,acopi,Acopi,17,1050000,1250000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,el-troncal,El Troncal,17,950000,1000000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,champagnat,Champagnat,17,750000,1200000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,santa-barbara,Santa Barbara,17,1350000,1600000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,villa-del-prado,Villa del Prado,17,800000,1070000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,metropolitano-del-norte,Metropolitano del Norte,16,1127500,1150000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,cd-terranova,Cd Terranova,16,472500,550000,14,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,evaristo-garcia,Evaristo Garcia,16,1370000,1500000,14,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,guadalupe,Guadalupe,16,1600000,2000000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,el-hormiguero,El Hormiguero,16,1110000,1200000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,la-pradera,La Pradera,15,715000,950000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,chiminangos-ii,Chiminangos II,15,785000,800000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,paso-de-la-bolsa,Paso de la Bolsa,15,600000,650000,11,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,urbanizacion-la-base-planta-y-talleres-,Urbanizacion la Base Planta y Talleres ,15,850000,1000000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,jorge-isaacs,Jorge Isaacs,15,1700000,1800000,15,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,el-hormiguro,El Hormiguro,15,3300000,3400000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,las-acacias,Las Acacias,15,800000,1000000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,cali,Cali,alferez-real,Alferez Real,15,1300000,1400000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,rionegro,Rionegro,el-porvenir,El Porvenir,1525,1700000,2200000,826,1800000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,rionegro,Rionegro,barro-blanco,Barro Blanco,969,2500000,2800000,524,2600000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,rionegro,Rionegro,san-antonio,San Antonio,838,2400000,2600000,405,2500000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,rionegro,Rionegro,los-colegios,Los Colegios,640,2300000,2600000,242,2400000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,rionegro,Rionegro,san-antonio-de-pereira,San Antonio de Pereira,587,2400000,2600000,322,2600000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,rionegro,Rionegro,centro,Centro,473,1700000,2200000,234,2300000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,rionegro,Rionegro,fontibon,Fontibon,431,1500000,1650000,248,1650000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,rionegro,Rionegro,santa-ana,Santa Ana,404,2300000,2500000,189,2500000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,rionegro,Rionegro,cimarronas,Cimarronas,399,1500000,1600000,236,1600000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,rionegro,Rionegro,llano-grande,Llano Grande,372,2800000,4200000,155,3400000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,rionegro,Rionegro,cuatro-esquinas,Cuatro Esquinas,304,1550000,1650000,208,1600000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,rionegro,Rionegro,ojo-de-agua,Ojo de Agua,297,2400000,2650000,74,2500000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,rionegro,Rionegro,san-nicolas,San Nicolas,225,2300000,2700000,95,2700000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,rionegro,Rionegro,los-salados,Los Salados,184,4287500,4900000,108,5500000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,rionegro,Rionegro,sajonia,Sajonia,163,5500000,6000000,131,6200000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,rionegro,Rionegro,santa-elena,Santa Elena,127,3500000,3900000,86,3900000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,rionegro,Rionegro,cuchillas-de-san-jose,Cuchillas de San Jose,111,1550000,1650000,69,1650000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,rionegro,Rionegro,el-faro,El Faro,93,2300000,2530000,39,2300000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,rionegro,Rionegro,pantanillo,Pantanillo,89,2800000,3500000,55,3300000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,rionegro,Rionegro,gualanday,Gualanday,86,2900000,3800000,39,3800000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,rionegro,Rionegro,la-laja,La Laja,84,1550000,1700000,42,1700000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,rionegro,Rionegro,cimarrona,Cimarrona,81,1550000,1600000,46,1600000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,rionegro,Rionegro,alto-bonito,Alto Bonito,72,1400000,1525000,25,1550000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,rionegro,Rionegro,villas-de-rionegro,Villas de Rionegro,59,1500000,1600000,28,1525000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,rionegro,Rionegro,aeropuerto,Aeropuerto,53,3500000,5200000,28,6000000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,rionegro,Rionegro,ub-la-pereira,Ub la Pereira,52,2200000,2500000,23,2300000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,rionegro,Rionegro,el-carmen,El Carmen,51,3295000,3600000,24,3600000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,rionegro,Rionegro,la-catolica,La Catolica,42,1600000,1675000,22,1675000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,rionegro,Rionegro,alto-del-medio,Alto del Medio,38,1625000,1975000,19,,False,False,False,False,False,False,True,False,True
+2026-10-05,rionegro,Rionegro,tranvia,Tranvia,37,1500000,1600000,20,1675000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,rionegro,Rionegro,el-tambo,El Tambo,37,2000000,2500000,19,,False,False,False,False,False,False,True,False,True
+2026-10-05,rionegro,Rionegro,la-macarena,La Macarena,32,1550000,1600000,23,1600000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,rionegro,Rionegro,ub-lotus-et-i,Ub Lotus Et I,29,2800000,2900000,17,,False,False,False,False,False,False,False,False,False
+2026-10-05,rionegro,Rionegro,guayabito,Guayabito,28,4000000,4700000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,rionegro,Rionegro,chipre,Chipre,27,2200000,2700000,20,2700000.0,True,False,False,False,False,False,False,True,False
+2026-10-05,rionegro,Rionegro,yarumal,Yarumal,26,5225000,6550000,22,6550000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,rionegro,Rionegro,belchite,Belchite,24,1675000,1750000,11,,False,False,False,False,False,False,False,False,False
+2026-10-05,rionegro,Rionegro,la-milagrosa,La Milagrosa,24,1887500,2331100,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,rionegro,Rionegro,el-tablazo,El Tablazo,24,2800000,4700000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,rionegro,Rionegro,la-convencion,La Convencion,22,3125000,5500000,12,,False,False,False,False,False,False,False,False,False
+2026-10-05,rionegro,Rionegro,abreo,Abreo,21,1450000,1650000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,rionegro,Rionegro,la-uco,La Uco,20,1337500,2200000,11,,False,False,False,False,False,False,False,False,False
+2026-10-05,rionegro,Rionegro,la-somer,La Somer,19,2600000,2800000,13,,False,False,False,False,False,False,False,False,False
+2026-10-05,rionegro,Rionegro,las-torres,Las Torres,18,2475000,2900000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,rionegro,Rionegro,villas-de-san-nicolas,Villas de San Nicolas,18,3000000,3075000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,rionegro,Rionegro,vereda-los-alticos-san-antonio-de-pereira,Vereda los Alticos San Antonio de Pereira,17,2400000,2600000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,rionegro,Rionegro,el-caney,El Caney,17,1900000,2700000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,rionegro,Rionegro,vilachuaga,Vilachuaga,16,2975000,3300000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,rionegro,Rionegro,camargo,Camargo,15,1650000,2000000,13,,False,False,False,False,False,False,False,False,False
+2026-10-05,barranquilla,Barranquilla,alto-prado,Alto Prado,442,2500000,3300000,94,3200000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,barranquilla,Barranquilla,villa-santos,Villa Santos,440,2300000,3087000,212,3000000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,barranquilla,Barranquilla,altos-de-riomar,Altos de Riomar,422,2400000,3556417,96,3000000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,barranquilla,Barranquilla,alameda-del-rio,Alameda del Rio,301,1150000,1300000,167,1300000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,barranquilla,Barranquilla,ciudad-jardin,Ciudad Jardin,278,1600000,2200000,58,1925000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,barranquilla,Barranquilla,conjunto-residencial-villa-campestre,Conjunto Residencial Villa Campestre,248,1700000,2000000,172,1800000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,barranquilla,Barranquilla,san-vicente,San Vicente,234,1942500,2500000,64,2100000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,barranquilla,Barranquilla,miramar,Miramar,232,1800000,2300000,90,2300000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,barranquilla,Barranquilla,el-golf,El Golf,202,1500000,3200000,68,1575000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,barranquilla,Barranquilla,villa-carolina,Villa Carolina,192,1900000,2600000,38,2450000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,barranquilla,Barranquilla,san-salvador,San Salvador,191,3100000,4100000,39,3550000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,barranquilla,Barranquilla,altos-del-prado,Altos del Prado,187,2700000,3600000,31,3600000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,barranquilla,Barranquilla,lago-alto,Lago Alto,166,2500000,4000000,26,3800000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,barranquilla,Barranquilla,villa-country,Villa Country,165,2500000,3350000,40,3325000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,barranquilla,Barranquilla,el-tabor,El Tabor,163,2000000,2900000,36,2800000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,barranquilla,Barranquilla,paraiso,Paraiso,157,1700000,2200000,64,1754688.0,True,False,False,False,False,True,True,True,True
+2026-10-05,barranquilla,Barranquilla,rio-alto,Rio Alto,140,3000000,3500000,48,3000000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,barranquilla,Barranquilla,el-porvenir,El Porvenir,129,1500000,1800000,54,1800000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,barranquilla,Barranquilla,andalucia,Andalucia,128,2250000,2700000,38,2600000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,barranquilla,Barranquilla,altamira,Altamira,123,2300000,2600000,40,2988873.0,True,False,False,False,False,False,False,True,True
+2026-10-05,barranquilla,Barranquilla,granadillo,Granadillo,108,1800000,2344500,34,2309500.0,True,False,False,False,False,False,True,True,True
+2026-10-05,barranquilla,Barranquilla,el-prado,El Prado,92,1687500,2300000,26,1750000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,barranquilla,Barranquilla,ciudad-mallorquin,Ciudad Mallorquin,89,1580000,1700000,76,1700000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,barranquilla,Barranquilla,altos-del-limon,Altos del Limon,86,2925990,4000000,19,,False,False,False,False,False,False,False,False,True
+2026-10-05,barranquilla,Barranquilla,nuevo-horizonte,Nuevo Horizonte,84,1700000,2125000,25,2150000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,barranquilla,Barranquilla,el-poblado,El Poblado,76,2100000,2606754,22,2850000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,barranquilla,Barranquilla,los-alpes,Los Alpes,73,1700000,2300000,27,2500000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,barranquilla,Barranquilla,el-castillo,El Castillo,71,3800000,4600000,13,,False,False,False,False,False,False,False,False,False
+2026-10-05,barranquilla,Barranquilla,la-campina,La Campina,68,2291000,2600000,17,,False,False,False,False,False,False,False,False,True
+2026-10-05,barranquilla,Barranquilla,el-country,El Country,67,2630000,3300000,12,,False,False,False,False,False,False,False,False,True
+2026-10-05,barranquilla,Barranquilla,boston,Boston,64,1391500,1750000,14,,False,False,False,False,True,False,True,False,True
+2026-10-05,barranquilla,Barranquilla,la-castellana,La Castellana,61,3200000,4600000,26,5000000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,barranquilla,Barranquilla,el-recreo,El Recreo,57,1300000,1500000,27,1459453.0,True,False,False,True,True,True,True,True,True
+2026-10-05,barranquilla,Barranquilla,la-concepcion,La Concepcion,54,1499250,1700000,30,1700000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,barranquilla,Barranquilla,buenavista,Buenavista,53,3500000,5000000,15,,False,False,False,False,False,False,False,False,False
+2026-10-05,barranquilla,Barranquilla,santa-monica,Santa Monica,52,2275000,2650000,27,2500000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,barranquilla,Barranquilla,la-cumbre,La Cumbre,49,1600000,1950000,15,,False,False,False,False,False,False,True,False,True
+2026-10-05,barranquilla,Barranquilla,las-delicias,Las Delicias,43,1165000,1421000,21,1450000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,barranquilla,Barranquilla,bellavista,Bellavista,42,1525000,2000000,10,,False,False,False,False,False,False,True,False,True
+2026-10-05,barranquilla,Barranquilla,el-silencio,El Silencio,38,1211250,1536000,21,1400000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,barranquilla,Barranquilla,ub-altos-de-parque,Ub Altos de Parque,34,3000000,4100000,15,,False,False,False,False,False,False,False,False,True
+2026-10-05,barranquilla,Barranquilla,san-felipe,San Felipe,34,1061750,1500000,25,1550000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,barranquilla,Barranquilla,betania,Betania,33,1959000,2132958,4,,False,False,False,False,False,False,True,False,True
+2026-10-05,barranquilla,Barranquilla,barranquillita,Barranquillita,30,1283000,1964000,14,,False,False,False,False,True,False,True,False,True
+2026-10-05,barranquilla,Barranquilla,batallon-infanteria,Batallon Infanteria,30,1700000,1800000,20,1800000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,barranquilla,Barranquilla,villa-del-este,Villa del Este,30,2080500,2903850,8,,False,False,False,False,False,False,False,False,True
+2026-10-05,barranquilla,Barranquilla,abajo,Abajo,29,900000,1114000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,barranquilla,Barranquilla,los-angeles,Los Angeles,25,1147775,1450000,16,,False,False,False,False,False,False,False,False,False
+2026-10-05,barranquilla,Barranquilla,el-limoncito,El Limoncito,23,2050000,2790000,11,,False,False,False,False,False,False,False,False,False
+2026-10-05,barranquilla,Barranquilla,san-isidro,San Isidro,22,1000000,1290000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,barranquilla,Barranquilla,cevillar,Cevillar,21,1000000,1400000,14,,False,False,False,False,False,False,False,False,False
+2026-10-05,barranquilla,Barranquilla,conjunto-residencial-el-encanto,Conjunto Residencial el Encanto,19,2180000,3750000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,barranquilla,Barranquilla,altos-del-parque,Altos del Parque,18,2675000,3650000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,barranquilla,Barranquilla,portal-de-genoves,Portal de Genoves,17,3200000,4100000,13,,False,False,False,False,False,False,False,False,False
+2026-10-05,barranquilla,Barranquilla,chiquinquira,Chiquinquira,16,1150000,1200000,13,,False,False,False,False,False,False,False,False,False
+2026-10-05,barranquilla,Barranquilla,los-andes,Los Andes,16,1228952,1300000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,barranquilla,Barranquilla,el-oasis,El Oasis,16,3500000,3900000,13,,False,False,False,False,False,False,False,False,False
+2026-10-05,barranquilla,Barranquilla,el-pueblo,El Pueblo,16,1200000,1450000,11,,False,False,False,False,False,False,False,False,False
+2026-10-05,barranquilla,Barranquilla,centro-historico,Centro Historico,15,1025000,1340000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,bucaramanga,Bucaramanga,cabecera-del-llano,Cabecera del Llano,365,2400000,3300000,87,2700000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,bucaramanga,Bucaramanga,canaveral,Canaveral,323,2200000,2500000,38,2200000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,bucaramanga,Bucaramanga,sotomayor,Sotomayor,303,1825000,2400000,90,2050000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,bucaramanga,Bucaramanga,san-francisco,San Francisco,202,1190000,1400000,44,1225000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,bucaramanga,Bucaramanga,mejoras-publicas,Mejoras Publicas,196,2000000,2750000,33,1800000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,bucaramanga,Bucaramanga,san-alonso,San Alonso,184,1300000,1600000,28,1390000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,bucaramanga,Bucaramanga,el-prado,El Prado,161,1400000,1720000,42,1700000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,bucaramanga,Bucaramanga,la-aurora,La Aurora,140,1800000,2800000,37,1800000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,bucaramanga,Bucaramanga,anillo-vial,Anillo Vial,117,2100000,2500000,23,2100000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,bucaramanga,Bucaramanga,provenza,Provenza,105,1300000,1800000,22,1456000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,bucaramanga,Bucaramanga,centro,Centro,97,1200000,1480000,28,1620000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,bucaramanga,Bucaramanga,antonia-santos-centro,Antonia Santos Centro,89,1100000,1400000,8,,False,False,False,False,True,False,True,False,True
+2026-10-05,bucaramanga,Bucaramanga,nuevo-sotomayor,Nuevo Sotomayor,86,1690000,2272100,21,1850000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,bucaramanga,Bucaramanga,comuneros,Comuneros,80,887500,1287000,34,1320000.0,True,False,True,True,True,True,True,True,True
+2026-10-05,bucaramanga,Bucaramanga,cabecera,Cabecera,78,2438500,3550000,18,,False,False,False,False,False,False,False,False,True
+2026-10-05,bucaramanga,Bucaramanga,bolivar,Bolivar,73,1500000,2000000,13,,False,False,False,False,True,False,True,False,True
+2026-10-05,bucaramanga,Bucaramanga,el-tejar,El Tejar,71,1800000,3200000,5,,False,False,False,False,False,False,True,False,True
+2026-10-05,bucaramanga,Bucaramanga,antonia-santos,Antonia Santos,61,1250000,1437000,8,,False,False,False,False,True,False,True,False,True
+2026-10-05,bucaramanga,Bucaramanga,lagos-del-cacique,Lagos del Cacique,59,2250000,3600000,8,,False,False,False,False,False,False,False,False,True
+2026-10-05,bucaramanga,Bucaramanga,la-floresta,La Floresta,54,2755000,2900000,9,,False,False,False,False,False,False,False,False,True
+2026-10-05,bucaramanga,Bucaramanga,pan-de-azucar,Pan de Azucar,47,1650000,3500000,0,,False,False,False,False,False,False,True,False,True
+2026-10-05,bucaramanga,Bucaramanga,la-victoria,La Victoria,46,1250000,1715000,14,,False,False,False,False,True,False,True,False,True
+2026-10-05,bucaramanga,Bucaramanga,alarcon,Alarcon,46,1200000,1525000,5,,False,False,False,False,True,False,True,False,True
+2026-10-05,bucaramanga,Bucaramanga,puerta-del-sol,Puerta del Sol,45,2800000,3650000,11,,False,False,False,False,False,False,False,False,True
+2026-10-05,bucaramanga,Bucaramanga,jardines-de-coaviconsa,Jardines de Coaviconsa,44,1280000,1800000,9,,False,False,False,False,True,False,True,False,True
+2026-10-05,bucaramanga,Bucaramanga,el-porvenir,El Porvenir,44,1192500,1390000,4,,False,False,False,False,True,False,True,False,True
+2026-10-05,bucaramanga,Bucaramanga,fontana,Fontana,44,1900000,2050000,18,,False,False,False,False,False,False,True,False,True
+2026-10-05,bucaramanga,Bucaramanga,terrazas,Terrazas,43,2125000,2600000,2,,False,False,False,False,False,False,False,False,True
+2026-10-05,bucaramanga,Bucaramanga,batallon,Batallon,43,1675000,2200000,8,,False,False,False,False,False,False,True,False,True
+2026-10-05,bucaramanga,Bucaramanga,el-bosque,El Bosque,40,1875000,2500000,6,,False,False,False,False,False,False,True,False,True
+2026-10-05,bucaramanga,Bucaramanga,la-concordia,La Concordia,40,1342500,1550000,8,,False,False,False,False,True,False,True,False,True
+2026-10-05,bucaramanga,Bucaramanga,ciudadela-real-de-minas,Ciudadela Real de Minas,38,1500000,1620500,2,,False,False,False,False,True,False,True,False,True
+2026-10-05,bucaramanga,Bucaramanga,el-cinal,El Cinal,38,1400000,1675000,4,,False,False,False,False,True,False,True,False,True
+2026-10-05,bucaramanga,Bucaramanga,bolarqui,Bolarqui,36,2410000,2710000,5,,False,False,False,False,False,False,False,False,True
+2026-10-05,bucaramanga,Bucaramanga,san-miguel,San Miguel,36,1137500,1450000,7,,False,False,False,False,True,False,True,False,True
+2026-10-05,bucaramanga,Bucaramanga,conucos,Conucos,36,1800000,2775000,6,,False,False,False,False,False,False,True,False,True
+2026-10-05,bucaramanga,Bucaramanga,garcia-rovira,Garcia Rovira,35,890000,1100000,11,,False,False,True,False,True,False,True,False,True
+2026-10-05,bucaramanga,Bucaramanga,diamante-ii,Diamante II,35,1400000,1523000,0,,False,False,False,False,True,False,True,False,True
+2026-10-05,bucaramanga,Bucaramanga,ruitoque,Ruitoque,34,864750,1100000,3,,False,False,True,False,True,False,True,False,True
+2026-10-05,bucaramanga,Bucaramanga,mutis,Mutis,33,1200000,1500000,20,1500000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,bucaramanga,Bucaramanga,girardot,Girardot,32,850000,930000,9,,False,False,True,False,True,False,True,False,True
+2026-10-05,bucaramanga,Bucaramanga,barro-blanco,Barro Blanco,31,650000,815000,12,,False,False,True,False,True,False,True,False,True
+2026-10-05,bucaramanga,Bucaramanga,altos-de-cabecera,Altos de Cabecera,29,2700000,3300000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,bucaramanga,Bucaramanga,conjunto-residencial-la-hacienda,Conjunto Residencial la Hacienda,27,3000000,3940000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,bucaramanga,Bucaramanga,futuro-desarrollo-transversal-guatiguara,Futuro Desarrollo Transversal Guatiguara,23,1385500,1500000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,bucaramanga,Bucaramanga,antonia-santos-sur,Antonia Santos Sur,23,1450000,1500000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,bucaramanga,Bucaramanga,casco-antiguo-floridablanca,Casco Antiguo Floridablanca,23,1331000,1800000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,bucaramanga,Bucaramanga,antiguo-campestre,Antiguo Campestre,23,1650000,3600000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,bucaramanga,Bucaramanga,granjas-de-provenza,Granjas de Provenza,21,1300000,1600000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,bucaramanga,Bucaramanga,comuna-12-cabecera-del-llano,Comuna 12 Cabecera del Llano,19,1850000,2500000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,bucaramanga,Bucaramanga,casiano,Casiano,18,1122000,1225000,15,,False,False,False,False,False,False,False,False,False
+2026-10-05,bucaramanga,Bucaramanga,coaviconsa,Coaviconsa,18,1146250,1300000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,bucaramanga,Bucaramanga,diamante-2,Diamante 2,18,1500000,1700000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,bucaramanga,Bucaramanga,mutualidad,Mutualidad,18,1027750,1300000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,bucaramanga,Bucaramanga,alvarez-las-americas,Alvarez las Américas,17,1300000,1380000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,bucaramanga,Bucaramanga,puerto-madero,Puerto Madero,17,850000,883000,13,,False,False,False,False,False,False,False,False,False
+2026-10-05,bucaramanga,Bucaramanga,lagos-i,Lagos I,17,1200000,1500000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,bucaramanga,Bucaramanga,guayanas,Guayanas,17,1850000,2250000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,bucaramanga,Bucaramanga,cr-club-house-gold,Cr Club House Gold,17,2250000,2500000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,bucaramanga,Bucaramanga,el-recreo,El Recreo,16,2075000,2300000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,bucaramanga,Bucaramanga,ricaurte,Ricaurte,16,1625000,1925000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,bucaramanga,Bucaramanga,universidad,Universidad,15,1200000,1400000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,bucaramanga,Bucaramanga,mercedes,Mercedes,15,1750000,2580000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,bucaramanga,Bucaramanga,quebrada-la-iglesia-ii,Quebrada la Iglesia II,15,1233650,1400000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,bucaramanga,Bucaramanga,san-martin,San Martin,15,1601500,1900000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,bucaramanga,Bucaramanga,santa-ana,Santa Ana,15,1325000,2300000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,bucaramanga,Bucaramanga,cacique,Cacique,15,2850000,3200000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,bucaramanga,Bucaramanga,molinos-altos,Molinos Altos,15,2485000,2600000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,cucuta,Cúcuta,el-centro,El Centro,820,1000000,1400000,190,1020000.0,True,False,True,True,True,True,True,True,True
+2026-10-05,cucuta,Cúcuta,prados-del-este,Prados del Este,360,1100000,1250000,93,1200000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,cucuta,Cúcuta,bocono,Bocono,355,830000,1000000,103,1111000.0,True,False,True,True,True,True,True,True,True
+2026-10-05,cucuta,Cúcuta,caobos,Caobos,217,1600000,2000000,50,2000000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,cucuta,Cúcuta,bellavista,Bellavista,155,1270000,1800000,47,1500000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,cucuta,Cúcuta,la-playa,La Playa,122,950000,1300000,23,1200000.0,True,False,True,True,True,True,True,True,True
+2026-10-05,cucuta,Cúcuta,la-riviera,La Riviera,116,1700000,2000000,10,,False,False,False,False,False,False,True,False,True
+2026-10-05,cucuta,Cúcuta,colsag,Colsag,112,1300000,1600000,29,1500000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,cucuta,Cúcuta,el-llano,El Llano,102,750000,900000,39,750000.0,True,True,True,True,True,True,True,True,True
+2026-10-05,cucuta,Cúcuta,la-floresta,La Floresta,95,1200000,1800000,9,,False,False,False,False,True,False,True,False,True
+2026-10-05,cucuta,Cúcuta,garcia-herreros,Garcia Herreros,65,820000,950000,15,,False,False,True,False,True,False,True,False,True
+2026-10-05,cucuta,Cúcuta,lleras-restrepo,Lleras Restrepo,63,1200000,1500000,14,,False,False,False,False,True,False,True,False,True
+2026-10-05,cucuta,Cúcuta,el-contento,El Contento,51,850000,950000,8,,False,False,True,False,True,False,True,False,True
+2026-10-05,cucuta,Cúcuta,san-luis,San Luis,47,800000,1018400,20,850000.0,True,True,True,True,True,True,True,True,True
+2026-10-05,cucuta,Cúcuta,san-mateo,San Mateo,45,1615000,2500000,11,,False,False,False,False,False,False,True,False,True
+2026-10-05,cucuta,Cúcuta,el-bosque,El Bosque,44,1475000,2000000,6,,False,False,False,False,True,False,True,False,True
+2026-10-05,cucuta,Cúcuta,la-cabrera,La Cabrera,43,750000,850000,18,,False,False,True,False,True,False,True,False,True
+2026-10-05,cucuta,Cúcuta,quinta-oriental,Quinta Oriental,42,850000,1100000,11,,False,False,True,False,True,False,True,False,True
+2026-10-05,cucuta,Cúcuta,latino,Latino,36,800000,1100000,3,,False,False,True,False,True,False,True,False,True
+2026-10-05,cucuta,Cúcuta,barrio-blanco,Barrio Blanco,36,1275000,1600000,5,,False,False,False,False,True,False,True,False,True
+2026-10-05,cucuta,Cúcuta,av-libertadores,Av Libertadores,33,1400000,1500000,2,,False,False,False,False,True,False,True,False,True
+2026-10-05,cucuta,Cúcuta,niza,Niza,28,1187500,1300000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,cucuta,Cúcuta,el-rosal,El Rosal,27,1150000,1400000,10,,False,False,False,False,False,False,False,False,False
+2026-10-05,cucuta,Cúcuta,prados-del-norte,Prados del Norte,25,1236457,1400000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,cucuta,Cúcuta,guaimaral,Guaimaral,24,800000,925000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,cucuta,Cúcuta,san-eduardo,San Eduardo,21,1550000,2200000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,cucuta,Cúcuta,quinta-velez,Quinta Velez,21,1650000,2320000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,cucuta,Cúcuta,pescadero,Pescadero,20,950000,1200000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,cucuta,Cúcuta,parques-de-bolivar,Parques de Bolivar,20,600000,600000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,cucuta,Cúcuta,ceiba-ii,Ceiba II,19,1500000,1900000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,cucuta,Cúcuta,los-acacios,Los Acacios,18,1280750,1575000,0,,False,False,False,False,False,False,False,False,False
+2026-10-05,cucuta,Cúcuta,la-ceiba,La Ceiba,17,1000000,1500000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,cucuta,Cúcuta,callejon,Callejon,16,595000,825000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,cucuta,Cúcuta,popular,Popular,16,1000000,1725000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,cartagena,Cartagena,bocagrande,Bocagrande,363,3600000,4800000,118,4500000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,cartagena,Cartagena,serena-del-mar,Serena del Mar,351,2500000,3100000,211,3000000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,cartagena,Cartagena,manga,Manga,249,3681800,4900000,36,4133000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,cartagena,Cartagena,la-boquilla,La Boquilla,248,3148750,4000000,139,4200000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,cartagena,Cartagena,la-providencia,La Providencia,162,2138088,2875000,106,2600000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,cartagena,Cartagena,marbella,Marbella,160,3234000,4036000,85,4300000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,cartagena,Cartagena,crespo,Crespo,155,3090000,4000000,49,4200000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,cartagena,Cartagena,castillogrande,Castillogrande,128,6000000,7500000,34,6000000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,cartagena,Cartagena,el-centro,El Centro,110,2625000,3500000,67,3100000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,cartagena,Cartagena,torices,Torices,100,2295750,2688000,43,2442000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,cartagena,Cartagena,el-cabrero,El Cabrero,100,3506000,4300000,33,4300000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,cartagena,Cartagena,cielo-mar,Cielo Mar,94,3212500,4000000,46,3900000.0,True,False,False,False,False,False,False,False,False
+2026-10-05,cartagena,Cartagena,manzanillo,Manzanillo,61,2200000,2540000,39,2500000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,cartagena,Cartagena,el-laguito,El Laguito,53,2500000,3500000,17,,False,False,False,False,False,False,False,False,True
+2026-10-05,cartagena,Cartagena,pie-de-la-popa,Pie de la Popa,37,2150000,2500000,11,,False,False,False,False,False,False,False,False,True
+2026-10-05,cartagena,Cartagena,corregimiento-la-boquilla,Corregimiento la Boquilla,32,2536675,4862000,20,4500000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,cartagena,Cartagena,ternera-industria-de-la-bahia,Ternera Industria de la Bahia,24,1562500,2015354,13,,False,False,False,False,False,False,False,False,False
+2026-10-05,cartagena,Cartagena,ternera,Ternera,23,1748746,2000000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,cartagena,Cartagena,pontezuela,Pontezuela,22,3300000,3875000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,cartagena,Cartagena,manzanillo-del-mar,Manzanillo del Mar,20,2375000,2800000,13,,False,False,False,False,False,False,False,False,False
+2026-10-05,cartagena,Cartagena,daniel-lemaitre,Daniel Lemaitre,19,2043000,2160000,12,,False,False,False,False,False,False,False,False,False
+2026-10-05,cartagena,Cartagena,punta-canoa,Punta Canoa,19,8000000,9000000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,cartagena,Cartagena,el-campestre,El Campestre,18,1463750,1924472,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,cartagena,Cartagena,papayal,Papayal,18,2485000,3400000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,cartagena,Cartagena,corregimiento-bayunca,Corregimiento Bayunca,15,3429500,5000000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,chia,Chía,delicias-norte,Delicias Norte,91,1400500,1600000,24,1550000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,chia,Chía,el-cairo,El Cairo,88,1245566,1400000,55,1400000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,chia,Chía,vereda-la-balsa,Vereda la Balsa,86,1600000,1875000,35,1600000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,chia,Chía,centro,Centro,84,1303000,1700000,36,1500000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,chia,Chía,chuntame,Chuntame,57,1460000,1660000,28,1600000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,chia,Chía,calahorra,Calahorra,52,1937500,2675000,24,2750000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,chia,Chía,la-estacion,La Estacion,44,1587500,2404250,13,,False,False,False,False,False,False,True,False,True
+2026-10-05,chia,Chía,bojaca,Bojaca,43,1108000,1350000,24,1179000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,chia,Chía,el-misterio,El Misterio,38,1607500,1800000,28,1800000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,chia,Chía,20-de-julio-sector-ii,20 de Julio Sector II,35,1200000,1300000,26,1300000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,chia,Chía,samaria,Samaria,33,1320000,1450000,19,,False,False,False,False,True,False,True,False,True
+2026-10-05,chia,Chía,aleros-de-la-sabana,Aleros de la Sabana,32,1397500,1500000,11,,False,False,False,False,True,False,True,False,True
+2026-10-05,chia,Chía,laura-vicuna,Laura Vicuna,31,1500000,2000000,11,,False,False,False,False,True,False,True,False,True
+2026-10-05,chia,Chía,bachue,Bachue,30,1456875,1500000,28,1500000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,chia,Chía,canelon,Canelon,29,2400000,2700000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,chia,Chía,santa-lucia,Santa Lucia,28,1376000,1525000,12,,False,False,False,False,False,False,False,False,False
+2026-10-05,chia,Chía,20-de-julio,20 de Julio,27,1914100,2250000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,chia,Chía,hacienda-fontanar,Hacienda Fontanar,26,1607250,2325000,12,,False,False,False,False,False,False,False,False,False
+2026-10-05,chia,Chía,modigliani,Modigliani,21,2580000,3000000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,chia,Chía,centro-historico,Centro Historico,21,1350000,1350000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,chia,Chía,la-estrella,La Estrella,19,1409300,1850000,1,,False,False,False,False,False,False,False,False,False
+2026-10-05,chia,Chía,delicias,Delicias,18,1280000,1300000,8,,False,False,False,False,False,False,False,False,False
+2026-10-05,chia,Chía,avenida-pradilla,Avenida Pradilla,18,1600000,1600000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,chia,Chía,santa-ana-de-chia,Santa Ana de Chía,18,8825000,11500000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,chia,Chía,el-rocio,El Rocio,17,1700000,1972000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,chia,Chía,santa-cruz,Santa Cruz,16,1587500,1750000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,chia,Chía,guaymaral,Guaymaral,16,1821250,2100000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,chia,Chía,br-san-francisco,Br San Francisco,15,1275000,1350000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,pereira,Pereira,cerritos,Cerritos,398,1962500,3100000,150,3375000.0,True,False,False,False,False,False,True,False,True
+2026-10-05,pereira,Pereira,centro,Centro,355,1950000,2700000,102,2750000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,pereira,Pereira,los-alamos,Los Alamos,324,2500000,2980000,78,2790000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,pereira,Pereira,pinares-de-san-martin,Pinares de San Martin,116,2600000,3500000,36,3050000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,pereira,Pereira,cambulos,Cambulos,112,2695000,3665000,32,3300000.0,True,False,False,False,False,False,False,False,True
+2026-10-05,pereira,Pereira,los-alpes,Los Alpes,65,2450000,2800000,29,2900000.0,True,False,False,False,False,False,False,True,True
+2026-10-05,pereira,Pereira,cuba-cuba,Cuba Cuba,60,1495000,1600000,21,1600000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,pereira,Pereira,san-jose-sur,San Jose Sur,55,2250000,3150000,16,,False,False,False,False,False,False,False,False,True
+2026-10-05,pereira,Pereira,pinares,Pinares,40,3075000,4090000,11,,False,False,False,False,False,False,False,False,False
+2026-10-05,pereira,Pereira,jardin-ii,Jardin II,39,2050000,2500000,13,,False,False,False,False,False,False,False,False,True
+2026-10-05,pereira,Pereira,los-angeles,Los Angeles,37,2700000,3150000,15,,False,False,False,False,False,False,False,False,True
+2026-10-05,pereira,Pereira,galicia,Galicia,26,2325000,3025000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,pereira,Pereira,maraya,Maraya,25,1700000,2350000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,pereira,Pereira,condina,Condina,18,1612500,1750000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,pereira,Pereira,pinares-alto,Pinares Alto,18,4012500,5258750,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,pereira,Pereira,sector-plaza-de-bolivar,Sector Plaza de Bolívar,17,1100000,1300000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,pereira,Pereira,frailes,Frailes,17,1300000,1500000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,pereira,Pereira,providencia,Providencia,17,1650000,1750000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,pereira,Pereira,aeropuerto,Aeropuerto,16,1600000,1825000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,soacha,Soacha,ciudad-verde,Ciudad Verde,248,700000,800000,80,800000.0,True,True,True,True,True,True,True,True,True
+2026-10-05,soacha,Soacha,san-mateo,San Mateo,59,800000,910100,21,900000.0,True,True,True,True,True,True,True,True,True
+2026-10-05,soacha,Soacha,compartir,Compartir,59,670000,747000,26,672750.0,True,True,True,True,True,True,True,True,True
+2026-10-05,soacha,Soacha,hogares-soacha,Hogares Soacha,43,630000,750000,16,,False,False,True,False,True,False,True,False,True
+2026-10-05,soacha,Soacha,parque-campestre,Parque Campestre,40,707000,750000,16,,False,False,True,False,True,False,True,False,True
+2026-10-05,soacha,Soacha,maipore,Maipore,32,775550,800000,5,,False,False,True,False,True,False,True,False,True
+2026-10-05,soacha,Soacha,san-nicolas,San Nicolas,17,623500,750000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,manizales,Manizales,palermo,Palermo,116,1700000,2600000,32,2750000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,manizales,Manizales,centro,Centro,113,800000,1500000,19,,False,False,True,False,True,False,True,False,True
+2026-10-05,manizales,Manizales,milan,Milan,78,2000000,3000000,23,2100000.0,True,False,False,False,False,False,True,True,True
+2026-10-05,manizales,Manizales,la-sultana,La Sultana,50,1400000,1675000,21,1700000.0,True,False,False,False,True,True,True,True,True
+2026-10-05,manizales,Manizales,chipre,Chipre,44,1100000,1400000,26,1275000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,manizales,Manizales,laureles,Laureles,42,1800000,2685000,23,2000000.0,True,False,False,False,False,True,True,True,True
+2026-10-05,manizales,Manizales,alta-suiza,Alta Suiza,37,1300000,1800000,11,,False,False,False,False,True,False,True,False,True
+2026-10-05,manizales,Manizales,versalles,Versalles,35,1030000,1450000,13,,False,False,False,False,True,False,True,False,True
+2026-10-05,manizales,Manizales,los-alcazares,Los Alcazares,34,1300000,1400000,29,1400000.0,True,False,False,True,True,True,True,True,True
+2026-10-05,manizales,Manizales,palogrande,Palogrande,33,2000000,2700000,12,,False,False,False,False,False,False,True,False,True
+2026-10-05,manizales,Manizales,baja-suiza,Baja Suiza,33,2000000,2160000,9,,False,False,False,False,False,False,True,False,True
+2026-10-05,manizales,Manizales,santa-helena,Santa Helena,32,1205000,1575500,9,,False,False,False,False,True,False,True,False,True
+2026-10-05,manizales,Manizales,la-camelia,La Camelia,31,2200000,3400000,8,,False,False,False,False,False,False,False,False,True
+2026-10-05,manizales,Manizales,la-enea,La Enea,31,1000000,1400000,11,,False,False,True,False,True,False,True,False,True
+2026-10-05,manizales,Manizales,la-francia,La Francia,30,1446128,1775000,7,,False,False,False,False,True,False,True,False,True
+2026-10-05,manizales,Manizales,belen,Belen,24,1672080,2500000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,manizales,Manizales,el-bosque,El Bosque,23,1200000,1300000,17,,False,False,False,False,False,False,False,False,False
+2026-10-05,manizales,Manizales,san-jorge,San Jorge,23,865000,1150000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,manizales,Manizales,avenida-santander,Avenida Santander,20,1600000,2550000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,manizales,Manizales,cervantes,Cervantes,16,700000,950000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,manizales,Manizales,san-antonio,San Antonio,16,1308902,1875000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,manizales,Manizales,los-rosales,Los Rosales,16,804250,1475000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,manizales,Manizales,la-estrella,La Estrella,15,1400000,1400000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,manizales,Manizales,guayacanes,Guayacanes,15,1200000,1900000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,ibague,Ibagué,mirolindo,Mirolindo,21,1180000,1300000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,ibague,Ibagué,ibague-en-el-sector-1,Ibague en el Sector 1,19,825000,1100000,7,,False,False,False,False,False,False,False,False,False
+2026-10-05,ibague,Ibagué,picalena,Picalena,18,611000,725000,9,,False,False,False,False,False,False,False,False,False
+2026-10-05,madrid,Madrid,sosiego,Sosiego,127,943097,1039400,11,,False,False,True,False,True,False,True,False,True
+2026-10-05,madrid,Madrid,potrero-grande,Potrero Grande,43,1000000,1100000,5,,False,False,True,False,True,False,True,False,True
+2026-10-05,madrid,Madrid,urbanizacion-el-pinar,Urbanizacion el Pinar,41,1023200,1100000,7,,False,False,False,False,True,False,True,False,True
+2026-10-05,madrid,Madrid,conjunto-residencial-boreal,Conjunto Residencial Boreal,31,1010000,1150000,0,,False,False,False,False,True,False,True,False,True
+2026-10-05,madrid,Madrid,conjunto-residencial-abundara,Conjunto Residencial Abundara,23,1000000,1100000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,madrid,Madrid,la-prosperidad,La Prosperidad,21,1100000,1200000,6,,False,False,False,False,False,False,False,False,False
+2026-10-05,madrid,Madrid,conjunto-residencial-provenzal,Conjunto Residencial Provenzal,21,930000,1000000,3,,False,False,False,False,False,False,False,False,False
+2026-10-05,madrid,Madrid,san-pedro,San Pedro,18,1162500,1250000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,madrid,Madrid,san-luis,San Luis,15,1200000,1250000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,madrid,Madrid,zona-centro,Zona Centro,15,1024950,1100000,4,,False,False,False,False,False,False,False,False,False
+2026-10-05,villavicencio,Villavicencio,rosa-blanca,Rosa Blanca,22,986530,1114000,13,,False,False,False,False,False,False,False,False,False
+2026-10-05,neiva,Neiva,el-vergel,El Vergel,30,1700000,2200000,11,,False,False,False,False,False,False,True,False,True
+2026-10-05,neiva,Neiva,ipanema,Ipanema,25,2032350,2260000,2,,False,False,False,False,False,False,False,False,False
+2026-10-05,neiva,Neiva,centro,Centro,16,1175000,1550000,5,,False,False,False,False,False,False,False,False,False
+2026-10-05,mosquera,Mosquera,san-jorge,San Jorge,26,1250000,1300000,21,1250000.0,True,False,False,True,False,True,False,True,False

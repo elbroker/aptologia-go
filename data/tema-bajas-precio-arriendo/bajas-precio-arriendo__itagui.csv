@@ -1,0 +1,6 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-arriendo/itagui,ciudad,itagui,Itagüí,,0.0342,0.0444,0.0123,732,25
+bajas-precio-arriendo/itagui/apartamentos,ciudad,itagui,Itagüí,apartamentos,0.0348,0.0444,0.0136,661,23
+bajas-precio-arriendo/itagui/3-habitaciones,ciudad,itagui,Itagüí,3-habitaciones,0.0381,0.0556,0.0167,420,16
+bajas-precio-arriendo/itagui/estrato-3,ciudad,itagui,Itagüí,estrato-3,0.0337,0.0563,0.0135,297,10
+bajas-precio-arriendo/itagui/estrato-4,ciudad,itagui,Itagüí,estrato-4,0.0394,0.0556,0.0141,355,14

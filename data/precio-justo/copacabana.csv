@@ -1,0 +1,14 @@
+﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos
+Copacabana,,apartamento,,2,3854000,5410000,5787000,10
+Copacabana,,apartamento,,,4464000,5000000,5534000,144
+Copacabana,,casa,,2,1950000,2969000,3410000,10
+Copacabana,,casa,,,3535000,4737000,6429000,55
+Copacabana,,casa,,4,4366000,6667000,7636000,9
+Copacabana,,casa,,3,3407000,3607000,4912000,9
+Copacabana,,apartamento,,3,4586000,5000000,5441000,76
+Copacabana,Copacabana,apartamento,,,4649000,4924000,5526000,13
+Copacabana,Copacabana,apartamento,3,,4441000,4733000,5026000,10
+Copacabana,Copacabana,casa,,,4210000,4912000,5249000,14
+Copacabana,Machado,apartamento,,,4619000,5000000,5437000,75
+Copacabana,Machado,apartamento,3,,4543000,4917000,5370000,44
+Copacabana,Machado,apartamento,2,,4679000,5000000,5662000,31

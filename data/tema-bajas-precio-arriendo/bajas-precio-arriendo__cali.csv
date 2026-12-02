@@ -1,0 +1,13 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-arriendo/cali,ciudad,cali,Cali,,0.0779,0.0781,0.0185,2222,173
+bajas-precio-arriendo/cali/apartamentos,ciudad,cali,Cali,apartamentos,0.0898,0.0714,0.0194,1236,111
+bajas-precio-arriendo/cali/apartaestudios,ciudad,cali,Cali,apartaestudios,0.0855,0.0826,0.0159,503,43
+bajas-precio-arriendo/cali/casas,ciudad,cali,Cali,casas,0.0393,0.1111,0.0186,483,19
+bajas-precio-arriendo/cali/2-habitaciones,ciudad,cali,Cali,2-habitaciones,0.1275,0.0625,0.0224,447,57
+bajas-precio-arriendo/cali/3-habitaciones,ciudad,cali,Cali,3-habitaciones,0.0771,0.1000,0.0173,519,40
+bajas-precio-arriendo/cali/estrato-3,ciudad,cali,Cali,estrato-3,0.0706,0.0625,0.0276,326,23
+bajas-precio-arriendo/cali/estrato-4,ciudad,cali,Cali,estrato-4,0.1217,0.0667,0.0209,575,70
+bajas-precio-arriendo/cali/estrato-5,ciudad,cali,Cali,estrato-5,0.0814,0.0882,0.0095,528,43
+bajas-precio-arriendo/cali/estrato-6,ciudad,cali,Cali,estrato-6,0.0389,0.0990,0.0194,720,28
+bajas-precio-arriendo/cali/valle-del-lili,barrio,cali/valle-del-lili,Valle del Lili,,0.1515,0.0625,0.0202,99,15
+bajas-precio-arriendo/cali/pance,barrio,cali/pance,Pance,,0.0412,0.0909,0.0075,267,11

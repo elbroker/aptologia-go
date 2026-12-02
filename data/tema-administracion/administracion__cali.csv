@@ -1,0 +1,9 @@
+estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos
+administracion/cali,ciudad,cali,Cali,,600000,0.1607,3900000,291
+administracion/cali/apartamentos,ciudad,cali,Cali,apartamentos,600000,0.1731,3800000,219
+administracion/cali/2-habitaciones,ciudad,cali,Cali,2-habitaciones,250000,0.1625,1500000,41
+administracion/cali/3-habitaciones,ciudad,cali,Cali,3-habitaciones,852000,0.1806,5000000,119
+administracion/cali/estrato-4,ciudad,cali,Cali,estrato-4,267000,0.1775,1500000,64
+administracion/cali/estrato-5,ciudad,cali,Cali,estrato-5,450000,0.1587,2900000,71
+administracion/cali/estrato-6,ciudad,cali,Cali,estrato-6,1293500,0.1468,8525000,138
+administracion/cali/pance,barrio,cali/pance,Pance,,993000,0.1154,9000000,46

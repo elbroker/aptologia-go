@@ -1,0 +1,31 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/medellin,ciudad,medellin,Medellín,,0.0195,0.0443,0.0069,30657,598
+bajas-precio-venta/medellin/apartamentos,ciudad,medellin,Medellín,apartamentos,0.0199,0.0417,0.0067,23375,464
+bajas-precio-venta/medellin/apartaestudios,ciudad,medellin,Medellín,apartaestudios,0.0353,0.0345,0.0064,935,33
+bajas-precio-venta/medellin/casas,ciudad,medellin,Medellín,casas,0.0159,0.0571,0.0080,6347,101
+bajas-precio-venta/medellin/1-habitacion,ciudad,medellin,Medellín,1-habitacion,0.0244,0.0308,0.0042,1190,29
+bajas-precio-venta/medellin/2-habitaciones,ciudad,medellin,Medellín,2-habitaciones,0.0222,0.0400,0.0067,5094,113
+bajas-precio-venta/medellin/3-habitaciones,ciudad,medellin,Medellín,3-habitaciones,0.0191,0.0435,0.0077,13424,256
+bajas-precio-venta/medellin/estrato-2,ciudad,medellin,Medellín,estrato-2,0.0301,0.0617,0.0125,399,12
+bajas-precio-venta/medellin/estrato-3,ciudad,medellin,Medellín,estrato-3,0.0215,0.0492,0.0106,2648,57
+bajas-precio-venta/medellin/estrato-4,ciudad,medellin,Medellín,estrato-4,0.0238,0.0417,0.0089,4964,118
+bajas-precio-venta/medellin/estrato-5,ciudad,medellin,Medellín,estrato-5,0.0209,0.0410,0.0077,8745,183
+bajas-precio-venta/medellin/estrato-6,ciudad,medellin,Medellín,estrato-6,0.0165,0.0481,0.0052,12656,209
+bajas-precio-venta/medellin/belen-la-palma,barrio,medellin/belen-la-palma,Belen la Palma,,0.0593,0.0870,0.0074,135,8
+bajas-precio-venta/medellin/provenza,barrio,medellin/provenza,Provenza,,0.0530,0.0500,0.0066,151,8
+bajas-precio-venta/medellin/lalinde,barrio,medellin/lalinde,Lalinde,,0.0526,0.0345,0.0096,209,11
+bajas-precio-venta/medellin/patio-bonito,barrio,medellin/patio-bonito,Patio Bonito,,0.0428,0.0435,0.0117,257,11
+bajas-precio-venta/medellin/ciudad-del-rio,barrio,medellin/ciudad-del-rio,Ciudad del Rio,,0.0390,0.0206,0.0111,359,14
+bajas-precio-venta/medellin/belen,barrio,medellin/belen,Belén,,0.0245,0.0671,0.0107,654,16
+bajas-precio-venta/medellin/la-castellana,barrio,medellin/la-castellana,La Castellana,,0.0229,0.0374,0.0076,393,9
+bajas-precio-venta/medellin/los-colores,barrio,medellin/los-colores,Los Colores,,0.0222,0.0268,0.0166,361,8
+bajas-precio-venta/medellin/poblado,barrio,medellin/poblado,Poblado,,0.0220,0.0337,0.0037,546,12
+bajas-precio-venta/medellin/calasanz,barrio,medellin/calasanz,Calasanz,,0.0209,0.0716,0.0090,669,14
+bajas-precio-venta/medellin/la-florida,barrio,medellin/la-florida,La Florida,,0.0191,0.0504,0.0043,470,9
+bajas-precio-venta/medellin/san-lucas,barrio,medellin/san-lucas,San Lucas,,0.0190,0.0365,0.0111,630,12
+bajas-precio-venta/medellin/altos-del-poblado,barrio,medellin/altos-del-poblado,Altos del Poblado,,0.0182,0.0519,0.0036,549,10
+bajas-precio-venta/medellin/castropol,barrio,medellin/castropol,Castropol,,0.0156,0.0332,0.0026,769,12
+bajas-precio-venta/medellin/el-poblado,barrio,medellin/el-poblado,El Poblado,,0.0156,0.0481,0.0043,4423,69
+bajas-precio-venta/medellin/el-tesoro,barrio,medellin/el-tesoro,El Tesoro,,0.0149,0.0440,0.0057,872,13
+bajas-precio-venta/medellin/laureles,barrio,medellin/laureles,Laureles,,0.0144,0.0441,0.0072,2497,36
+bajas-precio-venta/medellin/las-palmas,barrio,medellin/las-palmas,Las Palmas,,0.0142,0.0494,0.0113,706,10

@@ -1,0 +1,4 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-parqueadero/cucuta,ciudad,cucuta,Cúcuta,,0.3636,0.7339,1750000,950000,620,455,165
+prima-parqueadero/cucuta/apartamentos,ciudad,cucuta,Cúcuta,apartamentos,0.3636,0.7220,1542500,945000,410,296,114
+prima-parqueadero/cucuta/3-habitaciones,ciudad,cucuta,Cúcuta,3-habitaciones,0.3636,0.7743,1550000,1000000,257,199,58

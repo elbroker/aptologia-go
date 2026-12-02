@@ -1,0 +1,8 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/floridablanca,ciudad,floridablanca,Floridablanca,,0.2931,29093,678,40 a 60 m²:31143:44|60 a 80 m²:30790:218|80 a 120 m²:29727:268|Más de 120 m²:24083:134
+arriendo-m2-tamano/floridablanca/apartamentos,ciudad,floridablanca,Floridablanca,apartamentos,0.1965,29868,558,40 a 60 m²:28571:37|60 a 80 m²:30810:207|80 a 120 m²:31205:248|Más de 120 m²:23880:60
+arriendo-m2-tamano/floridablanca/2-habitaciones,ciudad,floridablanca,Floridablanca,2-habitaciones,-0.0405,30882,104,40 a 60 m²:30123:20|60 a 80 m²:29851:46|80 a 120 m²:31395:36
+arriendo-m2-tamano/floridablanca/3-habitaciones,ciudad,floridablanca,Floridablanca,3-habitaciones,0.2324,30000,419,60 a 80 m²:30810:158|80 a 120 m²:31579:198|Más de 120 m²:25000:49
+arriendo-m2-tamano/floridablanca/estrato-4,ciudad,floridablanca,Floridablanca,estrato-4,0.4019,28358,150,60 a 80 m²:30667:56|80 a 120 m²:28153:64|Más de 120 m²:21875:23
+arriendo-m2-tamano/floridablanca/estrato-5,ciudad,floridablanca,Floridablanca,estrato-5,0.3179,30861,186,60 a 80 m²:31429:37|80 a 120 m²:31765:101|Más de 120 m²:23847:42
+arriendo-m2-tamano/floridablanca/canaveral,barrio,floridablanca/canaveral,Cañaveral,,0.2260,33000,247,60 a 80 m²:34569:79|80 a 120 m²:32412:104|Más de 120 m²:28196:50

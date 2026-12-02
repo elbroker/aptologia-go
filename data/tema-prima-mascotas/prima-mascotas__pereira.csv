@@ -1,0 +1,19 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-mascotas/pereira,ciudad,pereira,Pereira,,-0.0111,0.1153,3000000,3300000,6512,751,5761
+prima-mascotas/pereira/apartamentos,ciudad,pereira,Pereira,apartamentos,-0.0101,0.1142,2700000,2800000,4097,468,3629
+prima-mascotas/pereira/apartaestudios,ciudad,pereira,Pereira,apartaestudios,-0.0476,0.1299,2000000,2000000,385,50,335
+prima-mascotas/pereira/casas,ciudad,pereira,Pereira,casas,-0.0111,0.1148,4500000,6000000,2030,233,1797
+prima-mascotas/pereira/2-habitaciones,ciudad,pereira,Pereira,2-habitaciones,-0.0500,0.1163,2600000,2600000,1316,153,1163
+prima-mascotas/pereira/3-habitaciones,ciudad,pereira,Pereira,3-habitaciones,-0.0101,0.1211,2950000,3000000,2271,275,1996
+prima-mascotas/pereira/estrato-4,ciudad,pereira,Pereira,estrato-4,0.0000,0.1529,1900000,1900000,595,91,504
+prima-mascotas/pereira/estrato-5,ciudad,pereira,Pereira,estrato-5,-0.1020,0.1542,2775000,2900000,1401,216,1185
+prima-mascotas/pereira/estrato-6,ciudad,pereira,Pereira,estrato-6,-0.0281,0.1760,3500000,3950000,2358,415,1943
+prima-mascotas/pereira/pueblito-cafetero,barrio,pereira/pueblito-cafetero,Pueblito Cafetero,,0.1364,0.2124,6650000,5500000,113,24,89
+prima-mascotas/pereira/cerritos,barrio,pereira/cerritos,Cerritos,,0.0435,0.0724,5500000,4750000,1133,82,1051
+prima-mascotas/pereira/condina,barrio,pereira/condina,Condina,,0.0000,0.2500,1650000,1800000,140,35,105
+prima-mascotas/pereira/pinares-alto,barrio,pereira/pinares-alto,Pinares Alto,,-0.0051,0.2138,4275000,4200000,159,34,125
+prima-mascotas/pereira/alamos,barrio,pereira/alamos,Alamos,,-0.0101,0.2696,2900000,2950000,345,93,252
+prima-mascotas/pereira/los-alpes,barrio,pereira/los-alpes,Los Alpes,,-0.0141,0.1280,3100000,2995000,250,32,218
+prima-mascotas/pereira/pinares,barrio,pereira/pinares,Pinares,,-0.0585,0.2163,3150000,3550000,698,151,547
+prima-mascotas/pereira/belmonte,barrio,pereira/belmonte,Belmonte,,-0.0833,0.1881,2400000,3500000,101,19,82
+prima-mascotas/pereira/galicia,barrio,pereira/galicia,Galicia,,-0.1522,0.2720,2100000,2325000,239,65,174

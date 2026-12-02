@@ -1,0 +1,38 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-piso-alto/bogota,ciudad,bogota,Bogotá,,0.2431,0.4838,4200000,3500000,8629,4175,4454
+prima-piso-alto/bogota/apartamentos,ciudad,bogota,Bogotá,apartamentos,0.2431,0.4838,4200000,3500000,8629,4175,4454
+prima-piso-alto/bogota/1-habitacion,ciudad,bogota,Bogotá,1-habitacion,0.1143,0.4844,2305000,2500000,2312,1120,1192
+prima-piso-alto/bogota/2-habitaciones,ciudad,bogota,Bogotá,2-habitaciones,0.2431,0.4703,2800000,3000000,2958,1391,1567
+prima-piso-alto/bogota/3-habitaciones,ciudad,bogota,Bogotá,3-habitaciones,0.3200,0.4782,10000000,6500000,2758,1319,1439
+prima-piso-alto/bogota/estrato-3,ciudad,bogota,Bogotá,estrato-3,0.1006,0.4726,1600000,1510000,1608,760,848
+prima-piso-alto/bogota/estrato-4,ciudad,bogota,Bogotá,estrato-4,0.1762,0.5614,2500000,2400000,2093,1175,918
+prima-piso-alto/bogota/estrato-5,ciudad,bogota,Bogotá,estrato-5,0.2308,0.4626,5777000,3600000,1070,495,575
+prima-piso-alto/bogota/estrato-6,ciudad,bogota,Bogotá,estrato-6,0.2500,0.4628,12500000,7500000,3548,1642,1906
+prima-piso-alto/bogota/ciudad-salitre,barrio,bogota/ciudad-salitre,Ciudad Salitre,,0.7091,0.6944,4000000,2775000,72,50,22
+prima-piso-alto/bogota/el-virrey,barrio,bogota/el-virrey,El Virrey,,0.5238,0.5316,12450000,6850000,79,42,37
+prima-piso-alto/bogota/los-rosales,barrio,bogota/los-rosales,Los Rosales,,0.4783,0.4387,14000000,9500000,310,136,174
+prima-piso-alto/bogota/chico-reservado,barrio,bogota/chico-reservado,Chicó Reservado,,0.4214,0.4919,17000000,9238600,185,91,94
+prima-piso-alto/bogota/chico,barrio,bogota/chico,Chico,,0.3810,0.4586,11650000,6350000,266,122,144
+prima-piso-alto/bogota/cedritos,barrio,bogota/cedritos,Cedritos,,0.3714,0.4113,3200000,2500000,231,95,136
+prima-piso-alto/bogota/el-chico,barrio,bogota/el-chico,El Chico,,0.3514,0.4158,8350000,7500000,101,42,59
+prima-piso-alto/bogota/la-carolina,barrio,bogota/la-carolina,La Carolina,,0.2943,0.3731,12000000,6000000,67,25,42
+prima-piso-alto/bogota/rosales,barrio,bogota/rosales,Rosales,,0.2844,0.4792,10400000,10500000,96,46,50
+prima-piso-alto/bogota/chico-norte,barrio,bogota/chico-norte,Chico Norte,,0.2500,0.5088,6700000,5500000,452,230,222
+prima-piso-alto/bogota/la-cabrera,barrio,bogota/la-cabrera,La Cabrera,,0.2500,0.6985,18000000,12507000,272,190,82
+prima-piso-alto/bogota/bella-suiza,barrio,bogota/bella-suiza,Bella Suiza,,0.2395,0.4706,6250000,3850000,68,32,36
+prima-piso-alto/bogota/colina-campestre,barrio,bogota/colina-campestre,Colina Campestre,,0.2333,0.6074,2200000,2300000,135,82,53
+prima-piso-alto/bogota/el-refugio,barrio,bogota/el-refugio,El Refugio,,0.2188,0.6212,15500000,12000000,66,41,25
+prima-piso-alto/bogota/santa-barbara-alta,barrio,bogota/santa-barbara-alta,Santa Barbara Alta,,0.2000,0.4058,18000000,15000000,69,28,41
+prima-piso-alto/bogota/teusaquillo,barrio,bogota/teusaquillo,Teusaquillo,,0.1892,0.4130,2400000,2900000,46,19,27
+prima-piso-alto/bogota/el-redil,barrio,bogota/el-redil,El Redil,,0.1250,0.6019,1200000,1100000,108,65,43
+prima-piso-alto/bogota/chapinero-central,barrio,bogota/chapinero-central,Chapinero Central,,0.1229,0.5400,2200000,1970000,50,27,23
+prima-piso-alto/bogota/santa-barbara,barrio,bogota/santa-barbara,Santa Barbara,,0.1105,0.3507,6000000,4600000,211,74,137
+prima-piso-alto/bogota/chico-navarra,barrio,bogota/chico-navarra,Chicó Navarra,,0.1028,0.2155,8500000,6000000,116,25,91
+prima-piso-alto/bogota/chapinero-alto,barrio,bogota/chapinero-alto,Chapinero Alto,,0.0758,0.6019,3595000,3000000,103,62,41
+prima-piso-alto/bogota/lagos-de-torca,barrio,bogota/lagos-de-torca,Lagos de Torca,,0.0667,0.7700,1600000,1550000,100,77,23
+prima-piso-alto/bogota/chapinero,barrio,bogota/chapinero,Chapinero,,0.0624,0.5084,3580000,3071650,238,121,117
+prima-piso-alto/bogota/el-nogal,barrio,bogota/el-nogal,El Nogal,,0.0429,0.5000,10500000,8500000,116,58,58
+prima-piso-alto/bogota/cabrera,barrio,bogota/cabrera,Cabrera,,0.0353,0.6056,18000000,13350000,71,43,28
+prima-piso-alto/bogota/san-patricio,barrio,bogota/san-patricio,San Patricio,,0.0225,0.2603,4700000,5200000,73,19,54
+prima-piso-alto/bogota/la-calleja,barrio,bogota/la-calleja,La Calleja,,-0.0353,0.4510,6400000,4550000,51,23,28
+prima-piso-alto/bogota/fontibon,barrio,bogota/fontibon,Fontibon,,-0.0968,0.7576,1400000,1600000,132,100,32

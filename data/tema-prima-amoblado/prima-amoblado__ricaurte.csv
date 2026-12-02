@@ -1,0 +1,4 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-amoblado/ricaurte,ciudad,ricaurte,Ricaurte,,0.1429,0.4215,1254800,1200000,121,51,70
+prima-amoblado/ricaurte/apartamentos,ciudad,ricaurte,Ricaurte,apartamentos,0.1429,0.4057,1200000,1100000,106,43,63
+prima-amoblado/ricaurte/2-habitaciones,ciudad,ricaurte,Ricaurte,2-habitaciones,0.1429,0.4048,1150000,1100000,84,34,50

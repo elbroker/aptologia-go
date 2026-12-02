@@ -1,0 +1,29 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/rionegro,ciudad,rionegro,Rionegro,,0.0400,0.5368,2800000,3000000,10343,5552,4791
+prima-balcon/rionegro/apartamentos,ciudad,rionegro,Rionegro,apartamentos,0.0469,0.5888,2700000,2500000,7427,4373,3054
+prima-balcon/rionegro/apartaestudios,ciudad,rionegro,Rionegro,apartaestudios,0.1000,0.4816,2400000,2200000,299,144,155
+prima-balcon/rionegro/casas,ciudad,rionegro,Rionegro,casas,-0.0909,0.3955,9500000,10000000,2617,1035,1582
+prima-balcon/rionegro/1-habitacion,ciudad,rionegro,Rionegro,1-habitacion,0.0227,0.4642,2600000,2800000,461,214,247
+prima-balcon/rionegro/2-habitaciones,ciudad,rionegro,Rionegro,2-habitaciones,0.0769,0.6079,2600000,2500000,4330,2632,1698
+prima-balcon/rionegro/3-habitaciones,ciudad,rionegro,Rionegro,3-habitaciones,-0.0071,0.5851,2750000,2700000,2579,1509,1070
+prima-balcon/rionegro/estrato-3,ciudad,rionegro,Rionegro,estrato-3,0.0625,0.5453,1700000,2100000,728,397,331
+prima-balcon/rionegro/estrato-4,ciudad,rionegro,Rionegro,estrato-4,0.0000,0.6433,2400000,2300000,2823,1816,1007
+prima-balcon/rionegro/estrato-5,ciudad,rionegro,Rionegro,estrato-5,0.0000,0.6894,3000000,3800000,3957,2728,1229
+prima-balcon/rionegro/estrato-6,ciudad,rionegro,Rionegro,estrato-6,-0.0341,0.4796,8000000,13000000,759,364,395
+prima-balcon/rionegro/el-porvenir,barrio,rionegro/el-porvenir,El Porvenir,,0.3158,0.6632,2500000,2300000,1253,831,422
+prima-balcon/rionegro/centro,barrio,rionegro/centro,Centro,,0.1739,0.6768,2700000,2300000,297,201,96
+prima-balcon/rionegro/barro-blanco,barrio,rionegro/barro-blanco,Barro Blanco,,0.1000,0.7739,2900000,2800000,544,421,123
+prima-balcon/rionegro/cuatro-esquinas,barrio,rionegro/cuatro-esquinas,Cuatro Esquinas,,0.0857,0.6190,1700000,1700000,105,65,40
+prima-balcon/rionegro/el-faro,barrio,rionegro/el-faro,El Faro,,0.0800,0.6338,2500000,2500000,71,45,26
+prima-balcon/rionegro/ojo-de-agua,barrio,rionegro/ojo-de-agua,Ojo de Agua,,0.0741,0.7207,2875000,2800000,111,80,31
+prima-balcon/rionegro/santa-ana,barrio,rionegro/santa-ana,Santa Ana,,0.0588,0.6574,2600000,2550000,251,165,86
+prima-balcon/rionegro/san-antonio-de-pereira,barrio,rionegro/san-antonio-de-pereira,San Antonio de Pereira,,0.0400,0.7178,2700000,2800000,450,323,127
+prima-balcon/rionegro/san-antonio,barrio,rionegro/san-antonio,San Antonio,,0.0400,0.6131,2700000,2600000,411,252,159
+prima-balcon/rionegro/fontibon,barrio,rionegro/fontibon,Fontibon,,0.0000,0.6966,1700000,1700000,267,186,81
+prima-balcon/rionegro/cimarronas,barrio,rionegro/cimarronas,Cimarronas,,0.0000,0.5125,1600000,1600000,240,123,117
+prima-balcon/rionegro/el-tablazo,barrio,rionegro/el-tablazo,El Tablazo,,0.0000,0.3293,9000000,14000000,82,27,55
+prima-balcon/rionegro/los-colegios,barrio,rionegro/los-colegios,Los Colegios,,-0.0182,0.7054,2700000,2700000,387,273,114
+prima-balcon/rionegro/sajonia,barrio,rionegro/sajonia,Sajonia,,-0.0231,0.6205,6500000,6800000,195,121,74
+prima-balcon/rionegro/gualanday,barrio,rionegro/gualanday,Gualanday,,-0.0294,0.6228,6200000,6800000,114,71,43
+prima-balcon/rionegro/llanogrande,barrio,rionegro/llanogrande,Llanogrande,,-0.0603,0.5103,10000000,12500000,437,223,214
+prima-balcon/rionegro/llano-grande,barrio,rionegro/llano-grande,Llano Grande,,-0.1711,0.5464,8000000,12100000,604,330,274

@@ -1,0 +1,173 @@
+﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos
+Cucuta,,casa,,2,1409000,2171000,2837000,114
+Cucuta,,casa,,,2095000,2833000,3797000,2312
+Cucuta,,apartamento,,6,3285000,4815000,5075000,13
+Cucuta,,apartamento,,,2667000,3254000,4061000,1606
+Cucuta,,apartamento,,2,2013000,2772000,3254000,50
+Cucuta,,apartamento,,3,2891000,3390000,4000000,249
+Cucuta,Aeropuerto,casa,,,2105000,2352000,2455000,8
+Cucuta,,casa,,5,3091000,3817000,4859000,124
+Cucuta,Aguas Calientes,casa,,,2144000,2809000,3301000,11
+Cucuta,,casa,,3,1824000,2410000,3287000,346
+Cucuta,,casa,,4,2359000,3104000,4072000,462
+Cucuta,Atalaya,casa,,,1280000,1600000,2500000,17
+Cucuta,Atalaya,casa,4 o más,,1430000,1929000,2397000,10
+Cucuta,Av,apartamento,,,3446000,4384000,4828000,11
+Cucuta,Av,apartamento,3,,3209000,4335000,4858000,10
+Cucuta,,apartamento,,5,2767000,3539000,4537000,119
+Cucuta,,apartamento,,4,2500000,3183000,4062000,288
+Cucuta,Av,casa,,,3292000,3708000,4937000,26
+Cucuta,Av,casa,3,,3194000,3750000,4932000,9
+Cucuta,Av,casa,4 o más,,3320000,3667000,4938000,17
+Cucuta,,casa,,6,3234000,4386000,6279000,23
+Cucuta,Barrio Blanco,apartamento,,,2600000,2745000,3071000,16
+Cucuta,Barrio Blanco,apartamento,3,,2623000,2745000,3141000,14
+Cucuta,Barrio Blanco,casa,,,2793000,3408000,3676000,8
+Cucuta,Bellavista,apartamento,,,2696000,3272000,4405000,112
+Cucuta,Bellavista,apartamento,3,,2884000,3467000,4460000,77
+Cucuta,Bellavista,apartamento,2,,2065000,3503000,4731000,22
+Cucuta,Bellavista,apartamento,4 o más,,1854000,2543000,3018000,10
+Cucuta,Bellavista,casa,,,1914000,2763000,3938000,111
+Cucuta,Bellavista,casa,3,,1603000,2353000,3875000,41
+Cucuta,Bellavista,casa,4 o más,,2000000,2909000,3939000,61
+Cucuta,Blanco,apartamento,,,2539000,2700000,3042000,15
+Cucuta,Blanco,apartamento,3,,2593000,2745000,3185000,13
+Cucuta,Blanco,casa,,,2045000,3154000,3618000,11
+Cucuta,Blanco,casa,4 o más,,2103000,3177000,4084000,8
+Cucuta,Boconó,apartamento,,,2750000,3423000,4154000,153
+Cucuta,Boconó,apartamento,2,,3084000,3929000,4482000,27
+Cucuta,Boconó,apartamento,3,,2745000,3393000,4060000,116
+Cucuta,Boconó,casa,,,2164000,2913000,3994000,290
+Cucuta,Boconó,casa,3,,2483000,3077000,3881000,129
+Cucuta,Boconó,casa,2,,2071000,2747000,3250000,14
+Cucuta,Boconó,casa,4 o más,,2088000,2775000,4344000,144
+Cucuta,,apartaestudio,,,3120000,3964000,4741000,22
+Cucuta,,apartaestudio,,4,3163000,4118000,4654000,11
+Cucuta,Caobos,apartamento,,,2686000,3333000,4074000,63
+Cucuta,Caobos,apartamento,4 o más,,2131000,2814000,3458000,14
+Cucuta,Caobos,apartamento,2,,3858000,4162000,5134000,10
+Cucuta,Caobos,apartamento,3,,2682000,3289000,4038000,38
+Cucuta,Caobos,casa,,,3091000,3803000,4538000,48
+Cucuta,Caobos,casa,4 o más,,3091000,3776000,4547000,39
+Cucuta,Caobos,casa,3,,3294000,3831000,4412000,9
+Cucuta,Carora,casa,,,1069000,1625000,1930000,8
+Cucuta,Carora,casa,4 o más,,1069000,1625000,1930000,8
+Cucuta,Ceiba Ii,apartamento,,,2807000,3433000,3900000,8
+Cucuta,Ceiba Ii,casa,,,2433000,3483000,4328000,44
+Cucuta,Ceiba Ii,casa,3,,2899000,3908000,4366000,15
+Cucuta,Ceiba Ii,casa,4 o más,,2421000,3333000,4091000,29
+Cucuta,Centro,apartamento,,,1759000,2163000,2268000,12
+Cucuta,Colsag,apartamento,,,2784000,3853000,4801000,34
+Cucuta,Colsag,apartamento,3,,2784000,3802000,4723000,22
+Cucuta,Colsag,apartamento,4 o más,,2094000,3732000,5197000,8
+Cucuta,Colsag,casa,,,2163000,2507000,2924000,20
+Cucuta,Colsag,casa,4 o más,,2163000,2440000,2924000,16
+Cucuta,Comuneros,casa,,,1506000,2188000,2652000,15
+Cucuta,Doña Nidia,apartamento,,,2779000,3365000,4392000,10
+Cucuta,El Bosque,apartamento,,,3000000,3200000,3235000,9
+Cucuta,El Bosque,casa,,,3067000,3777000,4278000,18
+Cucuta,El Bosque,casa,3,,2730000,3565000,4192000,8
+Cucuta,El Bosque,casa,4 o más,,3133000,3777000,4278000,10
+Cucuta,El Centro,apartamento,,,2610000,3197000,4050000,526
+Cucuta,El Centro,apartamento,2,,2813000,3429000,4186000,85
+Cucuta,El Centro,apartamento,3,,2615000,3191000,4041000,361
+Cucuta,El Centro,apartamento,1,,3118000,3929000,4481000,23
+Cucuta,El Centro,apartamento,4 o más,,2200000,2708000,3345000,57
+Cucuta,El Centro,casa,,,2209000,2889000,3900000,674
+Cucuta,El Centro,casa,3,,2453000,3021000,4038000,216
+Cucuta,El Centro,casa,2,,1922000,3077000,4667000,17
+Cucuta,El Centro,casa,4 o más,,2167000,2800000,3762000,425
+Cucuta,El Contento,apartamento,,,2291000,2732000,3261000,22
+Cucuta,El Contento,apartamento,3,,2488000,2732000,3434000,16
+Cucuta,El Contento,casa,,,1333000,2025000,2857000,46
+Cucuta,El Contento,casa,4 o más,,1315000,1533000,2375000,21
+Cucuta,El Contento,casa,3,,1421000,2390000,2889000,16
+Cucuta,El Llano,apartamento,,,2369000,3121000,4305000,26
+Cucuta,El Llano,apartamento,3,,2369000,3053000,4305000,22
+Cucuta,El Llano,casa,,,1714000,2326000,3250000,61
+Cucuta,El Llano,casa,3,,1552000,2434000,3495000,19
+Cucuta,El Llano,casa,4 o más,,1787000,2425000,3236000,30
+Cucuta,El Páramo,casa,,,1900000,2187000,3419000,14
+Cucuta,El Pórtico,casa,,,2581000,3333000,4178000,19
+Cucuta,El Pórtico,casa,4 o más,,2326000,3258000,3667000,12
+Cucuta,El Rosal,apartamento,,,2893000,3309000,3609000,27
+Cucuta,El Rosal,apartamento,3,,2875000,3236000,3594000,22
+Cucuta,El Rosal,casa,,,2528000,3047000,3596000,34
+Cucuta,El Rosal,casa,4 o más,,2601000,3197000,3639000,20
+Cucuta,El Rosal,casa,3,,2715000,3008000,3328000,12
+Cucuta,Garcia Herreros,apartamento,,,3114000,3558000,3947000,11
+Cucuta,Garcia Herreros,apartamento,3,,3137000,3558000,3901000,9
+Cucuta,La Cabrera,casa,,,1561000,2133000,2581000,17
+Cucuta,La Cabrera,casa,3,,1518000,2438000,2581000,9
+Cucuta,La Cabrera,casa,4 o más,,1783000,2018000,2496000,8
+Cucuta,La Ceiba,casa,,,2197000,2722000,3321000,40
+Cucuta,La Ceiba,casa,4 o más,,2197000,2722000,3173000,32
+Cucuta,La Ceiba,casa,3,,2187000,2762000,3641000,8
+Cucuta,La Libertad,casa,,,1337000,1750000,1911000,9
+Cucuta,La Playa,apartamento,,,2401000,2692000,3162000,40
+Cucuta,La Playa,apartamento,3,,2454000,2752000,3156000,26
+Cucuta,La Playa,casa,,,2011000,2775000,3893000,32
+Cucuta,La Playa,casa,3,,2070000,2866000,3539000,12
+Cucuta,La Playa,casa,4 o más,,1951000,2769000,4055000,19
+Cucuta,La Riviera,apartamento,,,2854000,3257000,4982000,58
+Cucuta,La Riviera,apartamento,3,,2845000,3232000,5035000,43
+Cucuta,La Riviera,apartamento,2,,2844000,3865000,4316000,8
+Cucuta,La Riviera,casa,,,3191000,3620000,4750000,41
+Cucuta,La Riviera,casa,3,,3465000,3964000,4419000,14
+Cucuta,La Riviera,casa,4 o más,,2927000,3568000,4928000,26
+Cucuta,La Victoria,casa,,,1670000,2099000,3324000,8
+Cucuta,Latino,casa,,,2000000,2857000,4036000,13
+Cucuta,Latino,casa,4 o más,,2075000,2729000,2955000,10
+Cucuta,Lleras Restrepo,apartamento,,,2266000,2783000,4333000,24
+Cucuta,Lleras Restrepo,apartamento,3,,2095000,2883000,4374000,20
+Cucuta,Lleras Restrepo,casa,,,2082000,2706000,3998000,31
+Cucuta,Lleras Restrepo,casa,4 o más,,2000000,2338000,3107000,21
+Cucuta,Lleras Restrepo,casa,3,,2548000,2963000,4375000,9
+Cucuta,Los Acacios,casa,,,1946000,3113000,3330000,8
+Cucuta,Motilones,casa,,,1440000,1875000,2785000,19
+Cucuta,Motilones,casa,4 o más,,1429000,2000000,2955000,13
+Cucuta,Niza,apartamento,,,3194000,3569000,3813000,24
+Cucuta,Niza,apartamento,2,,2918000,3296000,3517000,10
+Cucuta,Niza,apartamento,3,,3456000,3612000,3938000,14
+Cucuta,Niza,casa,,,2403000,3295000,4137000,40
+Cucuta,Niza,casa,4 o más,,2188000,2857000,4096000,15
+Cucuta,Niza,casa,3,,2773000,3629000,4167000,25
+Cucuta,Paramo,casa,,,1691000,2115000,3085000,13
+Cucuta,Popular,casa,,,1980000,2500000,3521000,25
+Cucuta,Popular,casa,4 o más,,1980000,2364000,3535000,21
+Cucuta,Prados del Este,apartamento,,,3769000,4098000,4494000,76
+Cucuta,Prados del Este,apartamento,3,,3741000,4082000,4449000,63
+Cucuta,Prados del Este,apartamento,2,,4045000,4318000,4768000,11
+Cucuta,Prados del Este,casa,,,2722000,3162000,4261000,34
+Cucuta,Prados del Este,casa,3,,2803000,3134000,4496000,28
+Cucuta,Prados del Norte,apartamento,,,2381000,3934000,5433000,8
+Cucuta,Prados del Norte,casa,,,2500000,2703000,3333000,13
+Cucuta,Prados del Norte,casa,3,,2548000,2710000,3002000,8
+Cucuta,Quinta Bosch,apartamento,,,2183000,2423000,2834000,14
+Cucuta,Quinta Bosch,apartamento,3,,2272000,2441000,2906000,11
+Cucuta,Quinta Bosch,casa,,,2200000,2730000,3355000,32
+Cucuta,Quinta Bosch,casa,4 o más,,2192000,2492000,3284000,28
+Cucuta,Quinta Oriental,apartamento,,,2425000,2679000,2945000,12
+Cucuta,Quinta Oriental,apartamento,3,,2578000,2828000,3397000,8
+Cucuta,Quinta Oriental,casa,,,2194000,2660000,3536000,47
+Cucuta,Quinta Oriental,casa,3,,2972000,3311000,3558000,12
+Cucuta,Quinta Oriental,casa,4 o más,,2142000,2560000,3461000,34
+Cucuta,Rafael Garcia Herreros Et Ii,apartamento,,,2946000,3333000,3431000,13
+Cucuta,Rafael Garcia Herreros Et Ii,apartamento,3,,2879000,3241000,3356000,10
+Cucuta,San Eduardo,casa,,,2185000,2693000,3672000,16
+Cucuta,San Eduardo,casa,4 o más,,1837000,2553000,3646000,13
+Cucuta,San Luis,apartamento,,,2975000,3320000,3712000,31
+Cucuta,San Luis,apartamento,3,,3027000,3286000,3694000,23
+Cucuta,San Luis,casa,,,1979000,2577000,3579000,43
+Cucuta,San Luis,casa,3,,2249000,2577000,3485000,21
+Cucuta,San Luis,casa,4 o más,,1952000,2778000,3744000,19
+Cucuta,San Mateo,apartamento,,,4191000,4868000,5402000,12
+Cucuta,San Mateo,apartamento,3,,3749000,4780000,5223000,10
+Cucuta,San Miguel,casa,,,1200000,1320000,2111000,9
+Cucuta,Sevilla,casa,,,1150000,1816000,1964000,10
+Cucuta,Tasajero,casa,,,2399000,3535000,3667000,11
+Cucuta,Tasajero,casa,4 o más,,2749000,3545000,3667000,10
+Cucuta,Torcoroma,casa,,,1667000,2231000,2893000,9
+Cucuta,Trigal del Norte,casa,,,1823000,2162000,2329000,8
+Cucuta,Villa del Rosario,casa,,,3067000,3668000,5321000,11
+Cucuta,Zulima,casa,,,1451000,2300000,2725000,8

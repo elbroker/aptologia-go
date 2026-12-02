@@ -1,0 +1,943 @@
+lugar,nivel,metrica,segmento,periodo,valor,n,fuente
+Bogotá,municipio,viviendas-por-hectarea,,2026,76.96,3873732,UAECD
+Rafael Escamilla,dentro de Bogotá,viviendas-por-hectarea,,2026,339.6,4727,UAECD
+Guiparma,dentro de Bogotá,viviendas-por-hectarea,,2026,310.07,4595,UAECD
+Samper,dentro de Bogotá,viviendas-por-hectarea,,2026,291.91,10794,UAECD
+Rincon de la Valvanera,dentro de Bogotá,viviendas-por-hectarea,,2026,271.01,3571,UAECD
+La Laguna Fontibon,dentro de Bogotá,viviendas-por-hectarea,,2026,262.28,4445,UAECD
+Osorio III,dentro de Bogotá,viviendas-por-hectarea,,2026,250.55,12460,UAECD
+Acacias Usaquen,dentro de Bogotá,viviendas-por-hectarea,,2026,247.74,16650,UAECD
+Ciudad Bachue I Etapa,dentro de Bogotá,viviendas-por-hectarea,,2026,244.61,4187,UAECD
+Las Guacamayas IV,dentro de Bogotá,viviendas-por-hectarea,,2026,243.56,1252,UAECD
+Campo Verde,dentro de Bogotá,viviendas-por-hectarea,,2026,240.58,15674,UAECD
+Bochica,dentro de Bogotá,viviendas-por-hectarea,,2026,237.72,3960,UAECD
+Bosque Calderon,dentro de Bogotá,viviendas-por-hectarea,,2026,232.57,5392,UAECD
+Primavera Occidental,dentro de Bogotá,viviendas-por-hectarea,,2026,231.91,8383,UAECD
+El Danubio Azul,dentro de Bogotá,viviendas-por-hectarea,,2026,228.65,3119,UAECD
+El Corzo,dentro de Bogotá,viviendas-por-hectarea,,2026,225.71,9155,UAECD
+Ciudad Techo II,dentro de Bogotá,viviendas-por-hectarea,,2026,225.52,21056,UAECD
+Casablanca,dentro de Bogotá,viviendas-por-hectarea,,2026,225.22,3878,UAECD
+El Vergel Oriental,dentro de Bogotá,viviendas-por-hectarea,,2026,221.01,7169,UAECD
+El Ensueno,dentro de Bogotá,viviendas-por-hectarea,,2026,220.62,13468,UAECD
+Sucre,dentro de Bogotá,viviendas-por-hectarea,,2026,220.09,5886,UAECD
+Tibabuyes Universal,dentro de Bogotá,viviendas-por-hectarea,,2026,219.23,2534,UAECD
+Las Brisas,dentro de Bogotá,viviendas-por-hectarea,,2026,218.47,3622,UAECD
+Guadual Fontibon,dentro de Bogotá,viviendas-por-hectarea,,2026,218.38,5784,UAECD
+Ciudadela el Recreo,dentro de Bogotá,viviendas-por-hectarea,,2026,214.45,7341,UAECD
+Los Cedros Oriental,dentro de Bogotá,viviendas-por-hectarea,,2026,213.25,3730,UAECD
+Villa Sagrario,dentro de Bogotá,viviendas-por-hectarea,,2026,212.3,618,UAECD
+Rincon de Santa Ines,dentro de Bogotá,viviendas-por-hectarea,,2026,212.27,6250,UAECD
+Galan,dentro de Bogotá,viviendas-por-hectarea,,2026,210.1,9626,UAECD
+Santa Rita de Suba,dentro de Bogotá,viviendas-por-hectarea,,2026,206.83,5683,UAECD
+Villa Alsacia,dentro de Bogotá,viviendas-por-hectarea,,2026,206.52,9909,UAECD
+El Plan,dentro de Bogotá,viviendas-por-hectarea,,2026,206.46,30794,UAECD
+Garces Navas Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,205.18,1454,UAECD
+Islandia,dentro de Bogotá,viviendas-por-hectarea,,2026,204.35,6944,UAECD
+San Pedro,dentro de Bogotá,viviendas-por-hectarea,,2026,204.06,3643,UAECD
+La Aurora,dentro de Bogotá,viviendas-por-hectarea,,2026,202.91,4956,UAECD
+Tibabuyes Occidental,dentro de Bogotá,viviendas-por-hectarea,,2026,202.52,3828,UAECD
+Villas del Progreso,dentro de Bogotá,viviendas-por-hectarea,,2026,200.65,2755,UAECD
+Tuna Baja,dentro de Bogotá,viviendas-por-hectarea,,2026,197.34,9988,UAECD
+Santa Catalina,dentro de Bogotá,viviendas-por-hectarea,,2026,194.6,4480,UAECD
+Villas de Alcala,dentro de Bogotá,viviendas-por-hectarea,,2026,194.45,8919,UAECD
+La Magdalena I,dentro de Bogotá,viviendas-por-hectarea,,2026,194.07,7690,UAECD
+Caobos Salazar,dentro de Bogotá,viviendas-por-hectarea,,2026,194.03,20633,UAECD
+Maria Cano,dentro de Bogotá,viviendas-por-hectarea,,2026,193.53,2172,UAECD
+Tibabuyes,dentro de Bogotá,viviendas-por-hectarea,,2026,193.34,10884,UAECD
+La Perseverancia,dentro de Bogotá,viviendas-por-hectarea,,2026,193.09,1574,UAECD
+Nuevo Techo,dentro de Bogotá,viviendas-por-hectarea,,2026,192.93,13203,UAECD
+Costa Azul,dentro de Bogotá,viviendas-por-hectarea,,2026,192.9,4172,UAECD
+El Dorado Industrial,dentro de Bogotá,viviendas-por-hectarea,,2026,192.73,13972,UAECD
+Sabana de Tibabuyes Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,192.19,7825,UAECD
+Barcelona Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,191.96,882,UAECD
+Galicia,dentro de Bogotá,viviendas-por-hectarea,,2026,191.38,4344,UAECD
+Candelaria la Nueva,dentro de Bogotá,viviendas-por-hectarea,,2026,190.12,2048,UAECD
+Chicala,dentro de Bogotá,viviendas-por-hectarea,,2026,190.05,2507,UAECD
+Sierra Morena,dentro de Bogotá,viviendas-por-hectarea,,2026,189.62,2199,UAECD
+Techo,dentro de Bogotá,viviendas-por-hectarea,,2026,189.52,2629,UAECD
+La Salle,dentro de Bogotá,viviendas-por-hectarea,,2026,188.9,4121,UAECD
+Santa Cecilia,dentro de Bogotá,viviendas-por-hectarea,,2026,187.98,4707,UAECD
+Colmena I los Pinares,dentro de Bogotá,viviendas-por-hectarea,,2026,187.91,1734,UAECD
+Santa Fe Bosa,dentro de Bogotá,viviendas-por-hectarea,,2026,187.51,4385,UAECD
+La Marichuela,dentro de Bogotá,viviendas-por-hectarea,,2026,186.68,4758,UAECD
+La Estrellita I,dentro de Bogotá,viviendas-por-hectarea,,2026,186.59,590,UAECD
+Gran America,dentro de Bogotá,viviendas-por-hectarea,,2026,186.58,4286,UAECD
+El Playon,dentro de Bogotá,viviendas-por-hectarea,,2026,186.46,3317,UAECD
+Chapinero Central,dentro de Bogotá,viviendas-por-hectarea,,2026,186.25,13879,UAECD
+Ginebra II,dentro de Bogotá,viviendas-por-hectarea,,2026,184.78,1341,UAECD
+Belalcazar,dentro de Bogotá,viviendas-por-hectarea,,2026,184.74,4103,UAECD
+Villa Anny II,dentro de Bogotá,viviendas-por-hectarea,,2026,184.59,1033,UAECD
+Los Laureles II,dentro de Bogotá,viviendas-por-hectarea,,2026,183.72,2443,UAECD
+Quintas del Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,183.64,1135,UAECD
+Nueva Tibabuyes,dentro de Bogotá,viviendas-por-hectarea,,2026,183.45,5876,UAECD
+Rafael Nunez,dentro de Bogotá,viviendas-por-hectarea,,2026,183.05,5247,UAECD
+Las Guacamayas II,dentro de Bogotá,viviendas-por-hectarea,,2026,182.23,978,UAECD
+Danubio,dentro de Bogotá,viviendas-por-hectarea,,2026,182.11,3771,UAECD
+Berlin,dentro de Bogotá,viviendas-por-hectarea,,2026,181.79,2814,UAECD
+El Pino,dentro de Bogotá,viviendas-por-hectarea,,2026,180.27,9474,UAECD
+Las Margaritas,dentro de Bogotá,viviendas-por-hectarea,,2026,180.13,8234,UAECD
+La Cabana,dentro de Bogotá,viviendas-por-hectarea,,2026,180.12,2834,UAECD
+Tintala,dentro de Bogotá,viviendas-por-hectarea,,2026,178.98,24432,UAECD
+Tocarema,dentro de Bogotá,viviendas-por-hectarea,,2026,177.42,3039,UAECD
+La Cecilia,dentro de Bogotá,viviendas-por-hectarea,,2026,176.51,2583,UAECD
+Villa Candelaria,dentro de Bogotá,viviendas-por-hectarea,,2026,176.26,2154,UAECD
+Los Molinos,dentro de Bogotá,viviendas-por-hectarea,,2026,176.25,3154,UAECD
+El Chircal Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,175.63,4237,UAECD
+Cedritos,dentro de Bogotá,viviendas-por-hectarea,,2026,175.15,17179,UAECD
+Rincon del Chico,dentro de Bogotá,viviendas-por-hectarea,,2026,174.49,7978,UAECD
+Timiza B,dentro de Bogotá,viviendas-por-hectarea,,2026,174.29,4781,UAECD
+Sabana del Dorado,dentro de Bogotá,viviendas-por-hectarea,,2026,174.29,5384,UAECD
+Carmen del Sol,dentro de Bogotá,viviendas-por-hectarea,,2026,173.72,3104,UAECD
+Villa de los Alpes I,dentro de Bogotá,viviendas-por-hectarea,,2026,173.71,1713,UAECD
+La Esperanza Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,173.51,3503,UAECD
+Diana Turbay,dentro de Bogotá,viviendas-por-hectarea,,2026,173.45,5535,UAECD
+Luis Carlos Galan,dentro de Bogotá,viviendas-por-hectarea,,2026,173.33,1552,UAECD
+Tibana,dentro de Bogotá,viviendas-por-hectarea,,2026,173.24,5653,UAECD
+Marco Fidel Suarez I,dentro de Bogotá,viviendas-por-hectarea,,2026,172.38,5080,UAECD
+Nueva Zelandia,dentro de Bogotá,viviendas-por-hectarea,,2026,172.26,10348,UAECD
+El Muelle,dentro de Bogotá,viviendas-por-hectarea,,2026,171.67,5191,UAECD
+San Carlos de Suba,dentro de Bogotá,viviendas-por-hectarea,,2026,171.62,1897,UAECD
+Centro Engativa II,dentro de Bogotá,viviendas-por-hectarea,,2026,171.47,3747,UAECD
+Los Almendros,dentro de Bogotá,viviendas-por-hectarea,,2026,169.86,2766,UAECD
+Villa de los Alpes,dentro de Bogotá,viviendas-por-hectarea,,2026,169.83,2431,UAECD
+Toscana,dentro de Bogotá,viviendas-por-hectarea,,2026,169.62,3799,UAECD
+El Carmelo,dentro de Bogotá,viviendas-por-hectarea,,2026,169.62,2488,UAECD
+Britalia,dentro de Bogotá,viviendas-por-hectarea,,2026,169.55,19478,UAECD
+Victoria Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,169.23,9411,UAECD
+La Resurreccion,dentro de Bogotá,viviendas-por-hectarea,,2026,169.16,2898,UAECD
+Ciudad Bachue,dentro de Bogotá,viviendas-por-hectarea,,2026,168.6,2345,UAECD
+Garces Navas Oriental,dentro de Bogotá,viviendas-por-hectarea,,2026,168.46,4865,UAECD
+La Valvanera,dentro de Bogotá,viviendas-por-hectarea,,2026,168.34,1372,UAECD
+Mazuren,dentro de Bogotá,viviendas-por-hectarea,,2026,167.9,21700,UAECD
+Los Laureles,dentro de Bogotá,viviendas-por-hectarea,,2026,167.78,6197,UAECD
+El Tintal Central,dentro de Bogotá,viviendas-por-hectarea,,2026,167.73,18624,UAECD
+Sabana de Tibabuyes,dentro de Bogotá,viviendas-por-hectarea,,2026,166.98,6705,UAECD
+Calandaima,dentro de Bogotá,viviendas-por-hectarea,,2026,166.86,4360,UAECD
+Los Cedros,dentro de Bogotá,viviendas-por-hectarea,,2026,166.71,22955,UAECD
+La Macarena,dentro de Bogotá,viviendas-por-hectarea,,2026,165.81,2870,UAECD
+Comuneros,dentro de Bogotá,viviendas-por-hectarea,,2026,165.73,1859,UAECD
+El Jazmin,dentro de Bogotá,viviendas-por-hectarea,,2026,165.5,2531,UAECD
+San Antonio,dentro de Bogotá,viviendas-por-hectarea,,2026,164.88,3716,UAECD
+Granada,dentro de Bogotá,viviendas-por-hectarea,,2026,162.65,5029,UAECD
+Granada Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,162.57,1036,UAECD
+La Coruna,dentro de Bogotá,viviendas-por-hectarea,,2026,162.13,3651,UAECD
+Garces Navas,dentro de Bogotá,viviendas-por-hectarea,,2026,161.8,3904,UAECD
+Diana Turbay Arrayanes,dentro de Bogotá,viviendas-por-hectarea,,2026,160.97,2946,UAECD
+San Martin,dentro de Bogotá,viviendas-por-hectarea,,2026,160.7,4098,UAECD
+Lombardia,dentro de Bogotá,viviendas-por-hectarea,,2026,160.37,4863,UAECD
+Chico Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,160.07,3135,UAECD
+El Paraiso,dentro de Bogotá,viviendas-por-hectarea,,2026,159.81,834,UAECD
+Potrerillo,dentro de Bogotá,viviendas-por-hectarea,,2026,158.75,1390,UAECD
+Chuniza,dentro de Bogotá,viviendas-por-hectarea,,2026,158.5,3998,UAECD
+Villa Alcazar,dentro de Bogotá,viviendas-por-hectarea,,2026,158.45,3102,UAECD
+Lisboa,dentro de Bogotá,viviendas-por-hectarea,,2026,158.34,5291,UAECD
+Bilbao,dentro de Bogotá,viviendas-por-hectarea,,2026,158.33,4208,UAECD
+El Curubo,dentro de Bogotá,viviendas-por-hectarea,,2026,157.85,1662,UAECD
+Pardo Rubio,dentro de Bogotá,viviendas-por-hectarea,,2026,156.62,6815,UAECD
+El Nuevo Portal,dentro de Bogotá,viviendas-por-hectarea,,2026,155.96,3905,UAECD
+Chucua de la Vaca II,dentro de Bogotá,viviendas-por-hectarea,,2026,155.94,4737,UAECD
+Ciudad Hunza,dentro de Bogotá,viviendas-por-hectarea,,2026,155.67,3610,UAECD
+Villa Elisa,dentro de Bogotá,viviendas-por-hectarea,,2026,155.54,8915,UAECD
+Serranias,dentro de Bogotá,viviendas-por-hectarea,,2026,155.46,788,UAECD
+Pinos de Lombardia,dentro de Bogotá,viviendas-por-hectarea,,2026,155.45,8271,UAECD
+San Juan Bautista,dentro de Bogotá,viviendas-por-hectarea,,2026,155.06,1566,UAECD
+Escocia,dentro de Bogotá,viviendas-por-hectarea,,2026,155.03,4732,UAECD
+Jerusalen,dentro de Bogotá,viviendas-por-hectarea,,2026,154.79,2181,UAECD
+Villas de Granada,dentro de Bogotá,viviendas-por-hectarea,,2026,154.51,3801,UAECD
+Tibabita,dentro de Bogotá,viviendas-por-hectarea,,2026,154.24,8437,UAECD
+San Martin,dentro de Bogotá,viviendas-por-hectarea,,2026,153.98,890,UAECD
+Renania Urapanes,dentro de Bogotá,viviendas-por-hectarea,,2026,153.17,2613,UAECD
+Usatama,dentro de Bogotá,viviendas-por-hectarea,,2026,153.16,2085,UAECD
+El Satelite,dentro de Bogotá,viviendas-por-hectarea,,2026,153.02,1622,UAECD
+Catalina,dentro de Bogotá,viviendas-por-hectarea,,2026,152.75,5348,UAECD
+Barrancas Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,152.72,7108,UAECD
+Dindalito,dentro de Bogotá,viviendas-por-hectarea,,2026,152.02,4608,UAECD
+Los Sauces,dentro de Bogotá,viviendas-por-hectarea,,2026,151.96,2021,UAECD
+Parcela el Porvenir,dentro de Bogotá,viviendas-por-hectarea,,2026,151.04,7735,UAECD
+Salitre Suba,dentro de Bogotá,viviendas-por-hectarea,,2026,150.54,5999,UAECD
+Marandu,dentro de Bogotá,viviendas-por-hectarea,,2026,150.24,5710,UAECD
+El Portal del Brasil,dentro de Bogotá,viviendas-por-hectarea,,2026,150.21,1910,UAECD
+La Primavera I,dentro de Bogotá,viviendas-por-hectarea,,2026,150.14,1139,UAECD
+Santa Rita Sur Oriental,dentro de Bogotá,viviendas-por-hectarea,,2026,149.99,2970,UAECD
+El Progreso Usme,dentro de Bogotá,viviendas-por-hectarea,,2026,149.98,3417,UAECD
+La Paz,dentro de Bogotá,viviendas-por-hectarea,,2026,149.92,2919,UAECD
+El Rubi,dentro de Bogotá,viviendas-por-hectarea,,2026,149.68,2234,UAECD
+El Cortijo,dentro de Bogotá,viviendas-por-hectarea,,2026,149.57,12038,UAECD
+Las Nieves,dentro de Bogotá,viviendas-por-hectarea,,2026,149.46,12498,UAECD
+Florencia,dentro de Bogotá,viviendas-por-hectarea,,2026,149.39,7054,UAECD
+Veracruz,dentro de Bogotá,viviendas-por-hectarea,,2026,149.38,12760,UAECD
+Chico Norte III Sector,dentro de Bogotá,viviendas-por-hectarea,,2026,148.82,13454,UAECD
+Cedro Salazar,dentro de Bogotá,viviendas-por-hectarea,,2026,148.4,8293,UAECD
+Rincon de Galicia,dentro de Bogotá,viviendas-por-hectarea,,2026,147.98,1356,UAECD
+Gran Britalia,dentro de Bogotá,viviendas-por-hectarea,,2026,147.85,4836,UAECD
+Ciudadela el Recreo II,dentro de Bogotá,viviendas-por-hectarea,,2026,147.59,5340,UAECD
+Bolivia,dentro de Bogotá,viviendas-por-hectarea,,2026,146.96,5704,UAECD
+Pastrana,dentro de Bogotá,viviendas-por-hectarea,,2026,146.78,5193,UAECD
+Marruecos,dentro de Bogotá,viviendas-por-hectarea,,2026,146.47,5454,UAECD
+Provivienda Occidental,dentro de Bogotá,viviendas-por-hectarea,,2026,146.45,3959,UAECD
+Escocia,dentro de Bogotá,viviendas-por-hectarea,,2026,145.99,4239,UAECD
+Las Acacias,dentro de Bogotá,viviendas-por-hectarea,,2026,145.99,488,UAECD
+El Paraiso,dentro de Bogotá,viviendas-por-hectarea,,2026,145.91,1570,UAECD
+La Gaitana,dentro de Bogotá,viviendas-por-hectarea,,2026,145.67,4800,UAECD
+Los Naranjos,dentro de Bogotá,viviendas-por-hectarea,,2026,145.39,3046,UAECD
+Colseguros,dentro de Bogotá,viviendas-por-hectarea,,2026,144.28,527,UAECD
+Villa del Cerro,dentro de Bogotá,viviendas-por-hectarea,,2026,144.18,1344,UAECD
+La Esperanza Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,144.17,16031,UAECD
+Villa del Mar,dentro de Bogotá,viviendas-por-hectarea,,2026,143.97,5416,UAECD
+Ciudad de Cali,dentro de Bogotá,viviendas-por-hectarea,,2026,143.71,4716,UAECD
+Puerta del Sol,dentro de Bogotá,viviendas-por-hectarea,,2026,143.6,4287,UAECD
+Maria Cristina,dentro de Bogotá,viviendas-por-hectarea,,2026,142.56,7939,UAECD
+Altos del Poblado,dentro de Bogotá,viviendas-por-hectarea,,2026,142.1,511,UAECD
+Bella Suiza,dentro de Bogotá,viviendas-por-hectarea,,2026,142.08,9955,UAECD
+El Remanso I,dentro de Bogotá,viviendas-por-hectarea,,2026,141.85,3171,UAECD
+San Pedro,dentro de Bogotá,viviendas-por-hectarea,,2026,141.81,1362,UAECD
+Roma,dentro de Bogotá,viviendas-por-hectarea,,2026,141.64,4810,UAECD
+Bosque de Modelia,dentro de Bogotá,viviendas-por-hectarea,,2026,141.23,2555,UAECD
+San Bernardino II,dentro de Bogotá,viviendas-por-hectarea,,2026,141.01,1483,UAECD
+Catalina II,dentro de Bogotá,viviendas-por-hectarea,,2026,140.87,3441,UAECD
+La Pradera Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,140.86,10851,UAECD
+Hipotecho Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,140.73,14427,UAECD
+Bochica II,dentro de Bogotá,viviendas-por-hectarea,,2026,140.72,8673,UAECD
+Bosa Nova,dentro de Bogotá,viviendas-por-hectarea,,2026,140.63,1207,UAECD
+La Libertad,dentro de Bogotá,viviendas-por-hectarea,,2026,140.36,3193,UAECD
+La Comuna,dentro de Bogotá,viviendas-por-hectarea,,2026,139.84,2414,UAECD
+Los Tres Reyes,dentro de Bogotá,viviendas-por-hectarea,,2026,139.36,1058,UAECD
+La Pradera,dentro de Bogotá,viviendas-por-hectarea,,2026,139.25,3570,UAECD
+Villa Maria,dentro de Bogotá,viviendas-por-hectarea,,2026,139.07,3582,UAECD
+El Virrey,dentro de Bogotá,viviendas-por-hectarea,,2026,138.84,4084,UAECD
+Santa Monica,dentro de Bogotá,viviendas-por-hectarea,,2026,138.65,2325,UAECD
+Jose Antonio Galan,dentro de Bogotá,viviendas-por-hectarea,,2026,138.33,3230,UAECD
+Villa Hermosa,dentro de Bogotá,viviendas-por-hectarea,,2026,138.26,1538,UAECD
+San Felipe de Usme,dentro de Bogotá,viviendas-por-hectarea,,2026,137.41,1575,UAECD
+Callejon Santa Barbara,dentro de Bogotá,viviendas-por-hectarea,,2026,137.2,2410,UAECD
+San Antonio Urbano,dentro de Bogotá,viviendas-por-hectarea,,2026,136.95,1871,UAECD
+Arborizadora Alta  II,dentro de Bogotá,viviendas-por-hectarea,,2026,136.71,1048,UAECD
+Molinos Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,136.55,12575,UAECD
+Brasilia,dentro de Bogotá,viviendas-por-hectarea,,2026,136.48,4239,UAECD
+Bosques de San Jorge,dentro de Bogotá,viviendas-por-hectarea,,2026,136.35,3825,UAECD
+Betania,dentro de Bogotá,viviendas-por-hectarea,,2026,136.33,2332,UAECD
+Chapinero Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,136.06,7069,UAECD
+Villa del Rio,dentro de Bogotá,viviendas-por-hectarea,,2026,135.97,7111,UAECD
+Capellania,dentro de Bogotá,viviendas-por-hectarea,,2026,135.81,11400,UAECD
+Las Mercedes I,dentro de Bogotá,viviendas-por-hectarea,,2026,135.75,569,UAECD
+La Independencia,dentro de Bogotá,viviendas-por-hectarea,,2026,135.69,3550,UAECD
+Brasil,dentro de Bogotá,viviendas-por-hectarea,,2026,135.48,3965,UAECD
+Cedro Narvaez,dentro de Bogotá,viviendas-por-hectarea,,2026,135.44,5253,UAECD
+Nueva Granada Bosa,dentro de Bogotá,viviendas-por-hectarea,,2026,135.3,2890,UAECD
+Campin Occidental,dentro de Bogotá,viviendas-por-hectarea,,2026,135.21,3053,UAECD
+Llano Grande,dentro de Bogotá,viviendas-por-hectarea,,2026,135.01,1548,UAECD
+Canaveralejo,dentro de Bogotá,viviendas-por-hectarea,,2026,134.9,4494,UAECD
+Villa Maria I,dentro de Bogotá,viviendas-por-hectarea,,2026,134.1,2849,UAECD
+La Estrellita I,dentro de Bogotá,viviendas-por-hectarea,,2026,134.09,1439,UAECD
+Villa Israel,dentro de Bogotá,viviendas-por-hectarea,,2026,134.02,2352,UAECD
+Rincon Altamar,dentro de Bogotá,viviendas-por-hectarea,,2026,133.7,2839,UAECD
+Jose Joaquin Vargas,dentro de Bogotá,viviendas-por-hectarea,,2026,133.69,5585,UAECD
+Buenavista,dentro de Bogotá,viviendas-por-hectarea,,2026,133.45,2691,UAECD
+El Recuerdo,dentro de Bogotá,viviendas-por-hectarea,,2026,133.42,4408,UAECD
+El Vergel,dentro de Bogotá,viviendas-por-hectarea,,2026,133.41,2730,UAECD
+Pasadena,dentro de Bogotá,viviendas-por-hectarea,,2026,133.18,5982,UAECD
+Puerto Rico,dentro de Bogotá,viviendas-por-hectarea,,2026,132.97,3302,UAECD
+La Estancia,dentro de Bogotá,viviendas-por-hectarea,,2026,132.89,6082,UAECD
+San Bernardino Potreritos,dentro de Bogotá,viviendas-por-hectarea,,2026,132.68,2363,UAECD
+Casa Blanca Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,132.43,4432,UAECD
+El Corzo I,dentro de Bogotá,viviendas-por-hectarea,,2026,132.42,5019,UAECD
+Lucero Alto,dentro de Bogotá,viviendas-por-hectarea,,2026,132.31,2543,UAECD
+Popular Modelo,dentro de Bogotá,viviendas-por-hectarea,,2026,132.05,9065,UAECD
+Quesada,dentro de Bogotá,viviendas-por-hectarea,,2026,131.95,4485,UAECD
+Campo Hermoso,dentro de Bogotá,viviendas-por-hectarea,,2026,131.9,1137,UAECD
+Compartir,dentro de Bogotá,viviendas-por-hectarea,,2026,131.8,1801,UAECD
+Patio Bonito III,dentro de Bogotá,viviendas-por-hectarea,,2026,131.64,1800,UAECD
+Aures,dentro de Bogotá,viviendas-por-hectarea,,2026,131.15,3381,UAECD
+Santa Barbara Central,dentro de Bogotá,viviendas-por-hectarea,,2026,131.09,22037,UAECD
+El Rocio,dentro de Bogotá,viviendas-por-hectarea,,2026,130.92,3585,UAECD
+Granjas de Santa Sofia,dentro de Bogotá,viviendas-por-hectarea,,2026,130.72,2063,UAECD
+El Vervenal,dentro de Bogotá,viviendas-por-hectarea,,2026,130.42,6556,UAECD
+La Faena,dentro de Bogotá,viviendas-por-hectarea,,2026,130.1,3827,UAECD
+Valladolid,dentro de Bogotá,viviendas-por-hectarea,,2026,130.05,7593,UAECD
+Ciudad Hayuelos,dentro de Bogotá,viviendas-por-hectarea,,2026,129.96,26154,UAECD
+Paris,dentro de Bogotá,viviendas-por-hectarea,,2026,129.78,7102,UAECD
+Dintalito,dentro de Bogotá,viviendas-por-hectarea,,2026,129.59,3749,UAECD
+Aures II,dentro de Bogotá,viviendas-por-hectarea,,2026,129.26,4141,UAECD
+Barrancas,dentro de Bogotá,viviendas-por-hectarea,,2026,129.01,5724,UAECD
+Los Arrayanes II,dentro de Bogotá,viviendas-por-hectarea,,2026,128.69,892,UAECD
+San Miguel,dentro de Bogotá,viviendas-por-hectarea,,2026,128.58,3867,UAECD
+El Mochuelo,dentro de Bogotá,viviendas-por-hectarea,,2026,128.19,2398,UAECD
+Nueva Delhi,dentro de Bogotá,viviendas-por-hectarea,,2026,127.93,1296,UAECD
+Sabana Grande,dentro de Bogotá,viviendas-por-hectarea,,2026,127.76,9665,UAECD
+Jose Maria Carbonel,dentro de Bogotá,viviendas-por-hectarea,,2026,127.64,4236,UAECD
+Osorio X Urbano,dentro de Bogotá,viviendas-por-hectarea,,2026,127.43,3816,UAECD
+El Portal del Divino,dentro de Bogotá,viviendas-por-hectarea,,2026,127.27,1166,UAECD
+Marly,dentro de Bogotá,viviendas-por-hectarea,,2026,127.03,6482,UAECD
+Alfonso Lopez,dentro de Bogotá,viviendas-por-hectarea,,2026,126.97,5766,UAECD
+Sumapaz,dentro de Bogotá,viviendas-por-hectarea,,2026,126.75,2200,UAECD
+Gilmar,dentro de Bogotá,viviendas-por-hectarea,,2026,126.65,10891,UAECD
+El Penon del Cortijo,dentro de Bogotá,viviendas-por-hectarea,,2026,126.47,2245,UAECD
+Salitre Occidental,dentro de Bogotá,viviendas-por-hectarea,,2026,126.35,13750,UAECD
+Villa Mayor,dentro de Bogotá,viviendas-por-hectarea,,2026,126.27,1836,UAECD
+Portales del Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,126.19,13736,UAECD
+Las Manas,dentro de Bogotá,viviendas-por-hectarea,,2026,126.1,443,UAECD
+Chucua de la Vaca I,dentro de Bogotá,viviendas-por-hectarea,,2026,125.84,4214,UAECD
+Las Guacamayas III,dentro de Bogotá,viviendas-por-hectarea,,2026,125.37,1962,UAECD
+El Jardin,dentro de Bogotá,viviendas-por-hectarea,,2026,125.36,2327,UAECD
+Bellavista,dentro de Bogotá,viviendas-por-hectarea,,2026,125.33,2366,UAECD
+Rincon de Suba,dentro de Bogotá,viviendas-por-hectarea,,2026,125.01,2157,UAECD
+Bosa 37,dentro de Bogotá,viviendas-por-hectarea,,2026,124.91,4939,UAECD
+El Otoño,dentro de Bogotá,viviendas-por-hectarea,,2026,124.67,3703,UAECD
+La Paz Bosa,dentro de Bogotá,viviendas-por-hectarea,,2026,124.38,5835,UAECD
+Villas de Granada I,dentro de Bogotá,viviendas-por-hectarea,,2026,124.24,4365,UAECD
+Buenos Aires,dentro de Bogotá,viviendas-por-hectarea,,2026,123.84,3935,UAECD
+El Tuno,dentro de Bogotá,viviendas-por-hectarea,,2026,123.81,417,UAECD
+Comuneros,dentro de Bogotá,viviendas-por-hectarea,,2026,123.66,5571,UAECD
+San Bernardino I,dentro de Bogotá,viviendas-por-hectarea,,2026,123.49,3504,UAECD
+Granada Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,123.31,3919,UAECD
+Bella Flor,dentro de Bogotá,viviendas-por-hectarea,,2026,123.07,1258,UAECD
+Villa Amalia,dentro de Bogotá,viviendas-por-hectarea,,2026,123.01,3240,UAECD
+Verona,dentro de Bogotá,viviendas-por-hectarea,,2026,122.73,4428,UAECD
+San Antonio Noroccidental,dentro de Bogotá,viviendas-por-hectarea,,2026,122.56,12047,UAECD
+Nicolas de Federman,dentro de Bogotá,viviendas-por-hectarea,,2026,122.44,7365,UAECD
+Paraiso Quiba,dentro de Bogotá,viviendas-por-hectarea,,2026,122.36,3059,UAECD
+Gibraltar Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,122.16,2149,UAECD
+Villa Diana,dentro de Bogotá,viviendas-por-hectarea,,2026,122.16,1784,UAECD
+Antonio Jose de Sucre,dentro de Bogotá,viviendas-por-hectarea,,2026,122.01,1767,UAECD
+Usminia,dentro de Bogotá,viviendas-por-hectarea,,2026,121.86,2235,UAECD
+Ciudad Salitre Sur-Oriental,dentro de Bogotá,viviendas-por-hectarea,,2026,121.73,16220,UAECD
+Potosi,dentro de Bogotá,viviendas-por-hectarea,,2026,121.69,2916,UAECD
+Granada Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,121.37,5176,UAECD
+Puente Grande,dentro de Bogotá,viviendas-por-hectarea,,2026,120.8,5681,UAECD
+Chapinerito,dentro de Bogotá,viviendas-por-hectarea,,2026,120.72,784,UAECD
+Andes Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,120.22,4279,UAECD
+Kasandra,dentro de Bogotá,viviendas-por-hectarea,,2026,120.13,863,UAECD
+Pio Xii,dentro de Bogotá,viviendas-por-hectarea,,2026,120.07,5742,UAECD
+Antonia Santos,dentro de Bogotá,viviendas-por-hectarea,,2026,120.04,1837,UAECD
+Santa Ines Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,120,4330,UAECD
+Lisboa,dentro de Bogotá,viviendas-por-hectarea,,2026,119.96,9171,UAECD
+Las Mercedes,dentro de Bogotá,viviendas-por-hectarea,,2026,119.89,2396,UAECD
+Patio Bonito II,dentro de Bogotá,viviendas-por-hectarea,,2026,119.37,4566,UAECD
+La Cabana,dentro de Bogotá,viviendas-por-hectarea,,2026,119.31,1982,UAECD
+La Gloria Occidental,dentro de Bogotá,viviendas-por-hectarea,,2026,119.29,2369,UAECD
+Campanella,dentro de Bogotá,viviendas-por-hectarea,,2026,119.28,4882,UAECD
+Lago Gaitan,dentro de Bogotá,viviendas-por-hectarea,,2026,119.07,7287,UAECD
+Murillo Toro,dentro de Bogotá,viviendas-por-hectarea,,2026,118.8,2847,UAECD
+Las Flores,dentro de Bogotá,viviendas-por-hectarea,,2026,118.75,8035,UAECD
+Santa Librada Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,118.71,3638,UAECD
+Las Margaritas,dentro de Bogotá,viviendas-por-hectarea,,2026,118.36,8327,UAECD
+San Cayetano,dentro de Bogotá,viviendas-por-hectarea,,2026,118.33,4846,UAECD
+El Nuevo Portal II,dentro de Bogotá,viviendas-por-hectarea,,2026,118.14,1050,UAECD
+Tundama,dentro de Bogotá,viviendas-por-hectarea,,2026,118.1,626,UAECD
+Tunal Oriental,dentro de Bogotá,viviendas-por-hectarea,,2026,118.08,10154,UAECD
+Casa Blanca Suba I,dentro de Bogotá,viviendas-por-hectarea,,2026,117.86,1030,UAECD
+Batan,dentro de Bogotá,viviendas-por-hectarea,,2026,117.78,14420,UAECD
+San Pedro,dentro de Bogotá,viviendas-por-hectarea,,2026,117.73,2538,UAECD
+Chapinero Occidental,dentro de Bogotá,viviendas-por-hectarea,,2026,117.49,5053,UAECD
+Los Alamos,dentro de Bogotá,viviendas-por-hectarea,,2026,117.3,4021,UAECD
+Narino Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,117.19,3181,UAECD
+Remanso Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,116.8,3649,UAECD
+San Rafael,dentro de Bogotá,viviendas-por-hectarea,,2026,116.75,1223,UAECD
+San Jose del Prado,dentro de Bogotá,viviendas-por-hectarea,,2026,116.71,14098,UAECD
+La Gloria Oriental,dentro de Bogotá,viviendas-por-hectarea,,2026,116.64,4267,UAECD
+Bello Horizonte,dentro de Bogotá,viviendas-por-hectarea,,2026,116.51,3676,UAECD
+Prado Pinzon,dentro de Bogotá,viviendas-por-hectarea,,2026,116.41,9371,UAECD
+Juan Jose Rondon,dentro de Bogotá,viviendas-por-hectarea,,2026,116.33,2082,UAECD
+Serranias I,dentro de Bogotá,viviendas-por-hectarea,,2026,116.11,1856,UAECD
+Lago de Suba,dentro de Bogotá,viviendas-por-hectarea,,2026,116,3295,UAECD
+Villa Gladys,dentro de Bogotá,viviendas-por-hectarea,,2026,115.62,3996,UAECD
+Millan,dentro de Bogotá,viviendas-por-hectarea,,2026,115.46,1733,UAECD
+El Bosque Central I,dentro de Bogotá,viviendas-por-hectarea,,2026,115.36,423,UAECD
+Santa Librada,dentro de Bogotá,viviendas-por-hectarea,,2026,115.22,3547,UAECD
+La Asuncion,dentro de Bogotá,viviendas-por-hectarea,,2026,115.13,4005,UAECD
+Puente Largo,dentro de Bogotá,viviendas-por-hectarea,,2026,114.92,10813,UAECD
+Santa Cecilia,dentro de Bogotá,viviendas-por-hectarea,,2026,114.68,1992,UAECD
+Vision de Oriente,dentro de Bogotá,viviendas-por-hectarea,,2026,114.21,1451,UAECD
+Monteblanco,dentro de Bogotá,viviendas-por-hectarea,,2026,114.19,4763,UAECD
+Mirandela,dentro de Bogotá,viviendas-por-hectarea,,2026,114.14,18015,UAECD
+Paulo VI,dentro de Bogotá,viviendas-por-hectarea,,2026,114.11,4202,UAECD
+Madelena,dentro de Bogotá,viviendas-por-hectarea,,2026,113.8,5914,UAECD
+El Chico,dentro de Bogotá,viviendas-por-hectarea,,2026,113.26,13713,UAECD
+Antiguo Country,dentro de Bogotá,viviendas-por-hectarea,,2026,113.24,7968,UAECD
+Engativa Zona Urbana,dentro de Bogotá,viviendas-por-hectarea,,2026,112.86,5192,UAECD
+Paso Ancho,dentro de Bogotá,viviendas-por-hectarea,,2026,112.85,2912,UAECD
+Dindalito,dentro de Bogotá,viviendas-por-hectarea,,2026,112.78,1857,UAECD
+La Libertad,dentro de Bogotá,viviendas-por-hectarea,,2026,112.67,1719,UAECD
+Nuevo San Andres,dentro de Bogotá,viviendas-por-hectarea,,2026,112.51,1281,UAECD
+Santander,dentro de Bogotá,viviendas-por-hectarea,,2026,112.49,3308,UAECD
+Banco Central,dentro de Bogotá,viviendas-por-hectarea,,2026,112.48,2471,UAECD
+Timiza C,dentro de Bogotá,viviendas-por-hectarea,,2026,112.41,2359,UAECD
+Quiroga I,dentro de Bogotá,viviendas-por-hectarea,,2026,112.21,1891,UAECD
+Quirigua I,dentro de Bogotá,viviendas-por-hectarea,,2026,112.21,1564,UAECD
+El Rincon Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,111.76,4173,UAECD
+El Bosque,dentro de Bogotá,viviendas-por-hectarea,,2026,111.74,560,UAECD
+Vitelma,dentro de Bogotá,viviendas-por-hectarea,,2026,111.71,2488,UAECD
+San Patricio,dentro de Bogotá,viviendas-por-hectarea,,2026,111.51,16169,UAECD
+San Jose Sur Oriental,dentro de Bogotá,viviendas-por-hectarea,,2026,111.35,2110,UAECD
+Granjas San Pablo,dentro de Bogotá,viviendas-por-hectarea,,2026,111.34,4742,UAECD
+Atlanta,dentro de Bogotá,viviendas-por-hectarea,,2026,111.07,5695,UAECD
+Santa Barbara Oriental,dentro de Bogotá,viviendas-por-hectarea,,2026,111.06,6151,UAECD
+La Chucua,dentro de Bogotá,viviendas-por-hectarea,,2026,111,3746,UAECD
+Arborizadora Alta,dentro de Bogotá,viviendas-por-hectarea,,2026,110.57,1548,UAECD
+El Contador,dentro de Bogotá,viviendas-por-hectarea,,2026,110.46,6442,UAECD
+San Vicente,dentro de Bogotá,viviendas-por-hectarea,,2026,110.36,2480,UAECD
+Porvenir,dentro de Bogotá,viviendas-por-hectarea,,2026,110.36,9804,UAECD
+Santa Bibiana,dentro de Bogotá,viviendas-por-hectarea,,2026,110.34,14083,UAECD
+Bosa Nova el Porvenir,dentro de Bogotá,viviendas-por-hectarea,,2026,109.93,2102,UAECD
+Villa Gloria,dentro de Bogotá,viviendas-por-hectarea,,2026,109.89,1873,UAECD
+San Jose de Usaquen,dentro de Bogotá,viviendas-por-hectarea,,2026,109.83,10246,UAECD
+Villemar,dentro de Bogotá,viviendas-por-hectarea,,2026,109.41,6250,UAECD
+Alqueria la Fragua Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,109.17,3289,UAECD
+Gran Britalia I,dentro de Bogotá,viviendas-por-hectarea,,2026,109.02,5518,UAECD
+La Estacion Bosa,dentro de Bogotá,viviendas-por-hectarea,,2026,109.01,3529,UAECD
+San Vicente Ferrer,dentro de Bogotá,viviendas-por-hectarea,,2026,108.8,5717,UAECD
+San Diego-Bosa,dentro de Bogotá,viviendas-por-hectarea,,2026,108.78,6105,UAECD
+Arborizadora Alta I,dentro de Bogotá,viviendas-por-hectarea,,2026,108.69,1129,UAECD
+Sierra Morena II,dentro de Bogotá,viviendas-por-hectarea,,2026,108.56,1025,UAECD
+Santa Barbara Occidental,dentro de Bogotá,viviendas-por-hectarea,,2026,108.52,21558,UAECD
+Las Brisas,dentro de Bogotá,viviendas-por-hectarea,,2026,108.01,3465,UAECD
+El Encanto,dentro de Bogotá,viviendas-por-hectarea,,2026,107.54,4147,UAECD
+Iberia,dentro de Bogotá,viviendas-por-hectarea,,2026,107.42,10456,UAECD
+El Rocio Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,107.39,1056,UAECD
+Hipotecho Occidental,dentro de Bogotá,viviendas-por-hectarea,,2026,107.37,12358,UAECD
+Quiroga,dentro de Bogotá,viviendas-por-hectarea,,2026,106.92,1886,UAECD
+Arborizadora Alta,dentro de Bogotá,viviendas-por-hectarea,,2026,106.85,1441,UAECD
+Horizontes Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,106.82,6311,UAECD
+Atahualpa,dentro de Bogotá,viviendas-por-hectarea,,2026,106.39,851,UAECD
+La Torre,dentro de Bogotá,viviendas-por-hectarea,,2026,106.33,577,UAECD
+Juan Pablo II,dentro de Bogotá,viviendas-por-hectarea,,2026,105.78,2734,UAECD
+Patio Bonito,dentro de Bogotá,viviendas-por-hectarea,,2026,105.73,5490,UAECD
+San Agustin,dentro de Bogotá,viviendas-por-hectarea,,2026,105.69,3723,UAECD
+Atenas,dentro de Bogotá,viviendas-por-hectarea,,2026,105.64,4638,UAECD
+La Granja Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,105.63,6188,UAECD
+Bellavista Lucero Alto,dentro de Bogotá,viviendas-por-hectarea,,2026,105.39,2027,UAECD
+Centenario,dentro de Bogotá,viviendas-por-hectarea,,2026,105.33,1616,UAECD
+Santa Teresita,dentro de Bogotá,viviendas-por-hectarea,,2026,105.27,2324,UAECD
+Los Rosales,dentro de Bogotá,viviendas-por-hectarea,,2026,105.25,7420,UAECD
+El Guavio,dentro de Bogotá,viviendas-por-hectarea,,2026,105.16,987,UAECD
+Gran Granada,dentro de Bogotá,viviendas-por-hectarea,,2026,104.76,1761,UAECD
+Ospina Perez Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,104.71,1780,UAECD
+Cantagallo,dentro de Bogotá,viviendas-por-hectarea,,2026,104.46,19693,UAECD
+Gran Colombiano,dentro de Bogotá,viviendas-por-hectarea,,2026,104.17,5315,UAECD
+San Victorino,dentro de Bogotá,viviendas-por-hectarea,,2026,103.98,4537,UAECD
+Gran Yomasa,dentro de Bogotá,viviendas-por-hectarea,,2026,103.91,3759,UAECD
+Andalucia II,dentro de Bogotá,viviendas-por-hectarea,,2026,103.88,2946,UAECD
+Marsella,dentro de Bogotá,viviendas-por-hectarea,,2026,103.86,9170,UAECD
+Samore,dentro de Bogotá,viviendas-por-hectarea,,2026,103.63,3918,UAECD
+Bellavista,dentro de Bogotá,viviendas-por-hectarea,,2026,103.26,7915,UAECD
+El Carmen Fontibon,dentro de Bogotá,viviendas-por-hectarea,,2026,103.16,7437,UAECD
+Tairona,dentro de Bogotá,viviendas-por-hectarea,,2026,103.05,580,UAECD
+Paris Gaitan,dentro de Bogotá,viviendas-por-hectarea,,2026,103,5107,UAECD
+Lech Walesa,dentro de Bogotá,viviendas-por-hectarea,,2026,102.69,2323,UAECD
+Puerta Al Llano de Usme,dentro de Bogotá,viviendas-por-hectarea,,2026,102.59,2411,UAECD
+San Luis,dentro de Bogotá,viviendas-por-hectarea,,2026,102.37,5548,UAECD
+Santa Matilde,dentro de Bogotá,viviendas-por-hectarea,,2026,102.2,1844,UAECD
+Charles de Gaulle,dentro de Bogotá,viviendas-por-hectarea,,2026,102.11,308,UAECD
+Simon Bolivar,dentro de Bogotá,viviendas-por-hectarea,,2026,101.54,3091,UAECD
+Juan Jose Rondon I,dentro de Bogotá,viviendas-por-hectarea,,2026,100.91,827,UAECD
+Tintalito,dentro de Bogotá,viviendas-por-hectarea,,2026,100.87,1430,UAECD
+La Orquidea de Usme,dentro de Bogotá,viviendas-por-hectarea,,2026,100.69,591,UAECD
+San Gabriel Norte II,dentro de Bogotá,viviendas-por-hectarea,,2026,100.62,1787,UAECD
+San Antonio Engativa,dentro de Bogotá,viviendas-por-hectarea,,2026,100.57,4162,UAECD
+Olarte,dentro de Bogotá,viviendas-por-hectarea,,2026,100.41,5386,UAECD
+La Liberia,dentro de Bogotá,viviendas-por-hectarea,,2026,100.09,7777,UAECD
+San Pablo Bosa,dentro de Bogotá,viviendas-por-hectarea,,2026,100.02,4749,UAECD
+Santa Ines Sur II,dentro de Bogotá,viviendas-por-hectarea,,2026,99.97,1957,UAECD
+La Andrea,dentro de Bogotá,viviendas-por-hectarea,,2026,99.94,6413,UAECD
+San Javier,dentro de Bogotá,viviendas-por-hectarea,,2026,99.83,552,UAECD
+Bellavista Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,99.81,1592,UAECD
+Monaco,dentro de Bogotá,viviendas-por-hectarea,,2026,99.63,13923,UAECD
+La Resurreccion I,dentro de Bogotá,viviendas-por-hectarea,,2026,99.43,949,UAECD
+El Pinar,dentro de Bogotá,viviendas-por-hectarea,,2026,99.34,1923,UAECD
+Los Angeles,dentro de Bogotá,viviendas-por-hectarea,,2026,98.81,4844,UAECD
+Cordoba,dentro de Bogotá,viviendas-por-hectarea,,2026,98.56,1867,UAECD
+Ismael Perdomo,dentro de Bogotá,viviendas-por-hectarea,,2026,98.33,1040,UAECD
+Villa Carmenza,dentro de Bogotá,viviendas-por-hectarea,,2026,97.75,2016,UAECD
+Quiroga Central,dentro de Bogotá,viviendas-por-hectarea,,2026,97.65,2650,UAECD
+Ferrocaja Fontibon,dentro de Bogotá,viviendas-por-hectarea,,2026,97.64,14016,UAECD
+Fatima,dentro de Bogotá,viviendas-por-hectarea,,2026,97.49,4832,UAECD
+Monte Carlo,dentro de Bogotá,viviendas-por-hectarea,,2026,97.19,591,UAECD
+Gustavo Restrepo,dentro de Bogotá,viviendas-por-hectarea,,2026,97.02,5372,UAECD
+San Pablo Jerico,dentro de Bogotá,viviendas-por-hectarea,,2026,96.97,8350,UAECD
+El Carmen,dentro de Bogotá,viviendas-por-hectarea,,2026,96.95,3062,UAECD
+Modelia Occidental,dentro de Bogotá,viviendas-por-hectarea,,2026,96.88,7179,UAECD
+Girardot,dentro de Bogotá,viviendas-por-hectarea,,2026,96.83,1168,UAECD
+Interindustrial,dentro de Bogotá,viviendas-por-hectarea,,2026,96.71,2650,UAECD
+Tabora,dentro de Bogotá,viviendas-por-hectarea,,2026,96.51,3645,UAECD
+Los Libertadores,dentro de Bogotá,viviendas-por-hectarea,,2026,96.45,3110,UAECD
+El Minuto de Maria,dentro de Bogotá,viviendas-por-hectarea,,2026,96.42,1511,UAECD
+Dona Liliana,dentro de Bogotá,viviendas-por-hectarea,,2026,96.3,794,UAECD
+Autopista Muzu,dentro de Bogotá,viviendas-por-hectarea,,2026,96.19,4122,UAECD
+Puente Colorado,dentro de Bogotá,viviendas-por-hectarea,,2026,96.07,485,UAECD
+La Soledad Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,95.99,2948,UAECD
+Estrella del Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,95.98,2828,UAECD
+Caracoli,dentro de Bogotá,viviendas-por-hectarea,,2026,95.89,2723,UAECD
+Modelia,dentro de Bogotá,viviendas-por-hectarea,,2026,95.71,5583,UAECD
+Autopista Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,95.67,3292,UAECD
+El Nogal,dentro de Bogotá,viviendas-por-hectarea,,2026,95.41,6214,UAECD
+La Esperanza Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,95.31,2277,UAECD
+Estrella del Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,95.05,5712,UAECD
+Metropolis,dentro de Bogotá,viviendas-por-hectarea,,2026,94.92,3526,UAECD
+Las Acacias,dentro de Bogotá,viviendas-por-hectarea,,2026,94.53,6113,UAECD
+Altamira,dentro de Bogotá,viviendas-por-hectarea,,2026,94.48,3750,UAECD
+Castilla,dentro de Bogotá,viviendas-por-hectarea,,2026,94.47,5656,UAECD
+Libertador,dentro de Bogotá,viviendas-por-hectarea,,2026,94.41,3797,UAECD
+La Campina,dentro de Bogotá,viviendas-por-hectarea,,2026,94.37,4336,UAECD
+Santa Teresa,dentro de Bogotá,viviendas-por-hectarea,,2026,94.3,9844,UAECD
+Ramirez,dentro de Bogotá,viviendas-por-hectarea,,2026,94.02,2386,UAECD
+San Fernando Occidental,dentro de Bogotá,viviendas-por-hectarea,,2026,93.9,4522,UAECD
+Lucero del Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,93.82,4438,UAECD
+Nueva Gloria,dentro de Bogotá,viviendas-por-hectarea,,2026,93.81,1593,UAECD
+San Joaquin,dentro de Bogotá,viviendas-por-hectarea,,2026,93.79,3444,UAECD
+Cedritos del Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,93.78,1524,UAECD
+Juan Rey (la Paz),dentro de Bogotá,viviendas-por-hectarea,,2026,93.75,4616,UAECD
+San Blas,dentro de Bogotá,viviendas-por-hectarea,,2026,93.74,1551,UAECD
+Alcala,dentro de Bogotá,viviendas-por-hectarea,,2026,93.64,3403,UAECD
+Belen Fontibon,dentro de Bogotá,viviendas-por-hectarea,,2026,93.52,5052,UAECD
+Aguas Claras I,dentro de Bogotá,viviendas-por-hectarea,,2026,93.46,1207,UAECD
+Villa Alsacia II,dentro de Bogotá,viviendas-por-hectarea,,2026,93.38,2731,UAECD
+La Picota Oriental,dentro de Bogotá,viviendas-por-hectarea,,2026,93.24,2067,UAECD
+Galan,dentro de Bogotá,viviendas-por-hectarea,,2026,92.63,7486,UAECD
+Ciudad Kennedy Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,92.53,6410,UAECD
+El Chanco I,dentro de Bogotá,viviendas-por-hectarea,,2026,92.49,11769,UAECD
+Palermo,dentro de Bogotá,viviendas-por-hectarea,,2026,92.47,4508,UAECD
+El Poa,dentro de Bogotá,viviendas-por-hectarea,,2026,92.38,5824,UAECD
+Los Alpes,dentro de Bogotá,viviendas-por-hectarea,,2026,92.16,3081,UAECD
+Lagunitas Urbano,dentro de Bogotá,viviendas-por-hectarea,,2026,92.13,2085,UAECD
+Ciudad Berna,dentro de Bogotá,viviendas-por-hectarea,,2026,92.1,2240,UAECD
+Ronda,dentro de Bogotá,viviendas-por-hectarea,,2026,92.05,2834,UAECD
+Calvo Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,92.02,1184,UAECD
+Mexico,dentro de Bogotá,viviendas-por-hectarea,,2026,91.98,1595,UAECD
+San Rafael,dentro de Bogotá,viviendas-por-hectarea,,2026,91.67,3271,UAECD
+Bochica,dentro de Bogotá,viviendas-por-hectarea,,2026,91.59,1810,UAECD
+Molinos del Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,91.42,4334,UAECD
+Las Lomas,dentro de Bogotá,viviendas-por-hectarea,,2026,91,2346,UAECD
+Ttes de Colombia,dentro de Bogotá,viviendas-por-hectarea,,2026,90.81,1651,UAECD
+Nueva York,dentro de Bogotá,viviendas-por-hectarea,,2026,90.81,1075,UAECD
+Sotavento,dentro de Bogotá,viviendas-por-hectarea,,2026,90.55,2429,UAECD
+Atenas,dentro de Bogotá,viviendas-por-hectarea,,2026,90.5,1942,UAECD
+Arboleda Santa Teresita,dentro de Bogotá,viviendas-por-hectarea,,2026,90.46,1034,UAECD
+Ciudad Jardin Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,90.29,7029,UAECD
+Juan Rey Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,90.28,2220,UAECD
+Maria Paz,dentro de Bogotá,viviendas-por-hectarea,,2026,90.14,5143,UAECD
+La Riviera,dentro de Bogotá,viviendas-por-hectarea,,2026,90.03,3509,UAECD
+Chico Norte II Sector,dentro de Bogotá,viviendas-por-hectarea,,2026,90.01,13533,UAECD
+Eduardo Santos,dentro de Bogotá,viviendas-por-hectarea,,2026,89.76,5428,UAECD
+Primavera,dentro de Bogotá,viviendas-por-hectarea,,2026,89.66,2007,UAECD
+Los Cerezos,dentro de Bogotá,viviendas-por-hectarea,,2026,89.62,4514,UAECD
+Normandia Occidental,dentro de Bogotá,viviendas-por-hectarea,,2026,89.6,6823,UAECD
+Canada O Guira,dentro de Bogotá,viviendas-por-hectarea,,2026,89.44,2243,UAECD
+Ospina Perez,dentro de Bogotá,viviendas-por-hectarea,,2026,89.25,1288,UAECD
+Jorge Uribe Botero,dentro de Bogotá,viviendas-por-hectarea,,2026,89.06,2409,UAECD
+Palermo Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,88.88,1691,UAECD
+Sagrado Corazon,dentro de Bogotá,viviendas-por-hectarea,,2026,88.44,3468,UAECD
+La Camelia,dentro de Bogotá,viviendas-por-hectarea,,2026,88.38,2203,UAECD
+La Giralda,dentro de Bogotá,viviendas-por-hectarea,,2026,88.34,3147,UAECD
+Las Acacias,dentro de Bogotá,viviendas-por-hectarea,,2026,88.33,3123,UAECD
+Las Dos Avenidas,dentro de Bogotá,viviendas-por-hectarea,,2026,88.15,4418,UAECD
+Chico Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,88.15,20020,UAECD
+Sevilla,dentro de Bogotá,viviendas-por-hectarea,,2026,87.97,692,UAECD
+San Francisco,dentro de Bogotá,viviendas-por-hectarea,,2026,87.97,4643,UAECD
+San Martin Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,87.95,3810,UAECD
+El Rincon,dentro de Bogotá,viviendas-por-hectarea,,2026,87.95,4373,UAECD
+Ingles,dentro de Bogotá,viviendas-por-hectarea,,2026,87.87,5586,UAECD
+El Refugio I,dentro de Bogotá,viviendas-por-hectarea,,2026,87.66,902,UAECD
+Villa Emma,dentro de Bogotá,viviendas-por-hectarea,,2026,87.64,1110,UAECD
+El Real,dentro de Bogotá,viviendas-por-hectarea,,2026,87.51,3065,UAECD
+Barcelona,dentro de Bogotá,viviendas-por-hectarea,,2026,87.14,1776,UAECD
+Versalles Fontibon,dentro de Bogotá,viviendas-por-hectarea,,2026,86.96,5919,UAECD
+Charala,dentro de Bogotá,viviendas-por-hectarea,,2026,86.75,1973,UAECD
+Boita,dentro de Bogotá,viviendas-por-hectarea,,2026,86.62,2184,UAECD
+El Refugio,dentro de Bogotá,viviendas-por-hectarea,,2026,86.3,3390,UAECD
+Bolivia,dentro de Bogotá,viviendas-por-hectarea,,2026,86.21,2951,UAECD
+La Alameda,dentro de Bogotá,viviendas-por-hectarea,,2026,85.87,1926,UAECD
+Florida Blanca,dentro de Bogotá,viviendas-por-hectarea,,2026,85.83,6404,UAECD
+Santa Viviana,dentro de Bogotá,viviendas-por-hectarea,,2026,85.81,3211,UAECD
+Los Tres Reyes I,dentro de Bogotá,viviendas-por-hectarea,,2026,85.62,1077,UAECD
+San Pedro de los Robles,dentro de Bogotá,viviendas-por-hectarea,,2026,85.61,485,UAECD
+El Laurel,dentro de Bogotá,viviendas-por-hectarea,,2026,85.51,2225,UAECD
+Armenia,dentro de Bogotá,viviendas-por-hectarea,,2026,85.33,1587,UAECD
+Danubio II,dentro de Bogotá,viviendas-por-hectarea,,2026,85.14,947,UAECD
+La Estradita,dentro de Bogotá,viviendas-por-hectarea,,2026,84.72,2083,UAECD
+El Retazo,dentro de Bogotá,viviendas-por-hectarea,,2026,84.46,5159,UAECD
+Las Guacamayas I,dentro de Bogotá,viviendas-por-hectarea,,2026,84.38,1877,UAECD
+San Bernardino Xix,dentro de Bogotá,viviendas-por-hectarea,,2026,84.23,6332,UAECD
+Centro Usme Urbano,dentro de Bogotá,viviendas-por-hectarea,,2026,84.17,7018,UAECD
+Quiba I,dentro de Bogotá,viviendas-por-hectarea,,2026,83.69,1661,UAECD
+Veraguas,dentro de Bogotá,viviendas-por-hectarea,,2026,83.64,2171,UAECD
+Caracas,dentro de Bogotá,viviendas-por-hectarea,,2026,83.45,622,UAECD
+Belen,dentro de Bogotá,viviendas-por-hectarea,,2026,83.33,977,UAECD
+Tejar,dentro de Bogotá,viviendas-por-hectarea,,2026,83.26,2182,UAECD
+Alaska,dentro de Bogotá,viviendas-por-hectarea,,2026,83.22,413,UAECD
+Prado Veraniego Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,83.17,11752,UAECD
+Santa Helenita,dentro de Bogotá,viviendas-por-hectarea,,2026,82.89,6101,UAECD
+Chucua de la Vaca III,dentro de Bogotá,viviendas-por-hectarea,,2026,82.86,1571,UAECD
+Alqueria la Fragua,dentro de Bogotá,viviendas-por-hectarea,,2026,82.81,2729,UAECD
+Acevedo Tejada,dentro de Bogotá,viviendas-por-hectarea,,2026,82.78,1559,UAECD
+Timiza,dentro de Bogotá,viviendas-por-hectarea,,2026,82.51,2607,UAECD
+Santa Isabel,dentro de Bogotá,viviendas-por-hectarea,,2026,82.43,2972,UAECD
+Autopista Medellin,dentro de Bogotá,viviendas-por-hectarea,,2026,82.15,1949,UAECD
+Montebello,dentro de Bogotá,viviendas-por-hectarea,,2026,81.96,1389,UAECD
+La Victoria,dentro de Bogotá,viviendas-por-hectarea,,2026,81.95,3739,UAECD
+Santa Barbara,dentro de Bogotá,viviendas-por-hectarea,,2026,81.95,4682,UAECD
+San Eusebio,dentro de Bogotá,viviendas-por-hectarea,,2026,81.85,5517,UAECD
+Vergel Occidental,dentro de Bogotá,viviendas-por-hectarea,,2026,81.79,5608,UAECD
+La Soledad,dentro de Bogotá,viviendas-por-hectarea,,2026,81.75,5456,UAECD
+El Paraiso Bosa,dentro de Bogotá,viviendas-por-hectarea,,2026,81.71,1119,UAECD
+Colon,dentro de Bogotá,viviendas-por-hectarea,,2026,81.57,2971,UAECD
+El Minuto de Dios,dentro de Bogotá,viviendas-por-hectarea,,2026,81.57,5027,UAECD
+El Cedro,dentro de Bogotá,viviendas-por-hectarea,,2026,81.57,3140,UAECD
+Estoril,dentro de Bogotá,viviendas-por-hectarea,,2026,81.49,6707,UAECD
+Quirigua II,dentro de Bogotá,viviendas-por-hectarea,,2026,81.09,1755,UAECD
+Potosi,dentro de Bogotá,viviendas-por-hectarea,,2026,81.08,9962,UAECD
+Marco Fidel Suarez,dentro de Bogotá,viviendas-por-hectarea,,2026,81.04,3415,UAECD
+Abraham Lincoln,dentro de Bogotá,viviendas-por-hectarea,,2026,80.8,1872,UAECD
+Emaus,dentro de Bogotá,viviendas-por-hectarea,,2026,80.65,3252,UAECD
+Bravo Paez,dentro de Bogotá,viviendas-por-hectarea,,2026,80.47,2307,UAECD
+Jorge Gaitan Cortes,dentro de Bogotá,viviendas-por-hectarea,,2026,80.4,3308,UAECD
+Montes,dentro de Bogotá,viviendas-por-hectarea,,2026,80.23,3167,UAECD
+Provivienda Occidental,dentro de Bogotá,viviendas-por-hectarea,,2026,80.1,10947,UAECD
+La Granja,dentro de Bogotá,viviendas-por-hectarea,,2026,79.93,4975,UAECD
+La Cabana,dentro de Bogotá,viviendas-por-hectarea,,2026,79.68,3254,UAECD
+San Luis,dentro de Bogotá,viviendas-por-hectarea,,2026,79.36,2360,UAECD
+Ciudad Kennedy,dentro de Bogotá,viviendas-por-hectarea,,2026,79.3,4165,UAECD
+Autopista Muzu Oriental,dentro de Bogotá,viviendas-por-hectarea,,2026,79.22,2579,UAECD
+Gualoche,dentro de Bogotá,viviendas-por-hectarea,,2026,79.16,4234,UAECD
+Prado Veraniego Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,79.08,9744,UAECD
+El Refugio,dentro de Bogotá,viviendas-por-hectarea,,2026,78.2,4155,UAECD
+La Calleja,dentro de Bogotá,viviendas-por-hectarea,,2026,78.17,15436,UAECD
+Santa Isabel Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,77.95,2765,UAECD
+La Cabrera,dentro de Bogotá,viviendas-por-hectarea,,2026,77.72,5762,UAECD
+Quiba,dentro de Bogotá,viviendas-por-hectarea,,2026,77.6,1876,UAECD
+El Uval II,dentro de Bogotá,viviendas-por-hectarea,,2026,77.35,4776,UAECD
+Santa Maria,dentro de Bogotá,viviendas-por-hectarea,,2026,77.32,4992,UAECD
+San Rafael Usme,dentro de Bogotá,viviendas-por-hectarea,,2026,77.25,1305,UAECD
+Nuevo Muzu,dentro de Bogotá,viviendas-por-hectarea,,2026,77.2,3633,UAECD
+Santa Rosa,dentro de Bogotá,viviendas-por-hectarea,,2026,76.78,15062,UAECD
+Bolonia,dentro de Bogotá,viviendas-por-hectarea,,2026,76.76,1066,UAECD
+La Pampa,dentro de Bogotá,viviendas-por-hectarea,,2026,76.66,1012,UAECD
+Class,dentro de Bogotá,viviendas-por-hectarea,,2026,76.63,3061,UAECD
+San Cristobal Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,76.58,5881,UAECD
+La Camelia II,dentro de Bogotá,viviendas-por-hectarea,,2026,76.29,716,UAECD
+La Estrada,dentro de Bogotá,viviendas-por-hectarea,,2026,76.05,6541,UAECD
+La Cabana Fontibon,dentro de Bogotá,viviendas-por-hectarea,,2026,75.91,4097,UAECD
+Ingemar,dentro de Bogotá,viviendas-por-hectarea,,2026,75.77,1706,UAECD
+Ciudad Jardin Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,75.69,4890,UAECD
+San Antonio Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,75.56,2192,UAECD
+La Carolina de Suba,dentro de Bogotá,viviendas-por-hectarea,,2026,75.54,1243,UAECD
+Ramajal,dentro de Bogotá,viviendas-por-hectarea,,2026,75.48,959,UAECD
+Ciudad Kennedy Central,dentro de Bogotá,viviendas-por-hectarea,,2026,75.2,4607,UAECD
+Normandia,dentro de Bogotá,viviendas-por-hectarea,,2026,75.17,4498,UAECD
+Desarrollo Brazuelos I,dentro de Bogotá,viviendas-por-hectarea,,2026,75.04,2085,UAECD
+Julio Florez,dentro de Bogotá,viviendas-por-hectarea,,2026,74.86,8759,UAECD
+Restrepo Occidental,dentro de Bogotá,viviendas-por-hectarea,,2026,74.77,9180,UAECD
+Ciudad Kennedy Occidental,dentro de Bogotá,viviendas-por-hectarea,,2026,74.45,3457,UAECD
+Hospital San Carlos,dentro de Bogotá,viviendas-por-hectarea,,2026,74.25,4426,UAECD
+La Esperanza de Usme,dentro de Bogotá,viviendas-por-hectarea,,2026,74.15,2064,UAECD
+Tibaque Urbano,dentro de Bogotá,viviendas-por-hectarea,,2026,73.99,389,UAECD
+Quirigua Oriental,dentro de Bogotá,viviendas-por-hectarea,,2026,73.86,2313,UAECD
+Casa de Teja,dentro de Bogotá,viviendas-por-hectarea,,2026,73.73,1821,UAECD
+Altos de Chozica,dentro de Bogotá,viviendas-por-hectarea,,2026,73.71,6039,UAECD
+Venecia Occidental,dentro de Bogotá,viviendas-por-hectarea,,2026,73.49,3052,UAECD
+Claret,dentro de Bogotá,viviendas-por-hectarea,,2026,73.46,4275,UAECD
+Bonanza,dentro de Bogotá,viviendas-por-hectarea,,2026,73,5152,UAECD
+Verbenal San Antonio,dentro de Bogotá,viviendas-por-hectarea,,2026,72.93,4846,UAECD
+San Isidro,dentro de Bogotá,viviendas-por-hectarea,,2026,72.49,1120,UAECD
+El Mirador de la Estancia,dentro de Bogotá,viviendas-por-hectarea,,2026,72.39,679,UAECD
+El Progreso,dentro de Bogotá,viviendas-por-hectarea,,2026,72.38,3404,UAECD
+Villas el Diamante,dentro de Bogotá,viviendas-por-hectarea,,2026,72.29,750,UAECD
+San Gabriel Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,71.92,5772,UAECD
+Provivienda Oriental,dentro de Bogotá,viviendas-por-hectarea,,2026,71.67,8185,UAECD
+Santa Ana Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,71.58,1379,UAECD
+Velodromo,dentro de Bogotá,viviendas-por-hectarea,,2026,71.51,3224,UAECD
+Quiba Urbano,dentro de Bogotá,viviendas-por-hectarea,,2026,71.35,570,UAECD
+Los Alpes Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,71.2,954,UAECD
+Boyaca,dentro de Bogotá,viviendas-por-hectarea,,2026,70.97,7393,UAECD
+San Ignacio,dentro de Bogotá,viviendas-por-hectarea,,2026,70.52,6437,UAECD
+Galerias,dentro de Bogotá,viviendas-por-hectarea,,2026,70.52,3214,UAECD
+Remanso,dentro de Bogotá,viviendas-por-hectarea,,2026,70.48,3726,UAECD
+Bellavista Occidental,dentro de Bogotá,viviendas-por-hectarea,,2026,70.43,3244,UAECD
+Santiago Perez,dentro de Bogotá,viviendas-por-hectarea,,2026,70.3,1477,UAECD
+Ciudad Kennedy Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,70.3,4117,UAECD
+Ciudad Kennedy Oriental,dentro de Bogotá,viviendas-por-hectarea,,2026,69.95,5575,UAECD
+San Francisco,dentro de Bogotá,viviendas-por-hectarea,,2026,69.91,3469,UAECD
+La Carolina,dentro de Bogotá,viviendas-por-hectarea,,2026,69.11,8794,UAECD
+Arborizadora Baja,dentro de Bogotá,viviendas-por-hectarea,,2026,68.98,3416,UAECD
+El Liston,dentro de Bogotá,viviendas-por-hectarea,,2026,68.51,4763,UAECD
+Hipotecho,dentro de Bogotá,viviendas-por-hectarea,,2026,68.42,4797,UAECD
+Lourdes,dentro de Bogotá,viviendas-por-hectarea,,2026,68.4,1345,UAECD
+La Requilina,dentro de Bogotá,viviendas-por-hectarea,,2026,68.4,444,UAECD
+El Madrigal,dentro de Bogotá,viviendas-por-hectarea,,2026,68.1,2563,UAECD
+Montevideo,dentro de Bogotá,viviendas-por-hectarea,,2026,68.03,6131,UAECD
+Argelia II,dentro de Bogotá,viviendas-por-hectarea,,2026,67.98,815,UAECD
+Sosiego Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,67.86,2993,UAECD
+Las Villas,dentro de Bogotá,viviendas-por-hectarea,,2026,67.85,3213,UAECD
+La Florida Occidental,dentro de Bogotá,viviendas-por-hectarea,,2026,67.73,1628,UAECD
+Baquero,dentro de Bogotá,viviendas-por-hectarea,,2026,67.62,1007,UAECD
+Santa Ana Occidental,dentro de Bogotá,viviendas-por-hectarea,,2026,67.43,6436,UAECD
+Diana Turbay Cultivos,dentro de Bogotá,viviendas-por-hectarea,,2026,67.19,589,UAECD
+Villa Anny I,dentro de Bogotá,viviendas-por-hectarea,,2026,67.15,3081,UAECD
+Perdomo Alto,dentro de Bogotá,viviendas-por-hectarea,,2026,66.79,705,UAECD
+La Fraguita,dentro de Bogotá,viviendas-por-hectarea,,2026,66.66,2146,UAECD
+Naciones Unidas,dentro de Bogotá,viviendas-por-hectarea,,2026,66.66,2307,UAECD
+Villa Anita,dentro de Bogotá,viviendas-por-hectarea,,2026,66.53,886,UAECD
+Bosa,dentro de Bogotá,viviendas-por-hectarea,,2026,66.25,4007,UAECD
+San Jose Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,65.69,4281,UAECD
+Polo Club,dentro de Bogotá,viviendas-por-hectarea,,2026,65.44,3961,UAECD
+San Gabriel,dentro de Bogotá,viviendas-por-hectarea,,2026,65.09,2299,UAECD
+Timiza A,dentro de Bogotá,viviendas-por-hectarea,,2026,64.59,4496,UAECD
+Mandalay,dentro de Bogotá,viviendas-por-hectarea,,2026,64.52,2316,UAECD
+La Reforma,dentro de Bogotá,viviendas-por-hectarea,,2026,64.49,1334,UAECD
+Villa Luz,dentro de Bogotá,viviendas-por-hectarea,,2026,64.45,4220,UAECD
+Jimenez de Quesada II Sector,dentro de Bogotá,viviendas-por-hectarea,,2026,64.43,2614,UAECD
+Entrerios,dentro de Bogotá,viviendas-por-hectarea,,2026,64.05,975,UAECD
+Tibabuyes II,dentro de Bogotá,viviendas-por-hectarea,,2026,63.91,6616,UAECD
+Ginebra,dentro de Bogotá,viviendas-por-hectarea,,2026,63.88,2250,UAECD
+Primavera II,dentro de Bogotá,viviendas-por-hectarea,,2026,63.81,2451,UAECD
+Barranquillita,dentro de Bogotá,viviendas-por-hectarea,,2026,63.47,2707,UAECD
+Prado Veraniego,dentro de Bogotá,viviendas-por-hectarea,,2026,63.4,6741,UAECD
+Tihuaque,dentro de Bogotá,viviendas-por-hectarea,,2026,63.3,1267,UAECD
+Santa Cecilia Puente Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,63.29,1509,UAECD
+Yomasa,dentro de Bogotá,viviendas-por-hectarea,,2026,63.17,1807,UAECD
+Las Delicias,dentro de Bogotá,viviendas-por-hectarea,,2026,63,6274,UAECD
+El Tesoro,dentro de Bogotá,viviendas-por-hectarea,,2026,62.85,1231,UAECD
+La Cabana,dentro de Bogotá,viviendas-por-hectarea,,2026,62.84,1149,UAECD
+Tibabuyes,dentro de Bogotá,viviendas-por-hectarea,,2026,62.57,6721,UAECD
+La Fiscala Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,62.41,1790,UAECD
+San Antonio,dentro de Bogotá,viviendas-por-hectarea,,2026,62.32,4980,UAECD
+Santa Lucia,dentro de Bogotá,viviendas-por-hectarea,,2026,62.09,5576,UAECD
+La Uribe,dentro de Bogotá,viviendas-por-hectarea,,2026,62.07,5684,UAECD
+San Cristobal Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,62.03,6436,UAECD
+Muequeta,dentro de Bogotá,viviendas-por-hectarea,,2026,61.82,1283,UAECD
+Los Soches,dentro de Bogotá,viviendas-por-hectarea,,2026,61.75,920,UAECD
+Suba Urbano,dentro de Bogotá,viviendas-por-hectarea,,2026,61.65,5986,UAECD
+Provivienda Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,61.49,2285,UAECD
+Quiroga Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,61.2,1908,UAECD
+Palo Blanco,dentro de Bogotá,viviendas-por-hectarea,,2026,60.9,2546,UAECD
+Bavaria,dentro de Bogotá,viviendas-por-hectarea,,2026,60.84,2939,UAECD
+San Jorge Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,60.81,2917,UAECD
+La Fragua,dentro de Bogotá,viviendas-por-hectarea,,2026,60.81,2041,UAECD
+Siberia Central,dentro de Bogotá,viviendas-por-hectarea,,2026,60.32,1244,UAECD
+Santo Domingo,dentro de Bogotá,viviendas-por-hectarea,,2026,60.12,2887,UAECD
+Canodromo,dentro de Bogotá,viviendas-por-hectarea,,2026,59.83,5430,UAECD
+Perdomo Alto,dentro de Bogotá,viviendas-por-hectarea,,2026,59.8,3201,UAECD
+Ciudad Londres I,dentro de Bogotá,viviendas-por-hectarea,,2026,59.8,445,UAECD
+San Diego,dentro de Bogotá,viviendas-por-hectarea,,2026,59.61,3458,UAECD
+Arabia,dentro de Bogotá,viviendas-por-hectarea,,2026,59.46,1218,UAECD
+Los Andes,dentro de Bogotá,viviendas-por-hectarea,,2026,59.27,5757,UAECD
+Santa Helena,dentro de Bogotá,viviendas-por-hectarea,,2026,59.14,5929,UAECD
+Las Cruces,dentro de Bogotá,viviendas-por-hectarea,,2026,59.1,3942,UAECD
+Tunjuelito,dentro de Bogotá,viviendas-por-hectarea,,2026,58.73,4721,UAECD
+Bolivia Oriental,dentro de Bogotá,viviendas-por-hectarea,,2026,58.27,2860,UAECD
+San Carlos,dentro de Bogotá,viviendas-por-hectarea,,2026,58.23,5748,UAECD
+Villa Mayor Oriental,dentro de Bogotá,viviendas-por-hectarea,,2026,57.79,2599,UAECD
+Quinta Ramos,dentro de Bogotá,viviendas-por-hectarea,,2026,57.75,481,UAECD
+Alamos,dentro de Bogotá,viviendas-por-hectarea,,2026,57.27,1164,UAECD
+El Toberin,dentro de Bogotá,viviendas-por-hectarea,,2026,57.16,7321,UAECD
+Rionegro,dentro de Bogotá,viviendas-por-hectarea,,2026,57.09,4146,UAECD
+La Castellana,dentro de Bogotá,viviendas-por-hectarea,,2026,56.82,6938,UAECD
+Ciudadela Colsubsidio,dentro de Bogotá,viviendas-por-hectarea,,2026,56.69,8662,UAECD
+Once de Noviembre,dentro de Bogotá,viviendas-por-hectarea,,2026,56.5,1239,UAECD
+San Bernardino Xxv Urbano,dentro de Bogotá,viviendas-por-hectarea,,2026,56.4,5146,UAECD
+Quinta Paredes,dentro de Bogotá,viviendas-por-hectarea,,2026,56.3,2209,UAECD
+Teusaquillo,dentro de Bogotá,viviendas-por-hectarea,,2026,56.26,3220,UAECD
+El Redil,dentro de Bogotá,viviendas-por-hectarea,,2026,55.98,2722,UAECD
+Jacqueline,dentro de Bogotá,viviendas-por-hectarea,,2026,55.92,3294,UAECD
+Eduardo Frey,dentro de Bogotá,viviendas-por-hectarea,,2026,55.82,2150,UAECD
+La Cita,dentro de Bogotá,viviendas-por-hectarea,,2026,55.19,1443,UAECD
+Tuna Alta,dentro de Bogotá,viviendas-por-hectarea,,2026,54.65,4835,UAECD
+La Esmeralda,dentro de Bogotá,viviendas-por-hectarea,,2026,54.42,2620,UAECD
+Cordillera del Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,54.07,940,UAECD
+Concepcion Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,53.86,1615,UAECD
+Ortezal,dentro de Bogotá,viviendas-por-hectarea,,2026,53.84,7921,UAECD
+Los Laches,dentro de Bogotá,viviendas-por-hectarea,,2026,53.71,1592,UAECD
+Venecia,dentro de Bogotá,viviendas-por-hectarea,,2026,53.4,6268,UAECD
+La Trinidad,dentro de Bogotá,viviendas-por-hectarea,,2026,53.04,2881,UAECD
+Villa del Prado,dentro de Bogotá,viviendas-por-hectarea,,2026,52.95,3462,UAECD
+Bosque de Pinos,dentro de Bogotá,viviendas-por-hectarea,,2026,52.94,3764,UAECD
+San Bernardo,dentro de Bogotá,viviendas-por-hectarea,,2026,52.71,3397,UAECD
+Sierra Morena,dentro de Bogotá,viviendas-por-hectarea,,2026,52.3,1187,UAECD
+Santander Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,52.27,3480,UAECD
+El Cerezo,dentro de Bogotá,viviendas-por-hectarea,,2026,52.26,1191,UAECD
+La Patria,dentro de Bogotá,viviendas-por-hectarea,,2026,52.13,1180,UAECD
+Policarpa,dentro de Bogotá,viviendas-por-hectarea,,2026,51.57,2489,UAECD
+Santa Cecilia,dentro de Bogotá,viviendas-por-hectarea,,2026,51.54,5920,UAECD
+Remanso Urbano,dentro de Bogotá,viviendas-por-hectarea,,2026,51.53,408,UAECD
+La Pena,dentro de Bogotá,viviendas-por-hectarea,,2026,51.49,392,UAECD
+La Gaitana Oriental,dentro de Bogotá,viviendas-por-hectarea,,2026,51.48,1247,UAECD
+Las Orquideas,dentro de Bogotá,viviendas-por-hectarea,,2026,51.46,5657,UAECD
+Veinte de Julio,dentro de Bogotá,viviendas-por-hectarea,,2026,51.11,5111,UAECD
+Moralba,dentro de Bogotá,viviendas-por-hectarea,,2026,50.83,1494,UAECD
+San Jose de Fontibon,dentro de Bogotá,viviendas-por-hectarea,,2026,50.69,5458,UAECD
+Arboleda Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,50.45,3052,UAECD
+Las Americas,dentro de Bogotá,viviendas-por-hectarea,,2026,49.88,1391,UAECD
+El Vergel,dentro de Bogotá,viviendas-por-hectarea,,2026,49.51,2483,UAECD
+El Mochuelo Urbano,dentro de Bogotá,viviendas-por-hectarea,,2026,49.28,314,UAECD
+Modelo Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,49.26,1168,UAECD
+Juan Xxiii,dentro de Bogotá,viviendas-por-hectarea,,2026,48.92,2285,UAECD
+Los Laureles Sur Oriental I,dentro de Bogotá,viviendas-por-hectarea,,2026,48.87,330,UAECD
+La Alameda,dentro de Bogotá,viviendas-por-hectarea,,2026,48.76,3259,UAECD
+Bosque Popular,dentro de Bogotá,viviendas-por-hectarea,,2026,48.74,2914,UAECD
+La Aurora,dentro de Bogotá,viviendas-por-hectarea,,2026,48.64,1296,UAECD
+San Fernando,dentro de Bogotá,viviendas-por-hectarea,,2026,48.47,3094,UAECD
+La Serena,dentro de Bogotá,viviendas-por-hectarea,,2026,48.4,1530,UAECD
+Moravia,dentro de Bogotá,viviendas-por-hectarea,,2026,47.52,398,UAECD
+Estrella,dentro de Bogotá,viviendas-por-hectarea,,2026,46.92,1150,UAECD
+Ricaurte,dentro de Bogotá,viviendas-por-hectarea,,2026,46.86,9472,UAECD
+Centro Fontibon,dentro de Bogotá,viviendas-por-hectarea,,2026,45.94,6545,UAECD
+El Retiro,dentro de Bogotá,viviendas-por-hectarea,,2026,45.76,3130,UAECD
+Las Aguas,dentro de Bogotá,viviendas-por-hectarea,,2026,44.33,2455,UAECD
+El Dorado,dentro de Bogotá,viviendas-por-hectarea,,2026,44.23,1491,UAECD
+Provivienda,dentro de Bogotá,viviendas-por-hectarea,,2026,43.92,9820,UAECD
+Sociego,dentro de Bogotá,viviendas-por-hectarea,,2026,43.85,1805,UAECD
+Alqueria,dentro de Bogotá,viviendas-por-hectarea,,2026,43.8,4781,UAECD
+Jimenez de Quesada,dentro de Bogotá,viviendas-por-hectarea,,2026,43.67,2259,UAECD
+Meissen,dentro de Bogotá,viviendas-por-hectarea,,2026,43.52,2269,UAECD
+Brisas Aldea Fontibon,dentro de Bogotá,viviendas-por-hectarea,,2026,43.38,4583,UAECD
+San Bernardino Xviii,dentro de Bogotá,viviendas-por-hectarea,,2026,43.16,734,UAECD
+La Maria,dentro de Bogotá,viviendas-por-hectarea,,2026,42.89,875,UAECD
+Sierra Morena,dentro de Bogotá,viviendas-por-hectarea,,2026,42.48,1818,UAECD
+La Belleza,dentro de Bogotá,viviendas-por-hectarea,,2026,42.45,1407,UAECD
+Isla del Sol,dentro de Bogotá,viviendas-por-hectarea,,2026,42.25,3785,UAECD
+Alcazares,dentro de Bogotá,viviendas-por-hectarea,,2026,42.04,3096,UAECD
+Colombia,dentro de Bogotá,viviendas-por-hectarea,,2026,41.94,3301,UAECD
+Olaya,dentro de Bogotá,viviendas-por-hectarea,,2026,41.89,3619,UAECD
+Almirante Colon,dentro de Bogotá,viviendas-por-hectarea,,2026,41.58,2326,UAECD
+Bosque de Pinos III,dentro de Bogotá,viviendas-por-hectarea,,2026,41.42,5256,UAECD
+Benjamin Herrera,dentro de Bogotá,viviendas-por-hectarea,,2026,41.29,2202,UAECD
+Santa Fe,dentro de Bogotá,viviendas-por-hectarea,,2026,41.18,6989,UAECD
+La Concordia,dentro de Bogotá,viviendas-por-hectarea,,2026,40.92,562,UAECD
+San Luis Altos del Cabo Rural II,dentro de Bogotá,viviendas-por-hectarea,,2026,40.85,2682,UAECD
+Niza Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,40.82,1838,UAECD
+Alqueria la Fragua II,dentro de Bogotá,viviendas-por-hectarea,,2026,40.68,2487,UAECD
+El Gaco,dentro de Bogotá,viviendas-por-hectarea,,2026,39.95,9068,UAECD
+Espino,dentro de Bogotá,viviendas-por-hectarea,,2026,39.89,960,UAECD
+Las Margaritas,dentro de Bogotá,viviendas-por-hectarea,,2026,39.74,4608,UAECD
+Espartillal,dentro de Bogotá,viviendas-por-hectarea,,2026,39.73,3186,UAECD
+Nueva Esperanza,dentro de Bogotá,viviendas-por-hectarea,,2026,39.42,2732,UAECD
+San Blas II,dentro de Bogotá,viviendas-por-hectarea,,2026,38.06,1503,UAECD
+Brisas del Volador,dentro de Bogotá,viviendas-por-hectarea,,2026,38.06,379,UAECD
+Los Ejidos,dentro de Bogotá,viviendas-por-hectarea,,2026,37.94,9336,UAECD
+Las Ferias Occidental,dentro de Bogotá,viviendas-por-hectarea,,2026,37.78,4375,UAECD
+Quinta Camacho,dentro de Bogotá,viviendas-por-hectarea,,2026,37.78,5035,UAECD
+Casablanca Suba Otoño,dentro de Bogotá,viviendas-por-hectarea,,2026,37.25,593,UAECD
+Villabel,dentro de Bogotá,viviendas-por-hectarea,,2026,36.75,743,UAECD
+Quindio,dentro de Bogotá,viviendas-por-hectarea,,2026,36.7,1525,UAECD
+Arborizadora Alta,dentro de Bogotá,viviendas-por-hectarea,,2026,36.69,1658,UAECD
+Las Gaviotas,dentro de Bogotá,viviendas-por-hectarea,,2026,36.39,647,UAECD
+Desarrollo Brazuelos,dentro de Bogotá,viviendas-por-hectarea,,2026,35.57,978,UAECD
+El Paraiso,dentro de Bogotá,viviendas-por-hectarea,,2026,35.52,678,UAECD
+Alcazares Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,35.41,827,UAECD
+Primero de Mayo,dentro de Bogotá,viviendas-por-hectarea,,2026,35.3,330,UAECD
+El Remanso,dentro de Bogotá,viviendas-por-hectarea,,2026,35.14,425,UAECD
+La Capuchina,dentro de Bogotá,viviendas-por-hectarea,,2026,35.01,6635,UAECD
+Casablanca Suba,dentro de Bogotá,viviendas-por-hectarea,,2026,34.96,2306,UAECD
+La Esperanza,dentro de Bogotá,viviendas-por-hectarea,,2026,34.9,700,UAECD
+La Favorita,dentro de Bogotá,viviendas-por-hectarea,,2026,34.87,3250,UAECD
+Cataluna,dentro de Bogotá,viviendas-por-hectarea,,2026,34.53,944,UAECD
+Estacion Central,dentro de Bogotá,viviendas-por-hectarea,,2026,34.47,2606,UAECD
+Quinta Mutis,dentro de Bogotá,viviendas-por-hectarea,,2026,33.81,1447,UAECD
+Espino I,dentro de Bogotá,viviendas-por-hectarea,,2026,33.75,2018,UAECD
+Altos del Zipa,dentro de Bogotá,viviendas-por-hectarea,,2026,33.32,1789,UAECD
+Porciuncula,dentro de Bogotá,viviendas-por-hectarea,,2026,33.12,7435,UAECD
+Altos del Zuque,dentro de Bogotá,viviendas-por-hectarea,,2026,33.09,903,UAECD
+San Pedro Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,32.84,681,UAECD
+Las Ferias,dentro de Bogotá,viviendas-por-hectarea,,2026,32.52,4367,UAECD
+Cerros de Oriente,dentro de Bogotá,viviendas-por-hectarea,,2026,32.44,2768,UAECD
+Barlovento,dentro de Bogotá,viviendas-por-hectarea,,2026,31.96,1383,UAECD
+San Felipe,dentro de Bogotá,viviendas-por-hectarea,,2026,31.8,2294,UAECD
+Casa Blanca Suba III,dentro de Bogotá,viviendas-por-hectarea,,2026,31.69,982,UAECD
+Jorge Eliecer Gaitan,dentro de Bogotá,viviendas-por-hectarea,,2026,30.91,3946,UAECD
+Ciudad Salitre Nor-Oriental,dentro de Bogotá,viviendas-por-hectarea,,2026,30.67,6614,UAECD
+Florida,dentro de Bogotá,viviendas-por-hectarea,,2026,30.65,1008,UAECD
+San Francisco Rural,dentro de Bogotá,viviendas-por-hectarea,,2026,29.65,1132,UAECD
+San Benito,dentro de Bogotá,viviendas-por-hectarea,,2026,29.59,3673,UAECD
+Los Alamos,dentro de Bogotá,viviendas-por-hectarea,,2026,29.51,7471,UAECD
+Doce de Octubre,dentro de Bogotá,viviendas-por-hectarea,,2026,29.43,3762,UAECD
+Las Violetas,dentro de Bogotá,viviendas-por-hectarea,,2026,29.38,304,UAECD
+Paloquemao,dentro de Bogotá,viviendas-por-hectarea,,2026,29.37,3570,UAECD
+Centro Narino,dentro de Bogotá,viviendas-por-hectarea,,2026,29.29,762,UAECD
+La Fiscala,dentro de Bogotá,viviendas-por-hectarea,,2026,29.05,727,UAECD
+La Picota,dentro de Bogotá,viviendas-por-hectarea,,2026,29.01,2490,UAECD
+La Esperanza,dentro de Bogotá,viviendas-por-hectarea,,2026,28.34,2256,UAECD
+Villa Nelly III Sector,dentro de Bogotá,viviendas-por-hectarea,,2026,28.09,896,UAECD
+Bolonia I,dentro de Bogotá,viviendas-por-hectarea,,2026,27.91,3214,UAECD
+Egipto,dentro de Bogotá,viviendas-por-hectarea,,2026,27.85,1184,UAECD
+La Estanzuela,dentro de Bogotá,viviendas-por-hectarea,,2026,27.37,5520,UAECD
+Terminal de Transportes,dentro de Bogotá,viviendas-por-hectarea,,2026,26.24,1705,UAECD
+Canaima,dentro de Bogotá,viviendas-por-hectarea,,2026,25.68,7349,UAECD
+La Magdalena,dentro de Bogotá,viviendas-por-hectarea,,2026,25.49,883,UAECD
+Rafael Uribe,dentro de Bogotá,viviendas-por-hectarea,,2026,25.48,1208,UAECD
+La Catedral,dentro de Bogotá,viviendas-por-hectarea,,2026,25.4,8184,UAECD
+El Rosario,dentro de Bogotá,viviendas-por-hectarea,,2026,24.94,1435,UAECD
+Zona Franca,dentro de Bogotá,viviendas-por-hectarea,,2026,24.69,2453,UAECD
+El Salitre,dentro de Bogotá,viviendas-por-hectarea,,2026,24.36,1742,UAECD
+La Pradera,dentro de Bogotá,viviendas-por-hectarea,,2026,24.28,2901,UAECD
+Santa Ana,dentro de Bogotá,viviendas-por-hectarea,,2026,24.17,1899,UAECD
+Bella Flor Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,24.16,917,UAECD
+Muzu,dentro de Bogotá,viviendas-por-hectarea,,2026,23.9,2591,UAECD
+La Esperanza Sur I,dentro de Bogotá,viviendas-por-hectarea,,2026,23.48,329,UAECD
+Samper Mendoza,dentro de Bogotá,viviendas-por-hectarea,,2026,23.18,1672,UAECD
+Club de los Lagartos,dentro de Bogotá,viviendas-por-hectarea,,2026,22.95,6470,UAECD
+Suramerica,dentro de Bogotá,viviendas-por-hectarea,,2026,22.86,1179,UAECD
+Vereda el Tintal Urbano,dentro de Bogotá,viviendas-por-hectarea,,2026,22.85,3300,UAECD
+Pablo VI Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,22.68,599,UAECD
+Usaquen,dentro de Bogotá,viviendas-por-hectarea,,2026,22.43,3860,UAECD
+Bosque de Pinos I,dentro de Bogotá,viviendas-por-hectarea,,2026,22.41,1954,UAECD
+Niza Suba,dentro de Bogotá,viviendas-por-hectarea,,2026,22.07,3661,UAECD
+La Merced Norte,dentro de Bogotá,viviendas-por-hectarea,,2026,21.61,1464,UAECD
+Campin,dentro de Bogotá,viviendas-por-hectarea,,2026,21.57,1232,UAECD
+El Mirador,dentro de Bogotá,viviendas-por-hectarea,,2026,21.28,2207,UAECD
+Bosque de los Alpes,dentro de Bogotá,viviendas-por-hectarea,,2026,21.13,343,UAECD
+Niza Sur,dentro de Bogotá,viviendas-por-hectarea,,2026,18.89,2073,UAECD
+San Isidro Rural II,dentro de Bogotá,viviendas-por-hectarea,,2026,18.88,963,UAECD
+San Bernardino Xxii Urbano,dentro de Bogotá,viviendas-por-hectarea,,2026,18.46,510,UAECD
+Puerta de Teja,dentro de Bogotá,viviendas-por-hectarea,,2026,18.18,4149,UAECD
+Santa Sofia,dentro de Bogotá,viviendas-por-hectarea,,2026,17.57,2327,UAECD
+San Jose V Sector,dentro de Bogotá,viviendas-por-hectarea,,2026,17.56,488,UAECD
+Restrepo,dentro de Bogotá,viviendas-por-hectarea,,2026,17.38,6065,UAECD
+Suba Cerros,dentro de Bogotá,viviendas-por-hectarea,,2026,16.8,3857,UAECD
+Cundinamarca,dentro de Bogotá,viviendas-por-hectarea,,2026,16.76,1196,UAECD
+El Mochuelo Oriental,dentro de Bogotá,viviendas-por-hectarea,,2026,15.08,2870,UAECD
+Quiba Bajo III,dentro de Bogotá,viviendas-por-hectarea,,2026,14.36,335,UAECD
+Santa Ines,dentro de Bogotá,viviendas-por-hectarea,,2026,14.15,5403,UAECD
+La Merced,dentro de Bogotá,viviendas-por-hectarea,,2026,13.9,484,UAECD
+Puente Aranda,dentro de Bogotá,viviendas-por-hectarea,,2026,13.48,3750,UAECD
+Siete de Agosto,dentro de Bogotá,viviendas-por-hectarea,,2026,11.88,4034,UAECD
+Torca,dentro de Bogotá,viviendas-por-hectarea,,2026,11.74,1408,UAECD
+El Nevado,dentro de Bogotá,viviendas-por-hectarea,,2026,11.23,426,UAECD
+Cementerio Jardines Apogeo,dentro de Bogotá,viviendas-por-hectarea,,2026,11.22,1336,UAECD
+Casablanca Suba Urbano,dentro de Bogotá,viviendas-por-hectarea,,2026,10.93,10634,UAECD
+Salazar Gomez,dentro de Bogotá,viviendas-por-hectarea,,2026,10.87,4271,UAECD
+Tocaimita Oriental,dentro de Bogotá,viviendas-por-hectarea,,2026,10.27,325,UAECD
+La Paz,dentro de Bogotá,viviendas-por-hectarea,,2026,10.1,4030,UAECD
+El Triangulo,dentro de Bogotá,viviendas-por-hectarea,,2026,9.75,304,UAECD
+Centro Usme,dentro de Bogotá,viviendas-por-hectarea,,2026,9.65,351,UAECD
+Country Club,dentro de Bogotá,viviendas-por-hectarea,,2026,9.6,1802,UAECD
+Quiba Bajo II,dentro de Bogotá,viviendas-por-hectarea,,2026,9.45,384,UAECD
+La Pepita,dentro de Bogotá,viviendas-por-hectarea,,2026,9.32,6411,UAECD
+Los Olivares,dentro de Bogotá,viviendas-por-hectarea,,2026,8.85,430,UAECD
+La Sabana,dentro de Bogotá,viviendas-por-hectarea,,2026,8.36,2770,UAECD
+Arrayanes V,dentro de Bogotá,viviendas-por-hectarea,,2026,8.08,1241,UAECD
+San Jose de Bavaria,dentro de Bogotá,viviendas-por-hectarea,,2026,6.91,1798,UAECD
+Vereda Suba Cerros II,dentro de Bogotá,viviendas-por-hectarea,,2026,6.83,975,UAECD
+Vereda Suba Naranjos,dentro de Bogotá,viviendas-por-hectarea,,2026,6.42,2075,UAECD
+Arrayanes I,dentro de Bogotá,viviendas-por-hectarea,,2026,5.85,396,UAECD
+Centro Industrial,dentro de Bogotá,viviendas-por-hectarea,,2026,5.76,2721,UAECD
+Centro Administrativo,dentro de Bogotá,viviendas-por-hectarea,,2026,5.42,2058,UAECD
+El Bosque Sur Oriental Rural III,dentro de Bogotá,viviendas-por-hectarea,,2026,4.5,555,UAECD
+Seminario,dentro de Bogotá,viviendas-por-hectarea,,2026,4.02,302,UAECD
+Lusitania,dentro de Bogotá,viviendas-por-hectarea,,2026,3.67,959,UAECD
+Escuela de Carabineros,dentro de Bogotá,viviendas-por-hectarea,,2026,3.41,302,UAECD
+Jardin Botanico,dentro de Bogotá,viviendas-por-hectarea,,2026,2.97,3212,UAECD
+Voto Nacional,dentro de Bogotá,viviendas-por-hectarea,,2026,2.25,5382,UAECD
+San Rafael Industrial,dentro de Bogotá,viviendas-por-hectarea,,2026,2.16,399,UAECD
+Tibaque II,dentro de Bogotá,viviendas-por-hectarea,,2026,1.75,341,UAECD
+El Chanco II,dentro de Bogotá,viviendas-por-hectarea,,2026,1.68,423,UAECD
+Pensilvania,dentro de Bogotá,viviendas-por-hectarea,,2026,0.98,4194,UAECD
+Tibaque III,dentro de Bogotá,viviendas-por-hectarea,,2026,0.51,1195,UAECD
+Guadalupe,dentro de Bogotá,viviendas-por-hectarea,,2026,0.19,934,UAECD
+Gorgonzola,dentro de Bogotá,viviendas-por-hectarea,,2026,0.04,869,UAECD
+Aeropuerto el Dorado,dentro de Bogotá,viviendas-por-hectarea,,2026,0.04,378,UAECD
+Granjas de Techo,dentro de Bogotá,viviendas-por-hectarea,,2026,0.02,915,UAECD
+Escuela de Infanteria,dentro de Bogotá,viviendas-por-hectarea,,2026,0.02,502,UAECD
+Industrial Centenario,dentro de Bogotá,viviendas-por-hectarea,,2026,0,684,UAECD
+El Ejido,dentro de Bogotá,viviendas-por-hectarea,,2026,0,640,UAECD
+Franco,dentro de Bogotá,viviendas-por-hectarea,,2026,0,997,UAECD
+San Antonio del Mirador,dentro de Bogotá,viviendas-por-hectarea,,2026,0,802,UAECD
+Las Acacias Rural,dentro de Bogotá,viviendas-por-hectarea,,2026,0,472,UAECD

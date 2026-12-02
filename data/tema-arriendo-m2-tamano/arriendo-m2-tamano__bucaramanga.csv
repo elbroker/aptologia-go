@@ -1,0 +1,8 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/bucaramanga,ciudad,bucaramanga,Bucaramanga,,0.6812,27778,1249,Menos de 40 m²:39394:122|40 a 60 m²:27719:166|60 a 80 m²:26342:238|80 a 120 m²:31250:285|Más de 120 m²:23431:438
+arriendo-m2-tamano/bucaramanga/apartamentos,ciudad,bucaramanga,Bucaramanga,apartamentos,0.4401,28462,811,Menos de 40 m²:37143:28|40 a 60 m²:27386:138|60 a 80 m²:26517:230|80 a 120 m²:31811:251|Más de 120 m²:25793:164
+arriendo-m2-tamano/bucaramanga/2-habitaciones,ciudad,bucaramanga,Bucaramanga,2-habitaciones,-0.1700,30000,203,40 a 60 m²:26871:74|60 a 80 m²:33239:94|80 a 120 m²:32375:24
+arriendo-m2-tamano/bucaramanga/3-habitaciones,ciudad,bucaramanga,Bucaramanga,3-habitaciones,-0.0410,29032,459,40 a 60 m²:26852:37|60 a 80 m²:25000:129|80 a 120 m²:31814:212|Más de 120 m²:28000:81
+arriendo-m2-tamano/bucaramanga/estrato-3,ciudad,bucaramanga,Bucaramanga,estrato-3,0.8468,25000,185,Menos de 40 m²:31429:24|40 a 60 m²:27660:57|60 a 80 m²:22500:53|Más de 120 m²:17018:32
+arriendo-m2-tamano/bucaramanga/estrato-4,ciudad,bucaramanga,Bucaramanga,estrato-4,1.2244,27273,345,Menos de 40 m²:43326:48|40 a 60 m²:28889:41|60 a 80 m²:28000:73|80 a 120 m²:30698:80|Más de 120 m²:19478:103
+arriendo-m2-tamano/bucaramanga/cabecera-del-llano,barrio,bucaramanga/cabecera-del-llano,Cabecera del Llano,,0.3676,30909,181,60 a 80 m²:36471:17|80 a 120 m²:34762:50|Más de 120 m²:26667:106

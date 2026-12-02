@@ -1,0 +1,8 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,Manizales,La Francia,1970000,1970000,25600,5560000,5.5,1170000,2500000,46,4.8,6,89,358,77
+2,Manizales,Guayacanes,2130000,2130000,26000,6440000,4.8,1390000,3140000,56,2.4,6,52,86,58
+3,Manizales,Avenida Santander,2540000,2540000,35000,6120000,6.9,1490000,3970000,52,2.2,6,65,218,53
+4,Manizales,Milán,2730000,2730000,35300,6670000,6.4,1500000,3120000,58,3.7,6,65,457,61
+5,Manizales,Palermo,2790000,2790000,31300,5000000,7.5,1550000,3680000,70,3.6,6,87,947,80
+6,Manizales,Cerro de Oro,3470000,3470000,40200,8150000,5.9,2280000,4000000,57,1.4,6,56,198,43
+7,Manizales,Los Rosales,5020000,5020000,59200,4900000,14.5,2390000,6530000,73,1.4,6,51,49,45

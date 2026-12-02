@@ -1,0 +1,8 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/floridablanca,ciudad,floridablanca,Floridablanca,,0.0603,0.3255,2600000,2600000,768,250,518
+prima-balcon/floridablanca/apartamentos,ciudad,floridablanca,Floridablanca,apartamentos,0.0603,0.3333,2560000,2600000,639,213,426
+prima-balcon/floridablanca/2-habitaciones,ciudad,floridablanca,Floridablanca,2-habitaciones,-0.1228,0.3060,2300000,2400000,134,41,93
+prima-balcon/floridablanca/3-habitaciones,ciudad,floridablanca,Floridablanca,3-habitaciones,0.0603,0.3736,2600000,2500000,447,167,280
+prima-balcon/floridablanca/estrato-4,ciudad,floridablanca,Floridablanca,estrato-4,0.0638,0.4805,2475000,2380000,154,74,80
+prima-balcon/floridablanca/estrato-5,ciudad,floridablanca,Floridablanca,estrato-5,0.0041,0.6043,2700000,2995000,187,113,74
+prima-balcon/floridablanca/canaveral,barrio,floridablanca/canaveral,Cañaveral,,0.0603,0.3045,2800000,2800000,312,95,217

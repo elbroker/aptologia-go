@@ -1,0 +1,4 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-arriendo/zipaquira,ciudad,zipaquira,Zipaquirá,,0.0833,0.0714,0.0076,132,11
+bajas-precio-arriendo/zipaquira/apartamentos,ciudad,zipaquira,Zipaquirá,apartamentos,0.0917,0.0714,0.0083,120,11
+bajas-precio-arriendo/zipaquira/3-habitaciones,ciudad,zipaquira,Zipaquirá,3-habitaciones,0.1019,0.0714,0.0093,108,11

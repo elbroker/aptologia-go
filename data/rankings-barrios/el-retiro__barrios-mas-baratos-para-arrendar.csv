@@ -1,0 +1,7 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,El Retiro,Pantanillo,3200000,3200000,44800,8780000,6.1,1960000,4790000,80,11.5,5,166,102,81
+2,El Retiro,El Carmen,3530000,3530000,51700,10200000,6.1,2060000,4820000,70,3.2,4,120,53,23
+3,El Retiro,Santa Elena,3710000,3710000,46200,9420000,5.9,1890000,4410000,78,8.9,5,189,106,63
+4,El Retiro,La Fé,4370000,4370000,51400,10430000,5.9,2100000,5450000,72,2.6,4,123,42,28
+5,El Retiro,Don Diego,4420000,4420000,47600,10190000,5.6,2170000,5200000,71,5.8,4,112,26,35
+6,El Retiro,Los salados,4500000,4500000,50900,10100000,6,1650000,4170000,80,10.3,5,265,150,63

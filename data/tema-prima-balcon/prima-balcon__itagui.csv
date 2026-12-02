@@ -1,0 +1,10 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/itagui,ciudad,itagui,Itagüí,,-0.0323,0.6206,2700000,2700000,2003,1243,760
+prima-balcon/itagui/apartamentos,ciudad,itagui,Itagüí,apartamentos,-0.0385,0.6459,2700000,2700000,1802,1164,638
+prima-balcon/itagui/2-habitaciones,ciudad,itagui,Itagüí,2-habitaciones,-0.0714,0.6306,2600000,2575000,563,355,208
+prima-balcon/itagui/3-habitaciones,ciudad,itagui,Itagüí,3-habitaciones,0.0000,0.6684,2800000,2800000,1140,762,378
+prima-balcon/itagui/estrato-3,ciudad,itagui,Itagüí,estrato-3,0.0196,0.7205,2500000,2250000,662,477,185
+prima-balcon/itagui/estrato-4,ciudad,itagui,Itagüí,estrato-4,0.0169,0.7796,2900000,2900000,744,580,164
+prima-balcon/itagui/viviendas-del-sur,barrio,itagui/viviendas-del-sur,Viviendas del Sur,,0.0000,0.7889,2600000,2250000,90,71,19
+prima-balcon/itagui/suramerica,barrio,itagui/suramerica,Suramerica,,0.0000,0.7676,2850000,2800000,284,218,66
+prima-balcon/itagui/ditaires,barrio,itagui/ditaires,Ditaires,,0.0000,0.7403,2700000,2700000,154,114,40

@@ -1,0 +1,26 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,Cartagena,San Diego,19260000,,,19260000,,,,,,5,15,46,
+2,Cartagena,Centro Histórico,17780000,,,17780000,,,,,,6,8,111,
+3,Cartagena,Morros Manzanillo,13720000,,,13720000,,,,,,6,0,26,
+4,Cartagena,Zona Turística - Bocagrande,13300000,,,13300000,,,,,,6,0,85,
+5,Cartagena,Manzanillo,12940000,3060000,50900,12940000,4.7,2110000,5690000,67,1.9,6,182,199,36
+6,Cartagena,Manzanillo del Mar,11750000,2800000,40200,11750000,4.1,1760000,4350000,53,2.1,2,160,168,49
+7,Cartagena,Zona Norte - Manzanillo del Mar,11690000,,,11690000,,,,,,6,4,113,
+8,Cartagena,Manzanilllo del Mar,11510000,,,11510000,,,,,,6,2,23,
+9,Cartagena,Zona Residencial - Castillogrande,11200000,,,11200000,,,,,,6,0,40,
+10,Cartagena,Punta Canoa,11160000,,,11160000,,,,,,6,9,124,
+11,Cartagena,Karibana Cartagena,11150000,,,11150000,,,,,,6,11,42,
+12,Cartagena,Morros,10910000,,,10910000,,,,,,6,8,96,
+13,Cartagena,Bahia Kristal,10780000,3860000,52600,10780000,5.9,2280000,5420000,56,4.4,4,54,29,26
+14,Cartagena,Barú,10780000,,,10780000,,,,,,6,1,50,
+15,Cartagena,Corregimiento la Boquilla,10590000,4500000,47700,10590000,5.4,,,,0,,30,188,17
+16,Cartagena,Karibana,10560000,,,10560000,,,,,,6,4,29,
+17,Cartagena,Boca Grande,10530000,4800000,46500,10530000,5.3,,6000000,98,0,6,112,35,45
+18,Cartagena,La Boquilla,10350000,4400000,50000,10350000,5.8,2700000,5570000,82,2.6,6,382,1050,54
+19,Cartagena,Castillogrande,10320000,7210000,63100,10320000,7.3,3500000,9500000,86,3.2,6,284,1046,55
+20,Cartagena,Castillo Grande,10280000,7580000,77900,10280000,9.1,4700000,9500000,73,0,6,121,141,38
+21,Cartagena,Zona Norte - la Boquilla,10200000,,,10200000,,,,,,6,0,86,
+22,Cartagena,Corregimiento Bayunca,10190000,,,10190000,,,,,,,16,80,
+23,Cartagena,Bocagrande,10000000,4800000,50100,10000000,6,3600000,6550000,86,5.9,6,576,2914,65
+24,Cartagena,El cobrero,9420000,,,9420000,,,,,,5,5,61,
+25,Cartagena,Cartagena,9230000,3200000,44200,9230000,5.7,,5500000,100,0.4,5,278,54,57

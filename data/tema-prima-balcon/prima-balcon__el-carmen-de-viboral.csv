@@ -1,0 +1,6 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/el-carmen-de-viboral,ciudad,el-carmen-de-viboral,El Carmen de Viboral,,-0.0625,0.3024,1850000,2000000,377,114,263
+prima-balcon/el-carmen-de-viboral/apartamentos,ciudad,el-carmen-de-viboral,El Carmen de Viboral,apartamentos,0.1321,0.3229,1500000,1400000,192,62,130
+prima-balcon/el-carmen-de-viboral/casas,ciudad,el-carmen-de-viboral,El Carmen de Viboral,casas,-0.0667,0.2842,9500000,10000000,183,52,131
+prima-balcon/el-carmen-de-viboral/2-habitaciones,ciudad,el-carmen-de-viboral,El Carmen de Viboral,2-habitaciones,0.1321,0.3137,1450000,1375000,102,32,70
+prima-balcon/el-carmen-de-viboral/estrato-3,ciudad,el-carmen-de-viboral,El Carmen de Viboral,estrato-3,0.0000,0.5000,1450000,1450000,108,54,54

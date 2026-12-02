@@ -1,0 +1,61 @@
+﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos
+La Ceja,,apartaestudio,,,5157000,6667000,7660000,35
+La Ceja,,casa,,,4857000,5788000,7303000,911
+La Ceja,Agua Fresca,casa,,,5391000,5592000,6177000,8
+La Ceja,,casa,,5,5372000,6158000,7673000,180
+La Ceja,,apartamento,,,5064000,6084000,7538000,514
+La Ceja,Barrio Divino Niño,apartamento,,,4956000,5612000,5775000,11
+La Ceja,Barrio Divino Niño,casa,,,4359000,4956000,6000000,17
+La Ceja,Barrio Divino Niño,casa,3,,4268000,4710000,6511000,12
+La Ceja,,apartamento,,3,4510000,5132000,5667000,65
+La Ceja,Centro,apartamento,,,4738000,4875000,5600000,21
+La Ceja,Centro,apartamento,3,,4613000,4836000,5382000,10
+La Ceja,,apartamento,,5,7412000,7742000,8228000,28
+La Ceja,,apartamento,,4,5816000,6970000,7625000,75
+La Ceja,,casa,,4,4926000,5543000,6992000,130
+La Ceja,,casa,,3,4027000,5541000,7750000,26
+La Ceja,El Capiro,casa,,,6141000,7203000,8631000,10
+La Ceja,El Tambo,apartamento,,,5294000,6571000,7619000,49
+La Ceja,El Tambo,apartamento,3,,5083000,5846000,7457000,25
+La Ceja,El Tambo,apartamento,2,,5612000,6618000,7727000,21
+La Ceja,El Tambo,casa,,,4064000,5263000,7314000,98
+La Ceja,El Tambo,casa,3,,4334000,5497000,7295000,44
+La Ceja,El Tambo,casa,4 o más,,3779000,5000000,6947000,43
+La Ceja,,casa,,6,7387000,8261000,8786000,14
+La Ceja,Fatima,apartamento,,,7446000,7593000,8367000,10
+La Ceja,Guamito,casa,,,6592000,7424000,8667000,51
+La Ceja,Guamito,casa,4 o más,,6087000,7123000,8481000,34
+La Ceja,Guamito,casa,3,,7177000,8308000,8858000,15
+La Ceja,Jardines de la Colombiere,casa,,,4562000,4662000,4761000,8
+La Ceja,La Ceja,apartamento,,,5294000,6098000,7424000,93
+La Ceja,La Ceja,apartamento,2,,5400000,6098000,7500000,33
+La Ceja,La Ceja,apartamento,3,,5278000,6071000,7500000,45
+La Ceja,La Ceja,casa,,,4934000,5438000,6519000,136
+La Ceja,La Ceja,casa,3,,5037000,5600000,6226000,69
+La Ceja,La Ceja,casa,4 o más,,4925000,5242000,6863000,49
+La Ceja,La Milagrosa,apartamento,,,5083000,6333000,8125000,25
+La Ceja,La Milagrosa,apartamento,3,,5093000,5846000,7900000,15
+La Ceja,La Milagrosa,casa,,,4261000,5876000,6706000,13
+La Ceja,Lomitas,apartamento,,,5829000,6850000,7122000,12
+La Ceja,Lomitas,casa,,,5294000,6133000,7122000,65
+La Ceja,Lomitas,casa,4 o más,,7080000,7467000,8462000,13
+La Ceja,Lomitas,casa,3,,5261000,6032000,6736000,47
+La Ceja,Payuco,apartamento,,,4620000,4931000,5011000,12
+La Ceja,Payuco,casa,,,4785000,5934000,6917000,10
+La Ceja,San Cayetano,apartamento,,,4615000,4853000,5147000,11
+La Ceja,San Miguel,casa,,,8198000,8551000,8621000,11
+La Ceja,San Nicolas,apartamento,,,5000000,5918000,7574000,49
+La Ceja,San Nicolas,apartamento,3,,4995000,7197000,7865000,24
+La Ceja,San Nicolas,apartamento,2,,4648000,5735000,6378000,16
+La Ceja,San Nicolas,apartamento,1,,5225000,5417000,6216000,8
+La Ceja,San Nicolas,casa,,,4867000,5425000,6110000,52
+La Ceja,San Nicolas,casa,3,,4938000,5373000,6098000,29
+La Ceja,San Nicolas,casa,4 o más,,4389000,5467000,5960000,17
+La Ceja,Sector Viva,casa,,,4921000,5380000,5545000,9
+La Ceja,Sector Viva la Ceja,casa,,,4944000,5344000,5600000,9
+La Ceja,Urbana,casa,,,5692000,6052000,6264000,8
+La Ceja,Vía San Antonio - la Ceja,casa,,,6422000,7476000,8528000,26
+La Ceja,Vía San Antonio - la Ceja,casa,4 o más,,6400000,7287000,8128000,15
+La Ceja,Viva,casa,,,4960000,5148000,5259000,15
+La Ceja,Viva la Ceja,casa,,,5172000,5588000,5987000,17
+La Ceja,Viva la Ceja,casa,3,,5234000,5600000,5930000,9

@@ -1,0 +1,13 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/santa-marta,ciudad,santa-marta,Santa Marta,,0.2000,0.4813,3000000,2660000,1523,733,790
+prima-balcon/santa-marta/apartamentos,ciudad,santa-marta,Santa Marta,apartamentos,0.2190,0.5214,3100000,2600000,1260,657,603
+prima-balcon/santa-marta/1-habitacion,ciudad,santa-marta,Santa Marta,1-habitacion,0.0000,0.5466,2600000,2500000,386,211,175
+prima-balcon/santa-marta/2-habitaciones,ciudad,santa-marta,Santa Marta,2-habitaciones,0.2750,0.5000,3800000,2600000,494,247,247
+prima-balcon/santa-marta/3-habitaciones,ciudad,santa-marta,Santa Marta,3-habitaciones,0.6667,0.5301,3950000,2655000,349,185,164
+prima-balcon/santa-marta/estrato-3,ciudad,santa-marta,Santa Marta,estrato-3,0.2245,0.5706,1600000,1600000,177,101,76
+prima-balcon/santa-marta/estrato-6,ciudad,santa-marta,Santa Marta,estrato-6,0.1469,0.7032,4100000,3500000,539,379,160
+prima-balcon/santa-marta/rodadero,barrio,santa-marta/rodadero,Rodadero,,0.2750,0.6528,2500000,2670000,72,47,25
+prima-balcon/santa-marta/bello-horizonte,barrio,santa-marta/bello-horizonte,Bello Horizonte,,0.2190,0.7941,4200000,3600000,102,81,21
+prima-balcon/santa-marta/rodadero-sur,barrio,santa-marta/rodadero-sur,Rodadero Sur,,0.0571,0.5926,3150000,3000000,81,48,33
+prima-balcon/santa-marta/pozos-colorados,barrio,santa-marta/pozos-colorados,Pozos Colorados,,0.0182,0.7302,3200000,2750000,126,92,34
+prima-balcon/santa-marta/urbanizacion-salguero,barrio,santa-marta/urbanizacion-salguero,Urbanizacion Salguero,,-0.0270,0.5962,3800000,2967000,52,31,21

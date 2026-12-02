@@ -1,0 +1,10 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,Mosquera,Serrezuelita,5530000,,,5530000,,,,,,3,18,87,
+2,Mosquera,San Jose,5420000,1880000,25000,5420000,5.5,1090000,2550000,57,1,2,160,51,40
+3,Mosquera,Hacienda Alcalá,5390000,,,5390000,,,,,,4,3,25,
+4,Mosquera,Alcala,5330000,,,5330000,,,,,,4,12,74,
+5,Mosquera,Novaterra,5280000,2230000,32300,5280000,7.3,1350000,3080000,65,2.9,3,194,61,53
+6,Mosquera,Sol Creciente,5180000,,,5180000,,,,,,4,2,22,
+7,Mosquera,Parque Residencial Alejandria Real,4330000,,,4330000,,,,,,,3,26,
+8,Mosquera,Centro Historico,4250000,,,4250000,,,,,,,3,40,
+9,Mosquera,Ciudad Sabana,3600000,,,3600000,,,,,,3,4,31,

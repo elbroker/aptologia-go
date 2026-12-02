@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-amoblado/floridablanca,ciudad,floridablanca,Floridablanca,,0.2316,0.1185,2950000,2500000,768,91,677
+prima-amoblado/floridablanca/apartamentos,ciudad,floridablanca,Floridablanca,apartamentos,0.2316,0.1346,2900000,2500000,639,86,553
+prima-amoblado/floridablanca/2-habitaciones,ciudad,floridablanca,Floridablanca,2-habitaciones,0.2316,0.2388,2950000,2000000,134,32,102
+prima-amoblado/floridablanca/canaveral,barrio,floridablanca/canaveral,Cañaveral,,0.2035,0.2340,2850000,2800000,312,73,239

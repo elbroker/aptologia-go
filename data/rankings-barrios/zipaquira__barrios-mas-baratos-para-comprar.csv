@@ -1,0 +1,14 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,Zipaquirá,El Prado,2780000,,,2780000,,,,,,3,14,22,
+2,Zipaquirá,Villa María,2880000,1540000,28300,2880000,11.8,1420000,1580000,60,14.1,3,158,109,31
+3,Zipaquirá,Prados del Mirador,3140000,,,3140000,,,,,,3,3,21,
+4,Zipaquirá,San Rafael,3390000,1300000,25700,3390000,9.1,1300000,1150000,60,20.6,3,212,183,51
+5,Zipaquirá,Hacienda San Rafael,3520000,,,3520000,,,,,,3,0,29,
+6,Zipaquirá,Algarra,4400000,1300000,21000,4400000,5.7,,1300000,100,85.7,4,35,25,65
+7,Zipaquirá,Las Villas,4440000,1490000,25200,4440000,6.8,1120000,1500000,65,16.4,3,180,225,58
+8,Zipaquirá,La Toscana,4590000,,,4590000,,,,,,4,4,20,
+9,Zipaquirá,Algarra 3,4620000,,,4620000,,,,,,4,12,58,
+10,Zipaquirá,Hacienda la quinta ii,4630000,,,4630000,,,,,,4,1,25,
+11,Zipaquirá,Julio Caro,4700000,,,4700000,,,,,,4,7,37,
+12,Zipaquirá,San Pablo,4890000,,,4890000,,,,,,4,14,32,
+13,Zipaquirá,Algarra III,6110000,3390000,35200,6110000,6.9,1310000,4090000,67,1.1,3,225,456,41

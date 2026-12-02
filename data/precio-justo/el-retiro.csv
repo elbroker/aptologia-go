@@ -1,0 +1,115 @@
+﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos
+El Retiro,,apartamento,,,8388000,9400000,10458000,834
+El Retiro,,casa,,,6707000,8305000,10170000,1354
+El Retiro,,casa,,5,6982000,8324000,10071000,488
+El Retiro,,casa,,4,6174000,7926000,10294000,89
+El Retiro,,apartaestudio,,,8718000,9427000,11145000,92
+El Retiro,,apartamento,,5,8974000,10000000,10988000,241
+El Retiro,Carrizales,casa,,,6311000,7432000,12333000,21
+El Retiro,Carrizales,casa,4 o más,,5737000,6591000,7679000,10
+El Retiro,Carrizales,casa,3,,11125000,13502000,17458000,8
+El Retiro,,casa,,6,7333000,9111000,10577000,93
+El Retiro,Centro,apartamento,,,7666000,8356000,9263000,8
+El Retiro,Centro,casa,,,4738000,5359000,7041000,10
+El Retiro,,apartamento,,4,8359000,9163000,10084000,98
+El Retiro,Colombia / Antioquia / el Retiro,apartamento,,,7667000,8947000,9607000,9
+El Retiro,Colombia / Antioquia / el Retiro,casa,,,5485000,7003000,10009000,11
+El Retiro,Don Diego,apartamento,,,9094000,10185000,11604000,26
+El Retiro,Don Diego,apartamento,2,,9067000,10127000,11098000,17
+El Retiro,Don Diego,casa,,,6836000,8284000,9705000,60
+El Retiro,Don Diego,casa,3,,6933000,8640000,11364000,25
+El Retiro,,casa,,3,6125000,6748000,8253000,24
+El Retiro,Don Diego,casa,4 o más,,6454000,7549000,8965000,28
+El Retiro,,apartaestudio,,4,8085000,8873000,9455000,9
+El Retiro,,apartaestudio,,5,8747000,10797000,11700000,23
+El Retiro,El Carmen,apartamento,,,8414000,10146000,10917000,44
+El Retiro,El Carmen,apartamento,3,,7089000,7999000,9783000,9
+El Retiro,,apartamento,,3,5961000,6550000,7652000,20
+El Retiro,El Carmen,apartamento,2,,8929000,10294000,10926000,31
+El Retiro,El Carmen,casa,,,6183000,7578000,8730000,48
+El Retiro,El Carmen,casa,3,,7006000,8374000,9288000,26
+El Retiro,El Carmen,casa,4 o más,,6074000,6667000,7578000,19
+El Retiro,El Chuscal,casa,,,5956000,7514000,8641000,20
+El Retiro,El Chuscal,casa,3,,5818000,7411000,7821000,12
+El Retiro,El Portento,casa,,,7747000,8521000,8911000,12
+El Retiro,,apartamento,,6,8692000,10078000,11208000,33
+El Retiro,El Retiro,apartaestudio,,,8696000,8846000,9600000,13
+El Retiro,El Retiro,apartaestudio,1,,8833000,8889000,10333000,9
+El Retiro,El Retiro,apartamento,,,8498000,9353000,10145000,118
+El Retiro,El Retiro,apartamento,2,,8642000,9704000,10361000,65
+El Retiro,El Retiro,apartamento,3,,8254000,9212000,9878000,20
+El Retiro,El Retiro,apartamento,1,,9071000,9574000,11321000,11
+El Retiro,El Retiro,casa,,,6487000,8115000,9790000,130
+El Retiro,El Retiro,casa,2,,6254000,10214000,12088000,8
+El Retiro,El Retiro,casa,3,,7526000,8595000,9763000,56
+El Retiro,El Retiro,casa,4 o más,,6124000,7595000,9819000,50
+El Retiro,Escobero,casa,,,7778000,8159000,10172000,13
+El Retiro,Fizebad,apartamento,,,8962000,9412000,10588000,40
+El Retiro,Fizebad,apartamento,2,,9019000,9964000,10661000,26
+El Retiro,Fizebad,casa,,,8409000,10140000,13860000,38
+El Retiro,Fizebad,casa,4 o más,,7314000,10133000,12205000,19
+El Retiro,Fizebad,casa,3,,10057000,11942000,15914000,10
+El Retiro,La Argentina,apartamento,,,9464000,10601000,11960000,10
+El Retiro,La Argentina,casa,,,7818000,8034000,9281000,9
+El Retiro,La Fe,apartaestudio,,,9148000,9863000,10880000,11
+El Retiro,La Fe,apartaestudio,1,,9605000,10129000,11011000,10
+El Retiro,La Fe,apartamento,,,9757000,10400000,12363000,28
+El Retiro,La Fe,apartamento,2,,9918000,10557000,12610000,12
+El Retiro,La Fe,casa,,,7143000,7561000,11625000,21
+El Retiro,La Fe,casa,4 o más,,7209000,7561000,9259000,9
+El Retiro,La Maria,casa,,,5700000,6769000,8313000,29
+El Retiro,La Maria,casa,4 o más,,5894000,7250000,7900000,9
+El Retiro,La Maria,casa,3,,5604000,6863000,8464000,15
+El Retiro,Loma del Escobero,casa,,,5964000,7336000,9000000,50
+El Retiro,Loma del Escobero,casa,3,,6581000,7389000,10204000,12
+El Retiro,Loma del Escobero,casa,4 o más,,5706000,6980000,7857000,34
+El Retiro,Los Salados,apartaestudio,,,8745000,9565000,11241000,11
+El Retiro,Los Salados,apartaestudio,1,,8745000,9565000,11241000,11
+El Retiro,Los Salados,apartamento,,,9070000,10078000,11082000,113
+El Retiro,Los Salados,apartamento,3,,8022000,8933000,9733000,23
+El Retiro,Los Salados,apartamento,1,,9689000,10747000,11952000,32
+El Retiro,Los Salados,apartamento,2,,9208000,10419000,11086000,56
+El Retiro,Los Salados,casa,,,7094000,8827000,11200000,85
+El Retiro,Los Salados,casa,3,,7094000,8182000,9744000,41
+El Retiro,Los Salados,casa,4 o más,,6745000,9136000,10896000,33
+El Retiro,Monte Sereno Refugio Campestre,casa,,,9842000,10938000,12090000,35
+El Retiro,Monte Sereno Refugio Campestre,casa,3,,10228000,10950000,12121000,22
+El Retiro,Monte Sereno Refugio Campestre,casa,4 o más,,8470000,10627000,11752000,11
+El Retiro,Oriente/el Retiro,casa,,,6522000,7465000,9215000,8
+El Retiro,Pantanillo,apartaestudio,,,8702000,8846000,9849000,11
+El Retiro,Pantanillo,apartaestudio,1,,8679000,8764000,9455000,9
+El Retiro,Pantanillo,apartamento,,,8010000,8750000,9252000,79
+El Retiro,Pantanillo,apartamento,2,,8407000,8833000,9606000,43
+El Retiro,Pantanillo,apartamento,3,,7677000,8350000,8750000,25
+El Retiro,Pantanillo,apartamento,1,,6809000,8900000,9038000,9
+El Retiro,Pantanillo,casa,,,7122000,8729000,10534000,282
+El Retiro,Pantanillo,casa,2,,8333000,9348000,11364000,21
+El Retiro,Pantanillo,casa,3,,7631000,9514000,10597000,134
+El Retiro,Pantanillo,casa,4 o más,,6505000,8172000,9778000,122
+El Retiro,Pantanillo Retiro,casa,,,7138000,8499000,9347000,11
+El Retiro,Puente Pelaez,apartamento,,,7262000,8871000,9123000,17
+El Retiro,Puente Pelaez,apartamento,2,,7394000,8612000,9074000,10
+El Retiro,Puente Pelaez,casa,,,6369000,8387000,10288000,27
+El Retiro,Puente Pelaez,casa,3,,6190000,8000000,8434000,13
+El Retiro,Puente Pelaez,casa,4 o más,,6692000,8925000,10433000,10
+El Retiro,Puro Cuero,apartamento,,,7617000,8490000,9232000,31
+El Retiro,Puro Cuero,apartamento,2,,7734000,8474000,9144000,14
+El Retiro,Puro Cuero,casa,,,5806000,7960000,8667000,17
+El Retiro,Puro Cuero,casa,4 o más,,5729000,6203000,7544000,9
+El Retiro,Puro Cuero,casa,3,,8269000,8495000,10749000,8
+El Retiro,Santa Elena,apartamento,,,8611000,9403000,10276000,92
+El Retiro,Santa Elena,apartamento,1,,7638000,9265000,10697000,11
+El Retiro,Santa Elena,apartamento,2,,8790000,9375000,10222000,55
+El Retiro,Santa Elena,apartamento,3,,8944000,9808000,10261000,23
+El Retiro,Santa Elena,casa,,,6393000,7677000,9259000,77
+El Retiro,Santa Elena,casa,3,,6597000,7677000,8823000,39
+El Retiro,Santa Elena,casa,2,,7740000,9859000,11634000,11
+El Retiro,Santa Elena,casa,4 o más,,6406000,7595000,8621000,25
+El Retiro,Sector Puro Cuero,apartamento,,,7506000,7649000,8899000,10
+El Retiro,Urbano,apartamento,,,8182000,9529000,10279000,17
+El Retiro,Urbano,apartamento,2,,8714000,9691000,10201000,12
+El Retiro,Vereda Pantanillo,casa,,,7887000,9522000,10847000,23
+El Retiro,Vereda Pantanillo,casa,3,,8613000,10244000,11470000,11
+El Retiro,Vereda Pantanillo,casa,4 o más,,6470000,8750000,10053000,9
+El Retiro,Via la Fe - el Retiro,casa,,,6266000,7666000,9135000,12
+El Retiro,Vía las Palmas,casa,,,7888000,9038000,10785000,12

@@ -1,0 +1,18 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-piso-alto/envigado,ciudad,envigado,Envigado,,0.1071,0.6887,4500000,4000000,2759,1900,859
+prima-piso-alto/envigado/apartamentos,ciudad,envigado,Envigado,apartamentos,0.1071,0.6887,4500000,4000000,2759,1900,859
+prima-piso-alto/envigado/2-habitaciones,ciudad,envigado,Envigado,2-habitaciones,0.0476,0.7360,4300000,4000000,947,697,250
+prima-piso-alto/envigado/3-habitaciones,ciudad,envigado,Envigado,3-habitaciones,0.1519,0.6860,4500000,4000000,1640,1125,515
+prima-piso-alto/envigado/estrato-3,ciudad,envigado,Envigado,estrato-3,0.0476,0.2155,3150000,2800000,232,50,182
+prima-piso-alto/envigado/estrato-4,ciudad,envigado,Envigado,estrato-4,0.0441,0.7181,3600000,3800000,720,517,203
+prima-piso-alto/envigado/estrato-5,ciudad,envigado,Envigado,estrato-5,0.1546,0.7510,4600000,4500000,1522,1143,379
+prima-piso-alto/envigado/loma-de-las-brujas,barrio,envigado/loma-de-las-brujas,Loma de las Brujas,,0.4865,0.7341,5700000,5500000,173,127,46
+prima-piso-alto/envigado/loma-del-esmeraldal,barrio,envigado/loma-del-esmeraldal,Loma del Esmeraldal,,0.3000,0.8544,4500000,4500000,158,135,23
+prima-piso-alto/envigado/el-portal,barrio,envigado/el-portal,El Portal,,0.3000,0.5652,5200000,4000000,46,26,20
+prima-piso-alto/envigado/cumbres,barrio,envigado/cumbres,Cumbres,,0.1519,0.6516,4300000,4025000,155,101,54
+prima-piso-alto/envigado/el-esmeraldal,barrio,envigado/el-esmeraldal,El Esmeraldal,,0.1111,0.8051,4300000,4200000,118,95,23
+prima-piso-alto/envigado/mesa,barrio,envigado/mesa,Mesa,,0.0568,0.3684,4320000,4250000,57,21,36
+prima-piso-alto/envigado/loma-del-escobero,barrio,envigado/loma-del-escobero,Loma del Escobero,,0.0476,0.6127,4600000,4200000,173,106,67
+prima-piso-alto/envigado/camino-verde,barrio,envigado/camino-verde,Camino Verde,,-0.0698,0.8361,3950000,4100000,122,102,20
+prima-piso-alto/envigado/zuniga,barrio,envigado/zuniga,Zuñiga,,-0.1154,0.7157,4800000,4000000,102,73,29
+prima-piso-alto/envigado/las-antillas,barrio,envigado/las-antillas,Las Antillas,,-0.1250,0.6769,3400000,3850000,65,44,21

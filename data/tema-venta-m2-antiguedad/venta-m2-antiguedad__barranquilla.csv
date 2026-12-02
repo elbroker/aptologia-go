@@ -1,0 +1,20 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_nuevo_viejo,venta_m2_mediana,avisos,bandas
+venta-m2-antiguedad/barranquilla,ciudad,barranquilla,Barranquilla,,0.4392,4392208,10250,Hasta 5 años:4615385:6485|6 a 15 años:4578383:2350|16 a 30 años:3360000:1364|Más de 30 años:3206997:51
+venta-m2-antiguedad/barranquilla/riomar,barrio,barranquilla/riomar,Riomar,,0.7821,4801248,392,Hasta 5 años:6168831:149|6 a 15 años:5555556:119|16 a 30 años:3461538:119
+venta-m2-antiguedad/barranquilla/altos-del-limon,barrio,barranquilla/altos-del-limon,Altos del Limon,,0.7377,5561798,141,Hasta 5 años:6432749:89|6 a 15 años:5862069:27|16 a 30 años:3701852:22
+venta-m2-antiguedad/barranquilla/boston,barrio,barranquilla/boston,Boston,,0.4375,3832168,192,Hasta 5 años:4375000:130|6 a 15 años:4113049:33|16 a 30 años:3043478:29
+venta-m2-antiguedad/barranquilla/villa-santos,barrio,barranquilla/villa-santos,Villa Santos,,0.4131,4782609,554,Hasta 5 años:4782609:299|6 a 15 años:5000000:200|16 a 30 años:3384545:50
+venta-m2-antiguedad/barranquilla/andalucia,barrio,barranquilla/andalucia,Andalucia,,0.4004,4305556,137,Hasta 5 años:4393305:87|6 a 15 años:5251011:28|16 a 30 años:3137255:21
+venta-m2-antiguedad/barranquilla/miramar,barrio,barranquilla/miramar,Miramar,,0.3610,4731183,479,Hasta 5 años:4916667:313|6 a 15 años:4474937:142|16 a 30 años:3612486:24
+venta-m2-antiguedad/barranquilla/el-golf,barrio,barranquilla/el-golf,El Golf,,0.3522,5037166,209,Hasta 5 años:5521472:109|6 a 15 años:8000000:37|16 a 30 años:4083333:59
+venta-m2-antiguedad/barranquilla/alto-prado,barrio,barranquilla/alto-prado,Alto Prado,,0.3303,3691983,501,Hasta 5 años:4543269:40|6 a 15 años:4883721:149|16 a 30 años:3415261:298
+venta-m2-antiguedad/barranquilla/ciudad-jardin,barrio,barranquilla/ciudad-jardin,Ciudad Jardin,,0.2907,4166667,406,Hasta 5 años:4211723:262|6 a 15 años:4190141:111|16 a 30 años:3263158:33
+venta-m2-antiguedad/barranquilla/villa-country,barrio,barranquilla/villa-country,Villa Country,,0.2401,4107143,257,Hasta 5 años:4500000:138|6 a 15 años:4147059:45|16 a 30 años:3628714:72
+venta-m2-antiguedad/barranquilla/altos-de-riomar,barrio,barranquilla/altos-de-riomar,Altos de Riomar,,0.2068,3979592,765,Hasta 5 años:4100249:436|6 a 15 años:5189995:164|16 a 30 años:3397727:159
+venta-m2-antiguedad/barranquilla/las-delicias,barrio,barranquilla/las-delicias,Las Delicias,,0.1573,3400000,87,Hasta 5 años:3430769:50|6 a 15 años:4159212:20|16 a 30 años:2964552:17
+venta-m2-antiguedad/barranquilla/santa-monica,barrio,barranquilla/santa-monica,Santa Monica,,0.1522,4300833,54,Hasta 5 años:4480769:22|6 a 15 años:4924242:17|16 a 30 años:3888889:15
+venta-m2-antiguedad/barranquilla/san-vicente,barrio,barranquilla/san-vicente,San Vicente,,0.1249,4218750,143,Hasta 5 años:4204963:88|6 a 15 años:4558824:35|16 a 30 años:3738095:20
+venta-m2-antiguedad/barranquilla/el-tabor,barrio,barranquilla/el-tabor,El Tabor,,0.1050,3582090,135,Hasta 5 años:3576759:76|6 a 15 años:3929854:36|16 a 30 años:3236912:22
+venta-m2-antiguedad/barranquilla/el-porvenir,barrio,barranquilla/el-porvenir,El Porvenir,,0.0392,3625000,103,Hasta 5 años:3679245:57|6 a 15 años:4061269:22|16 a 30 años:3540509:24
+venta-m2-antiguedad/barranquilla/el-prado,barrio,barranquilla/el-prado,El Prado,,0.0104,3188235,290,Hasta 5 años:3168880:160|6 a 15 años:3333333:30|16 a 30 años:3136201:98
+venta-m2-antiguedad/barranquilla/el-recreo,barrio,barranquilla/el-recreo,El Recreo,,0.0035,3584645,104,Hasta 5 años:3579545:62|6 a 15 años:3797468:25|16 a 30 años:3566980:17

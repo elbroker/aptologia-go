@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/giron,ciudad,giron,Girón,,3765000,2.15,1129500,106
+ingreso-para-arrendar/giron/apartamentos,ciudad,giron,Girón,apartamentos,3906667,2.23,1172000,90
+ingreso-para-arrendar/giron/3-habitaciones,ciudad,giron,Girón,3-habitaciones,4000000,2.28,1200000,67
+ingreso-para-arrendar/giron/estrato-3,ciudad,giron,Girón,estrato-3,4033333,2.30,1210000,40

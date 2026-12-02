@@ -1,0 +1,9 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,Itagüí,Santamaría,2560000,2560000,39600,,,,3140000,52,1.6,4,54,2,41
+2,Itagüí,Villa Ventura,2600000,2600000,41000,,,,2700000,60,11.3,4,70,8,60
+3,Itagüí,Santa Maria I,2650000,2650000,44300,,,1980000,4070000,55,0,4,57,0,28
+4,Itagüí,Ditaires,2700000,2700000,38500,6990000,6.6,1190000,2800000,73,11.4,4,197,533,73
+5,Itagüí,Santa Catalina,2700000,2700000,36100,6060000,7.1,1440000,3200000,55,4.3,4,78,40,69
+6,Itagüí,Suramérica,2800000,2800000,38700,7220000,6.4,1860000,2800000,83,18.1,4,324,1001,70
+7,Itagüí,Simón Bolívar,3170000,3170000,46100,8270000,6.7,1900000,3500000,69,10.5,4,104,77,58
+8,Itagüí,Primavera,3670000,3670000,43400,,,,4400000,69,6.5,4,52,0,36

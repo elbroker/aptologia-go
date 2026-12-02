@@ -1,0 +1,24 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/rionegro,ciudad,rionegro,Rionegro,,0.2857,37838,9729,Menos de 40 m²:50000:55|40 a 60 m²:33333:2387|60 a 80 m²:38710:3647|80 a 120 m²:38889:1343|Más de 120 m²:38889:2297
+arriendo-m2-tamano/rionegro/apartamentos,ciudad,rionegro,Rionegro,apartamentos,-0.0652,37556,7337,Menos de 40 m²:48611:24|40 a 60 m²:33333:2189|60 a 80 m²:38667:3548|80 a 120 m²:38889:1220|Más de 120 m²:52000:356
+arriendo-m2-tamano/rionegro/apartaestudios,ciudad,rionegro,Rionegro,apartaestudios,-0.0457,45455,294,Menos de 40 m²:50000:30|40 a 60 m²:43396:190|60 a 80 m²:52394:58
+arriendo-m2-tamano/rionegro/casas,ciudad,rionegro,Rionegro,casas,0.4476,37667,2098,60 a 80 m²:54286:41|80 a 120 m²:48246:113|Más de 120 m²:37500:1935
+arriendo-m2-tamano/rionegro/2-habitaciones,ciudad,rionegro,Rionegro,2-habitaciones,-0.3885,37838,4285,40 a 60 m²:33000:1470|60 a 80 m²:38806:2077|80 a 120 m²:51852:558|Más de 120 m²:53968:175
+arriendo-m2-tamano/rionegro/3-habitaciones,ciudad,rionegro,Rionegro,3-habitaciones,-0.3472,36250,2551,40 a 60 m²:31579:487|60 a 80 m²:37500:1274|80 a 120 m²:36667:639|Más de 120 m²:48372:151
+arriendo-m2-tamano/rionegro/estrato-3,ciudad,rionegro,Rionegro,estrato-3,0.1662,31111,685,40 a 60 m²:31731:379|60 a 80 m²:29865:124|80 a 120 m²:26250:48|Más de 120 m²:27208:124
+arriendo-m2-tamano/rionegro/estrato-4,ciudad,rionegro,Rionegro,estrato-4,-0.0564,34229,2700,40 a 60 m²:32353:1171|60 a 80 m²:37143:824|80 a 120 m²:36522:282|Más de 120 m²:34286:406
+arriendo-m2-tamano/rionegro/estrato-5,ciudad,rionegro,Rionegro,estrato-5,0.0776,40123,3763,40 a 60 m²:43103:372|60 a 80 m²:39726:1827|80 a 120 m²:40244:622|Más de 120 m²:40000:927
+arriendo-m2-tamano/rionegro/estrato-6,ciudad,rionegro,Rionegro,estrato-6,0.0418,48889,628,60 a 80 m²:49351:132|80 a 120 m²:56122:95|Más de 120 m²:47368:385
+arriendo-m2-tamano/rionegro/llanogrande,barrio,rionegro/llanogrande,Llanogrande,,0.6699,50000,326,40 a 60 m²:70000:15|60 a 80 m²:73770:51|80 a 120 m²:68000:31|Más de 120 m²:41918:223
+arriendo-m2-tamano/rionegro/san-antonio,barrio,rionegro/san-antonio,San Antonio,,0.3615,38333,411,40 a 60 m²:41379:60|60 a 80 m²:38462:232|80 a 120 m²:36197:76|Más de 120 m²:30392:41
+arriendo-m2-tamano/rionegro/san-antonio-de-pereira,barrio,rionegro/san-antonio-de-pereira,San Antonio de Pereira,,0.2554,40000,439,40 a 60 m²:42500:59|60 a 80 m²:40000:262|80 a 120 m²:37500:66|Más de 120 m²:33854:50
+arriendo-m2-tamano/rionegro/llano-grande,barrio,rionegro/llano-grande,Llano Grande,,0.2447,48381,532,40 a 60 m²:57895:35|60 a 80 m²:48333:91|80 a 120 m²:58559:73|Más de 120 m²:46512:327
+arriendo-m2-tamano/rionegro/san-nicolas,barrio,rionegro/san-nicolas,San Nicolas,,0.1143,39324,100,40 a 60 m²:41818:20|60 a 80 m²:39189:55|80 a 120 m²:37528:24
+arriendo-m2-tamano/rionegro/barro-blanco,barrio,rionegro/barro-blanco,Barro Blanco,,0.1084,39706,540,40 a 60 m²:43103:60|60 a 80 m²:40000:362|80 a 120 m²:36667:59|Más de 120 m²:38889:58
+arriendo-m2-tamano/rionegro/sajonia,barrio,rionegro/sajonia,Sajonia,,0.0440,54684,184,60 a 80 m²:53030:15|80 a 120 m²:58604:68|Más de 120 m²:50793:98
+arriendo-m2-tamano/rionegro/los-colegios,barrio,rionegro/los-colegios,Los Colegios,,0.0196,35938,379,40 a 60 m²:35714:31|60 a 80 m²:36785:278|80 a 120 m²:35028:60
+arriendo-m2-tamano/rionegro/cuatro-esquinas,barrio,rionegro/cuatro-esquinas,Cuatro Esquinas,,0.0004,32653,102,40 a 60 m²:32503:68|60 a 80 m²:38083:14|Más de 120 m²:32489:14
+arriendo-m2-tamano/rionegro/gualanday,barrio,rionegro/gualanday,Gualanday,,-0.0011,39157,107,60 a 80 m²:37838:13|80 a 120 m²:43750:15|Más de 120 m²:37879:78
+arriendo-m2-tamano/rionegro/centro,barrio,rionegro/centro,Centro,,-0.0588,37838,294,40 a 60 m²:33333:91|60 a 80 m²:38806:122|80 a 120 m²:37500:40|Más de 120 m²:35417:33
+arriendo-m2-tamano/rionegro/el-porvenir,barrio,rionegro/el-porvenir,El Porvenir,,-0.0812,36486,1239,40 a 60 m²:34694:550|60 a 80 m²:38571:396|80 a 120 m²:38438:138|Más de 120 m²:37760:151
+arriendo-m2-tamano/rionegro/santa-ana,barrio,rionegro/santa-ana,Santa Ana,,-0.0833,36508,247,40 a 60 m²:34375:33|60 a 80 m²:37033:176|80 a 120 m²:37500:28

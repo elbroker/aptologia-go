@@ -1,0 +1,9 @@
+estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos
+administracion/floridablanca,ciudad,floridablanca,Floridablanca,,423000,0.1736,2500000,317
+administracion/floridablanca/apartamentos,ciudad,floridablanca,Floridablanca,apartamentos,418000,0.1800,2400000,271
+administracion/floridablanca/2-habitaciones,ciudad,floridablanca,Floridablanca,2-habitaciones,380500,0.1806,2175000,48
+administracion/floridablanca/3-habitaciones,ciudad,floridablanca,Floridablanca,3-habitaciones,420000,0.1788,2489000,219
+administracion/floridablanca/estrato-4,ciudad,floridablanca,Floridablanca,estrato-4,381600,0.1736,2200000,91
+administracion/floridablanca/estrato-5,ciudad,floridablanca,Floridablanca,estrato-5,467000,0.1702,2675000,134
+administracion/floridablanca/canaveral,barrio,floridablanca/canaveral,Cañaveral,,483000,0.1703,2700000,117
+administracion/floridablanca/anillo-vial,barrio,floridablanca/anillo-vial,Anillo Vial,,445000,0.1867,2700000,25

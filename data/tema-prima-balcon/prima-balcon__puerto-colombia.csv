@@ -1,0 +1,4 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/puerto-colombia,ciudad,puerto-colombia,Puerto Colombia,,0.1618,0.1128,2900000,2600000,665,75,590
+prima-balcon/puerto-colombia/apartamentos,ciudad,puerto-colombia,Puerto Colombia,apartamentos,0.1618,0.1152,2800000,2295000,547,63,484
+prima-balcon/puerto-colombia/2-habitaciones,ciudad,puerto-colombia,Puerto Colombia,2-habitaciones,0.2500,0.0994,2425000,1750483,322,32,290

@@ -1,0 +1,21 @@
+puesto,lugar,dentro_de,metrica,valor,n,periodo,fuente
+1,Colseguros,Bogotá,pct-construido-antes-1970,100,524,2026,UAECD
+2,Centro Narino,Bogotá,pct-construido-antes-1970,97.9,761,2026,UAECD
+3,Quiroga,Bogotá,pct-construido-antes-1970,94.14,1877,2026,UAECD
+4,La Alameda,Bogotá,pct-construido-antes-1970,87.5,3097,2026,UAECD
+5,Quiroga Central,Bogotá,pct-construido-antes-1970,85.61,2640,2026,UAECD
+6,Quiroga Sur,Bogotá,pct-construido-antes-1970,85.07,1882,2026,UAECD
+7,Quiroga I,Bogotá,pct-construido-antes-1970,79.44,1863,2026,UAECD
+8,La Perseverancia,Bogotá,pct-construido-antes-1970,77.76,1560,2026,UAECD
+9,Bosque Popular,Bogotá,pct-construido-antes-1970,77.33,2867,2026,UAECD
+10,Ciudad Universitaria,Bogotá,pct-construido-antes-1970,76.92,286,2026,UAECD
+11,Escuela Militar,Bogotá,pct-construido-antes-1970,76.81,138,2026,UAECD
+12,Alcazares Norte,Bogotá,pct-construido-antes-1970,76.68,819,2026,UAECD
+13,La Esmeralda,Bogotá,pct-construido-antes-1970,76.36,2601,2026,UAECD
+14,La Perseverancia I,Bogotá,pct-construido-antes-1970,75,136,2026,UAECD
+15,San Rafael,Bogotá,pct-construido-antes-1970,73.82,1203,2026,UAECD
+16,Belen,Bogotá,pct-construido-antes-1970,73.77,957,2026,UAECD
+17,Primero de Mayo,Bogotá,pct-construido-antes-1970,72.64,329,2026,UAECD
+18,San Antonio,Bogotá,pct-construido-antes-1970,72.57,4903,2026,UAECD
+19,El Carmen,Bogotá,pct-construido-antes-1970,71.71,3051,2026,UAECD
+20,El Ejido,Bogotá,pct-construido-antes-1970,70.87,635,2026,UAECD

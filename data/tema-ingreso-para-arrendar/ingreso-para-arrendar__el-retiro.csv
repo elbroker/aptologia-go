@@ -1,0 +1,17 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/el-retiro,ciudad,el-retiro,El Retiro,,18333333,10.47,5500000,2172
+ingreso-para-arrendar/el-retiro/apartamentos,ciudad,el-retiro,El Retiro,apartamentos,13333333,7.62,4000000,1134
+ingreso-para-arrendar/el-retiro/apartaestudios,ciudad,el-retiro,El Retiro,apartaestudios,11666667,6.66,3500000,73
+ingreso-para-arrendar/el-retiro/casas,ciudad,el-retiro,El Retiro,casas,38333333,21.89,11500000,965
+ingreso-para-arrendar/el-retiro/1-habitacion,ciudad,el-retiro,El Retiro,1-habitacion,12333333,7.04,3700000,259
+ingreso-para-arrendar/el-retiro/2-habitaciones,ciudad,el-retiro,El Retiro,2-habitaciones,14000000,8.00,4200000,702
+ingreso-para-arrendar/el-retiro/3-habitaciones,ciudad,el-retiro,El Retiro,3-habitaciones,13666667,7.81,4100000,161
+ingreso-para-arrendar/el-retiro/estrato-4,ciudad,el-retiro,El Retiro,estrato-4,14833333,8.47,4450000,166
+ingreso-para-arrendar/el-retiro/estrato-5,ciudad,el-retiro,El Retiro,estrato-5,19000000,10.85,5700000,998
+ingreso-para-arrendar/el-retiro/estrato-6,ciudad,el-retiro,El Retiro,estrato-6,40833333,23.32,12250000,104
+ingreso-para-arrendar/el-retiro/don-diego,barrio,el-retiro/don-diego,Don Diego,,26333333,15.04,7900000,67
+ingreso-para-arrendar/el-retiro/pantanillo,barrio,el-retiro/pantanillo,Pantanillo,,21666667,12.37,6500000,153
+ingreso-para-arrendar/el-retiro/los-salados,barrio,el-retiro/los-salados,Los Salados,,19333333,11.04,5800000,279
+ingreso-para-arrendar/el-retiro/la-fe,barrio,el-retiro/la-fe,La Fe,,17333333,9.90,5200000,34
+ingreso-para-arrendar/el-retiro/santa-elena,barrio,el-retiro/santa-elena,Santa Elena,,15000000,8.57,4500000,160
+ingreso-para-arrendar/el-retiro/el-carmen,barrio,el-retiro/el-carmen,El Carmen,,12500000,7.14,3750000,52

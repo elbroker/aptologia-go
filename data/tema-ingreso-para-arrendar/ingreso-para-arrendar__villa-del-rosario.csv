@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/villa-del-rosario,ciudad,villa-del-rosario,Villa del Rosario,,3333333,1.90,1000000,221
+ingreso-para-arrendar/villa-del-rosario/apartamentos,ciudad,villa-del-rosario,Villa del Rosario,apartamentos,2700000,1.54,810000,62
+ingreso-para-arrendar/villa-del-rosario/casas,ciudad,villa-del-rosario,Villa del Rosario,casas,4093333,2.34,1228000,158
+ingreso-para-arrendar/villa-del-rosario/estrato-3,ciudad,villa-del-rosario,Villa del Rosario,estrato-3,3226667,1.84,968000,57

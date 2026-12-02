@@ -1,0 +1,29 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-amoblado/cartagena,ciudad,cartagena,Cartagena,,0.2585,0.2751,4500000,3500000,5664,1558,4106
+prima-amoblado/cartagena/apartamentos,ciudad,cartagena,Cartagena,apartamentos,0.2585,0.2981,4440000,3200000,4938,1472,3466
+prima-amoblado/cartagena/apartaestudios,ciudad,cartagena,Cartagena,apartaestudios,-0.0300,0.3864,2700000,2242476,88,34,54
+prima-amoblado/cartagena/casas,ciudad,cartagena,Cartagena,casas,0.1700,0.0815,8000000,7000000,638,52,586
+prima-amoblado/cartagena/1-habitacion,ciudad,cartagena,Cartagena,1-habitacion,0.2107,0.4087,3437500,2688000,756,309,447
+prima-amoblado/cartagena/2-habitaciones,ciudad,cartagena,Cartagena,2-habitaciones,0.2600,0.3209,4200000,2800000,2393,768,1625
+prima-amoblado/cartagena/3-habitaciones,ciudad,cartagena,Cartagena,3-habitaciones,0.5156,0.2214,6500000,4200000,1617,358,1259
+prima-amoblado/cartagena/estrato-3,ciudad,cartagena,Cartagena,estrato-3,0.1600,0.2123,2500000,1809230,537,114,423
+prima-amoblado/cartagena/estrato-4,ciudad,cartagena,Cartagena,estrato-4,0.2011,0.2072,3200000,2568500,830,172,658
+prima-amoblado/cartagena/estrato-5,ciudad,cartagena,Cartagena,estrato-5,0.2304,0.3006,4500000,3800000,1570,472,1098
+prima-amoblado/cartagena/estrato-6,ciudad,cartagena,Cartagena,estrato-6,0.2500,0.3541,5525000,5000000,1234,437,797
+prima-amoblado/cartagena/el-laguito,barrio,cartagena/el-laguito,El Laguito,,0.7715,0.5208,4250000,3100000,96,50,46
+prima-amoblado/cartagena/cartagena-de-indias,barrio,cartagena/cartagena-de-indias,Cartagena de Indias,,0.7356,0.5094,5500000,3809000,53,27,26
+prima-amoblado/cartagena/zona-norte,barrio,cartagena/zona-norte,Zona Norte,,0.4870,0.3553,5500000,3325000,76,27,49
+prima-amoblado/cartagena/bocagrande,barrio,cartagena/bocagrande,Bocagrande,,0.4868,0.2951,5500000,4500000,471,139,332
+prima-amoblado/cartagena/el-cabrero,barrio,cartagena/el-cabrero,El Cabrero,,0.4633,0.3622,4700000,3800000,196,71,125
+prima-amoblado/cartagena/castillogrande,barrio,cartagena/castillogrande,Castillogrande,,0.4000,0.2595,7750000,7500000,185,48,137
+prima-amoblado/cartagena/boca-grande,barrio,cartagena/boca-grande,Boca Grande,,0.3889,0.3504,5000000,4600000,117,41,76
+prima-amoblado/cartagena/cielo-mar,barrio,cartagena/cielo-mar,Cielo Mar,,0.3158,0.3209,5000000,3940000,134,43,91
+prima-amoblado/cartagena/crespo,barrio,cartagena/crespo,Crespo,,0.2973,0.3841,4500000,3700000,315,121,194
+prima-amoblado/cartagena/el-centro,barrio,cartagena/el-centro,El Centro,,0.2790,0.2950,4058000,3550000,139,41,98
+prima-amoblado/cartagena/manzanillo,barrio,cartagena/manzanillo,Manzanillo,,0.2651,0.2553,3605000,2520000,94,24,70
+prima-amoblado/cartagena/la-providencia,barrio,cartagena/la-providencia,La Providencia,,0.2600,0.1807,3650000,2750000,166,30,136
+prima-amoblado/cartagena/manga,barrio,cartagena/manga,Manga,,0.2585,0.1441,5977500,5500000,555,80,475
+prima-amoblado/cartagena/serena-del-mar,barrio,cartagena/serena-del-mar,Serena del Mar,,0.2321,0.2512,3400000,2800000,633,159,474
+prima-amoblado/cartagena/la-boquilla,barrio,cartagena/la-boquilla,La Boquilla,,0.2250,0.4088,4800000,4000000,296,121,175
+prima-amoblado/cartagena/marbella,barrio,cartagena/marbella,Marbella,,0.2162,0.4337,4350000,3800000,249,108,141
+prima-amoblado/cartagena/torices,barrio,cartagena/torices,Torices,,0.1600,0.4589,2800000,2474000,146,67,79

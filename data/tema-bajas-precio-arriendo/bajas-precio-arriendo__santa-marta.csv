@@ -1,0 +1,8 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-arriendo/santa-marta,ciudad,santa-marta,Santa Marta,,0.0380,0.1036,0.0089,790,30
+bajas-precio-arriendo/santa-marta/apartamentos,ciudad,santa-marta,Santa Marta,apartamentos,0.0423,0.1111,0.0063,639,27
+bajas-precio-arriendo/santa-marta/1-habitacion,ciudad,santa-marta,Santa Marta,1-habitacion,0.0569,0.1111,0.0000,211,12
+bajas-precio-arriendo/santa-marta/3-habitaciones,ciudad,santa-marta,Santa Marta,3-habitaciones,0.0724,0.2143,0.0132,152,11
+bajas-precio-arriendo/santa-marta/estrato-4,ciudad,santa-marta,Santa Marta,estrato-4,0.0593,0.0931,0.0074,135,8
+bajas-precio-arriendo/santa-marta/estrato-6,ciudad,santa-marta,Santa Marta,estrato-6,0.0291,0.1111,0.0048,413,12
+bajas-precio-arriendo/santa-marta/pozos-colorados,barrio,santa-marta/pozos-colorados,Pozos Colorados,,0.1100,0.1000,0.0000,100,11

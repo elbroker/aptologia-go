@@ -1,0 +1,644 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/armenia,ciudad,armenia,Armenia,,0.0905,0.3330,2500000,2300000,1123,374,749
+prima-balcon/armenia/2-habitaciones,ciudad,armenia,Armenia,2-habitaciones,0.0905,0.3556,2445000,2000000,315,112,203
+prima-balcon/armenia/3-habitaciones,ciudad,armenia,Armenia,3-habitaciones,0.0667,0.3929,2760681,2420000,364,143,221
+prima-balcon/armenia/apartaestudios,ciudad,armenia,Armenia,apartaestudios,0.1250,0.3899,1750000,1400000,159,62,97
+prima-balcon/armenia/apartamentos,ciudad,armenia,Armenia,apartamentos,0.0905,0.3525,2510571,2200000,783,276,507
+prima-balcon/armenia/estrato-5,ciudad,armenia,Armenia,estrato-5,-0.0840,0.5176,2500000,2500000,369,191,178
+prima-balcon/armenia/la-castellana,barrio,armenia/la-castellana,"La Castellana, Armenia",,0.1538,0.5694,2510571,2320000,72,41,31
+prima-balcon/atlantico,ciudad,atlantico,Atlantico,,0.1443,0.3904,3000000,1700000,146,57,89
+prima-balcon/atlantico/apartamentos,ciudad,atlantico,Atlantico,apartamentos,0.1443,0.3246,2600000,1700000,114,37,77
+prima-balcon/barranquilla,ciudad,barranquilla,Barranquilla,,0.1356,0.3094,3420000,2700000,11454,3544,7910
+prima-balcon/barranquilla/1-habitacion,ciudad,barranquilla,Barranquilla,1-habitacion,0.0732,0.1860,2592000,2127000,941,175,766
+prima-balcon/barranquilla/2-habitaciones,ciudad,barranquilla,Barranquilla,2-habitaciones,0.1128,0.2882,2915000,1900000,3341,963,2378
+prima-balcon/barranquilla/3-habitaciones,ciudad,barranquilla,Barranquilla,3-habitaciones,0.1818,0.3965,3600000,3000000,4345,1723,2622
+prima-balcon/barranquilla/alameda-del-rio,barrio,barranquilla/alameda-del-rio,"Alameda del Rio, Barranquilla",,0.4074,0.2539,1651000,1340700,382,97,285
+prima-balcon/barranquilla/altamira,barrio,barranquilla/altamira,"Altamira, Barranquilla",,0.1111,0.3694,3000000,2700000,111,41,70
+prima-balcon/barranquilla/alto-prado,barrio,barranquilla/alto-prado,"Alto Prado, Barranquilla",,0.0000,0.1848,3500000,3725000,633,117,516
+prima-balcon/barranquilla/altos-de-riomar,barrio,barranquilla/altos-de-riomar,"Altos de Riomar, Barranquilla",,0.4686,0.2865,4941000,3500000,698,200,498
+prima-balcon/barranquilla/altos-del-limon,barrio,barranquilla/altos-del-limon,"Altos del Limon, Barranquilla",,0.4001,0.4521,3900000,3200000,146,66,80
+prima-balcon/barranquilla/altos-del-prado,barrio,barranquilla/altos-del-prado,"Altos del Prado, Barranquilla",,0.5229,0.4881,4700000,3300000,379,185,194
+prima-balcon/barranquilla/andalucia,barrio,barranquilla/andalucia,"Andalucia, Barranquilla",,0.0558,0.2754,3275000,2615000,138,38,100
+prima-balcon/barranquilla/apartaestudios,ciudad,barranquilla,Barranquilla,apartaestudios,0.0553,0.3030,2300000,1800000,769,233,536
+prima-balcon/barranquilla/apartamentos,ciudad,barranquilla,Barranquilla,apartamentos,0.1673,0.3321,3324001,2450000,8908,2958,5950
+prima-balcon/barranquilla/boston,barrio,barranquilla/boston,"Boston, Barranquilla",,0.2533,0.1712,2400000,2030000,146,25,121
+prima-balcon/barranquilla/buenavista,barrio,barranquilla/buenavista,"Buenavista, Barranquilla",,0.1818,0.5333,5750000,5000000,120,64,56
+prima-balcon/barranquilla/casas,ciudad,barranquilla,Barranquilla,casas,0.0182,0.1986,8500000,8000000,1777,353,1424
+prima-balcon/barranquilla/ciudad-jardin,barrio,barranquilla/ciudad-jardin,"Ciudad Jardin, Barranquilla",,0.0609,0.2882,2650000,2300000,406,117,289
+prima-balcon/barranquilla/ciudad-mallorquin,barrio,barranquilla/ciudad-mallorquin,"Ciudad Mallorquin, Barranquilla",,0.0000,0.2838,1700000,1700000,222,63,159
+prima-balcon/barranquilla/conjunto-residencial-villa-campestre,barrio,barranquilla/conjunto-residencial-villa-campestre,"Conjunto Residencial Villa Campestre, Barranquilla",,0.1594,0.7000,2430350,1966500,60,42,18
+prima-balcon/barranquilla/el-golf,barrio,barranquilla/el-golf,"El Golf, Barranquilla",,0.9079,0.1905,10000000,2950000,189,36,153
+prima-balcon/barranquilla/el-poblado,barrio,barranquilla/el-poblado,"El Poblado, Barranquilla",,0.0553,0.2941,2825000,3400000,136,40,96
+prima-balcon/barranquilla/el-porvenir,barrio,barranquilla/el-porvenir,"El Porvenir, Barranquilla",,0.0714,0.2435,2800000,2349500,230,56,174
+prima-balcon/barranquilla/el-prado,barrio,barranquilla/el-prado,"El Prado, Barranquilla",,0.0490,0.1901,6000000,8000000,363,69,294
+prima-balcon/barranquilla/el-recreo,barrio,barranquilla/el-recreo,"El Recreo, Barranquilla",,0.0714,0.2407,1500000,1500000,108,26,82
+prima-balcon/barranquilla/el-tabor,barrio,barranquilla/el-tabor,"El Tabor, Barranquilla",,0.0667,0.3842,3250000,3000000,203,78,125
+prima-balcon/barranquilla/estrato-3,ciudad,barranquilla,Barranquilla,estrato-3,0.0000,0.2424,1741525,1500000,1254,304,950
+prima-balcon/barranquilla/estrato-4,ciudad,barranquilla,Barranquilla,estrato-4,0.2000,0.3837,2900000,2350000,2588,993,1595
+prima-balcon/barranquilla/estrato-5,ciudad,barranquilla,Barranquilla,estrato-5,0.1719,0.4693,3500000,2990000,2636,1237,1399
+prima-balcon/barranquilla/estrato-6,ciudad,barranquilla,Barranquilla,estrato-6,0.1493,0.4689,5450000,4300000,1947,913,1034
+prima-balcon/barranquilla/granadillo,barrio,barranquilla/granadillo,"Granadillo, Barranquilla",,0.0435,0.2176,2400000,2686000,170,37,133
+prima-balcon/barranquilla/la-campina,barrio,barranquilla/la-campina,"La Campiña, Barranquilla",,-0.1093,0.3617,2800000,3215000,141,51,90
+prima-balcon/barranquilla/la-castellana,barrio,barranquilla/la-castellana,"La Castellana, Barranquilla",,0.0492,0.5493,5500000,5000000,71,39,32
+prima-balcon/barranquilla/la-concepcion,barrio,barranquilla/la-concepcion,"La Concepcion, Barranquilla",,0.7147,0.1429,4000000,1800000,133,19,114
+prima-balcon/barranquilla/los-alpes,barrio,barranquilla/los-alpes,"Los Alpes, Barranquilla",,0.2292,0.3028,2900000,2150000,142,43,99
+prima-balcon/barranquilla/miramar,barrio,barranquilla/miramar,"Miramar, Barranquilla",,0.2655,0.5393,2300000,2000000,280,151,129
+prima-balcon/barranquilla/nuevo-horizonte,barrio,barranquilla/nuevo-horizonte,"Nuevo Horizonte, Barranquilla",,0.0400,0.3056,2500000,2550000,108,33,75
+prima-balcon/barranquilla/paraiso,barrio,barranquilla/paraiso,"Paraiso, Barranquilla",,0.0000,0.2311,2690000,2300000,251,58,193
+prima-balcon/barranquilla/rio-alto,barrio,barranquilla/rio-alto,"Rio Alto, Barranquilla",,0.0141,0.6561,3500000,3400000,157,103,54
+prima-balcon/barranquilla/riomar,barrio,barranquilla/riomar,"Riomar, Barranquilla",,0.1795,0.3880,4500000,3500000,482,187,295
+prima-balcon/barranquilla/san-vicente,barrio,barranquilla/san-vicente,"San Vicente, Barranquilla",,0.0896,0.2308,2393500,2500000,312,72,240
+prima-balcon/barranquilla/santa-monica,barrio,barranquilla/santa-monica,"Santa Monica, Barranquilla",,0.0345,0.4308,3560500,2700000,65,28,37
+prima-balcon/barranquilla/ub-altos-de-parque,barrio,barranquilla/ub-altos-de-parque,"Ub. Altos de Parque, Barranquilla",,0.1163,0.5741,4500000,4500000,54,31,23
+prima-balcon/barranquilla/villa-campestre,barrio,barranquilla/villa-campestre,"Villa Campestre, Barranquilla",,0.3852,0.7360,3700000,3200000,250,184,66
+prima-balcon/barranquilla/villa-carolina,barrio,barranquilla/villa-carolina,"Villa Carolina, Barranquilla",,-0.0545,0.3774,2500000,2500000,257,97,160
+prima-balcon/barranquilla/villa-country,barrio,barranquilla/villa-country,"Villa Country, Barranquilla",,0.1818,0.3125,3725000,3300000,224,70,154
+prima-balcon/barranquilla/villa-santos,barrio,barranquilla/villa-santos,"Villa Santos, Barranquilla",,0.1356,0.3616,3650000,3200000,755,273,482
+prima-balcon/bello,ciudad,bello,Bello,,0.0476,0.6130,2000000,1900000,2682,1644,1038
+prima-balcon/bello/2-habitaciones,ciudad,bello,Bello,2-habitaciones,0.0556,0.6266,1850000,1700000,691,433,258
+prima-balcon/bello/3-habitaciones,ciudad,bello,Bello,3-habitaciones,0.0345,0.6589,2200000,2100000,1674,1103,571
+prima-balcon/bello/apartamentos,ciudad,bello,Bello,apartamentos,0.0476,0.6319,2050000,1900000,2475,1564,911
+prima-balcon/bello/bucaros,barrio,bello/bucaros,"Bucaros, Bello",,0.0667,0.8250,1880000,1800000,120,99,21
+prima-balcon/bello/cabanas,barrio,bello/cabanas,"Cabañas, Bello",,0.1429,0.6000,2300000,1800000,75,45,30
+prima-balcon/bello/estrato-3,ciudad,bello,Bello,estrato-3,0.0526,0.7350,1900000,1700000,1147,843,304
+prima-balcon/bello/estrato-4,ciudad,bello,Bello,estrato-4,-0.0099,0.8142,2400000,2400000,786,640,146
+prima-balcon/bello/la-navarra,barrio,bello/la-navarra,"La Navarra, Bello",,0.0968,0.7105,1950000,1650000,76,54,22
+prima-balcon/bello/navarra,barrio,bello/navarra,"Navarra, Bello",,0.1475,0.7647,1840000,1750000,85,65,20
+prima-balcon/bello/niquia,barrio,bello/niquia,"Niquia, Bello",,-0.0417,0.7403,2300000,2050000,231,171,60
+prima-balcon/bello/san-jose-obrero,barrio,bello/san-jose-obrero,"San Jose Obrero, Bello",,-0.0588,0.6885,3000000,3100000,61,42,19
+prima-balcon/bello/santa-ana,barrio,bello/santa-ana,"Santa Ana, Bello",,0.0337,0.8767,2300000,2250000,219,192,27
+prima-balcon/bogota,ciudad,bogota,Bogotá,,0.2258,0.2451,5600000,2600000,29424,7213,22211
+prima-balcon/bogota/1-habitacion,ciudad,bogota,Bogotá,1-habitacion,0.1429,0.2254,3300000,2100000,5946,1340,4606
+prima-balcon/bogota/2-habitaciones,ciudad,bogota,Bogotá,2-habitaciones,0.2390,0.2340,4806223,1921800,7359,1722,5637
+prima-balcon/bogota/3-habitaciones,ciudad,bogota,Bogotá,3-habitaciones,0.3900,0.3498,10000000,5000000,6819,2385,4434
+prima-balcon/bogota/alameda,barrio,bogota/alameda,"Alameda, Bogotá",,0.7971,0.3780,3330000,1800000,82,31,51
+prima-balcon/bogota/antiguo-country,barrio,bogota/antiguo-country,"Antiguo Country, Bogotá",,0.5333,0.2849,7800000,4800000,172,49,123
+prima-balcon/bogota/apartaestudios,ciudad,bogota,Bogotá,apartaestudios,0.2667,0.1622,2795000,1800000,4236,687,3549
+prima-balcon/bogota/apartamentos,ciudad,bogota,Bogotá,apartamentos,0.2281,0.2748,5915000,2600000,21729,5972,15757
+prima-balcon/bogota/barrios-unidos,barrio,bogota/barrios-unidos,"Barrios Unidos, Bogotá",,0.3333,0.1946,2000000,1700000,221,43,178
+prima-balcon/bogota/bella-suiza,barrio,bogota/bella-suiza,"Bella Suiza, Bogotá",,0.7922,0.3173,6975000,3700000,208,66,142
+prima-balcon/bogota/belmira,barrio,bogota/belmira,"Belmira, Bogotá",,0.1905,0.3875,3500000,3600000,80,31,49
+prima-balcon/bogota/bosque-medina,barrio,bogota/bosque-medina,"Bosque Medina, Bogotá",,0.0817,0.4500,12500000,15600000,80,36,44
+prima-balcon/bogota/bosques-del-marques,barrio,bogota/bosques-del-marques,"Bosques del Marques, Bogotá",,0.0247,0.5091,18000000,16000000,55,28,27
+prima-balcon/bogota/cabrera,barrio,bogota/cabrera,"Cabrera, Bogotá",,0.2400,0.5547,18000000,12800000,137,76,61
+prima-balcon/bogota/casas,ciudad,bogota,Bogotá,casas,0.0305,0.1602,13000000,10000000,3459,554,2905
+prima-balcon/bogota/cedritos,barrio,bogota/cedritos,"Cedritos, Bogotá",,0.2667,0.2309,3200000,2500000,745,172,573
+prima-balcon/bogota/centro-internacional,barrio,bogota/centro-internacional,"Centro Internacional, Bogotá",,0.1000,0.3000,2900000,2200000,270,81,189
+prima-balcon/bogota/cerros-de-suba,barrio,bogota/cerros-de-suba,"Cerros de Suba, Bogotá",,0.1186,0.4694,9100000,11004500,49,23,26
+prima-balcon/bogota/chapinero,barrio,bogota/chapinero,"Chapinero, Bogotá",,0.4794,0.1859,4000000,2250000,764,142,622
+prima-balcon/bogota/chapinero-alto,barrio,bogota/chapinero-alto,"Chapinero Alto, Bogotá",,0.4000,0.2770,3600000,2664500,473,131,342
+prima-balcon/bogota/chapinero-central,barrio,bogota/chapinero-central,"Chapinero Central, Bogotá",,0.1812,0.1092,2100000,1775000,357,39,318
+prima-balcon/bogota/chico,barrio,bogota/chico,"Chico, Bogotá",,0.2615,0.4646,7500000,5800000,579,269,310
+prima-balcon/bogota/chico-alto,barrio,bogota/chico-alto,"Chicó Alto, Bogotá",,-0.2836,0.2786,14000000,14000000,140,39,101
+prima-balcon/bogota/chico-navarra,barrio,bogota/chico-navarra,"Chicó Navarra, Bogotá",,0.0535,0.4270,6900000,5000000,274,117,157
+prima-balcon/bogota/chico-norte,barrio,bogota/chico-norte,"Chico Norte, Bogotá",,0.2623,0.4195,6000000,4800000,1330,558,772
+prima-balcon/bogota/chico-norte-iii,barrio,bogota/chico-norte-iii,"Chico Norte Iii, Bogotá",,0.0541,0.4815,4050000,4000000,81,39,42
+prima-balcon/bogota/chico-reservado,barrio,bogota/chico-reservado,"Chicó Reservado, Bogotá",,0.0000,0.4435,13500000,9238600,451,200,251
+prima-balcon/bogota/chico-virrey,barrio,bogota/chico-virrey,"Chico Virrey, Bogotá",,0.1240,0.4783,9500000,8500000,46,22,24
+prima-balcon/bogota/ciudad-salitre,barrio,bogota/ciudad-salitre,"Ciudad Salitre, Bogotá",,0.1699,0.3393,4200000,2500000,168,57,111
+prima-balcon/bogota/colina-campestre,barrio,bogota/colina-campestre,"Colina Campestre, Bogotá",,0.4417,0.2425,4500000,2000000,334,81,253
+prima-balcon/bogota/el-chico,barrio,bogota/el-chico,"El Chico, Bogotá",,0.1639,0.3012,9500000,6000000,405,122,283
+prima-balcon/bogota/el-contador,barrio,bogota/el-contador,"El Contador, Bogotá",,-0.0769,0.3011,3500000,3500000,93,28,65
+prima-balcon/bogota/el-nogal,barrio,bogota/el-nogal,"El Nogal, Bogotá",,0.1529,0.2156,12000000,8500000,334,72,262
+prima-balcon/bogota/el-refugio,barrio,bogota/el-refugio,"El Refugio, Bogotá",,-0.0667,0.4126,12500000,15000000,143,59,84
+prima-balcon/bogota/el-virrey,barrio,bogota/el-virrey,"El Virrey, Bogotá",,0.1071,0.5333,12150000,6850000,180,96,84
+prima-balcon/bogota/estrato-3,ciudad,bogota,Bogotá,estrato-3,0.0870,0.1141,1900000,1600000,5550,633,4917
+prima-balcon/bogota/estrato-4,ciudad,bogota,Bogotá,estrato-4,0.2333,0.2340,3000000,2250000,6509,1523,4986
+prima-balcon/bogota/estrato-5,ciudad,bogota,Bogotá,estrato-5,0.2414,0.3363,5000000,4300000,3464,1165,2299
+prima-balcon/bogota/estrato-6,ciudad,bogota,Bogotá,estrato-6,0.2095,0.4220,10500000,8500000,8373,3533,4840
+prima-balcon/bogota/fontibon,barrio,bogota/fontibon,"Fontibon, Bogotá",,-0.2632,0.1529,1300000,1550000,399,61,338
+prima-balcon/bogota/guaymaral,barrio,bogota/guaymaral,"Guaymaral, Bogotá",,-0.0647,0.2143,13000000,7323500,238,51,187
+prima-balcon/bogota/la-cabrera,barrio,bogota/la-cabrera,"La Cabrera, Bogotá",,0.4000,0.4081,18600000,12500000,571,233,338
+prima-balcon/bogota/la-calleja,barrio,bogota/la-calleja,"La Calleja, Bogotá",,-0.0022,0.2979,4750000,5300000,141,42,99
+prima-balcon/bogota/la-carolina,barrio,bogota/la-carolina,"La Carolina, Bogotá",,0.2632,0.2500,11000000,7805000,172,43,129
+prima-balcon/bogota/la-castellana,barrio,bogota/la-castellana,"La Castellana, Bogotá",,-0.1167,0.1591,2256000,4000000,176,28,148
+prima-balcon/bogota/la-felicidad,barrio,bogota/la-felicidad,"La Felicidad, Bogotá",,0.3175,0.2932,4000000,2151550,133,39,94
+prima-balcon/bogota/la-macarena,barrio,bogota/la-macarena,"La Macarena, Bogotá",,-0.0204,0.2712,2500000,2425000,118,32,86
+prima-balcon/bogota/lagos-de-torca,barrio,bogota/lagos-de-torca,"Lagos de Torca, Bogotá",,0.5625,0.1782,2850000,1600000,275,49,226
+prima-balcon/bogota/las-nieves,barrio,bogota/las-nieves,"Las Nieves, Bogotá",,0.1471,0.0954,2250000,1750000,262,25,237
+prima-balcon/bogota/las-rosales,barrio,bogota/las-rosales,"Las Rosales, Bogotá",,0.4908,0.4426,17000000,11250000,61,27,34
+prima-balcon/bogota/lisboa,barrio,bogota/lisboa,"Lisboa, Bogotá",,0.3182,0.5094,3500000,2700000,53,27,26
+prima-balcon/bogota/los-rosales,barrio,bogota/los-rosales,"Los Rosales, Bogotá",,0.4696,0.3909,13800000,10000000,637,249,388
+prima-balcon/bogota/mazuren,barrio,bogota/mazuren,"Mazuren, Bogotá",,0.1104,0.3125,3175000,2041350,64,20,44
+prima-balcon/bogota/nicolas-de-federman,barrio,bogota/nicolas-de-federman,"Nicolas de Federman, Bogotá",,0.2522,0.2212,3200000,3200000,104,23,81
+prima-balcon/bogota/nogal,barrio,bogota/nogal,"Nogal, Bogotá",,0.1290,0.3385,14500000,9000000,65,22,43
+prima-balcon/bogota/nuevo-country,barrio,bogota/nuevo-country,"Nuevo Country, Bogotá",,0.0909,0.4762,3100000,2250000,42,20,22
+prima-balcon/bogota/pasadena,barrio,bogota/pasadena,"Pasadena, Bogotá",,0.2234,0.3140,3000000,3820000,207,65,142
+prima-balcon/bogota/polo-club,barrio,bogota/polo-club,"Polo Club, Bogotá",,0.8143,0.2308,2600000,3040000,117,27,90
+prima-balcon/bogota/quinta-paredes,barrio,bogota/quinta-paredes,"Quinta Paredes, Bogotá",,-0.0943,0.2000,2552000,2614000,115,23,92
+prima-balcon/bogota/rincon-del-chico,barrio,bogota/rincon-del-chico,"Rincon del Chico, Bogotá",,0.2273,0.1806,5995850,5500000,144,26,118
+prima-balcon/bogota/rosales,barrio,bogota/rosales,"Rosales, Bogotá",,0.1386,0.3455,11000000,10500000,165,57,108
+prima-balcon/bogota/san-jose-de-bavaria,barrio,bogota/san-jose-de-bavaria,"San Jose de Bavaria, Bogotá",,0.1056,0.1838,5850000,8850000,272,50,222
+prima-balcon/bogota/san-patricio,barrio,bogota/san-patricio,"San Patricio, Bogotá",,0.1144,0.4574,5317000,5000000,282,129,153
+prima-balcon/bogota/santa-ana,barrio,bogota/santa-ana,"Santa Ana, Bogotá",,0.3333,0.4538,15000000,10000000,130,59,71
+prima-balcon/bogota/santa-ana-oriental,barrio,bogota/santa-ana-oriental,"Santa Ana Oriental, Bogotá",,0.0000,0.4028,13040000,16525000,144,58,86
+prima-balcon/bogota/santa-barbara,barrio,bogota/santa-barbara,"Santa Barbara, Bogotá",,0.2760,0.3780,5000000,4500000,619,234,385
+prima-balcon/bogota/santa-barbara-alta,barrio,bogota/santa-barbara-alta,"Santa Barbara Alta, Bogotá",,0.3333,0.3237,23000000,15000000,173,56,117
+prima-balcon/bogota/santa-barbara-central,barrio,bogota/santa-barbara-central,"Santa Barbara Central, Bogotá",,0.4667,0.1920,4500000,4600000,224,43,181
+prima-balcon/bogota/santa-barbara-occidental,barrio,bogota/santa-barbara-occidental,"Santa Barbara Occidental, Bogotá",,0.1429,0.3806,5200000,4488500,155,59,96
+prima-balcon/bogota/santa-barbara-oriental,barrio,bogota/santa-barbara-oriental,"Santa Barbara Oriental, Bogotá",,0.2500,0.3333,4000000,4600000,108,36,72
+prima-balcon/bogota/santa-bibiana,barrio,bogota/santa-bibiana,"Santa Bibiana, Bogotá",,0.2254,0.3563,5000000,4650000,87,31,56
+prima-balcon/bogota/santa-paula,barrio,bogota/santa-paula,"Santa Paula, Bogotá",,0.0000,0.3480,5000000,4150000,273,95,178
+prima-balcon/bogota/santa-teresa,barrio,bogota/santa-teresa,"Santa Teresa, Bogotá",,0.5000,0.5192,2136900,1750000,52,27,25
+prima-balcon/bogota/teusaquillo,barrio,bogota/teusaquillo,"Teusaquillo, Bogotá",,-0.0347,0.1853,2250000,2350000,232,43,189
+prima-balcon/bogota/usaquen,barrio,bogota/usaquen,"Usaquen, Bogotá",,0.8062,0.2522,8975000,4000000,230,58,172
+prima-balcon/bogota/virrey,barrio,bogota/virrey,"Virrey, Bogotá",,0.1304,0.5479,9032000,6200000,73,40,33
+prima-balcon/bucaramanga,ciudad,bucaramanga,Bucaramanga,,0.0263,0.2441,2985000,2500000,1319,322,997
+prima-balcon/bucaramanga/2-habitaciones,ciudad,bucaramanga,Bucaramanga,2-habitaciones,0.0000,0.3239,2480000,1586500,213,69,144
+prima-balcon/bucaramanga/3-habitaciones,ciudad,bucaramanga,Bucaramanga,3-habitaciones,0.0263,0.3103,3000000,2350000,477,148,329
+prima-balcon/bucaramanga/apartamentos,ciudad,bucaramanga,Bucaramanga,apartamentos,0.0263,0.2989,2800000,2200000,853,255,598
+prima-balcon/bucaramanga/cabecera-del-llano,barrio,bucaramanga/cabecera-del-llano,"Cabecera del Llano, Bucaramanga",,0.0263,0.3228,4000000,4295000,189,61,128
+prima-balcon/bucaramanga/casas,ciudad,bucaramanga,Bucaramanga,casas,-0.1111,0.1441,6000000,4900000,354,51,303
+prima-balcon/bucaramanga/estrato-4,ciudad,bucaramanga,Bucaramanga,estrato-4,0.0938,0.3764,2530000,2205000,356,134,222
+prima-balcon/bucaramanga/estrato-5,ciudad,bucaramanga,Bucaramanga,estrato-5,-0.1667,0.5075,3500000,3500000,134,68,66
+prima-balcon/bucaramanga/estrato-6,ciudad,bucaramanga,Bucaramanga,estrato-6,0.1064,0.4038,4200000,6800000,156,63,93
+prima-balcon/bucaramanga/mejoras-publicas,barrio,bucaramanga/mejoras-publicas,"Mejoras Publicas, Bucaramanga",,0.0000,0.4063,3000000,2875000,64,26,38
+prima-balcon/bucaramanga/sotomayor,barrio,bucaramanga/sotomayor,"Sotomayor, Bucaramanga",,0.1477,0.2353,3350000,3300000,85,20,65
+prima-balcon/cajica,ciudad,cajica,Cajicá,,0.0625,0.4225,3700000,5500000,1309,553,756
+prima-balcon/cajica/2-habitaciones,ciudad,cajica,Cajicá,2-habitaciones,0.1077,0.4917,2300000,1700000,301,148,153
+prima-balcon/cajica/3-habitaciones,ciudad,cajica,Cajicá,3-habitaciones,0.1111,0.5263,2825000,2500000,209,110,99
+prima-balcon/cajica/apartamentos,ciudad,cajica,Cajicá,apartamentos,0.1077,0.4910,2430000,1800000,558,274,284
+prima-balcon/cajica/calahorra,barrio,cajica/calahorra,"Calahorra, Cajicá",,0.1795,0.3434,3800000,3200000,198,68,130
+prima-balcon/cajica/canelon,barrio,cajica/canelon,"Canelon, Cajicá",,0.0224,0.4615,5500000,6550000,130,60,70
+prima-balcon/cajica/casas,ciudad,cajica,Cajicá,casas,0.0143,0.3745,7200000,7000000,721,270,451
+prima-balcon/cajica/centro,barrio,cajica/centro,"Centro, Cajicá",,-0.0631,0.3492,3100000,1800000,63,22,41
+prima-balcon/cajica/chuntame,barrio,cajica/chuntame,"Chuntame, Cajicá",,0.0000,0.4793,5435000,6000000,121,58,63
+prima-balcon/cajica/estrato-3,ciudad,cajica,Cajicá,estrato-3,0.0759,0.3465,1800000,1600000,127,44,83
+prima-balcon/cajica/estrato-4,ciudad,cajica,Cajicá,estrato-4,0.0000,0.5536,2700000,2400000,457,253,204
+prima-balcon/cajica/estrato-5,ciudad,cajica,Cajicá,estrato-5,0.0866,0.4347,6593000,6300000,398,173,225
+prima-balcon/cajica/estrato-6,ciudad,cajica,Cajicá,estrato-6,0.1429,0.3944,11617500,10000000,142,56,86
+prima-balcon/cali,ciudad,cali,Cali,,0.0667,0.2780,2700000,1900000,6044,1680,4364
+prima-balcon/cali/1-habitacion,ciudad,cali,Cali,1-habitacion,0.1600,0.1625,2750000,1900000,554,90,464
+prima-balcon/cali/2-habitaciones,ciudad,cali,Cali,2-habitaciones,0.0667,0.3106,1600000,1400000,1478,459,1019
+prima-balcon/cali/3-habitaciones,ciudad,cali,Cali,3-habitaciones,0.0667,0.3700,3500000,2211111,1635,605,1030
+prima-balcon/cali/apartaestudios,ciudad,cali,Cali,apartaestudios,0.0000,0.1969,2150000,1190000,1016,200,816
+prima-balcon/cali/apartamentos,ciudad,cali,Cali,apartamentos,0.0690,0.3216,2400000,1700000,3934,1265,2669
+prima-balcon/cali/bellavista,barrio,cali/bellavista,"Bellavista, Cali",,-0.0395,0.3583,4700000,5500000,120,43,77
+prima-balcon/cali/bochalema,barrio,cali/bochalema,"Bochalema, Cali",,-0.0625,0.7903,1600000,1610000,124,98,26
+prima-balcon/cali/caney,barrio,cali/caney,"Caney, Cali",,0.9158,0.3393,1820000,1200000,56,19,37
+prima-balcon/cali/casas,ciudad,cali,Cali,casas,0.0000,0.1965,9500000,8800000,1094,215,879
+prima-balcon/cali/ciudad-jardin,barrio,cali/ciudad-jardin,"Ciudad Jardin, Cali",,0.3000,0.2971,6750000,6500000,276,82,194
+prima-balcon/cali/ciudad-melendez,barrio,cali/ciudad-melendez,"Ciudad Melendez, Cali",,0.0667,0.6602,1600000,1500000,103,68,35
+prima-balcon/cali/ciudad-pacifica,barrio,cali/ciudad-pacifica,"Ciudad Pacifica, Cali",,0.2000,0.5857,1500000,1300000,70,41,29
+prima-balcon/cali/cristales,barrio,cali/cristales,"Cristales, Cali",,-0.1213,0.4286,5100000,5000000,77,33,44
+prima-balcon/cali/estrato-3,ciudad,cali,Cali,estrato-3,0.0000,0.1786,1200000,1000000,739,132,607
+prima-balcon/cali/estrato-4,ciudad,cali,Cali,estrato-4,0.0667,0.3941,1600000,1500000,1246,491,755
+prima-balcon/cali/estrato-5,ciudad,cali,Cali,estrato-5,0.0066,0.3670,3420000,2700000,1011,371,640
+prima-balcon/cali/estrato-6,ciudad,cali,Cali,estrato-6,0.0769,0.4705,7500000,6500000,1169,550,619
+prima-balcon/cali/juanambu,barrio,cali/juanambu,"Juanambu, Cali",,0.0000,0.5373,6700000,5600000,67,36,31
+prima-balcon/cali/la-flora,barrio,cali/la-flora,"La Flora, Cali",,0.1875,0.2056,1950000,2100000,107,22,85
+prima-balcon/cali/normandia,barrio,cali/normandia,"Normandia, Cali",,0.2857,0.3178,9000000,6500000,129,41,88
+prima-balcon/cali/pance,barrio,cali/pance,"Pance, Cali",,0.0000,0.4035,5700000,4000000,451,182,269
+prima-balcon/cali/santa-monica,barrio,cali/santa-monica,"Santa Monica, Cali",,0.1206,0.2857,6800000,5800000,91,26,65
+prima-balcon/cali/santa-rita,barrio,cali/santa-rita,"Santa Rita, Cali",,1.8966,0.3125,9250000,7500000,64,20,44
+prima-balcon/cali/santa-teresita,barrio,cali/santa-teresita,"Santa Teresita, Cali",,0.2833,0.4626,6950000,6000000,147,68,79
+prima-balcon/cali/valle-del-lili,barrio,cali/valle-del-lili,"Valle del Lili, Cali",,0.0000,0.3259,1650000,1600000,405,132,273
+prima-balcon/cartagena,ciudad,cartagena,Cartagena,,0.1200,0.4716,3800000,3600000,5664,2671,2993
+prima-balcon/cartagena/1-habitacion,ciudad,cartagena,Cartagena,1-habitacion,0.2069,0.5159,3200000,2800000,756,390,366
+prima-balcon/cartagena/2-habitaciones,ciudad,cartagena,Cartagena,2-habitaciones,0.0853,0.5157,3300000,3000000,2393,1234,1159
+prima-balcon/cartagena/3-habitaciones,ciudad,cartagena,Cartagena,3-habitaciones,0.1165,0.4985,4850000,4200000,1617,806,811
+prima-balcon/cartagena/apartamentos,ciudad,cartagena,Cartagena,apartamentos,0.1250,0.5089,3800000,3400750,4938,2513,2425
+prima-balcon/cartagena/boca-grande,barrio,cartagena/boca-grande,"Boca Grande, Cartagena",,0.1279,0.4274,5333500,4500000,117,50,67
+prima-balcon/cartagena/bocagrande,barrio,cartagena/bocagrande,"Bocagrande, Cartagena",,0.4133,0.4119,5500000,4300000,471,194,277
+prima-balcon/cartagena/casas,ciudad,cartagena,Cartagena,casas,-0.1667,0.1944,7250000,7000000,638,124,514
+prima-balcon/cartagena/castillogrande,barrio,cartagena/castillogrande,"Castillogrande, Cartagena",,0.0795,0.4919,7500000,7000000,185,91,94
+prima-balcon/cartagena/cielo-mar,barrio,cartagena/cielo-mar,"Cielo Mar, Cartagena",,0.0000,0.4179,4200000,4200000,134,56,78
+prima-balcon/cartagena/crespo,barrio,cartagena/crespo,"Crespo, Cartagena",,0.2267,0.4889,4000000,3800000,315,154,161
+prima-balcon/cartagena/el-cabrero,barrio,cartagena/el-cabrero,"El Cabrero, Cartagena",,0.1650,0.4694,4230500,3940000,196,92,104
+prima-balcon/cartagena/el-campestre,barrio,cartagena/el-campestre,"El Campestre, Cartagena",,-0.0193,0.4898,1467500,1600000,49,24,25
+prima-balcon/cartagena/el-centro,barrio,cartagena/el-centro,"El Centro, Cartagena",,0.5000,0.1799,5000000,3500000,139,25,114
+prima-balcon/cartagena/el-laguito,barrio,cartagena/el-laguito,"El Laguito, Cartagena",,0.2857,0.3646,4500000,3300000,96,35,61
+prima-balcon/cartagena/estrato-3,ciudad,cartagena,Cartagena,estrato-3,0.0870,0.5400,2000000,2150000,537,290,247
+prima-balcon/cartagena/estrato-4,ciudad,cartagena,Cartagena,estrato-4,-0.0439,0.5470,2600000,2800000,830,454,376
+prima-balcon/cartagena/estrato-5,ciudad,cartagena,Cartagena,estrato-5,0.0690,0.6268,4136000,3800000,1570,984,586
+prima-balcon/cartagena/estrato-6,ciudad,cartagena,Cartagena,estrato-6,0.3423,0.6540,5500000,5000000,1234,807,427
+prima-balcon/cartagena/la-boquilla,barrio,cartagena/la-boquilla,"La Boquilla, Cartagena",,0.2105,0.5270,4600000,3850000,296,156,140
+prima-balcon/cartagena/manga,barrio,cartagena/manga,"Manga, Cartagena",,0.0943,0.4324,5220000,6000000,555,240,315
+prima-balcon/cartagena/manzanillo,barrio,cartagena/manzanillo,"Manzanillo, Cartagena",,-0.1525,0.4681,2665900,3030000,94,44,50
+prima-balcon/cartagena/marbella,barrio,cartagena/marbella,"Marbella, Cartagena",,0.1711,0.4940,4300000,3800000,249,123,126
+prima-balcon/cartagena/pie-de-la-popa,barrio,cartagena/pie-de-la-popa,"Pie de la Popa, Cartagena",,0.0000,0.1508,3300000,3600000,126,19,107
+prima-balcon/cartagena/serena-del-mar,barrio,cartagena/serena-del-mar,"Serena del Mar, Cartagena",,0.0536,0.7283,3000000,2800000,633,461,172
+prima-balcon/cartagena/ternera,barrio,cartagena/ternera,"Ternera, Cartagena",,-0.0625,0.5692,1600000,1600000,65,37,28
+prima-balcon/cartagena/torices,barrio,cartagena/torices,"Torices, Cartagena",,0.1165,0.4726,2595000,2500000,146,69,77
+prima-balcon/chia,ciudad,chia,Chía,,0.0909,0.3376,5000000,3060000,1724,582,1142
+prima-balcon/chia/1-habitacion,ciudad,chia,Chía,1-habitacion,0.0857,0.2865,1900000,1600000,178,51,127
+prima-balcon/chia/2-habitaciones,ciudad,chia,Chía,2-habitaciones,0.1707,0.2746,2000000,1500000,335,92,243
+prima-balcon/chia/3-habitaciones,ciudad,chia,Chía,3-habitaciones,1.2143,0.4171,3000000,1860000,187,78,109
+prima-balcon/chia/apartamentos,ciudad,chia,Chía,apartamentos,0.2000,0.3148,2400000,1500000,718,226,492
+prima-balcon/chia/bojaca,barrio,chia/bojaca,"Bojaca, Chía",,-0.0833,0.4318,4200000,1700000,44,19,25
+prima-balcon/chia/casas,ciudad,chia,Chía,casas,0.0145,0.3641,7700000,8500000,898,327,571
+prima-balcon/chia/estrato-3,ciudad,chia,Chía,estrato-3,0.0517,0.2306,1950000,1500000,438,101,337
+prima-balcon/chia/estrato-4,ciudad,chia,Chía,estrato-4,0.0106,0.5092,3300000,3030000,434,221,213
+prima-balcon/chia/estrato-5,ciudad,chia,Chía,estrato-5,-0.1612,0.5325,6050000,6850000,231,123,108
+prima-balcon/chia/estrato-6,ciudad,chia,Chía,estrato-6,0.0000,0.3766,11000000,12000000,308,116,192
+prima-balcon/chia/hacienda-fontanar,barrio,chia/hacienda-fontanar,"Hacienda Fontanar, Chía",,0.2309,0.4842,9500000,10500000,95,46,49
+prima-balcon/chia/vereda-la-balsa,barrio,chia/vereda-la-balsa,"Vereda la Balsa, Chía",,0.0909,0.3824,3200000,3030000,102,39,63
+prima-balcon/chia/yerbabuena,barrio,chia/yerbabuena,"Yerbabuena, Chía",,0.0000,0.2754,12000000,12000000,69,19,50
+prima-balcon/colombia,pais,colombia,Colombia,,0.0667,0.4661,4200000,3100000,187757,87514,100243
+prima-balcon/colombia/1-habitacion,pais,colombia,Colombia,1-habitacion,0.1091,0.3276,3600000,2300000,15972,5232,10740
+prima-balcon/colombia/2-habitaciones,pais,colombia,Colombia,2-habitaciones,0.0828,0.4880,3600000,2400000,52077,25414,26663
+prima-balcon/colombia/3-habitaciones,pais,colombia,Colombia,3-habitaciones,0.0556,0.5722,4200000,3429900,68616,39259,29357
+prima-balcon/colombia/apartaestudios,pais,colombia,Colombia,apartaestudios,0.0909,0.2863,2800000,1800000,13312,3811,9501
+prima-balcon/colombia/apartamentos,pais,colombia,Colombia,apartamentos,0.0723,0.5098,4000000,2900000,143832,73322,70510
+prima-balcon/colombia/casas,pais,colombia,Colombia,casas,-0.0093,0.3391,9000000,7600000,30613,10381,20232
+prima-balcon/colombia/estrato-2,pais,colombia,Colombia,estrato-2,0.0270,0.2955,1840000,1150000,2964,876,2088
+prima-balcon/colombia/estrato-3,pais,colombia,Colombia,estrato-3,0.0588,0.3646,2100000,1600000,22170,8084,14086
+prima-balcon/colombia/estrato-4,pais,colombia,Colombia,estrato-4,0.0455,0.5569,3100000,2500000,38043,21186,16857
+prima-balcon/colombia/estrato-5,pais,colombia,Colombia,estrato-5,0.0204,0.6488,4450000,4200000,40229,26100,14129
+prima-balcon/colombia/estrato-6,pais,colombia,Colombia,estrato-6,0.0754,0.6411,6500000,6700000,42487,27237,15250
+prima-balcon/copacabana,ciudad,copacabana,Copacabana,,0.0361,0.5000,1825000,1900000,264,132,132
+prima-balcon/copacabana/3-habitaciones,ciudad,copacabana,Copacabana,3-habitaciones,0.0361,0.6364,1825000,2050000,110,70,40
+prima-balcon/copacabana/apartamentos,ciudad,copacabana,Copacabana,apartamentos,0.0244,0.5438,1800000,1850000,217,118,99
+prima-balcon/cota,ciudad,cota,Cota,,-0.0909,0.4227,7650000,6900000,220,93,127
+prima-balcon/cota/casas,ciudad,cota,Cota,casas,-0.0909,0.4595,8500000,8000000,185,85,100
+prima-balcon/cucuta,ciudad,cucuta,Cúcuta,,0.2029,0.1871,1690000,1400000,1603,300,1303
+prima-balcon/cucuta/2-habitaciones,ciudad,cucuta,Cúcuta,2-habitaciones,-0.1348,0.1692,1225000,1100000,331,56,275
+prima-balcon/cucuta/3-habitaciones,ciudad,cucuta,Cúcuta,3-habitaciones,0.2143,0.2327,1595000,1300000,666,155,511
+prima-balcon/cucuta/apartamentos,ciudad,cucuta,Cúcuta,apartamentos,0.2143,0.2067,1550000,1200000,1137,235,902
+prima-balcon/cucuta/el-centro,barrio,cucuta/el-centro,"El Centro, Cúcuta",,0.2143,0.0686,1750000,1500000,554,38,516
+prima-balcon/cucuta/estrato-3,ciudad,cucuta,Cúcuta,estrato-3,0.4222,0.3141,1325000,1055000,312,98,214
+prima-balcon/cucuta/estrato-5,ciudad,cucuta,Cúcuta,estrato-5,0.0667,0.4151,2000000,2800000,106,44,62
+prima-balcon/cucuta/prados-del-este,barrio,cucuta/prados-del-este,"Prados del Este, Cúcuta",,0.3333,0.3924,1500000,1200000,79,31,48
+prima-balcon/dosquebradas,ciudad,dosquebradas,Dosquebradas,,0.0000,0.3446,1950000,1800000,415,143,272
+prima-balcon/dosquebradas/3-habitaciones,ciudad,dosquebradas,Dosquebradas,3-habitaciones,0.1818,0.3535,1850000,1700000,198,70,128
+prima-balcon/dosquebradas/apartamentos,ciudad,dosquebradas,Dosquebradas,apartamentos,0.0959,0.3333,1850000,1700000,303,101,202
+prima-balcon/el-carmen-de-viboral,ciudad,el-carmen-de-viboral,El Carmen de Viboral,,-0.0625,0.3024,1850000,2000000,377,114,263
+prima-balcon/el-carmen-de-viboral/2-habitaciones,ciudad,el-carmen-de-viboral,El Carmen de Viboral,2-habitaciones,0.1321,0.3137,1450000,1375000,102,32,70
+prima-balcon/el-carmen-de-viboral/apartamentos,ciudad,el-carmen-de-viboral,El Carmen de Viboral,apartamentos,0.1321,0.3229,1500000,1400000,192,62,130
+prima-balcon/el-carmen-de-viboral/casas,ciudad,el-carmen-de-viboral,El Carmen de Viboral,casas,-0.0667,0.2842,9500000,10000000,183,52,131
+prima-balcon/el-carmen-de-viboral/estrato-3,ciudad,el-carmen-de-viboral,El Carmen de Viboral,estrato-3,0.0000,0.5000,1450000,1450000,108,54,54
+prima-balcon/el-retiro,ciudad,el-retiro,El Retiro,,-0.0800,0.3517,4750000,5975000,2172,764,1408
+prima-balcon/el-retiro/1-habitacion,ciudad,el-retiro,El Retiro,1-habitacion,0.0526,0.3629,4000000,3500000,259,94,165
+prima-balcon/el-retiro/2-habitaciones,ciudad,el-retiro,El Retiro,2-habitaciones,-0.0843,0.4231,3900000,4400000,702,297,405
+prima-balcon/el-retiro/3-habitaciones,ciudad,el-retiro,El Retiro,3-habitaciones,0.0500,0.3665,4200000,4000000,161,59,102
+prima-balcon/el-retiro/apartaestudios,ciudad,el-retiro,El Retiro,apartaestudios,-0.0667,0.5068,3500000,3350000,73,37,36
+prima-balcon/el-retiro/apartamentos,ciudad,el-retiro,El Retiro,apartamentos,-0.0843,0.3995,4000000,4000000,1134,453,681
+prima-balcon/el-retiro/casas,ciudad,el-retiro,El Retiro,casas,0.0000,0.2839,12400000,11000000,965,274,691
+prima-balcon/el-retiro/don-diego,barrio,el-retiro/don-diego,"Don Diego, El Retiro",,0.0000,0.5672,7450000,8500000,67,38,29
+prima-balcon/el-retiro/el-carmen,barrio,el-retiro/el-carmen,"El Carmen, El Retiro",,-0.1026,0.5769,3750000,3800000,52,30,22
+prima-balcon/el-retiro/estrato-4,ciudad,el-retiro,El Retiro,estrato-4,-0.3696,0.5422,3850000,5650000,166,90,76
+prima-balcon/el-retiro/estrato-5,ciudad,el-retiro,El Retiro,estrato-5,-0.0833,0.5701,4700000,6700000,998,569,429
+prima-balcon/el-retiro/los-salados,barrio,el-retiro/los-salados,"Los Salados, El Retiro",,-0.1167,0.5627,5250000,6000000,279,157,122
+prima-balcon/el-retiro/pantanillo,barrio,el-retiro/pantanillo,"Pantanillo, El Retiro",,0.0000,0.5163,3800000,12000000,153,79,74
+prima-balcon/el-retiro/santa-elena,barrio,el-retiro/santa-elena,"Santa Elena, El Retiro",,-0.0188,0.6188,4300000,5500000,160,99,61
+prima-balcon/envigado,ciudad,envigado,Envigado,,0.0556,0.6704,4500000,4500000,19032,12760,6272
+prima-balcon/envigado/1-habitacion,ciudad,envigado,Envigado,1-habitacion,0.0222,0.5942,4300000,4100000,451,268,183
+prima-balcon/envigado/2-habitaciones,ciudad,envigado,Envigado,2-habitaciones,0.0723,0.7125,4250000,4150000,5342,3806,1536
+prima-balcon/envigado/3-habitaciones,ciudad,envigado,Envigado,3-habitaciones,0.0556,0.7158,4500000,4400000,8903,6373,2530
+prima-balcon/envigado/alcala,barrio,envigado/alcala,"Alcala, Envigado",,0.0000,0.5180,2950000,2900000,139,72,67
+prima-balcon/envigado/alto-de-las-palmas,barrio,envigado/alto-de-las-palmas,"Alto de las Palmas, Envigado",,0.1526,0.6346,15850000,13150000,104,66,38
+prima-balcon/envigado/alto-de-palmas,barrio,envigado/alto-de-palmas,"Alto de Palmas, Envigado",,-0.1480,0.3623,15000000,13000000,69,25,44
+prima-balcon/envigado/apartaestudios,ciudad,envigado,Envigado,apartaestudios,0.0000,0.3053,3600000,1700000,570,174,396
+prima-balcon/envigado/apartamentos,ciudad,envigado,Envigado,apartamentos,0.0556,0.7100,4400000,4300000,15208,10797,4411
+prima-balcon/envigado/bosques-de-zuniga,barrio,envigado/bosques-de-zuniga,"Bosques de Zuñiga, Envigado",,0.0000,0.6870,5000000,4800000,115,79,36
+prima-balcon/envigado/camino-verde,barrio,envigado/camino-verde,"Camino Verde, Envigado",,0.0263,0.8269,3825000,3750000,520,430,90
+prima-balcon/envigado/casas,ciudad,envigado,Envigado,casas,-0.0353,0.5498,12000000,11500000,3254,1789,1465
+prima-balcon/envigado/cumbres,barrio,envigado/cumbres,"Cumbres, Envigado",,0.0000,0.8686,4500000,4500000,936,813,123
+prima-balcon/envigado/el-chingui,barrio,envigado/el-chingui,"El Chingui, Envigado",,-0.0270,0.8659,3500000,3600000,179,155,24
+prima-balcon/envigado/el-chocho,barrio,envigado/el-chocho,"El Chocho, Envigado",,-0.1937,0.6875,5600000,14500000,80,55,25
+prima-balcon/envigado/el-dorado,barrio,envigado/el-dorado,"El Dorado, Envigado",,0.0926,0.2393,3100000,1700000,305,73,232
+prima-balcon/envigado/el-esmeraldal,barrio,envigado/el-esmeraldal,"El Esmeraldal, Envigado",,0.0000,0.8214,4500000,4300000,392,322,70
+prima-balcon/envigado/el-portal,barrio,envigado/el-portal,"El Portal, Envigado",,0.1250,0.6912,4175000,3900000,217,150,67
+prima-balcon/envigado/el-salado,barrio,envigado/el-salado,"El Salado, Envigado",,0.1250,0.5629,3900000,1200000,151,85,66
+prima-balcon/envigado/el-trianon,barrio,envigado/el-trianon,"El Trianon, Envigado",,0.0588,0.7647,3600000,3500000,187,143,44
+prima-balcon/envigado/escobero,barrio,envigado/escobero,"Escobero, Envigado",,0.1026,0.8308,5150000,7300000,325,270,55
+prima-balcon/envigado/estrato-2,ciudad,envigado,Envigado,estrato-2,-0.1494,0.5924,3300000,1850000,157,93,64
+prima-balcon/envigado/estrato-3,ciudad,envigado,Envigado,estrato-3,0.0000,0.5314,3200000,2500000,1402,745,657
+prima-balcon/envigado/estrato-4,ciudad,envigado,Envigado,estrato-4,0.0147,0.7638,3900000,3900000,3734,2852,882
+prima-balcon/envigado/estrato-5,ciudad,envigado,Envigado,estrato-5,0.0000,0.8194,4700000,5500000,8813,7221,1592
+prima-balcon/envigado/estrato-6,ciudad,envigado,Envigado,estrato-6,0.0058,0.7569,7500000,11850000,1966,1488,478
+prima-balcon/envigado/jardines,barrio,envigado/jardines,"Jardines, Envigado",,-0.0426,0.7523,4500000,4400000,222,167,55
+prima-balcon/envigado/la-abadia,barrio,envigado/la-abadia,"La Abadia, Envigado",,0.0111,0.8794,4500000,4500000,257,226,31
+prima-balcon/envigado/la-cuenca,barrio,envigado/la-cuenca,"La Cuenca, Envigado",,0.0000,0.8485,3000000,3000000,231,196,35
+prima-balcon/envigado/la-inmaculada,barrio,envigado/la-inmaculada,"La Inmaculada, Envigado",,0.0000,0.8187,4500000,4500000,171,140,31
+prima-balcon/envigado/la-magnolia,barrio,envigado/la-magnolia,"La Magnolia, Envigado",,-0.0778,0.4000,3150000,4000000,115,46,69
+prima-balcon/envigado/la-mesa,barrio,envigado/la-mesa,"La Mesa, Envigado",,0.2230,0.4767,5200000,4400000,86,41,45
+prima-balcon/envigado/la-mina,barrio,envigado/la-mina,"La Mina, Envigado",,0.2632,0.6762,2700000,7750000,210,142,68
+prima-balcon/envigado/la-pradera,barrio,envigado/la-pradera,"La Pradera, Envigado",,-0.0105,0.8603,5150000,6800000,136,117,19
+prima-balcon/envigado/las-antillas,barrio,envigado/las-antillas,"Las Antillas, Envigado",,0.0000,0.7745,3500000,4200000,235,182,53
+prima-balcon/envigado/las-palmas,barrio,envigado/las-palmas,"Las Palmas, Envigado",,0.0382,0.5683,8400000,15700000,183,104,79
+prima-balcon/envigado/las-vegas,barrio,envigado/las-vegas,"Las Vegas, Envigado",,0.0000,0.8363,4300000,4200000,507,424,83
+prima-balcon/envigado/loma-benedictinos,barrio,envigado/loma-benedictinos,"Loma Benedictinos, Envigado",,-0.0106,0.8957,5350000,6800000,278,249,29
+prima-balcon/envigado/loma-de-las-brujas,barrio,envigado/loma-de-las-brujas,"Loma de las Brujas, Envigado",,-0.0625,0.8157,5500000,6200000,814,664,150
+prima-balcon/envigado/loma-del-atravesado,barrio,envigado/loma-del-atravesado,"Loma del Atravesado, Envigado",,-0.0600,0.6667,5550000,12500000,99,66,33
+prima-balcon/envigado/loma-del-barro,barrio,envigado/loma-del-barro,"Loma del Barro, Envigado",,0.0000,0.8295,3050000,3000000,129,107,22
+prima-balcon/envigado/loma-del-chocho,barrio,envigado/loma-del-chocho,"Loma del Chocho, Envigado",,-0.0353,0.7778,5200000,11300000,531,413,118
+prima-balcon/envigado/loma-del-escobero,barrio,envigado/loma-del-escobero,"Loma del Escobero, Envigado",,-0.0337,0.7764,4800000,6900000,881,684,197
+prima-balcon/envigado/loma-del-esmeraldal,barrio,envigado/loma-del-esmeraldal,"Loma del Esmeraldal, Envigado",,0.0238,0.8947,4500000,4400000,807,722,85
+prima-balcon/envigado/loma-el-atravesado,barrio,envigado/loma-el-atravesado,"Loma el Atravesado, Envigado",,-0.0089,0.7312,9500000,11000000,160,117,43
+prima-balcon/envigado/mesa,barrio,envigado/mesa,"Mesa, Envigado",,-0.0233,0.6152,4500000,4400000,330,203,127
+prima-balcon/envigado/otraparte,barrio,envigado/otraparte,"Otraparte, Envigado",,0.0222,0.8717,4500000,4400000,226,197,29
+prima-balcon/envigado/pontevedra,barrio,envigado/pontevedra,"Pontevedra, Envigado",,-0.1579,0.7216,4300000,4800000,97,70,27
+prima-balcon/envigado/primavera,barrio,envigado/primavera,"Primavera, Envigado",,0.2800,0.7701,3800000,2800000,87,67,20
+prima-balcon/envigado/san-marcos,barrio,envigado/san-marcos,"San Marcos, Envigado",,-0.2400,0.5833,3950000,4700000,72,42,30
+prima-balcon/envigado/senorial,barrio,envigado/senorial,"Señorial, Envigado",,0.2000,0.8168,3600000,3300000,131,107,24
+prima-balcon/envigado/via-las-palmas,barrio,envigado/via-las-palmas,"Vía las Palmas, Envigado",,-0.1286,0.6154,9250000,15600000,65,40,25
+prima-balcon/envigado/villagrande,barrio,envigado/villagrande,"Villagrande, Envigado",,-0.0625,0.7292,4500000,4750000,96,70,26
+prima-balcon/envigado/zona-centro,barrio,envigado/zona-centro,"Zona Centro, Envigado",,0.3115,0.7419,4000000,2675000,186,138,48
+prima-balcon/envigado/zuniga,barrio,envigado/zuniga,"Zuñiga, Envigado",,0.0989,0.8267,5000000,5000000,479,396,83
+prima-balcon/floridablanca,ciudad,floridablanca,Floridablanca,,0.0603,0.3255,2600000,2600000,768,250,518
+prima-balcon/floridablanca/2-habitaciones,ciudad,floridablanca,Floridablanca,2-habitaciones,-0.1228,0.3060,2300000,2400000,134,41,93
+prima-balcon/floridablanca/3-habitaciones,ciudad,floridablanca,Floridablanca,3-habitaciones,0.0603,0.3736,2600000,2500000,447,167,280
+prima-balcon/floridablanca/apartamentos,ciudad,floridablanca,Floridablanca,apartamentos,0.0603,0.3333,2560000,2600000,639,213,426
+prima-balcon/floridablanca/canaveral,barrio,floridablanca/canaveral,"Cañaveral, Floridablanca",,0.0603,0.3045,2800000,2800000,312,95,217
+prima-balcon/floridablanca/estrato-4,ciudad,floridablanca,Floridablanca,estrato-4,0.0638,0.4805,2475000,2380000,154,74,80
+prima-balcon/floridablanca/estrato-5,ciudad,floridablanca,Floridablanca,estrato-5,0.0041,0.6043,2700000,2995000,187,113,74
+prima-balcon/guarne,ciudad,guarne,Guarne,,0.3000,0.2882,6700000,5900000,229,66,163
+prima-balcon/guarne/casas,ciudad,guarne,Guarne,casas,0.3000,0.2889,7500000,6950000,180,52,128
+prima-balcon/ibague,ciudad,ibague,Ibagué,,0.3180,0.4643,1400000,1200000,616,286,330
+prima-balcon/ibague/2-habitaciones,ciudad,ibague,Ibagué,2-habitaciones,0.3278,0.4463,1229000,850000,177,79,98
+prima-balcon/ibague/3-habitaciones,ciudad,ibague,Ibagué,3-habitaciones,0.0534,0.5168,1443386,1200000,327,169,158
+prima-balcon/ibague/apartamentos,ciudad,ibague,Ibagué,apartamentos,0.3180,0.4981,1400000,1079158,530,264,266
+prima-balcon/ibague/estrato-3,ciudad,ibague,Ibagué,estrato-3,0.1193,0.5348,1200000,1100000,230,123,107
+prima-balcon/itagui,ciudad,itagui,Itagüí,,-0.0323,0.6206,2700000,2700000,2003,1243,760
+prima-balcon/itagui/2-habitaciones,ciudad,itagui,Itagüí,2-habitaciones,-0.0714,0.6306,2600000,2575000,563,355,208
+prima-balcon/itagui/3-habitaciones,ciudad,itagui,Itagüí,3-habitaciones,0.0000,0.6684,2800000,2800000,1140,762,378
+prima-balcon/itagui/apartamentos,ciudad,itagui,Itagüí,apartamentos,-0.0385,0.6459,2700000,2700000,1802,1164,638
+prima-balcon/itagui/ditaires,barrio,itagui/ditaires,"Ditaires, Itagüí",,0.0000,0.7403,2700000,2700000,154,114,40
+prima-balcon/itagui/estrato-3,ciudad,itagui,Itagüí,estrato-3,0.0196,0.7205,2500000,2250000,662,477,185
+prima-balcon/itagui/estrato-4,ciudad,itagui,Itagüí,estrato-4,0.0169,0.7796,2900000,2900000,744,580,164
+prima-balcon/itagui/suramerica,barrio,itagui/suramerica,"Suramerica, Itagüí",,0.0000,0.7676,2850000,2800000,284,218,66
+prima-balcon/itagui/viviendas-del-sur,barrio,itagui/viviendas-del-sur,"Viviendas del Sur, Itagüí",,0.0000,0.7889,2600000,2250000,90,71,19
+prima-balcon/jamundi,ciudad,jamundi,Jamundí,,0.0000,0.2532,1220000,1200000,553,140,413
+prima-balcon/jamundi/2-habitaciones,ciudad,jamundi,Jamundí,2-habitaciones,0.0000,0.2977,1200000,1120000,299,89,210
+prima-balcon/jamundi/apartamentos,ciudad,jamundi,Jamundí,apartamentos,0.0000,0.3000,1200000,1150000,390,117,273
+prima-balcon/la-calera,ciudad,la-calera,La Calera,,0.0435,0.3112,11000000,11000000,498,155,343
+prima-balcon/la-calera/casas,ciudad,la-calera,La Calera,casas,0.0200,0.3066,12250000,12000000,411,126,285
+prima-balcon/la-calera/estrato-6,ciudad,la-calera,La Calera,estrato-6,0.0435,0.4244,13500000,13000000,205,87,118
+prima-balcon/la-ceja,ciudad,la-ceja,La Ceja,,0.0769,0.3867,2700000,2800000,1125,435,690
+prima-balcon/la-ceja/2-habitaciones,ciudad,la-ceja,La Ceja,2-habitaciones,0.1628,0.4272,2500000,2000000,302,129,173
+prima-balcon/la-ceja/3-habitaciones,ciudad,la-ceja,La Ceja,3-habitaciones,0.0769,0.4760,2600000,2600000,313,149,164
+prima-balcon/la-ceja/apartamentos,ciudad,la-ceja,La Ceja,apartamentos,0.0889,0.4458,2500000,2400000,664,296,368
+prima-balcon/la-ceja/casas,ciudad,la-ceja,La Ceja,casas,-0.0714,0.2847,6000000,6000000,425,121,304
+prima-balcon/la-ceja/el-tambo,barrio,la-ceja/el-tambo,"El Tambo, La Ceja",,-0.0133,0.4516,2750000,3150000,62,28,34
+prima-balcon/la-ceja/estrato-3,ciudad,la-ceja,La Ceja,estrato-3,0.3235,0.4928,1900000,1725000,138,68,70
+prima-balcon/la-ceja/estrato-4,ciudad,la-ceja,La Ceja,estrato-4,0.0000,0.6491,2700000,3300000,322,209,113
+prima-balcon/la-ceja/estrato-5,ciudad,la-ceja,La Ceja,estrato-5,-0.0385,0.5650,3200000,6000000,200,113,87
+prima-balcon/la-ceja/san-nicolas,barrio,la-ceja/san-nicolas,"San Nicolas, La Ceja",,0.3824,0.6316,2600000,2500000,95,60,35
+prima-balcon/la-estrella,ciudad,la-estrella,La Estrella,,0.0102,0.6255,2550000,2500000,1378,862,516
+prima-balcon/la-estrella/2-habitaciones,ciudad,la-estrella,La Estrella,2-habitaciones,0.0000,0.6177,2400000,2400000,599,370,229
+prima-balcon/la-estrella/3-habitaciones,ciudad,la-estrella,La Estrella,3-habitaciones,0.0566,0.6817,2700000,2700000,663,452,211
+prima-balcon/la-estrella/apartamentos,ciudad,la-estrella,La Estrella,apartamentos,0.0102,0.6439,2500000,2500000,1289,830,459
+prima-balcon/la-estrella/estrato-3,ciudad,la-estrella,La Estrella,estrato-3,-0.0059,0.7692,2100000,2200000,299,230,69
+prima-balcon/la-estrella/estrato-4,ciudad,la-estrella,La Estrella,estrato-4,0.0000,0.8150,2650000,2700000,600,489,111
+prima-balcon/la-estrella/la-aldea,barrio,la-estrella/la-aldea,"La Aldea, La Estrella",,0.0102,0.8084,2600000,2700000,308,249,59
+prima-balcon/los-patios,ciudad,los-patios,Los Patios,,0.0833,0.1767,2000000,1850000,249,44,205
+prima-balcon/los-patios/apartamentos,ciudad,los-patios,Los Patios,apartamentos,0.0833,0.2079,2000000,1700000,178,37,141
+prima-balcon/madrid,ciudad,madrid,Madrid,,0.1479,0.3333,1200000,1100000,585,195,390
+prima-balcon/madrid/2-habitaciones,ciudad,madrid,Madrid,2-habitaciones,0.2000,0.2703,1200000,1100000,111,30,81
+prima-balcon/madrid/3-habitaciones,ciudad,madrid,Madrid,3-habitaciones,0.1479,0.3505,1200000,1100000,465,163,302
+prima-balcon/madrid/apartamentos,ciudad,madrid,Madrid,apartamentos,0.1479,0.3362,1200000,1100000,577,194,383
+prima-balcon/madrid/estrato-3,ciudad,madrid,Madrid,estrato-3,0.0891,0.3421,1200000,1120000,152,52,100
+prima-balcon/madrid/estrato-4,ciudad,madrid,Madrid,estrato-4,0.1745,0.6216,1200000,1200000,185,115,70
+prima-balcon/madrid/la-prosperidad,barrio,madrid/la-prosperidad,"La Prosperidad, Madrid",,0.1479,0.6409,1155000,1000000,181,116,65
+prima-balcon/manizales,ciudad,manizales,Manizales,,0.2388,0.1648,2898000,1600000,1541,254,1287
+prima-balcon/manizales/2-habitaciones,ciudad,manizales,Manizales,2-habitaciones,0.5385,0.1471,2500000,1400000,374,55,319
+prima-balcon/manizales/3-habitaciones,ciudad,manizales,Manizales,3-habitaciones,0.1500,0.2778,2500000,1700000,342,95,247
+prima-balcon/manizales/apartamentos,ciudad,manizales,Manizales,apartamentos,0.2388,0.1954,2500000,1500000,865,169,696
+prima-balcon/manizales/estrato-6,ciudad,manizales,Manizales,estrato-6,0.6207,0.3636,4650000,3000000,297,108,189
+prima-balcon/marinilla,ciudad,marinilla,Marinilla,,0.0294,0.5577,1925000,1715000,416,232,184
+prima-balcon/marinilla/2-habitaciones,ciudad,marinilla,Marinilla,2-habitaciones,0.0690,0.6167,1900000,1700000,180,111,69
+prima-balcon/marinilla/3-habitaciones,ciudad,marinilla,Marinilla,3-habitaciones,-0.0429,0.6099,1800000,1700000,141,86,55
+prima-balcon/marinilla/apartamentos,ciudad,marinilla,Marinilla,apartamentos,0.0294,0.5912,1800000,1700000,340,201,139
+prima-balcon/marinilla/estrato-4,ciudad,marinilla,Marinilla,estrato-4,-0.0725,0.7547,2000000,2000000,159,120,39
+prima-balcon/medellin,ciudad,medellin,Medellín,,0.0603,0.5891,5000000,4200000,57765,34027,23738
+prima-balcon/medellin/1-habitacion,ciudad,medellin,Medellín,1-habitacion,0.0000,0.4572,4100000,3550000,4545,2078,2467
+prima-balcon/medellin/2-habitaciones,ciudad,medellin,Medellín,2-habitaciones,0.0840,0.5964,4600000,3500000,15175,9051,6124
+prima-balcon/medellin/3-habitaciones,ciudad,medellin,Medellín,3-habitaciones,0.0333,0.6762,5350000,4800000,23924,16177,7747
+prima-balcon/medellin/aguacatala,barrio,medellin/aguacatala,"Aguacatala, Medellín",,-0.0135,0.2406,3800000,4300000,133,32,101
+prima-balcon/medellin/alejandria,barrio,medellin/alejandria,"Alejandría, Medellín",,0.0221,0.6406,6700000,5950000,882,565,317
+prima-balcon/medellin/alto-de-las-palmas,barrio,medellin/alto-de-las-palmas,"Alto de las Palmas, Medellín",,-0.0638,0.5000,20000000,16000000,46,23,23
+prima-balcon/medellin/altos-del-poblado,barrio,medellin/altos-del-poblado,"Altos del Poblado, Medellín",,0.1863,0.7260,6125000,5150000,1011,734,277
+prima-balcon/medellin/apartaestudios,ciudad,medellin,Medellín,apartaestudios,0.0750,0.3907,3600000,1900000,4221,1649,2572
+prima-balcon/medellin/apartamentos,ciudad,medellin,Medellín,apartamentos,0.0602,0.6243,5000000,4200000,46709,29161,17548
+prima-balcon/medellin/astorga,barrio,medellin/astorga,"Astorga, Medellín",,0.0100,0.3850,5300000,7300000,187,72,115
+prima-balcon/medellin/barrio-cristobal,barrio,medellin/barrio-cristobal,"Barrio Cristobal, Medellín",,0.2105,0.1028,1950000,1900000,253,26,227
+prima-balcon/medellin/belen,barrio,medellin/belen,"Belén, Medellín",,0.1452,0.5642,3605000,2700000,787,444,343
+prima-balcon/medellin/belen-la-gloria,barrio,medellin/belen-la-gloria,"Belen la Gloria, Medellín",,0.2045,0.3562,2700000,2200000,73,26,47
+prima-balcon/medellin/belen-la-palma,barrio,medellin/belen-la-palma,"Belen la Palma, Medellín",,0.0000,0.4800,3500000,2900000,175,84,91
+prima-balcon/medellin/belen-las-mercedes,barrio,medellin/belen-las-mercedes,"Belen las Mercedes, Medellín",,0.0000,0.4667,1290000,1290000,60,28,32
+prima-balcon/medellin/belen-parque,barrio,medellin/belen-parque,"Belen Parque, Medellín",,0.0863,0.2059,3340000,2040000,102,21,81
+prima-balcon/medellin/belen-rosales,barrio,medellin/belen-rosales,"Belen Rosales, Medellín",,0.2000,0.3984,3700000,2900000,123,49,74
+prima-balcon/medellin/belen-san-bernardo,barrio,medellin/belen-san-bernardo,"Belén San Bernardo, Medellín",,0.0000,0.3846,2623000,2300000,182,70,112
+prima-balcon/medellin/bolivariana,barrio,medellin/bolivariana,"Bolivariana, Medellín",,-0.0588,0.5210,3900000,3550000,167,87,80
+prima-balcon/medellin/bombona-no-1,barrio,medellin/bombona-no-1,"Bombona No.1, Medellín",,0.1875,0.4667,2200000,1775000,60,28,32
+prima-balcon/medellin/boston,barrio,medellin/boston,"Boston, Medellín",,-0.0447,0.2448,2350000,1850000,384,94,290
+prima-balcon/medellin/buenos-aires,barrio,medellin/buenos-aires,"Buenos Aires, Medellín",,-0.3043,0.1297,2000000,2600000,347,45,302
+prima-balcon/medellin/cabecera-san-antonio-de-prado,barrio,medellin/cabecera-san-antonio-de-prado,"Cabecera San Antonio de Prado, Medellín",,0.1429,0.2323,1700000,1400000,99,23,76
+prima-balcon/medellin/calasanz,barrio,medellin/calasanz,"Calasanz, Medellín",,0.0000,0.5301,3000000,2650000,1296,687,609
+prima-balcon/medellin/calasanz-parte-alta,barrio,medellin/calasanz-parte-alta,"Calasanz Parte Alta, Medellín",,0.6136,0.8050,4200000,2600000,318,256,62
+prima-balcon/medellin/casas,ciudad,medellin,Medellín,casas,0.0345,0.4707,9500000,7500000,6835,3217,3618
+prima-balcon/medellin/castropol,barrio,medellin/castropol,"Castropol, Medellín",,0.0962,0.7249,5500000,5000000,1901,1378,523
+prima-balcon/medellin/centro,barrio,medellin/centro,"Centro, Medellín",,0.0233,0.4211,2550000,1900000,76,32,44
+prima-balcon/medellin/ciudad-del-rio,barrio,medellin/ciudad-del-rio,"Ciudad del Rio, Medellín",,0.0444,0.8511,4500000,4300000,1021,869,152
+prima-balcon/medellin/cola-del-zorro,barrio,medellin/cola-del-zorro,"Cola del Zorro, Medellín",,0.0247,0.8254,7500000,8625000,126,104,22
+prima-balcon/medellin/conquistadores,barrio,medellin/conquistadores,"Conquistadores, Medellín",,0.0000,0.4888,4200000,3900000,538,263,275
+prima-balcon/medellin/cristo-rey,barrio,medellin/cristo-rey,"Cristo Rey, Medellín",,-0.0313,0.4571,2650000,2550000,70,32,38
+prima-balcon/medellin/el-campestre,barrio,medellin/el-campestre,"El Campestre, Medellín",,0.2168,0.6635,8000000,7200000,211,140,71
+prima-balcon/medellin/el-castillo,barrio,medellin/el-castillo,"El Castillo, Medellín",,0.1500,0.7664,6000000,5725000,214,164,50
+prima-balcon/medellin/el-diamante-no-2,barrio,medellin/el-diamante-no-2,"El Diamante No. 2, Medellín",,0.0214,0.6995,5700000,5650000,376,263,113
+prima-balcon/medellin/el-estadio,barrio,medellin/el-estadio,"El Estadio, Medellín",,0.1393,0.4328,3900000,2750000,67,29,38
+prima-balcon/medellin/el-nogal-los-almendros,barrio,medellin/el-nogal-los-almendros,"El Nogal-los Almendros, Medellín",,0.0602,0.4731,4300000,3900000,93,44,49
+prima-balcon/medellin/el-poblado,barrio,medellin/el-poblado,"El Poblado, Medellín",,0.0333,0.7828,5800000,5750000,7506,5876,1630
+prima-balcon/medellin/el-rincon,barrio,medellin/el-rincon,"El Rincón, Medellín",,-0.1064,0.1307,2325000,2900000,153,20,133
+prima-balcon/medellin/el-salvador,barrio,medellin/el-salvador,"El Salvador, Medellín",,0.0526,0.3333,2000000,1500000,84,28,56
+prima-balcon/medellin/el-tesoro,barrio,medellin/el-tesoro,"El Tesoro, Medellín",,0.1250,0.6791,8500000,7200000,2041,1386,655
+prima-balcon/medellin/el-velodromo,barrio,medellin/el-velodromo,"El Velodromo, Medellín",,0.0000,0.5588,4150000,3400000,136,76,60
+prima-balcon/medellin/estadio,barrio,medellin/estadio,"Estadio, Medellín",,0.0308,0.3491,4200000,2500000,381,133,248
+prima-balcon/medellin/estrato-2,ciudad,medellin,Medellín,estrato-2,-0.0667,0.3739,1700000,1350000,436,163,273
+prima-balcon/medellin/estrato-3,ciudad,medellin,Medellín,estrato-3,0.0690,0.4078,2300000,1800000,3950,1611,2339
+prima-balcon/medellin/estrato-4,ciudad,medellin,Medellín,estrato-4,0.1012,0.5680,3400000,2650000,7652,4346,3306
+prima-balcon/medellin/estrato-5,ciudad,medellin,Medellín,estrato-5,0.0667,0.6940,4500000,4000000,13445,9331,4114
+prima-balcon/medellin/estrato-6,ciudad,medellin,Medellín,estrato-6,0.0000,0.7638,6500000,6300000,22407,17115,5292
+prima-balcon/medellin/fatima,barrio,medellin/fatima,"Fátima, Medellín",,0.0769,0.2955,2800000,2600000,88,26,62
+prima-balcon/medellin/floresta,barrio,medellin/floresta,"Floresta, Medellín",,0.1270,0.2121,2900000,3000000,99,21,78
+prima-balcon/medellin/florida-nueva,barrio,medellin/florida-nueva,"Florida Nueva, Medellín",,-0.2762,0.3103,4000000,4700000,377,117,260
+prima-balcon/medellin/guayabal,barrio,medellin/guayabal,"Guayabal, Medellín",,0.0714,0.3935,3000000,3500000,216,85,131
+prima-balcon/medellin/la-aguacatala,barrio,medellin/la-aguacatala,"La Aguacatala, Medellín",,0.1400,0.7734,4500000,4800000,384,297,87
+prima-balcon/medellin/la-america,barrio,medellin/la-america,"La América, Medellín",,0.0000,0.3758,2700000,2600000,306,115,191
+prima-balcon/medellin/la-calera,barrio,medellin/la-calera,"La Calera, Medellín",,0.0798,0.8293,12450000,11500000,287,238,49
+prima-balcon/medellin/la-candelaria,barrio,medellin/la-candelaria,"La Candelaria, Medellín",,0.6923,0.4293,4000000,1850000,184,79,105
+prima-balcon/medellin/la-castellana,barrio,medellin/la-castellana,"La Castellana, Medellín",,0.0000,0.5839,4100000,3500000,632,369,263
+prima-balcon/medellin/la-floresta,barrio,medellin/la-floresta,"La Floresta, Medellín",,0.1250,0.4217,2900000,3000000,249,105,144
+prima-balcon/medellin/la-florida,barrio,medellin/la-florida,"La Florida, Medellín",,0.0677,0.7269,7200000,6250000,725,527,198
+prima-balcon/medellin/la-frontera,barrio,medellin/la-frontera,"La Frontera, Medellín",,0.2000,0.7034,5150000,4500000,145,102,43
+prima-balcon/medellin/la-milagrosa,barrio,medellin/la-milagrosa,"La Milagrosa, Medellín",,-0.0952,0.4375,1700000,1650000,80,35,45
+prima-balcon/medellin/la-mota,barrio,medellin/la-mota,"La Mota, Medellín",,0.1083,0.5205,3454580,3000000,146,76,70
+prima-balcon/medellin/la-palma,barrio,medellin/la-palma,"La Palma, Medellín",,0.1786,0.4174,3500000,2650000,218,91,127
+prima-balcon/medellin/la-pilarica,barrio,medellin/la-pilarica,"La Pilarica, Medellín",,0.2558,0.4273,3200000,2200000,110,47,63
+prima-balcon/medellin/la-tomatera,barrio,medellin/la-tomatera,"La Tomatera, Medellín",,0.2375,0.7500,9000000,5450000,76,57,19
+prima-balcon/medellin/lalinde,barrio,medellin/lalinde,"Lalinde, Medellín",,0.0603,0.6657,6550000,5995000,664,442,222
+prima-balcon/medellin/las-acacias,barrio,medellin/las-acacias,"Las Acacias, Medellín",,-0.0147,0.5371,4600000,4000000,337,181,156
+prima-balcon/medellin/las-lomas,barrio,medellin/las-lomas,"Las Lomas, Medellín",,0.2248,0.5519,6500000,5500000,491,271,220
+prima-balcon/medellin/las-palmas,barrio,medellin/las-palmas,"Las Palmas, Medellín",,0.0000,0.6534,4600000,4675000,1027,671,356
+prima-balcon/medellin/laureles,barrio,medellin/laureles,"Laureles, Medellín",,0.1190,0.5683,4700000,4000000,3102,1763,1339
+prima-balcon/medellin/laureles-medellin,barrio,medellin/laureles-medellin,"Laureles Medellin, Medellín",,0.4000,0.2593,5500000,4500000,81,21,60
+prima-balcon/medellin/loma-de-los-bernal,barrio,medellin/loma-de-los-bernal,"Loma de los Bernal, Medellín",,0.0149,0.7897,3350000,3300000,756,597,159
+prima-balcon/medellin/loma-de-los-gonzalez,barrio,medellin/loma-de-los-gonzalez,"Loma de los Gonzalez, Medellín",,0.0196,0.3845,6200000,5000000,515,198,317
+prima-balcon/medellin/loma-de-los-parra,barrio,medellin/loma-de-los-parra,"Loma de los Parra, Medellín",,-0.0361,0.5285,7200000,6850000,123,65,58
+prima-balcon/medellin/loma-de-san-julian,barrio,medellin/loma-de-san-julian,"Loma de San Julian, Medellín",,0.0000,0.7970,4050000,3500000,133,106,27
+prima-balcon/medellin/loma-del-campestre,barrio,medellin/loma-del-campestre,"Loma del Campestre, Medellín",,-0.0735,0.5763,7500000,9000000,59,34,25
+prima-balcon/medellin/loma-del-indio,barrio,medellin/loma-del-indio,"Loma del Indio, Medellín",,0.1145,0.7899,3800000,3300000,376,297,79
+prima-balcon/medellin/loma-los-gonzalez,barrio,medellin/loma-los-gonzalez,"Loma los Gonzalez, Medellín",,-0.0576,0.8911,5000000,5850000,202,180,22
+prima-balcon/medellin/lorena,barrio,medellin/lorena,"Lorena, Medellín",,0.1375,0.5313,4650000,3300000,367,195,172
+prima-balcon/medellin/los-alpes,barrio,medellin/los-alpes,"Los Alpes, Medellín",,-0.0667,0.2840,2850000,2800000,81,23,58
+prima-balcon/medellin/los-balsos,barrio,medellin/los-balsos,"Los Balsos, Medellín",,-0.0286,0.6243,6500000,6800000,2531,1580,951
+prima-balcon/medellin/los-balsos-no-2,barrio,medellin/los-balsos-no-2,"Los Balsos No.2, Medellín",,-0.1071,0.7692,7200000,7200000,78,60,18
+prima-balcon/medellin/los-colores,barrio,medellin/los-colores,"Los Colores, Medellín",,0.0625,0.7442,3700000,3500000,430,320,110
+prima-balcon/medellin/los-conquistadores,barrio,medellin/los-conquistadores,"Los Conquistadores, Medellín",,0.0840,0.6622,4200000,3500000,222,147,75
+prima-balcon/medellin/los-naranjos,barrio,medellin/los-naranjos,"Los Naranjos, Medellín",,0.0417,0.7178,6500000,6300000,411,295,116
+prima-balcon/medellin/los-parra,barrio,medellin/los-parra,"Los Parra, Medellín",,0.3462,0.8108,7200000,4500000,185,150,35
+prima-balcon/medellin/manila,barrio,medellin/manila,"Manila, Medellín",,0.0250,0.3745,8000000,5000000,243,91,152
+prima-balcon/medellin/milla-de-oro,barrio,medellin/milla-de-oro,"Milla de Oro, Medellín",,0.1633,0.7056,6600000,6373544,231,163,68
+prima-balcon/medellin/miravalle,barrio,medellin/miravalle,"Miravalle, Medellín",,0.0692,0.5246,3525000,2250000,61,32,29
+prima-balcon/medellin/patio-bonito,barrio,medellin/patio-bonito,"Patio Bonito, Medellín",,-0.0634,0.5505,4300000,4700000,683,376,307
+prima-balcon/medellin/poblado,barrio,medellin/poblado,"Poblado, Medellín",,-0.0462,0.3743,6000000,6200000,2394,896,1498
+prima-balcon/medellin/prado,barrio,medellin/prado,"Prado, Medellín",,-0.2105,0.3487,2700000,2000000,152,53,99
+prima-balcon/medellin/provenza,barrio,medellin/provenza,"Provenza, Medellín",,0.3934,0.5085,8500000,6100000,234,119,115
+prima-balcon/medellin/robledo,barrio,medellin/robledo,"Robledo, Medellín",,0.3333,0.6159,1800000,1650000,440,271,169
+prima-balcon/medellin/rodeo-alto,barrio,medellin/rodeo-alto,"Rodeo Alto, Medellín",,0.0000,0.5090,2400000,2500000,332,169,163
+prima-balcon/medellin/rosales,barrio,medellin/rosales,"Rosales, Medellín",,0.0943,0.4151,3410000,3200000,265,110,155
+prima-balcon/medellin/san-antonio-de-prado,barrio,medellin/san-antonio-de-prado,"San Antonio de Prado, Medellín",,0.1333,0.2892,1700000,1400000,83,24,59
+prima-balcon/medellin/san-bernardo,barrio,medellin/san-bernardo,"San Bernardo, Medellín",,-0.0370,0.3085,2650000,2470000,94,29,65
+prima-balcon/medellin/san-diego,barrio,medellin/san-diego,"San Diego, Medellín",,0.0811,0.4975,3800000,3300000,394,196,198
+prima-balcon/medellin/san-german,barrio,medellin/san-german,"San German, Medellín",,0.0606,0.7420,3300000,3300000,314,233,81
+prima-balcon/medellin/san-joaquin,barrio,medellin/san-joaquin,"San Joaquín, Medellín",,0.2030,0.4732,3350000,2800000,336,159,177
+prima-balcon/medellin/san-lucas,barrio,medellin/san-lucas,"San Lucas, Medellín",,-0.0044,0.5544,8000000,7925000,1315,729,586
+prima-balcon/medellin/santa-fe,barrio,medellin/santa-fe,"Santa Fé, Medellín",,0.1045,0.7277,3700000,3500000,191,139,52
+prima-balcon/medellin/santa-lucia,barrio,medellin/santa-lucia,"Santa Lucia, Medellín",,0.0566,0.2907,2800000,2250000,86,25,61
+prima-balcon/medellin/santa-maria-de-los-angeles,barrio,medellin/santa-maria-de-los-angeles,"Santa María de los Ángeles, Medellín",,0.1455,0.6280,5600000,5000000,1387,871,516
+prima-balcon/medellin/santa-monica,barrio,medellin/santa-monica,"Santa Mónica, Medellín",,0.0244,0.3251,3000000,2100000,283,92,191
+prima-balcon/medellin/santa-teresita,barrio,medellin/santa-teresita,"Santa Teresita, Medellín",,0.2308,0.5357,3900000,3500000,112,60,52
+prima-balcon/medellin/simon-bolivar,barrio,medellin/simon-bolivar,"Simon Bolivar, Medellín",,-0.0192,0.5386,3600000,3500000,440,237,203
+prima-balcon/medellin/suramericana,barrio,medellin/suramericana,"Suramericana, Medellín",,-0.0909,0.5115,4500000,3245000,174,89,85
+prima-balcon/medellin/transversal-inferior,barrio,medellin/transversal-inferior,"Transversal Inferior, Medellín",,-0.2154,0.7692,5500000,6625000,78,60,18
+prima-balcon/medellin/velodromo,barrio,medellin/velodromo,"Velodromo, Medellín",,0.0556,0.4020,4150000,3430000,204,82,122
+prima-balcon/medellin/via-las-palmas,barrio,medellin/via-las-palmas,"Vía las Palmas, Medellín",,0.2143,0.8524,5500000,4200000,359,306,53
+prima-balcon/medellin/villa-carlota,barrio,medellin/villa-carlota,"Villa Carlota, Medellín",,0.0222,0.8957,4600000,4500000,345,309,36
+prima-balcon/medellin/vizcaya,barrio,medellin/vizcaya,"Vizcaya, Medellín",,0.0237,0.7813,6700000,8000000,96,75,21
+prima-balcon/monteria,ciudad,monteria,Montería,,0.4167,0.2150,3000000,2800000,479,103,376
+prima-balcon/monteria/apartamentos,ciudad,monteria,Montería,apartamentos,0.5952,0.2715,2700000,1500000,221,60,161
+prima-balcon/monteria/la-castellana,barrio,monteria/la-castellana,"La Castellana, Montería",,0.5952,0.1571,3000000,2700000,210,33,177
+prima-balcon/mosquera,ciudad,mosquera,Mosquera,,0.1754,0.3421,2000000,1400000,266,91,175
+prima-balcon/mosquera/3-habitaciones,ciudad,mosquera,Mosquera,3-habitaciones,0.1754,0.4348,2000000,1400000,161,70,91
+prima-balcon/mosquera/apartamentos,ciudad,mosquera,Mosquera,apartamentos,0.1754,0.3402,1870000,1350000,244,83,161
+prima-balcon/mosquera/estrato-4,ciudad,mosquera,Mosquera,estrato-4,0.1727,0.5231,2075000,1525000,130,68,62
+prima-balcon/pereira,ciudad,pereira,Pereira,,0.0294,0.4023,3200000,3250000,6512,2620,3892
+prima-balcon/pereira/1-habitacion,ciudad,pereira,Pereira,1-habitacion,0.1486,0.1916,2000000,2000000,308,59,249
+prima-balcon/pereira/2-habitaciones,ciudad,pereira,Pereira,2-habitaciones,0.1071,0.4263,2750000,2500000,1316,561,755
+prima-balcon/pereira/3-habitaciones,ciudad,pereira,Pereira,3-habitaciones,0.0000,0.4637,3100000,2980000,2271,1053,1218
+prima-balcon/pereira/alamos,barrio,pereira/alamos,"Alamos, Pereira",,-0.0167,0.5159,2965000,2850000,345,178,167
+prima-balcon/pereira/apartaestudios,ciudad,pereira,Pereira,apartaestudios,-0.0233,0.4597,2100000,1900000,385,177,208
+prima-balcon/pereira/apartamentos,ciudad,pereira,Pereira,apartamentos,0.0471,0.4279,2950000,2700000,4097,1753,2344
+prima-balcon/pereira/belmonte,barrio,pereira/belmonte,"Belmonte, Pereira",,-0.1589,0.3861,2400000,3775000,101,39,62
+prima-balcon/pereira/casas,ciudad,pereira,Pereira,casas,-0.0722,0.3399,4900000,6500000,2030,690,1340
+prima-balcon/pereira/centro,barrio,pereira/centro,"Centro, Pereira",,-0.3136,0.0363,2625000,2850000,551,20,531
+prima-balcon/pereira/cerritos,barrio,pereira/cerritos,"Cerritos, Pereira",,0.2069,0.3071,4700000,4900000,1133,348,785
+prima-balcon/pereira/circunvalar,barrio,pereira/circunvalar,"Circunvalar, Pereira",,-0.1452,0.4091,2600000,3600000,66,27,39
+prima-balcon/pereira/combia,barrio,pereira/combia,"Combia, Pereira",,0.2424,0.5192,8200000,7500000,52,27,25
+prima-balcon/pereira/condina,barrio,pereira/condina,"Condina, Pereira",,0.0000,0.5500,1750000,1750000,140,77,63
+prima-balcon/pereira/estrato-4,ciudad,pereira,Pereira,estrato-4,0.0303,0.5361,2100000,1700000,595,319,276
+prima-balcon/pereira/estrato-5,ciudad,pereira,Pereira,estrato-5,-0.0538,0.6410,2850000,3000000,1401,898,503
+prima-balcon/pereira/estrato-6,ciudad,pereira,Pereira,estrato-6,0.0033,0.5539,3857500,3680000,2358,1306,1052
+prima-balcon/pereira/galicia,barrio,pereira/galicia,"Galicia, Pereira",,0.0233,0.7071,2200000,2350000,239,169,70
+prima-balcon/pereira/jardin-de-velez-y-velez,barrio,pereira/jardin-de-velez-y-velez,"Jardin de Velez y Velez, Pereira",,0.0000,0.3529,2825000,2950000,85,30,55
+prima-balcon/pereira/la-villa,barrio,pereira/la-villa,"La Villa, Pereira",,0.2571,0.4468,2200000,2350000,47,21,26
+prima-balcon/pereira/los-alamos,barrio,pereira/los-alamos,"Los Alamos, Pereira",,-0.0909,0.2907,3100000,3150000,547,159,388
+prima-balcon/pereira/los-alpes,barrio,pereira/los-alpes,"Los Alpes, Pereira",,0.0471,0.4960,3100000,2825000,250,124,126
+prima-balcon/pereira/los-angeles,barrio,pereira/los-angeles,"Los Angeles, Pereira",,-0.1566,0.6250,3350000,3500000,56,35,21
+prima-balcon/pereira/maraya,barrio,pereira/maraya,"Maraya, Pereira",,0.1507,0.3377,4200000,3300000,154,52,102
+prima-balcon/pereira/pinares,barrio,pereira/pinares,"Pinares, Pereira",,0.0972,0.6089,3650000,2800000,698,425,273
+prima-balcon/pereira/pinares-alto,barrio,pereira/pinares-alto,"Pinares Alto, Pereira",,-0.0381,0.5723,4000000,4250000,159,91,68
+prima-balcon/pereira/pinares-de-san-martin,barrio,pereira/pinares-de-san-martin,"Pinares de San Martin, Pereira",,-0.0397,0.3198,3500000,3650000,222,71,151
+prima-balcon/pereira/pueblito-cafetero,barrio,pereira/pueblito-cafetero,"Pueblito Cafetero, Pereira",,-0.5200,0.4867,3850000,7500000,113,55,58
+prima-balcon/puerto-colombia,ciudad,puerto-colombia,Puerto Colombia,,0.1618,0.1128,2900000,2600000,665,75,590
+prima-balcon/puerto-colombia/2-habitaciones,ciudad,puerto-colombia,Puerto Colombia,2-habitaciones,0.2500,0.0994,2425000,1750483,322,32,290
+prima-balcon/puerto-colombia/apartamentos,ciudad,puerto-colombia,Puerto Colombia,apartamentos,0.1618,0.1152,2800000,2295000,547,63,484
+prima-balcon/retiro,ciudad,retiro,Retiro,,-0.0667,0.4103,4050000,4700000,117,48,69
+prima-balcon/retiro/apartamentos,ciudad,retiro,Retiro,apartamentos,-0.0667,0.4384,4050000,4500000,73,32,41
+prima-balcon/ricaurte,ciudad,ricaurte,Ricaurte,,0.2000,0.6198,1200000,1200000,121,75,46
+prima-balcon/ricaurte/apartamentos,ciudad,ricaurte,Ricaurte,apartamentos,0.2000,0.6604,1200000,1100000,106,70,36
+prima-balcon/rionegro,ciudad,rionegro,Rionegro,,0.0400,0.5368,2800000,3000000,10343,5552,4791
+prima-balcon/rionegro/1-habitacion,ciudad,rionegro,Rionegro,1-habitacion,0.0227,0.4642,2600000,2800000,461,214,247
+prima-balcon/rionegro/2-habitaciones,ciudad,rionegro,Rionegro,2-habitaciones,0.0769,0.6079,2600000,2500000,4330,2632,1698
+prima-balcon/rionegro/3-habitaciones,ciudad,rionegro,Rionegro,3-habitaciones,-0.0071,0.5851,2750000,2700000,2579,1509,1070
+prima-balcon/rionegro/apartaestudios,ciudad,rionegro,Rionegro,apartaestudios,0.1000,0.4816,2400000,2200000,299,144,155
+prima-balcon/rionegro/apartamentos,ciudad,rionegro,Rionegro,apartamentos,0.0469,0.5888,2700000,2500000,7427,4373,3054
+prima-balcon/rionegro/barro-blanco,barrio,rionegro/barro-blanco,"Barro Blanco, Rionegro",,0.1000,0.7739,2900000,2800000,544,421,123
+prima-balcon/rionegro/casas,ciudad,rionegro,Rionegro,casas,-0.0909,0.3955,9500000,10000000,2617,1035,1582
+prima-balcon/rionegro/centro,barrio,rionegro/centro,"Centro, Rionegro",,0.1739,0.6768,2700000,2300000,297,201,96
+prima-balcon/rionegro/cimarronas,barrio,rionegro/cimarronas,"Cimarronas, Rionegro",,0.0000,0.5125,1600000,1600000,240,123,117
+prima-balcon/rionegro/cuatro-esquinas,barrio,rionegro/cuatro-esquinas,"Cuatro Esquinas, Rionegro",,0.0857,0.6190,1700000,1700000,105,65,40
+prima-balcon/rionegro/el-faro,barrio,rionegro/el-faro,"El Faro, Rionegro",,0.0800,0.6338,2500000,2500000,71,45,26
+prima-balcon/rionegro/el-porvenir,barrio,rionegro/el-porvenir,"El Porvenir, Rionegro",,0.3158,0.6632,2500000,2300000,1253,831,422
+prima-balcon/rionegro/el-tablazo,barrio,rionegro/el-tablazo,"El Tablazo, Rionegro",,0.0000,0.3293,9000000,14000000,82,27,55
+prima-balcon/rionegro/estrato-3,ciudad,rionegro,Rionegro,estrato-3,0.0625,0.5453,1700000,2100000,728,397,331
+prima-balcon/rionegro/estrato-4,ciudad,rionegro,Rionegro,estrato-4,0.0000,0.6433,2400000,2300000,2823,1816,1007
+prima-balcon/rionegro/estrato-5,ciudad,rionegro,Rionegro,estrato-5,0.0000,0.6894,3000000,3800000,3957,2728,1229
+prima-balcon/rionegro/estrato-6,ciudad,rionegro,Rionegro,estrato-6,-0.0341,0.4796,8000000,13000000,759,364,395
+prima-balcon/rionegro/fontibon,barrio,rionegro/fontibon,"Fontibon, Rionegro",,0.0000,0.6966,1700000,1700000,267,186,81
+prima-balcon/rionegro/gualanday,barrio,rionegro/gualanday,"Gualanday, Rionegro",,-0.0294,0.6228,6200000,6800000,114,71,43
+prima-balcon/rionegro/llano-grande,barrio,rionegro/llano-grande,"Llano Grande, Rionegro",,-0.1711,0.5464,8000000,12100000,604,330,274
+prima-balcon/rionegro/llanogrande,barrio,rionegro/llanogrande,"Llanogrande, Rionegro",,-0.0603,0.5103,10000000,12500000,437,223,214
+prima-balcon/rionegro/los-colegios,barrio,rionegro/los-colegios,"Los Colegios, Rionegro",,-0.0182,0.7054,2700000,2700000,387,273,114
+prima-balcon/rionegro/ojo-de-agua,barrio,rionegro/ojo-de-agua,"Ojo de Agua, Rionegro",,0.0741,0.7207,2875000,2800000,111,80,31
+prima-balcon/rionegro/sajonia,barrio,rionegro/sajonia,"Sajonia, Rionegro",,-0.0231,0.6205,6500000,6800000,195,121,74
+prima-balcon/rionegro/san-antonio,barrio,rionegro/san-antonio,"San Antonio, Rionegro",,0.0400,0.6131,2700000,2600000,411,252,159
+prima-balcon/rionegro/san-antonio-de-pereira,barrio,rionegro/san-antonio-de-pereira,"San Antonio de Pereira, Rionegro",,0.0400,0.7178,2700000,2800000,450,323,127
+prima-balcon/rionegro/santa-ana,barrio,rionegro/santa-ana,"Santa Ana, Rionegro",,0.0588,0.6574,2600000,2550000,251,165,86
+prima-balcon/sabaneta,ciudad,sabaneta,Sabaneta,,0.0526,0.6550,3100000,3000000,8763,5740,3023
+prima-balcon/sabaneta/1-habitacion,ciudad,sabaneta,Sabaneta,1-habitacion,0.0000,0.4677,2600000,2500000,248,116,132
+prima-balcon/sabaneta/2-habitaciones,ciudad,sabaneta,Sabaneta,2-habitaciones,0.0526,0.6605,2900000,2800000,2595,1714,881
+prima-balcon/sabaneta/3-habitaciones,ciudad,sabaneta,Sabaneta,3-habitaciones,0.0566,0.6664,3300000,3200000,5384,3588,1796
+prima-balcon/sabaneta/apartaestudios,ciudad,sabaneta,Sabaneta,apartaestudios,0.0526,0.5024,2490000,1750000,211,106,105
+prima-balcon/sabaneta/apartamentos,ciudad,sabaneta,Sabaneta,apartamentos,0.0526,0.6594,3100000,3000000,8327,5491,2836
+prima-balcon/sabaneta/asdesillas,barrio,sabaneta/asdesillas,"Asdesillas, Sabaneta",,0.0000,0.7778,3200000,3200000,90,70,20
+prima-balcon/sabaneta/aves-maria,barrio,sabaneta/aves-maria,"Aves Maria, Sabaneta",,0.0101,0.7418,3500000,3425000,612,454,158
+prima-balcon/sabaneta/calle-larga,barrio,sabaneta/calle-larga,"Calle Larga, Sabaneta",,0.0505,0.7198,2600000,2500000,232,167,65
+prima-balcon/sabaneta/canaveralejo,barrio,sabaneta/canaveralejo,"Cañaveralejo, Sabaneta",,-0.0234,0.8619,2900000,3000000,181,156,25
+prima-balcon/sabaneta/casas,ciudad,sabaneta,Sabaneta,casas,0.0071,0.6356,6700000,6300000,225,143,82
+prima-balcon/sabaneta/el-carmelo,barrio,sabaneta/el-carmelo,"El Carmelo, Sabaneta",,0.0000,0.8359,3200000,3000000,128,107,21
+prima-balcon/sabaneta/entreamigos,barrio,sabaneta/entreamigos,"Entreamigos, Sabaneta",,0.1000,0.8200,2950000,2500000,150,123,27
+prima-balcon/sabaneta/estrato-2,ciudad,sabaneta,Sabaneta,estrato-2,0.0270,0.7381,2000000,1900000,252,186,66
+prima-balcon/sabaneta/estrato-3,ciudad,sabaneta,Sabaneta,estrato-3,0.0270,0.6639,2500000,2100000,1098,729,369
+prima-balcon/sabaneta/estrato-4,ciudad,sabaneta,Sabaneta,estrato-4,0.0141,0.8108,3200000,3200000,5179,4199,980
+prima-balcon/sabaneta/la-doctora,barrio,sabaneta/la-doctora,"La Doctora, Sabaneta",,-0.0476,0.7621,3100000,3200000,391,298,93
+prima-balcon/sabaneta/la-florida,barrio,sabaneta/la-florida,"La Florida, Sabaneta",,0.0345,0.7669,2900000,2100000,163,125,38
+prima-balcon/sabaneta/las-lomitas,barrio,sabaneta/las-lomitas,"Las Lomitas, Sabaneta",,-0.0145,0.8535,3300000,3300000,669,571,98
+prima-balcon/sabaneta/maria-auxiliadora,barrio,sabaneta/maria-auxiliadora,"Maria Auxiliadora, Sabaneta",,0.0811,0.5786,2000000,1850000,280,162,118
+prima-balcon/sabaneta/mayorca,barrio,sabaneta/mayorca,"Mayorca, Sabaneta",,-0.0313,0.7500,3000000,3200000,260,195,65
+prima-balcon/sabaneta/monteazul,barrio,sabaneta/monteazul,"Monteazul, Sabaneta",,0.0313,0.8092,3000000,2900000,173,140,33
+prima-balcon/sabaneta/pan-de-azucar,barrio,sabaneta/pan-de-azucar,"Pan de Azucar, Sabaneta",,0.3043,0.8026,3100000,2500000,304,244,60
+prima-balcon/sabaneta/prados-de-sabaneta,barrio,sabaneta/prados-de-sabaneta,"Prados de Sabaneta, Sabaneta",,0.1000,0.7534,3132000,2900000,296,223,73
+prima-balcon/sabaneta/restrepo-naranjo,barrio,sabaneta/restrepo-naranjo,"Restrepo Naranjo, Sabaneta",,-0.0508,0.7121,2800000,2800000,66,47,19
+prima-balcon/sabaneta/san-jose,barrio,sabaneta/san-jose,"San Jose, Sabaneta",,0.0303,0.7830,3200000,3200000,424,332,92
+prima-balcon/sabaneta/santa-ana,barrio,sabaneta/santa-ana,"Santa Ana, Sabaneta",,0.2632,0.5763,2600000,2000000,59,34,25
+prima-balcon/sabaneta/vereda-san-jose,barrio,sabaneta/vereda-san-jose,"Vereda San Jose, Sabaneta",,0.0625,0.7305,3200000,3200000,167,122,45
+prima-balcon/santa-marta,ciudad,santa-marta,Santa Marta,,0.2000,0.4813,3000000,2660000,1523,733,790
+prima-balcon/santa-marta/1-habitacion,ciudad,santa-marta,Santa Marta,1-habitacion,0.0000,0.5466,2600000,2500000,386,211,175
+prima-balcon/santa-marta/2-habitaciones,ciudad,santa-marta,Santa Marta,2-habitaciones,0.2750,0.5000,3800000,2600000,494,247,247
+prima-balcon/santa-marta/3-habitaciones,ciudad,santa-marta,Santa Marta,3-habitaciones,0.6667,0.5301,3950000,2655000,349,185,164
+prima-balcon/santa-marta/apartamentos,ciudad,santa-marta,Santa Marta,apartamentos,0.2190,0.5214,3100000,2600000,1260,657,603
+prima-balcon/santa-marta/bello-horizonte,barrio,santa-marta/bello-horizonte,"Bello Horizonte, Santa Marta",,0.2190,0.7941,4200000,3600000,102,81,21
+prima-balcon/santa-marta/estrato-3,ciudad,santa-marta,Santa Marta,estrato-3,0.2245,0.5706,1600000,1600000,177,101,76
+prima-balcon/santa-marta/estrato-6,ciudad,santa-marta,Santa Marta,estrato-6,0.1469,0.7032,4100000,3500000,539,379,160
+prima-balcon/santa-marta/pozos-colorados,barrio,santa-marta/pozos-colorados,"Pozos Colorados, Santa Marta",,0.0182,0.7302,3200000,2750000,126,92,34
+prima-balcon/santa-marta/rodadero,barrio,santa-marta/rodadero,"Rodadero, Santa Marta",,0.2750,0.6528,2500000,2670000,72,47,25
+prima-balcon/santa-marta/rodadero-sur,barrio,santa-marta/rodadero-sur,"Rodadero Sur, Santa Marta",,0.0571,0.5926,3150000,3000000,81,48,33
+prima-balcon/santa-marta/urbanizacion-salguero,barrio,santa-marta/urbanizacion-salguero,"Urbanizacion Salguero, Santa Marta",,-0.0270,0.5962,3800000,2967000,52,31,21
+prima-balcon/soacha,ciudad,soacha,Soacha,,0.1250,0.1101,1000000,800000,636,70,566
+prima-balcon/soacha/3-habitaciones,ciudad,soacha,Soacha,3-habitaciones,0.0765,0.1608,990000,832550,286,46,240
+prima-balcon/soacha/apartamentos,ciudad,soacha,Soacha,apartamentos,0.1250,0.1162,1000000,800000,594,69,525
+prima-balcon/soacha/estrato-3,ciudad,soacha,Soacha,estrato-3,0.1639,0.1290,965000,822500,310,40,270
+prima-balcon/tocancipa,ciudad,tocancipa,Tocancipá,,0.0113,0.3380,1124000,1072800,216,73,143
+prima-balcon/tocancipa/3-habitaciones,ciudad,tocancipa,Tocancipá,3-habitaciones,-0.0326,0.3490,1100000,1054602,149,52,97
+prima-balcon/tocancipa/apartamentos,ciudad,tocancipa,Tocancipá,apartamentos,0.0113,0.3366,1100000,1069000,205,69,136
+prima-balcon/tocancipa/estrato-3,ciudad,tocancipa,Tocancipá,estrato-3,-0.0833,0.5641,1109450,1061651,78,44,34
+prima-balcon/tocancipa/verganzo,barrio,tocancipa/verganzo,"Verganzo, Tocancipá",,0.1887,0.4386,1200000,1022500,57,25,32
+prima-balcon/zipaquira,ciudad,zipaquira,Zipaquirá,,0.0000,0.3673,1300000,1350000,569,209,360
+prima-balcon/zipaquira/3-habitaciones,ciudad,zipaquira,Zipaquirá,3-habitaciones,0.0000,0.4266,1275000,1200400,436,186,250
+prima-balcon/zipaquira/apartamentos,ciudad,zipaquira,Zipaquirá,apartamentos,0.0000,0.3856,1250000,1300000,529,204,325
+prima-balcon/zipaquira/estrato-3,ciudad,zipaquira,Zipaquirá,estrato-3,0.0685,0.4506,1100000,1100000,233,105,128
+prima-balcon/zipaquira/estrato-4,ciudad,zipaquira,Zipaquirá,estrato-4,0.0973,0.6102,1375000,1350000,118,72,46
+prima-balcon/zipaquira/las-villas,barrio,zipaquira/las-villas,"Las Villas, Zipaquirá",,-0.0109,0.6061,1250000,1275000,66,40,26
+prima-balcon/zipaquira/san-rafael,barrio,zipaquira/san-rafael,"San Rafael, Zipaquirá",,0.0000,0.3919,1000000,1000000,74,29,45

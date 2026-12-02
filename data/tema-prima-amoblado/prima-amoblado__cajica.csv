@@ -1,0 +1,4 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-amoblado/cajica,ciudad,cajica,Cajicá,,0.2684,0.0688,4300000,5000000,1309,90,1219
+prima-amoblado/cajica/apartamentos,ciudad,cajica,Cajicá,apartamentos,0.2709,0.0717,2775000,1975000,558,40,518
+prima-amoblado/cajica/casas,ciudad,cajica,Cajicá,casas,0.2308,0.0652,8000000,7000000,721,47,674

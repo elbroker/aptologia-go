@@ -1,0 +1,6 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,Bogotá,Bosa Porvenir,1190000,1190000,26400,3750000,8.4,1190000,,30,3.8,1,40,37,52
+2,Bogotá,Patio Bonito I,1580000,1580000,30600,3710000,9.9,1120000,,21,0,1,36,31,46
+3,Bogotá,12 de Octubre,1720000,1720000,30800,,,,,38,0,1,34,18,42
+4,Bogotá,Parque Popular Salitre,1900000,1900000,27500,,,1780000,,24,0,1,30,9,36
+5,Bogotá,Zona Industrial,2100000,2100000,32100,7660000,5,1640000,,18,4.5,1,42,21,43

@@ -1,0 +1,12 @@
+estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos
+administracion/santa-marta,ciudad,santa-marta,Santa Marta,,500000,0.1639,3000000,348
+administracion/santa-marta/apartamentos,ciudad,santa-marta,Santa Marta,apartamentos,500000,0.1639,3000000,315
+administracion/santa-marta/1-habitacion,ciudad,santa-marta,Santa Marta,1-habitacion,400000,0.1609,2700000,105
+administracion/santa-marta/2-habitaciones,ciudad,santa-marta,Santa Marta,2-habitaciones,600000,0.1778,3500000,113
+administracion/santa-marta/3-habitaciones,ciudad,santa-marta,Santa Marta,3-habitaciones,668056,0.1636,4275000,88
+administracion/santa-marta/estrato-3,ciudad,santa-marta,Santa Marta,estrato-3,269000,0.1545,1600000,51
+administracion/santa-marta/estrato-4,ciudad,santa-marta,Santa Marta,estrato-4,404300,0.1646,2425000,60
+administracion/santa-marta/estrato-5,ciudad,santa-marta,Santa Marta,estrato-5,562264,0.1827,2875000,68
+administracion/santa-marta/estrato-6,ciudad,santa-marta,Santa Marta,estrato-6,700000,0.1638,4286500,160
+administracion/santa-marta/bello-horizonte,barrio,santa-marta/bello-horizonte,Bello Horizonte,,700000,0.1622,4500000,38
+administracion/santa-marta/pozos-colorados,barrio,santa-marta/pozos-colorados,Pozos Colorados,,434000,0.1373,3200000,53

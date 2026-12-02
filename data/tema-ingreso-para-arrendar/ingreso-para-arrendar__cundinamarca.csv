@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/cundinamarca,ciudad,cundinamarca,Cundinamarca,,4333333,2.47,1300000,130
+ingreso-para-arrendar/cundinamarca/apartamentos,ciudad,cundinamarca,Cundinamarca,apartamentos,4000000,2.28,1200000,110
+ingreso-para-arrendar/cundinamarca/3-habitaciones,ciudad,cundinamarca,Cundinamarca,3-habitaciones,4000000,2.28,1200000,72
+ingreso-para-arrendar/cundinamarca/ciudadela-la-prosperidad,barrio,cundinamarca/ciudadela-la-prosperidad,Ciudadela la Prosperidad,,4000000,2.28,1200000,24

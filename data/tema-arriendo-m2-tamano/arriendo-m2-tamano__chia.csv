@@ -1,0 +1,8 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/chia,ciudad,chia,Chía,,0.5610,33333,1614,Menos de 40 m²:48571:201|40 a 60 m²:30952:381|60 a 80 m²:33815:136|80 a 120 m²:32099:138|Más de 120 m²:31115:758
+arriendo-m2-tamano/chia/apartamentos,ciudad,chia,Chía,apartamentos,0.1926,33673,710,Menos de 40 m²:47436:123|40 a 60 m²:30392:355|60 a 80 m²:33815:120|80 a 120 m²:32099:70|Más de 120 m²:39776:42
+arriendo-m2-tamano/chia/2-habitaciones,ciudad,chia,Chía,2-habitaciones,0.2753,31051,335,Menos de 40 m²:41667:21|40 a 60 m²:30000:242|60 a 80 m²:32673:58
+arriendo-m2-tamano/chia/3-habitaciones,ciudad,chia,Chía,3-habitaciones,-0.1136,31809,184,40 a 60 m²:28070:53|60 a 80 m²:33766:43|80 a 120 m²:32099:65|Más de 120 m²:31667:23
+arriendo-m2-tamano/chia/estrato-3,ciudad,chia,Chía,estrato-3,0.7793,30556,421,Menos de 40 m²:44782:92|40 a 60 m²:29348:211|60 a 80 m²:28333:37|80 a 120 m²:26042:25|Más de 120 m²:25168:56
+arriendo-m2-tamano/chia/estrato-4,ciudad,chia,Chía,estrato-4,0.8475,34615,424,Menos de 40 m²:50806:50|40 a 60 m²:37500:79|60 a 80 m²:37662:63|80 a 120 m²:35294:67|Más de 120 m²:27500:165
+arriendo-m2-tamano/chia/vereda-la-balsa,barrio,chia/vereda-la-balsa,Vereda la Balsa,,1.3788,33784,99,Menos de 40 m²:59869:14|40 a 60 m²:34633:22|60 a 80 m²:42853:16|Más de 120 m²:25168:41

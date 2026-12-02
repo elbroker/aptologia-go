@@ -1,0 +1,11 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/la-calera,ciudad,la-calera,La Calera,,40000000,22.85,12000000,498
+ingreso-para-arrendar/la-calera/apartamentos,ciudad,la-calera,La Calera,apartamentos,10000000,5.71,3000000,77
+ingreso-para-arrendar/la-calera/casas,ciudad,la-calera,La Calera,casas,43333333,24.75,13000000,411
+ingreso-para-arrendar/la-calera/3-habitaciones,ciudad,la-calera,La Calera,3-habitaciones,10000000,5.71,3000000,41
+ingreso-para-arrendar/la-calera/estrato-3,ciudad,la-calera,La Calera,estrato-3,11666667,6.66,3500000,51
+ingreso-para-arrendar/la-calera/estrato-4,ciudad,la-calera,La Calera,estrato-4,11500000,6.57,3450000,58
+ingreso-para-arrendar/la-calera/estrato-6,ciudad,la-calera,La Calera,estrato-6,49943333,28.52,14983000,205
+ingreso-para-arrendar/la-calera/arboretto,barrio,la-calera/arboretto,Arboretto,,50000000,28.56,15000000,39
+ingreso-para-arrendar/la-calera/centro,barrio,la-calera/centro,Centro,,40000000,22.85,12000000,26
+ingreso-para-arrendar/la-calera/vereda-el-salitre,barrio,la-calera/vereda-el-salitre,Vereda el Salitre,,29000000,16.56,8700000,29

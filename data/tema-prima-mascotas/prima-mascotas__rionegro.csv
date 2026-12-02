@@ -1,0 +1,17 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-mascotas/rionegro,ciudad,rionegro,Rionegro,,0.0288,0.0539,2800000,2900000,10343,558,9785
+prima-mascotas/rionegro/apartamentos,ciudad,rionegro,Rionegro,apartamentos,0.0294,0.0611,2625000,2600000,7427,454,6973
+prima-mascotas/rionegro/casas,ciudad,rionegro,Rionegro,casas,-0.0769,0.0325,10000000,10000000,2617,85,2532
+prima-mascotas/rionegro/2-habitaciones,ciudad,rionegro,Rionegro,2-habitaciones,0.0294,0.0605,2500000,2500000,4330,262,4068
+prima-mascotas/rionegro/3-habitaciones,ciudad,rionegro,Rionegro,3-habitaciones,0.0333,0.0628,2800000,2700000,2579,162,2417
+prima-mascotas/rionegro/estrato-4,ciudad,rionegro,Rionegro,estrato-4,0.0000,0.0666,2200000,2400000,2823,188,2635
+prima-mascotas/rionegro/estrato-5,ciudad,rionegro,Rionegro,estrato-5,0.0000,0.0725,2800000,3200000,3957,287,3670
+prima-mascotas/rionegro/estrato-6,ciudad,rionegro,Rionegro,estrato-6,-0.1071,0.0698,7000000,12000000,759,53,706
+prima-mascotas/rionegro/el-porvenir,barrio,rionegro/el-porvenir,El Porvenir,,0.1957,0.0567,2750000,2500000,1253,71,1182
+prima-mascotas/rionegro/san-antonio-de-pereira,barrio,rionegro/san-antonio-de-pereira,San Antonio de Pereira,,0.0385,0.1133,2700000,2700000,450,51,399
+prima-mascotas/rionegro/los-colegios,barrio,rionegro/los-colegios,Los Colegios,,0.0370,0.0749,2800000,2700000,387,29,358
+prima-mascotas/rionegro/barro-blanco,barrio,rionegro/barro-blanco,Barro Blanco,,0.0333,0.0882,3000000,2800000,544,48,496
+prima-mascotas/rionegro/fontibon,barrio,rionegro/fontibon,Fontibon,,0.0294,0.0936,1750000,1700000,267,25,242
+prima-mascotas/rionegro/santa-ana,barrio,rionegro/santa-ana,Santa Ana,,0.0000,0.1394,2500000,2600000,251,35,216
+prima-mascotas/rionegro/llano-grande,barrio,rionegro/llano-grande,Llano Grande,,-0.0125,0.0877,8000000,10000000,604,53,551
+prima-mascotas/rionegro/centro,barrio,rionegro/centro,Centro,,-0.0192,0.0875,2525000,2600000,297,26,271

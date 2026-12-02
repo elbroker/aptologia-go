@@ -1,0 +1,11 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/rionegro,ciudad,rionegro,Rionegro,,0.0114,0.0408,0.0102,6061,69
+bajas-precio-venta/rionegro/apartamentos,ciudad,rionegro,Rionegro,apartamentos,0.0149,0.0323,0.0118,3297,49
+bajas-precio-venta/rionegro/casas,ciudad,rionegro,Rionegro,casas,0.0071,0.0719,0.0085,2691,19
+bajas-precio-venta/rionegro/2-habitaciones,ciudad,rionegro,Rionegro,2-habitaciones,0.0129,0.0323,0.0134,1787,23
+bajas-precio-venta/rionegro/3-habitaciones,ciudad,rionegro,Rionegro,3-habitaciones,0.0193,0.0317,0.0093,1294,25
+bajas-precio-venta/rionegro/estrato-3,ciudad,rionegro,Rionegro,estrato-3,0.0159,0.0527,0.0111,628,10
+bajas-precio-venta/rionegro/estrato-4,ciudad,rionegro,Rionegro,estrato-4,0.0113,0.0317,0.0167,1854,21
+bajas-precio-venta/rionegro/estrato-5,ciudad,rionegro,Rionegro,estrato-5,0.0106,0.0526,0.0064,2356,25
+bajas-precio-venta/rionegro/estrato-6,ciudad,rionegro,Rionegro,estrato-6,0.0087,0.0559,0.0076,916,8
+bajas-precio-venta/rionegro/barro-blanco,barrio,rionegro/barro-blanco,Barro Blanco,,0.0205,0.0169,0.0179,390,8

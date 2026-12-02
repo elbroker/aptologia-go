@@ -1,0 +1,42 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/cartagena,ciudad,cartagena,Cartagena,,13333333,7.62,4000000,5664
+ingreso-para-arrendar/cartagena/apartamentos,ciudad,cartagena,Cartagena,apartamentos,12666667,7.23,3800000,4938
+ingreso-para-arrendar/cartagena/apartaestudios,ciudad,cartagena,Cartagena,apartaestudios,8333333,4.76,2500000,88
+ingreso-para-arrendar/cartagena/casas,ciudad,cartagena,Cartagena,casas,23333333,13.33,7000000,638
+ingreso-para-arrendar/cartagena/1-habitacion,ciudad,cartagena,Cartagena,1-habitacion,10666667,6.09,3200000,756
+ingreso-para-arrendar/cartagena/2-habitaciones,ciudad,cartagena,Cartagena,2-habitaciones,11333333,6.47,3400000,2393
+ingreso-para-arrendar/cartagena/3-habitaciones,ciudad,cartagena,Cartagena,3-habitaciones,16000000,9.14,4800000,1617
+ingreso-para-arrendar/cartagena/estrato-3,ciudad,cartagena,Cartagena,estrato-3,7333333,4.19,2200000,537
+ingreso-para-arrendar/cartagena/estrato-4,ciudad,cartagena,Cartagena,estrato-4,9603667,5.48,2881100,830
+ingreso-para-arrendar/cartagena/estrato-5,ciudad,cartagena,Cartagena,estrato-5,14433333,8.24,4330000,1570
+ingreso-para-arrendar/cartagena/estrato-6,ciudad,cartagena,Cartagena,estrato-6,19000000,10.85,5700000,1234
+ingreso-para-arrendar/cartagena/getsemani,barrio,cartagena/getsemani,Getsemani,,53333333,30.46,16000000,26
+ingreso-para-arrendar/cartagena/castillo-grande,barrio,cartagena/castillo-grande,Castillo Grande,,26666667,15.23,8000000,35
+ingreso-para-arrendar/cartagena/castillogrande,barrio,cartagena/castillogrande,Castillogrande,,26666667,15.23,8000000,185
+ingreso-para-arrendar/cartagena/manga,barrio,cartagena/manga,Manga,,19666667,11.23,5900000,555
+ingreso-para-arrendar/cartagena/corregimiento-la-boquilla,barrio,cartagena/corregimiento-la-boquilla,Corregimiento la Boquilla,,17413333,9.95,5224000,33
+ingreso-para-arrendar/cartagena/bocagrande,barrio,cartagena/bocagrande,Bocagrande,,17333333,9.90,5200000,471
+ingreso-para-arrendar/cartagena/boca-grande,barrio,cartagena/boca-grande,Boca Grande,,16666667,9.52,5000000,117
+ingreso-para-arrendar/cartagena/cabrero,barrio,cartagena/cabrero,Cabrero,,15836667,9.04,4751000,44
+ingreso-para-arrendar/cartagena/cartagena-de-indias,barrio,cartagena/cartagena-de-indias,Cartagena de Indias,,15833333,9.04,4750000,53
+ingreso-para-arrendar/cartagena/cielo-mar,barrio,cartagena/cielo-mar,Cielo Mar,,15733333,8.99,4720000,134
+ingreso-para-arrendar/cartagena/la-boquilla,barrio,cartagena/la-boquilla,La Boquilla,,15000000,8.57,4500000,296
+ingreso-para-arrendar/cartagena/el-laguito,barrio,cartagena/el-laguito,El Laguito,,14523333,8.29,4357000,96
+ingreso-para-arrendar/cartagena/zona-norte,barrio,cartagena/zona-norte,Zona Norte,,14333333,8.19,4300000,76
+ingreso-para-arrendar/cartagena/el-cabrero,barrio,cartagena/el-cabrero,El Cabrero,,14000000,8.00,4200000,196
+ingreso-para-arrendar/cartagena/marbella,barrio,cartagena/marbella,Marbella,,13842667,7.91,4152800,249
+ingreso-para-arrendar/cartagena/crespo,barrio,cartagena/crespo,Crespo,,13333333,7.62,4000000,315
+ingreso-para-arrendar/cartagena/pie-de-la-popa,barrio,cartagena/pie-de-la-popa,Pie de la Popa,,12916667,7.38,3875000,126
+ingreso-para-arrendar/cartagena/el-centro,barrio,cartagena/el-centro,El Centro,,12666667,7.23,3800000,139
+ingreso-para-arrendar/cartagena/el-bosque,barrio,cartagena/el-bosque,El Bosque,,11833333,6.76,3550000,34
+ingreso-para-arrendar/cartagena/serena-del-mar,barrio,cartagena/serena-del-mar,Serena del Mar,,10333333,5.90,3100000,633
+ingreso-para-arrendar/cartagena/santa-lucia,barrio,cartagena/santa-lucia,Santa Lucia,,10000000,5.71,3000000,32
+ingreso-para-arrendar/cartagena/manzanillo,barrio,cartagena/manzanillo,Manzanillo,,10000000,5.71,3000000,94
+ingreso-para-arrendar/cartagena/la-providencia,barrio,cartagena/la-providencia,La Providencia,,9500000,5.43,2850000,166
+ingreso-para-arrendar/cartagena/manzanillo-del-mar,barrio,cartagena/manzanillo-del-mar,Manzanillo del Mar,,9333333,5.33,2800000,55
+ingreso-para-arrendar/cartagena/torices,barrio,cartagena/torices,Torices,,9316667,5.32,2795000,146
+ingreso-para-arrendar/cartagena/sin-datos,barrio,cartagena/sin-datos,Sin Datos,,8666667,4.95,2600000,43
+ingreso-para-arrendar/cartagena/daniel-lemaitre,barrio,cartagena/daniel-lemaitre,Daniel Lemaitre,,7433333,4.25,2230000,34
+ingreso-para-arrendar/cartagena/alto-bosque,barrio,cartagena/alto-bosque,Alto Bosque,,6030000,3.44,1809000,26
+ingreso-para-arrendar/cartagena/ternera,barrio,cartagena/ternera,Ternera,,5333333,3.05,1600000,65
+ingreso-para-arrendar/cartagena/el-campestre,barrio,cartagena/el-campestre,El Campestre,,5333333,3.05,1600000,49

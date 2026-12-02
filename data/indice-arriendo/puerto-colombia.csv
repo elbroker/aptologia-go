@@ -1,0 +1,19 @@
+lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante
+Puerto Colombia,Puerto Colombia,2026-12-01,foto_diaria,indice_aptologia_apartamentos,1935,2444000,,
+Puerto Colombia,Puerto Colombia,2026-10,mes,todos,113,2600000,32700,32400
+Puerto Colombia,Puerto Colombia,2026-10,mes,apartamento,99,2550000,32200,
+Puerto Colombia,Puerto Colombia,2026-10,mes,casa,10,11271000,33200,
+Puerto Colombia,Puerto Colombia,2026-10,mes,2-habitaciones,60,2000000,32200,
+Puerto Colombia,Puerto Colombia,2026-10,mes,3+-habitaciones,49,3410000,32900,
+Puerto Colombia,Puerto Colombia,2026-11,mes,todos,377,2800000,34500,34900
+Puerto Colombia,Puerto Colombia,2026-11,mes,apartamento,324,2800000,34000,
+Puerto Colombia,Puerto Colombia,2026-11,mes,casa,30,9221000,33800,
+Puerto Colombia,Puerto Colombia,2026-11,mes,apartaestudio,23,2700000,47700,
+Puerto Colombia,Puerto Colombia,2026-11,mes,1-habitaciones,20,2800000,39400,
+Puerto Colombia,Puerto Colombia,2026-11,mes,2-habitaciones,177,2000000,32800,
+Puerto Colombia,Puerto Colombia,2026-11,mes,3+-habitaciones,157,3500000,34800,
+Puerto Colombia,Puerto Colombia,2026-10-12,semana,todos,104,2750000,32700,32400
+Puerto Colombia,Puerto Colombia,2026-10-19,semana,todos,100,2600000,32400,32100
+Puerto Colombia,Puerto Colombia,2026-10-26,semana,todos,104,2600000,32400,32000
+Puerto Colombia,Puerto Colombia,2026-11-02,semana,todos,355,2800000,34500,34900
+Puerto Colombia,Puerto Colombia,2026-11-09,semana,todos,132,2575000,32700,33200

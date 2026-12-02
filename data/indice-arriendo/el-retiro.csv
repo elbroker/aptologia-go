@@ -1,0 +1,21 @@
+lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante
+El Retiro,El Retiro,2026-12-01,foto_diaria,indice_aptologia_apartamentos,2105,4000000,,
+El Retiro,El Retiro,2026-10,mes,todos,1139,5500000,46400,46300
+El Retiro,El Retiro,2026-10,mes,apartamento,566,4125000,49200,
+El Retiro,El Retiro,2026-10,mes,casa,520,11500000,40900,
+El Retiro,El Retiro,2026-10,mes,apartaestudio,53,3200000,56600,
+El Retiro,El Retiro,2026-10,mes,1-habitaciones,115,3900000,55600,
+El Retiro,El Retiro,2026-10,mes,2-habitaciones,437,4500000,48800,
+El Retiro,El Retiro,2026-10,mes,3+-habitaciones,534,11000000,41000,
+El Retiro,El Retiro,2026-11,mes,todos,1301,5500000,46700,46800
+El Retiro,El Retiro,2026-11,mes,apartamento,627,4200000,50000,
+El Retiro,El Retiro,2026-11,mes,casa,597,11500000,41700,
+El Retiro,El Retiro,2026-11,mes,apartaestudio,77,3300000,54700,
+El Retiro,El Retiro,2026-11,mes,1-habitaciones,145,4000000,56100,
+El Retiro,El Retiro,2026-11,mes,2-habitaciones,487,4500000,49500,
+El Retiro,El Retiro,2026-11,mes,3+-habitaciones,592,11400000,41700,
+El Retiro,El Retiro,2026-10-12,semana,todos,1088,5500000,46500,46400
+El Retiro,El Retiro,2026-10-19,semana,todos,1077,5500000,46700,46400
+El Retiro,El Retiro,2026-10-26,semana,todos,1079,5500000,46400,46300
+El Retiro,El Retiro,2026-11-02,semana,todos,1248,5600000,46900,46900
+El Retiro,El Retiro,2026-11-09,semana,todos,1125,5600000,46900,46700

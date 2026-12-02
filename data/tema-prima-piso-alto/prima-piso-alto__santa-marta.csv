@@ -1,0 +1,8 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-piso-alto/santa-marta,ciudad,santa-marta,Santa Marta,,0.0000,0.6320,3500000,2500000,519,328,191
+prima-piso-alto/santa-marta/apartamentos,ciudad,santa-marta,Santa Marta,apartamentos,0.0000,0.6320,3500000,2500000,519,328,191
+prima-piso-alto/santa-marta/1-habitacion,ciudad,santa-marta,Santa Marta,1-habitacion,0.0000,0.6393,2600000,2500000,183,117,66
+prima-piso-alto/santa-marta/2-habitaciones,ciudad,santa-marta,Santa Marta,2-habitaciones,0.0435,0.6040,3800000,2200000,202,122,80
+prima-piso-alto/santa-marta/3-habitaciones,ciudad,santa-marta,Santa Marta,3-habitaciones,0.6283,0.6508,5000000,2349500,126,82,44
+prima-piso-alto/santa-marta/estrato-6,ciudad,santa-marta,Santa Marta,estrato-6,0.0556,0.7000,3975000,3400000,280,196,84
+prima-piso-alto/santa-marta/bello-horizonte,barrio,santa-marta/bello-horizonte,Bello Horizonte,,0.0000,0.6970,4600000,3550000,66,46,20

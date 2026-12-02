@@ -1,0 +1,11 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-piso-alto/cartagena,ciudad,cartagena,Cartagena,,0.2258,0.5412,4800000,3500000,861,466,395
+prima-piso-alto/cartagena/apartamentos,ciudad,cartagena,Cartagena,apartamentos,0.2258,0.5412,4800000,3500000,861,466,395
+prima-piso-alto/cartagena/2-habitaciones,ciudad,cartagena,Cartagena,2-habitaciones,0.0222,0.4655,4500000,3200000,391,182,209
+prima-piso-alto/cartagena/3-habitaciones,ciudad,cartagena,Cartagena,3-habitaciones,0.5132,0.6779,6000000,4018500,298,202,96
+prima-piso-alto/cartagena/estrato-5,ciudad,cartagena,Cartagena,estrato-5,0.1111,0.5698,4500000,3600000,358,204,154
+prima-piso-alto/cartagena/estrato-6,ciudad,cartagena,Cartagena,estrato-6,0.4048,0.6228,6500000,4500000,289,180,109
+prima-piso-alto/cartagena/bocagrande,barrio,cartagena/bocagrande,Bocagrande,,0.6444,0.7935,5900000,4500000,92,73,19
+prima-piso-alto/cartagena/crespo,barrio,cartagena/crespo,Crespo,,0.4188,0.6727,4500000,3350000,55,37,18
+prima-piso-alto/cartagena/manga,barrio,cartagena/manga,Manga,,0.2093,0.7978,6000000,3800000,89,71,18
+prima-piso-alto/cartagena/la-boquilla,barrio,cartagena/la-boquilla,La Boquilla,,0.0222,0.4906,4500000,4500000,53,26,27

@@ -1,0 +1,9 @@
+estudio,nivel,lugar,nombre,segmento,ahorro_apartaestudio,mediana_apartaestudio,mediana_apartamento_1_2,m2_apartaestudio,m2_apartamento,avisos_apartaestudio,avisos_apartamento
+apartaestudio-vs-apartamento/pereira,ciudad,pereira,Pereira,,0.2000,2000000,2500000,41833,36765,385,1624
+apartaestudio-vs-apartamento/pereira/centro,barrio,pereira/centro,Centro,,0.5106,1125000,2298750,28571,37313,20,202
+apartaestudio-vs-apartamento/pereira/los-alpes,barrio,pereira/los-alpes,Los Alpes,,0.2596,1925000,2600000,37800,37000,24,104
+apartaestudio-vs-apartamento/pereira/pinares,barrio,pereira/pinares,Pinares,,0.2500,2100000,2800000,42857,40872,115,199
+apartaestudio-vs-apartamento/pereira/los-alamos,barrio,pereira/los-alamos,Los Alamos,,0.1923,2100000,2600000,47386,39619,22,146
+apartaestudio-vs-apartamento/pereira/alamos,barrio,pereira/alamos,Alamos,,0.1600,2100000,2500000,44000,36667,39,84
+apartaestudio-vs-apartamento/pereira/pinares-alto,barrio,pereira/pinares-alto,Pinares Alto,,0.1071,2500000,2800000,56667,43846,22,31
+apartaestudio-vs-apartamento/pereira/cerritos,barrio,pereira/cerritos,Cerritos,,0.0645,2900000,3100000,54412,38667,19,245

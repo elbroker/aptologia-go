@@ -1,0 +1,11 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,Soacha,Lagos de Malibu,2590000,,,2590000,,,,,,,2,20,
+2,Soacha,Parque Campestre,2940000,2580000,37900,2940000,15.5,1730000,4790000,66,0.8,5,99,151,52
+3,Soacha,Hogares Soacha,2980000,920000,16900,2980000,6.8,780000,1490000,52,0,1,112,95,64
+4,Soacha,Hogares,3000000,1100000,16300,3000000,6.5,700000,1690000,45,0,1,95,45,54
+5,Soacha,Compartir,3060000,900000,17200,3060000,6.7,720000,1840000,51,0,1,107,39,46
+6,Soacha,Uaecd 007,3290000,900000,16700,3290000,6.1,,1350000,32,14.1,1,57,23,39
+7,Soacha,Ciudad Verde,3330000,850000,16700,3330000,6,700000,870000,48,2.5,3,249,675,73
+8,Soacha,Soacha Ciudad Verde,3410000,,,3410000,,,,,,3,2,49,
+9,Soacha,San Mateo,3450000,1770000,26700,3450000,9.3,1060000,2730000,56,2.5,3,92,101,53
+10,Soacha,Urbanización Terreros,3610000,,,3610000,,,,,,3,3,38,

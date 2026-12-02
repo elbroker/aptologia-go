@@ -1,0 +1,17 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-arriendo/barranquilla,ciudad,barranquilla,Barranquilla,,0.0304,0.0729,0.0115,5629,171
+bajas-precio-arriendo/barranquilla/apartamentos,ciudad,barranquilla,Barranquilla,apartamentos,0.0335,0.0714,0.0119,4203,141
+bajas-precio-arriendo/barranquilla/apartaestudios,ciudad,barranquilla,Barranquilla,apartaestudios,0.0314,0.0968,0.0126,477,15
+bajas-precio-arriendo/barranquilla/casas,ciudad,barranquilla,Barranquilla,casas,0.0158,0.0833,0.0095,949,15
+bajas-precio-arriendo/barranquilla/1-habitacion,ciudad,barranquilla,Barranquilla,1-habitacion,0.0455,0.0873,0.0051,396,18
+bajas-precio-arriendo/barranquilla/2-habitaciones,ciudad,barranquilla,Barranquilla,2-habitaciones,0.0433,0.0800,0.0085,1638,71
+bajas-precio-arriendo/barranquilla/3-habitaciones,ciudad,barranquilla,Barranquilla,3-habitaciones,0.0221,0.0547,0.0162,2037,45
+bajas-precio-arriendo/barranquilla/estrato-3,ciudad,barranquilla,Barranquilla,estrato-3,0.0424,0.0682,0.0040,755,32
+bajas-precio-arriendo/barranquilla/estrato-4,ciudad,barranquilla,Barranquilla,estrato-4,0.0304,0.0585,0.0074,1611,49
+bajas-precio-arriendo/barranquilla/estrato-5,ciudad,barranquilla,Barranquilla,estrato-5,0.0313,0.0976,0.0129,1788,56
+bajas-precio-arriendo/barranquilla/estrato-6,ciudad,barranquilla,Barranquilla,estrato-6,0.0225,0.0714,0.0196,1376,31
+bajas-precio-arriendo/barranquilla/ciudad-mallorquin,barrio,barranquilla/ciudad-mallorquin,Ciudad Mallorquin,,0.0765,0.0675,0.0164,183,14
+bajas-precio-arriendo/barranquilla/miramar,barrio,barranquilla/miramar,Miramar,,0.0725,0.0585,0.0155,193,14
+bajas-precio-arriendo/barranquilla/villa-santos,barrio,barranquilla/villa-santos,Villa Santos,,0.0327,0.0774,0.0136,367,12
+bajas-precio-arriendo/barranquilla/altos-de-riomar,barrio,barranquilla/altos-de-riomar,Altos de Riomar,,0.0274,0.0694,0.0068,292,8
+bajas-precio-arriendo/barranquilla/alameda-del-rio,barrio,barranquilla/alameda-del-rio,Alameda del Rio,,0.0273,0.0714,0.0000,293,8

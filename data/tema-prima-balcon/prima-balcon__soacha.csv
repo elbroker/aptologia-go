@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/soacha,ciudad,soacha,Soacha,,0.1250,0.1101,1000000,800000,636,70,566
+prima-balcon/soacha/apartamentos,ciudad,soacha,Soacha,apartamentos,0.1250,0.1162,1000000,800000,594,69,525
+prima-balcon/soacha/3-habitaciones,ciudad,soacha,Soacha,3-habitaciones,0.0765,0.1608,990000,832550,286,46,240
+prima-balcon/soacha/estrato-3,ciudad,soacha,Soacha,estrato-3,0.1639,0.1290,965000,822500,310,40,270

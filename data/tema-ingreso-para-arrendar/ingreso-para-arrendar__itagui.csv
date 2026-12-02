@@ -1,0 +1,21 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/itagui,ciudad,itagui,Itagüí,,9000000,5.14,2700000,2003
+ingreso-para-arrendar/itagui/apartamentos,ciudad,itagui,Itagüí,apartamentos,9000000,5.14,2700000,1802
+ingreso-para-arrendar/itagui/apartaestudios,ciudad,itagui,Itagüí,apartaestudios,4333333,2.47,1300000,51
+ingreso-para-arrendar/itagui/casas,ciudad,itagui,Itagüí,casas,12333333,7.04,3700000,150
+ingreso-para-arrendar/itagui/2-habitaciones,ciudad,itagui,Itagüí,2-habitaciones,8666667,4.95,2600000,563
+ingreso-para-arrendar/itagui/3-habitaciones,ciudad,itagui,Itagüí,3-habitaciones,9333333,5.33,2800000,1140
+ingreso-para-arrendar/itagui/estrato-2,ciudad,itagui,Itagüí,estrato-2,5333333,3.05,1600000,47
+ingreso-para-arrendar/itagui/estrato-3,ciudad,itagui,Itagüí,estrato-3,8333333,4.76,2500000,662
+ingreso-para-arrendar/itagui/estrato-4,ciudad,itagui,Itagüí,estrato-4,9666667,5.52,2900000,744
+ingreso-para-arrendar/itagui/estrato-5,ciudad,itagui,Itagüí,estrato-5,13333333,7.62,4000000,70
+ingreso-para-arrendar/itagui/simon-bolivar,barrio,itagui/simon-bolivar,Simon Bolivar,,10333333,5.90,3100000,73
+ingreso-para-arrendar/itagui/santa-catalina,barrio,itagui/santa-catalina,Santa Catalina,,9666667,5.52,2900000,45
+ingreso-para-arrendar/itagui/glorieta-pilsen,barrio,itagui/glorieta-pilsen,Glorieta Pilsen,,9416667,5.38,2825000,26
+ingreso-para-arrendar/itagui/suramerica,barrio,itagui/suramerica,Suramerica,,9333333,5.33,2800000,284
+ingreso-para-arrendar/itagui/centro,barrio,itagui/centro,Centro,,9333333,5.33,2800000,79
+ingreso-para-arrendar/itagui/fatima,barrio,itagui/fatima,Fatima,,9333333,5.33,2800000,88
+ingreso-para-arrendar/itagui/ditaires,barrio,itagui/ditaires,Ditaires,,9000000,5.14,2700000,154
+ingreso-para-arrendar/itagui/viviendas-del-sur,barrio,itagui/viviendas-del-sur,Viviendas del Sur,,8250000,4.71,2475000,90
+ingreso-para-arrendar/itagui/santa-maria,barrio,itagui/santa-maria,Santa Maria,,7833333,4.47,2350000,32
+ingreso-para-arrendar/itagui/centro-de-la-moda,barrio,itagui/centro-de-la-moda,Centro de la Moda,,7666667,4.38,2300000,28

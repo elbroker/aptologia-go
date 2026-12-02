@@ -1,0 +1,11 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/marinilla,ciudad,marinilla,Marinilla,,6000000,3.43,1800000,416
+ingreso-para-arrendar/marinilla/apartamentos,ciudad,marinilla,Marinilla,apartamentos,5833333,3.33,1750000,340
+ingreso-para-arrendar/marinilla/casas,ciudad,marinilla,Marinilla,casas,22333333,12.76,6700000,63
+ingreso-para-arrendar/marinilla/2-habitaciones,ciudad,marinilla,Marinilla,2-habitaciones,5833333,3.33,1750000,180
+ingreso-para-arrendar/marinilla/3-habitaciones,ciudad,marinilla,Marinilla,3-habitaciones,5833333,3.33,1750000,141
+ingreso-para-arrendar/marinilla/estrato-3,ciudad,marinilla,Marinilla,estrato-3,5616667,3.21,1685000,140
+ingreso-para-arrendar/marinilla/estrato-4,ciudad,marinilla,Marinilla,estrato-4,6666667,3.81,2000000,159
+ingreso-para-arrendar/marinilla/el-hato,barrio,marinilla/el-hato,El Hato,,9583333,5.47,2875000,24
+ingreso-para-arrendar/marinilla/la-industrial,barrio,marinilla/la-industrial,La Industrial,,7333333,4.19,2200000,84
+ingreso-para-arrendar/marinilla/alcaravanes,barrio,marinilla/alcaravanes,Alcaravanes,,5833333,3.33,1750000,30

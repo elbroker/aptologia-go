@@ -1,0 +1,10 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-piso-alto/sabaneta,ciudad,sabaneta,Sabaneta,,0.1000,0.8638,3100000,2600000,1917,1656,261
+prima-piso-alto/sabaneta/apartamentos,ciudad,sabaneta,Sabaneta,apartamentos,0.1000,0.8638,3100000,2600000,1917,1656,261
+prima-piso-alto/sabaneta/2-habitaciones,ciudad,sabaneta,Sabaneta,2-habitaciones,0.1599,0.8555,2900000,2200000,595,509,86
+prima-piso-alto/sabaneta/3-habitaciones,ciudad,sabaneta,Sabaneta,3-habitaciones,0.1000,0.8744,3200000,2700000,1258,1100,158
+prima-piso-alto/sabaneta/estrato-2,ciudad,sabaneta,Sabaneta,estrato-2,0.0500,0.6211,2100000,1950000,95,59,36
+prima-piso-alto/sabaneta/estrato-3,ciudad,sabaneta,Sabaneta,estrato-3,0.0411,0.7556,2600000,2200000,360,272,88
+prima-piso-alto/sabaneta/estrato-4,ciudad,sabaneta,Sabaneta,estrato-4,0.1333,0.9009,3200000,2850000,1352,1218,134
+prima-piso-alto/sabaneta/monteazul,barrio,sabaneta/monteazul,Monteazul,,0.2037,0.6786,3125000,2700000,56,38,18
+prima-piso-alto/sabaneta/maria-auxiliadora,barrio,sabaneta/maria-auxiliadora,Maria Auxiliadora,,-0.0130,0.7255,2000000,2000000,102,74,28

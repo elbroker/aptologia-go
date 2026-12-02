@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos
+administracion/atlantico,ciudad,atlantico,Atlantico,,189000,0.1126,1700000,83
+administracion/atlantico/apartamentos,ciudad,atlantico,Atlantico,apartamentos,186000,0.1200,1633000,71
+administracion/atlantico/2-habitaciones,ciudad,atlantico,Atlantico,2-habitaciones,181000,0.1115,1579416,57
+administracion/atlantico/estrato-3,ciudad,atlantico,Atlantico,estrato-3,181000,0.1106,1576208,56

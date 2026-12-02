@@ -1,0 +1,15 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-amoblado/cali,ciudad,cali,Cali,,0.2500,0.0753,2860000,2000000,6044,455,5589
+prima-amoblado/cali/apartamentos,ciudad,cali,Cali,apartamentos,0.4333,0.0763,3000000,1750000,3934,300,3634
+prima-amoblado/cali/apartaestudios,ciudad,cali,Cali,apartaestudios,0.1563,0.1083,2200000,1200000,1016,110,906
+prima-amoblado/cali/casas,ciudad,cali,Cali,casas,0.2500,0.0411,15000000,8800000,1094,45,1049
+prima-amoblado/cali/1-habitacion,ciudad,cali,Cali,1-habitacion,0.0000,0.1390,2350000,1890000,554,77,477
+prima-amoblado/cali/2-habitaciones,ciudad,cali,Cali,2-habitaciones,0.4333,0.0622,2830000,1500000,1478,92,1386
+prima-amoblado/cali/3-habitaciones,ciudad,cali,Cali,3-habitaciones,0.4783,0.0636,4500000,2500000,1635,104,1531
+prima-amoblado/cali/estrato-4,ciudad,cali,Cali,estrato-4,0.6364,0.0626,2325000,1550000,1246,78,1168
+prima-amoblado/cali/estrato-5,ciudad,cali,Cali,estrato-5,0.1000,0.1078,3000000,3000000,1011,109,902
+prima-amoblado/cali/estrato-6,ciudad,cali,Cali,estrato-6,0.1647,0.0992,6250000,7000000,1169,116,1053
+prima-amoblado/cali/valle-del-lili,barrio,cali/valle-del-lili,Valle del Lili,,0.6471,0.0889,2750000,1600000,405,36,369
+prima-amoblado/cali/pance,barrio,cali/pance,Pance,,0.0000,0.0865,4000000,5000000,451,39,412
+prima-amoblado/cali/ciudad-jardin,barrio,cali/ciudad-jardin,Ciudad Jardin,,0.0000,0.0978,2500000,7000000,276,27,249
+prima-amoblado/cali/parcelaciones-pance,barrio,cali/parcelaciones-pance,Parcelaciones Pance,,0.0000,0.0870,2500000,2500000,230,20,210

@@ -1,0 +1,7 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/villavicencio,ciudad,villavicencio,Villavicencio,,6180000,3.53,1854000,170
+ingreso-para-arrendar/villavicencio/apartamentos,ciudad,villavicencio,Villavicencio,apartamentos,4666667,2.67,1400000,107
+ingreso-para-arrendar/villavicencio/casas,ciudad,villavicencio,Villavicencio,casas,13333333,7.62,4000000,57
+ingreso-para-arrendar/villavicencio/2-habitaciones,ciudad,villavicencio,Villavicencio,2-habitaciones,4333333,2.47,1300000,47
+ingreso-para-arrendar/villavicencio/3-habitaciones,ciudad,villavicencio,Villavicencio,3-habitaciones,5686667,3.25,1706000,49
+ingreso-para-arrendar/villavicencio/estrato-3,ciudad,villavicencio,Villavicencio,estrato-3,4800000,2.74,1440000,74

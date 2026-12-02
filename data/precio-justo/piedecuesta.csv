@@ -1,0 +1,51 @@
+﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos
+Piedecuesta,,casa,,6,4807000,5429000,7868000,41
+Piedecuesta,,casa,,,3229000,4278000,5556000,242
+Piedecuesta,,apartamento,,,3031000,3525000,4385000,387
+Piedecuesta,Barro Blanco,apartamento,,,3053000,3182000,3600000,35
+Piedecuesta,Barro Blanco,apartamento,2,,3049000,3333000,3565000,11
+Piedecuesta,,apartamento,,3,3032000,3319000,3823000,202
+Piedecuesta,,apartamento,,2,2685000,2841000,3324000,36
+Piedecuesta,Barro Blanco,apartamento,3,,3053000,3158000,3628000,23
+Piedecuesta,,apartamento,,4,3820000,4429000,5362000,68
+Piedecuesta,Barroblanco,apartamento,,,2917000,3125000,3396000,41
+Piedecuesta,Barroblanco,apartamento,3,,2915000,3119000,3378000,34
+Piedecuesta,Bellavista,apartamento,,,2810000,3166000,3354000,8
+Piedecuesta,,casa,,4,3868000,4644000,5580000,52
+Piedecuesta,,apartaestudio,,,6509000,7927000,8158000,8
+Piedecuesta,Campo Verde,apartamento,,,2832000,3000000,4436000,11
+Piedecuesta,Campo Verde,apartamento,3,,2820000,2997000,4212000,10
+Piedecuesta,Campo Verde,casa,,,2655000,3519000,4772000,15
+Piedecuesta,,casa,,3,2683000,3250000,3942000,55
+Piedecuesta,Campo Verde,casa,4 o más,,2792000,3859000,4936000,10
+Piedecuesta,,casa,,5,3905000,5333000,5968000,43
+Piedecuesta,Centro,apartamento,,,3462000,3824000,4677000,15
+Piedecuesta,Centro,apartamento,3,,3395000,3840000,4422000,12
+Piedecuesta,,casa,,2,3167000,4919000,5015000,10
+Piedecuesta,Guatiguara,apartamento,,,4572000,5310000,5647000,28
+Piedecuesta,Guatiguara,apartamento,3,,5022000,5412000,5884000,18
+Piedecuesta,Guatiguara,apartamento,2,,3541000,4456000,5234000,10
+Piedecuesta,Guatiguara,casa,,,3665000,4157000,5414000,10
+Piedecuesta,Guatiguara,casa,4 o más,,3636000,3828000,4839000,9
+Piedecuesta,La Mata,casa,,,4545000,5143000,5945000,13
+Piedecuesta,La Mata,casa,4 o más,,4773000,5200000,5973000,11
+Piedecuesta,Menzuly,casa,,,4233000,5303000,5805000,14
+Piedecuesta,Menzuly,casa,4 o más,,5255000,5465000,6040000,10
+Piedecuesta,Mesa de los Santos,casa,,,3303000,4908000,6157000,22
+Piedecuesta,Mesa de los Santos,casa,3,,3771000,5695000,6377000,8
+Piedecuesta,Mesa de los Santos,casa,4 o más,,3038000,4705000,5492000,11
+Piedecuesta,Palermo Et I,apartamento,,,2636000,3318000,4187000,10
+Piedecuesta,Palermo Et I,apartamento,3,,2648000,3469000,4219000,9
+Piedecuesta,Paseo del Puente,apartamento,,,3333000,3768000,4390000,25
+Piedecuesta,Paseo del Puente,apartamento,3,,3179000,3583000,3830000,16
+Piedecuesta,Paseo del Puente,apartamento,2,,3810000,4390000,4776000,9
+Piedecuesta,Paseo del Puente Et Ii,apartamento,,,3475000,3824000,4236000,15
+Piedecuesta,Paseo del Puente Et Ii,apartamento,3,,3033000,3803000,4328000,9
+Piedecuesta,Piedecuesta,apartamento,,,3333000,3931000,5426000,9
+Piedecuesta,Río del Hato,apartamento,,,5662000,6623000,6788000,9
+Piedecuesta,Ruitoque,casa,,,3953000,4569000,5806000,24
+Piedecuesta,Ruitoque,casa,4 o más,,3697000,4545000,5084000,15
+Piedecuesta,Ruitoque,casa,3,,4222000,5172000,7868000,9
+Piedecuesta,Ruitoque Condominio,casa,,,7333000,8800000,9587000,9
+Piedecuesta,Tejaditos,apartamento,,,2811000,2971000,3923000,10
+Piedecuesta,Tejaditos,apartamento,3,,2847000,3308000,4014000,8

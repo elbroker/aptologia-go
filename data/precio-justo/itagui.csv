@@ -1,0 +1,129 @@
+﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos
+Itagui,,apartamento,,2,3929000,4730000,5909000,58
+Itagui,,apartamento,,,5625000,6714000,7705000,2889
+Itagui,,apartamento,,3,5063000,6205000,7193000,928
+Itagui,,apartamento,,4,6477000,7333000,8013000,1037
+Itagui,,casa,,4,4809000,5707000,6391000,75
+Itagui,,casa,,,3906000,5000000,5971000,325
+Itagui,Alicate,apartamento,,,5089000,5459000,6271000,9
+Itagui,Alicate,apartamento,3,,5171000,5844000,6349000,8
+Itagui,,apartamento,,6,7462000,8006000,8025000,10
+Itagui,,casa,,3,3872000,5000000,5845000,116
+Itagui,Artex,apartamento,,,6073000,6430000,6848000,10
+Itagui,,apartamento,,1,6000000,6909000,7576000,9
+Itagui,,apartaestudio,,,5453000,6216000,7000000,47
+Itagui,Asturias,apartamento,,,4663000,5486000,6288000,23
+Itagui,Asturias,apartamento,3,,4506000,5479000,5503000,11
+Itagui,,casa,,2,3142000,4000000,4935000,34
+Itagui,Calatrava,apartamento,,,4233000,4714000,6627000,11
+Itagui,Calatrava,casa,,,3757000,4000000,4742000,10
+Itagui,,apartamento,,5,6777000,8000000,8717000,48
+Itagui,,apartaestudio,,3,5729000,6744000,7778000,15
+Itagui,Centro,apartamento,,,6442000,7457000,8122000,142
+Itagui,Centro,apartamento,2,,6859000,7543000,7935000,60
+Itagui,Centro,apartamento,3,,6452000,7538000,8333000,69
+Itagui,Centro,casa,,,3546000,4722000,5524000,13
+Itagui,Centro,casa,4 o más,,3523000,4032000,5602000,8
+Itagui,Centro de la Moda,apartamento,,,5536000,6240000,6852000,42
+Itagui,Centro de la Moda,apartamento,3,,5485000,6210000,6761000,36
+Itagui,Ciudad Coltejer,apartamento,,,8594000,8820000,9127000,21
+Itagui,Ciudad Coltejer,apartamento,3,,8571000,8813000,9168000,20
+Itagui,Coltejer,apartamento,,,8537000,8732000,8864000,10
+Itagui,Coltejer,apartamento,3,,8537000,8732000,8864000,10
+Itagui,Ditaires,apartamento,,,6050000,6868000,7566000,308
+Itagui,Ditaires,apartamento,2,,6182000,7258000,7766000,81
+Itagui,Ditaires,apartamento,3,,6026000,6716000,7407000,207
+Itagui,Ditaires,casa,,,3672000,5600000,6290000,13
+Itagui,El Ajizal,apartamento,,,5769000,6571000,7382000,9
+Itagui,El Ajizal,apartamento,3,,6061000,6911000,7602000,8
+Itagui,El Carmelo,apartamento,,,3081000,4504000,5102000,12
+Itagui,El Carmelo,casa,,,4204000,5000000,5379000,8
+Itagui,El Guayabo,apartamento,,,6250000,6500000,7321000,13
+Itagui,El Guayabo,apartamento,3,,6364000,6833000,7456000,9
+Itagui,El Porvenir,apartamento,,,6025000,6603000,7329000,16
+Itagui,El Porvenir,apartamento,3,,5956000,7034000,7349000,15
+Itagui,El Rosario,apartamento,,,6000000,7857000,8385000,13
+Itagui,El Rosario,apartamento,2,,7187000,7881000,8253000,8
+Itagui,Fatima,apartamento,,,6667000,7419000,8072000,117
+Itagui,Fatima,apartamento,2,,7000000,7756000,8145000,77
+Itagui,Fatima,apartamento,3,,5963000,6780000,7592000,34
+Itagui,Glorieta Pilsen,apartamento,,,6308000,7330000,8162000,29
+Itagui,Glorieta Pilsen,apartamento,3,,6305000,7256000,8477000,23
+Itagui,Guayabo,apartamento,,,5933000,6609000,7568000,8
+Itagui,Itagui,apartamento,,,6071000,6942000,7723000,225
+Itagui,Itagui,apartamento,3,,5975000,6755000,7611000,160
+Itagui,Itagui,apartamento,2,,6686000,7424000,7780000,55
+Itagui,Itagui,casa,,,4690000,5250000,5991000,16
+Itagui,Itagui,casa,3,,4511000,5528000,6168000,10
+Itagui,Itagüí Suramérica,apartamento,,,5981000,8000000,8137000,9
+Itagui,La Independencia,apartamento,,,4533000,5435000,7037000,17
+Itagui,La Independencia,apartamento,3,,4420000,5643000,6425000,12
+Itagui,Las Chimeneas,apartamento,,,6687000,8139000,8770000,30
+Itagui,Las Chimeneas,apartamento,3,,6543000,7749000,8904000,24
+Itagui,Las Margaritas,apartamento,,,4136000,4682000,5352000,8
+Itagui,Las Mercedes,apartamento,,,4695000,4781000,4950000,14
+Itagui,Las Mercedes,apartamento,3,,4705000,4781000,4950000,10
+Itagui,Los Gomez,apartamento,,,6014000,6610000,7388000,23
+Itagui,Los Gomez,apartamento,3,,6058000,6610000,7321000,21
+Itagui,Los Naranjos,apartamento,,,4216000,5962000,7762000,19
+Itagui,Los Naranjos,apartamento,3,,4131000,5861000,8783000,10
+Itagui,Parque,apartamento,,,6181000,7500000,8047000,23
+Itagui,Parque,apartamento,3,,5890000,6864000,7965000,8
+Itagui,Parque,apartamento,2,,7103000,7719000,8085000,14
+Itagui,Parque de las Chimeneas,apartamento,,,6349000,6786000,7769000,9
+Itagui,Pilsen,apartamento,,,4842000,6279000,7273000,42
+Itagui,Pilsen,apartamento,2,,4737000,6156000,7759000,12
+Itagui,Pilsen,apartamento,3,,4830000,6225000,6851000,28
+Itagui,Samaria,apartamento,,,3883000,4499000,5154000,8
+Itagui,San Francisco,apartamento,,,3464000,3970000,4584000,8
+Itagui,San Gabriel,apartamento,,,4423000,4891000,5370000,61
+Itagui,San Gabriel,apartamento,3,,4316000,4900000,5530000,46
+Itagui,San Isidro,apartamento,,,4504000,4715000,4953000,10
+Itagui,San Jose,apartamento,,,3415000,5014000,5474000,8
+Itagui,San Jose,apartamento,3,,3415000,5014000,5474000,8
+Itagui,San Pablo,apartamento,,,5020000,5364000,5982000,14
+Itagui,San Pablo,apartamento,3,,5000000,5083000,5455000,9
+Itagui,San Pio,apartamento,,,4642000,4923000,5000000,13
+Itagui,San Pio X,apartamento,,,4745000,5496000,6493000,8
+Itagui,Santa Catalina,apartamento,,,5317000,5924000,6742000,29
+Itagui,Santa Catalina,apartamento,3,,5158000,5924000,6469000,23
+Itagui,Santa Maria,apartamento,,,5000000,5845000,6706000,120
+Itagui,Santa Maria,apartamento,2,,4705000,5968000,6918000,20
+Itagui,Santa Maria,apartamento,3,,5162000,5921000,6748000,92
+Itagui,Santa Maria,apartamento,4 o más,,3426000,4077000,5145000,8
+Itagui,Santa Maria,casa,,,3386000,3814000,5000000,24
+Itagui,Santa Maria,casa,4 o más,,3357000,3636000,4636000,15
+Itagui,Santa Maria la Nueva,apartamento,,,4871000,5336000,6343000,8
+Itagui,Santa Maria la Nueva,apartamento,3,,4871000,5336000,6343000,8
+Itagui,Santa Maria No. 1,apartamento,,,5494000,6875000,7229000,8
+Itagui,Santa Maria No. 3,apartamento,,,5800000,6328000,6805000,10
+Itagui,Santa Maria No. 3,apartamento,3,,5682000,6293000,6571000,9
+Itagui,Simon Bolivar,apartamento,,,5317000,8481000,9190000,56
+Itagui,Simon Bolivar,apartamento,3,,6923000,8663000,9194000,45
+Itagui,Sur America,apartamento,,,6775000,7508000,7919000,12
+Itagui,Sur America,apartamento,3,,6081000,7401000,7960000,8
+Itagui,Suramerica,apartaestudio,,,6079000,6773000,7176000,8
+Itagui,Suramerica,apartamento,,,6153000,7090000,7841000,598
+Itagui,Suramerica,apartamento,2,,6714000,7464000,8029000,184
+Itagui,Suramerica,apartamento,1,,7619000,8000000,8164000,9
+Itagui,Suramerica,apartamento,3,,6069000,6860000,7681000,379
+Itagui,Suramerica,apartamento,4 o más,,5255000,6033000,6170000,9
+Itagui,Suramerica,casa,,,5323000,5962000,6964000,76
+Itagui,Suramerica,casa,3,,5588000,6043000,7052000,47
+Itagui,Suramerica,casa,4 o más,,4792000,5503000,6853000,25
+Itagui,Suramericana,apartamento,,,5909000,7789000,8104000,9
+Itagui,Villa del Parque,apartamento,,,6207000,6833000,7969000,13
+Itagui,Villa del Parque,apartamento,3,,6207000,6833000,7969000,13
+Itagui,Villa Paula,apartamento,,,4699000,5616000,7689000,32
+Itagui,Villa Paula,apartamento,2,,4976000,5520000,7695000,14
+Itagui,Villa Paula,apartamento,3,,4601000,5625000,7224000,15
+Itagui,Villa Paula,casa,,,4140000,5434000,5824000,11
+Itagui,Viviendas del Sur,apartamento,,,5727000,6406000,7068000,187
+Itagui,Viviendas del Sur,apartamento,3,,5821000,6474000,7143000,145
+Itagui,Viviendas del Sur,apartamento,2,,5773000,6481000,7141000,27
+Itagui,Viviendas del Sur,apartamento,4 o más,,4964000,5383000,5854000,8
+Itagui,Viviendas del Sur,casa,,,4223000,4840000,5576000,14
+Itagui,Zona Industrial No. 1,apartamento,,,8219000,8630000,9130000,33
+Itagui,Zona Industrial No. 1,apartamento,3,,8285000,8672000,9130000,30
+Itagui,Zona Rural,apartamento,,,5669000,6311000,6776000,15
+Itagui,Zona Rural,apartamento,3,,6022000,6488000,6835000,12

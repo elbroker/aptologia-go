@@ -1,0 +1,7 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,Armenia,Fundadores,2000000,2000000,26300,5250000,6,1410000,2700000,52,6.2,5,65,167,60
+2,Armenia,Norte de Armenia,2250000,2250000,27500,5800000,5.7,990000,2920000,50,1.3,5,58,106,41
+3,Armenia,La Castellana,2500000,2500000,32600,6030000,6.5,1500000,3800000,71,12.4,5,128,333,68
+4,Armenia,Avenida 19 Norte,2590000,2590000,31800,5650000,6.8,1650000,3000000,61,3.7,5,69,162,65
+5,Armenia,Laureles,2710000,2710000,36300,5320000,8.2,1800000,3200000,64,5,5,117,357,62
+6,Armenia,Avenida Centenario,2710000,2710000,31800,6880000,5.5,1500000,3000000,69,14.7,5,117,535,70

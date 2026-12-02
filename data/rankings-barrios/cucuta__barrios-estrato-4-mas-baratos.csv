@@ -1,0 +1,6 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,Cúcuta,El Llano,1470000,1470000,27600,3400000,9.7,1300000,2440000,61,0,4,74,28,44
+2,Cúcuta,El Contento,1710000,1710000,30700,2730000,13.5,1300000,2950000,57,0,4,59,26,36
+3,Cúcuta,Bellavista,1950000,1950000,27500,3350000,9.9,1270000,2600000,60,0,4,87,118,53
+4,Cúcuta,La Riviera,2240000,2240000,30000,3340000,10.8,1360000,2890000,61,2.1,4,79,62,60
+5,Cúcuta,San Mateo,2370000,2370000,30700,,,1420000,2940000,60,0,4,49,13,22

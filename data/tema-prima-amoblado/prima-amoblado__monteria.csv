@@ -1,0 +1,3 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-amoblado/monteria,ciudad,monteria,Montería,,0.6170,0.0877,3050000,2800000,479,42,437
+prima-amoblado/monteria/la-castellana,barrio,monteria/la-castellana,La Castellana,,0.7857,0.1048,3250000,2675000,210,22,188

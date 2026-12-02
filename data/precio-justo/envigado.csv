@@ -1,0 +1,477 @@
+﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos
+Envigado,,apartamento,,,7222000,8494000,9670000,8493
+Envigado,,casa,,5,5882000,7280000,9048000,1552
+Envigado,,casa,,,5896000,7435000,9500000,4183
+Envigado,,apartaestudio,,,8445000,9844000,11795000,189
+Envigado,Abadia,apartamento,,,7857000,9082000,9661000,20
+Envigado,Abadia,apartamento,3,,7797000,9127000,9493000,11
+Envigado,,apartamento,,5,7814000,8916000,9913000,3462
+Envigado,Abadia,apartamento,2,,8847000,9096000,10203000,8
+Envigado,,apartamento,,4,6985000,7946000,8929000,1797
+Envigado,Abadia,casa,,,5013000,7108000,8065000,9
+Envigado,,apartamento,,6,7670000,8922000,10387000,568
+Envigado,Aburra Sur,apartamento,,,8101000,8678000,9626000,11
+Envigado,"Aburra Sur, Alto de las Palmas",casa,,,8048000,9434000,10496000,11
+Envigado,,casa,,6,6333000,8088000,10246000,1034
+Envigado,Alcala,apartamento,,,4994000,6176000,7858000,58
+Envigado,Alcala,apartamento,3,,5177000,6266000,7876000,40
+Envigado,,apartamento,,3,5214000,6123000,7260000,512
+Envigado,,apartamento,,2,4862000,5607000,7751000,72
+Envigado,Alcala,apartamento,4 o más,,4627000,4963000,5178000,10
+Envigado,Alcala,casa,,,5288000,5982000,7692000,37
+Envigado,Alcala,casa,4 o más,,5160000,5671000,7673000,28
+Envigado,,casa,,3,4932000,6083000,7847000,187
+Envigado,,casa,,4,5319000,6418000,8500000,363
+Envigado,Alto de las Flores,apartamento,,,6029000,7036000,7742000,20
+Envigado,Alto de las Flores,apartamento,3,,5541000,6851000,7435000,15
+Envigado,Alto de las Palmas,apartaestudio,,,11106000,12589000,13136000,16
+Envigado,Alto de las Palmas,apartaestudio,1,,11184000,12578000,13088000,13
+Envigado,,apartaestudio,,6,10000000,11333000,13281000,21
+Envigado,,apartaestudio,,5,8750000,10462000,11586000,51
+Envigado,Alto de las Palmas,apartamento,,,9975000,11181000,13047000,56
+Envigado,Alto de las Palmas,apartamento,2,,10000000,10333000,12030000,19
+Envigado,Alto de las Palmas,apartamento,1,,10498000,11579000,14275000,23
+Envigado,Alto de las Palmas,casa,,,9002000,10366000,12023000,242
+Envigado,Alto de las Palmas,casa,3,,9447000,11064000,12523000,99
+Envigado,Alto de las Palmas,casa,4 o más,,8716000,9970000,11458000,125
+Envigado,Alto de Misael,apartamento,,,6333000,7407000,8784000,25
+Envigado,Alto de Misael,apartamento,3,,5972000,6701000,7504000,15
+Envigado,Alto de Misael,apartamento,2,,8458000,8929000,9427000,8
+Envigado,Alto de Misael,casa,,,4145000,4731000,5187000,9
+Envigado,,casa,,2,4125000,4889000,5438000,33
+Envigado,Alto de Palmas,apartamento,,,10750000,12278000,13150000,19
+Envigado,Alto de Palmas,apartamento,1,,12147000,12494000,15144000,10
+Envigado,Alto de Palmas,casa,,,8798000,10256000,11308000,76
+Envigado,Alto de Palmas,casa,3,,8969000,10708000,12179000,30
+Envigado,Alto de Palmas,casa,4 o más,,8800000,9970000,10909000,41
+Envigado,"Alto de Palmas, Envigado",casa,,,9877000,11244000,12461000,17
+Envigado,Alto del Escobero,casa,,,6042000,7127000,8944000,48
+Envigado,Alto del Escobero,casa,3,,6146000,7372000,9578000,22
+Envigado,Alto del Escobero,casa,4 o más,,5756000,6718000,8597000,23
+Envigado,Alto las Palmas,casa,,,9000000,9761000,10337000,9
+Envigado,Alto las Palmas,casa,4 o más,,9000000,9761000,10337000,9
+Envigado,Altos del Escobero,casa,,,5517000,6872000,8665000,21
+Envigado,Altos del Escobero,casa,4 o más,,5451000,6143000,8665000,13
+Envigado,Antillas,apartamento,,,7313000,7569000,8052000,9
+Envigado,,apartaestudio,,4,8209000,8594000,9443000,17
+Envigado,Av las Vegas,apartamento,,,9935000,10132000,10214000,8
+Envigado,Avenida las Vegas,apartamento,,,9522000,9911000,10287000,10
+Envigado,,apartaestudio,,3,5878000,8042000,8214000,10
+Envigado,Barrio Mesa,apartamento,,,5140000,6201000,7353000,24
+Envigado,Barrio Mesa,apartamento,3,,5305000,6207000,7004000,15
+Envigado,Benedictinos,apartamento,,,8527000,9415000,9875000,38
+Envigado,Benedictinos,apartamento,3,,8296000,9391000,9877000,32
+Envigado,Benedictinos,casa,,,6949000,7813000,8798000,27
+Envigado,Benedictinos,casa,3,,7000000,7864000,9497000,13
+Envigado,Benedictinos,casa,4 o más,,6943000,7583000,8257000,14
+Envigado,Bosques de Zuñiga,apartamento,,,7000000,8400000,9292000,61
+Envigado,Bosques de Zuñiga,apartamento,3,,7012000,8400000,9141000,43
+Envigado,Bosques de Zuñiga,apartamento,2,,7678000,9287000,9679000,8
+Envigado,Bosques de Zuñiga,apartamento,4 o más,,6752000,7355000,8076000,8
+Envigado,Brujas,apartamento,,,7855000,8293000,8901000,11
+Envigado,,apartamento,,1,7908000,8764000,9138000,12
+Envigado,Camino Verde,apartamento,,,7552000,8372000,8985000,391
+Envigado,Camino Verde,apartamento,3,,7585000,8388000,8978000,296
+Envigado,Camino Verde,apartamento,4 o más,,7503000,7613000,7926000,16
+Envigado,Camino Verde,apartamento,2,,7481000,8526000,9196000,67
+Envigado,Camino Verde,casa,,,5649000,6106000,7474000,52
+Envigado,Camino Verde,casa,3,,5717000,6205000,7456000,30
+Envigado,Camino Verde,casa,4 o más,,4880000,6051000,7554000,18
+Envigado,Carrizales,casa,,,6143000,8182000,9695000,29
+Envigado,Carrizales,casa,3,,6633000,8222000,10685000,9
+Envigado,Carrizales,casa,4 o más,,6143000,7565000,8805000,14
+Envigado,Centro,apartamento,,,5097000,6384000,8493000,14
+Envigado,Centro,apartamento,3,,5472000,6384000,7497000,8
+Envigado,Centro,casa,,,4572000,5652000,8167000,11
+Envigado,Chingui,apartamento,,,7935000,8497000,8838000,20
+Envigado,Chingui,apartamento,3,,7313000,8226000,8853000,11
+Envigado,Ciudad Peldar,apartamento,,,10713000,11018000,11224000,10
+Envigado,Colombia / Antioquia / Envigado,apartamento,,,8601000,10418000,11000000,11
+Envigado,Colombia / Antioquia / Envigado,apartamento,3,,8500000,9337000,10975000,9
+Envigado,Cumbres,apartamento,,,8039000,8830000,9703000,356
+Envigado,Cumbres,apartamento,2,,8048000,8918000,9994000,96
+Envigado,Cumbres,apartamento,3,,8079000,8840000,9643000,231
+Envigado,Cumbres,apartamento,1,,6230000,6983000,8185000,10
+Envigado,Cumbres,apartamento,4 o más,,8721000,8909000,9757000,14
+Envigado,Cumbres,casa,,,5344000,6596000,7641000,64
+Envigado,Cumbres,casa,3,,5301000,6651000,7804000,42
+Envigado,Cumbres,casa,4 o más,,5388000,6507000,7325000,20
+Envigado,Cumbres Envigado,apartamento,,,6967000,8587000,8762000,10
+Envigado,El Atravesado,casa,,,6766000,7765000,9017000,8
+Envigado,El Chingui,apartamento,,,7519000,8205000,8718000,147
+Envigado,El Chingui,apartamento,3,,7443000,8162000,8673000,110
+Envigado,El Chingui,apartamento,2,,7852000,8386000,9113000,32
+Envigado,El Chingui,casa,,,3200000,4300000,6811000,8
+Envigado,El Chocho,apartamento,,,8825000,9148000,9630000,26
+Envigado,El Chocho,apartamento,3,,8313000,9292000,9695000,20
+Envigado,El Chocho,casa,,,5504000,6691000,7864000,35
+Envigado,El Chocho,casa,4 o más,,6212000,6909000,8106000,19
+Envigado,El Chocho,casa,3,,5456000,6667000,7570000,15
+Envigado,El Diamante 2,apartamento,,,7865000,8434000,8909000,9
+Envigado,El Dorado,apartamento,,,5550000,6366000,7470000,102
+Envigado,El Dorado,apartamento,4 o más,,5075000,5521000,6326000,14
+Envigado,El Dorado,apartamento,3,,5593000,6266000,7331000,72
+Envigado,El Dorado,apartamento,2,,7324000,8974000,10467000,12
+Envigado,El Dorado,casa,,,4507000,5667000,6393000,54
+Envigado,El Dorado,casa,4 o más,,4261000,5000000,5942000,36
+Envigado,El Dorado,casa,3,,5753000,6308000,6696000,18
+Envigado,El Escobero,apartamento,,,8283000,9967000,11193000,80
+Envigado,El Escobero,apartamento,1,,9758000,10889000,12000000,9
+Envigado,El Escobero,apartamento,3,,7495000,9319000,10391000,40
+Envigado,El Escobero,apartamento,2,,9481000,10881000,11476000,24
+Envigado,El Escobero,casa,,,5775000,7500000,10097000,83
+Envigado,El Escobero,casa,3,,6779000,9667000,10741000,23
+Envigado,El Escobero,casa,4 o más,,5529000,6591000,8438000,37
+Envigado,El Esmeraldal,apartamento,,,7640000,8596000,9544000,182
+Envigado,El Esmeraldal,apartamento,3,,7567000,8381000,9408000,109
+Envigado,El Esmeraldal,apartamento,2,,8162000,9166000,9799000,56
+Envigado,El Esmeraldal,apartamento,4 o más,,7664000,8029000,8500000,9
+Envigado,El Esmeraldal,casa,,,5632000,6599000,8177000,46
+Envigado,El Esmeraldal,casa,4 o más,,4865000,6377000,6886000,19
+Envigado,El Esmeraldal,casa,3,,6080000,7585000,8689000,27
+Envigado,El Oasis,apartamento,,,7727000,8333000,8624000,11
+Envigado,El Oasis,apartamento,3,,7832000,8333000,8571000,9
+Envigado,El Poblado,apartamento,,,7366000,8514000,9714000,52
+Envigado,El Poblado,apartamento,3,,7730000,9130000,9977000,32
+Envigado,El Poblado,apartamento,4 o más,,6052000,7292000,7969000,10
+Envigado,El Poblado,casa,,,7251000,9170000,10062000,24
+Envigado,El Poblado,casa,3,,7251000,9255000,10456000,16
+Envigado,El Poblado,casa,4 o más,,7572000,8520000,9533000,8
+Envigado,El Portal,apartamento,,,6434000,7844000,9645000,170
+Envigado,El Portal,apartamento,3,,6791000,8000000,9318000,108
+Envigado,El Portal,apartamento,2,,8165000,10500000,11311000,25
+Envigado,El Portal,apartamento,4 o más,,5669000,6247000,7195000,33
+Envigado,El Salado,apartamento,,,7020000,8046000,8815000,59
+Envigado,El Salado,apartamento,3,,6750000,8400000,8904000,37
+Envigado,El Salado,apartamento,2,,7333000,8033000,8553000,17
+Envigado,El Salado,casa,,,5293000,5776000,7813000,20
+Envigado,El Salado,casa,4 o más,,5314000,5500000,7499000,14
+Envigado,El Trianon,apartamento,,,7044000,8810000,9769000,159
+Envigado,El Trianon,apartamento,2,,8243000,9449000,9894000,56
+Envigado,El Trianon,apartamento,3,,5896000,8690000,9524000,85
+Envigado,El Trianon,casa,,,5728000,6755000,7702000,27
+Envigado,El Trianon,casa,3,,6276000,6799000,7662000,18
+Envigado,Envigado,apartamento,,,7419000,8494000,9808000,611
+Envigado,Envigado,apartamento,3,,7350000,8314000,9316000,385
+Envigado,Envigado,apartamento,4 o más,,5700000,7097000,7828000,53
+Envigado,Envigado,apartamento,2,,8482000,9639000,10495000,143
+Envigado,Envigado,apartamento,1,,9508000,10484000,12485000,27
+Envigado,Envigado,casa,,,5792000,7156000,9146000,566
+Envigado,Envigado,casa,3,,5906000,7565000,9441000,309
+Envigado,Envigado,casa,4 o más,,5600000,6724000,8597000,241
+Envigado,Envigado,casa,2,,6425000,7689000,11470000,10
+Envigado,Envigado Cumbres,apartamento,,,8163000,8862000,9128000,8
+Envigado,"Envigado, el Escobero",casa,,,6393000,7908000,9063000,12
+Envigado,"Envigado, el Escobero",casa,4 o más,,6286000,7857000,8025000,9
+Envigado,Envigado el Trianon,apartamento,,,8748000,9048000,9419000,11
+Envigado,"Envigado, las Brujas",apartamento,,,9043000,9310000,9894000,9
+Envigado,Envigado Loma de las Brujas,apartamento,,,8683000,8842000,9550000,12
+Envigado,Envigado Loma de las Brujas,apartamento,3,,8750000,8919000,9827000,9
+Envigado,Envigado Loma de los Mesa,apartamento,,,9627000,10174000,10559000,9
+Envigado,Envigado Loma del Chocho,casa,,,5400000,6667000,7809000,11
+Envigado,"Envigado, Loma del Escobero",apartamento,,,9149000,9464000,12743000,10
+Envigado,Envigado - Loma del Esmeraldal,apartamento,,,9332000,9533000,9619000,8
+Envigado,Envigado - Zuniga,apartamento,,,7564000,8298000,8534000,9
+Envigado,Escobero,apartamento,,,8154000,9258000,10806000,177
+Envigado,Escobero,apartamento,3,,7839000,8793000,9983000,106
+Envigado,Escobero,apartamento,2,,9232000,10682000,12179000,50
+Envigado,Escobero,apartamento,1,,10872000,11781000,12552000,10
+Envigado,Escobero,apartamento,4 o más,,5977000,7586000,8786000,9
+Envigado,Escobero,casa,,,6209000,7594000,9690000,154
+Envigado,Escobero,casa,4 o más,,6071000,7459000,9775000,95
+Envigado,Escobero,casa,3,,6228000,7606000,9641000,55
+Envigado,Esmeraldal,apartamento,,,7726000,8506000,9616000,48
+Envigado,Esmeraldal,apartamento,3,,7702000,8548000,9424000,26
+Envigado,Esmeraldal,apartamento,2,,8369000,9515000,9872000,15
+Envigado,Esmeraldal,casa,,,5617000,5950000,6538000,8
+Envigado,Intermedia,casa,,,5392000,5601000,7035000,13
+Envigado,Intermedia,casa,3,,5447000,6242000,7088000,10
+Envigado,Jardines,apartamento,,,7336000,8023000,9024000,49
+Envigado,Jardines,apartamento,3,,7390000,8065000,9147000,32
+Envigado,Jardines,apartamento,2,,8581000,8864000,9178000,9
+Envigado,La Abadia,apartamento,,,7682000,8842000,9388000,129
+Envigado,La Abadia,apartamento,2,,8857000,9036000,9578000,33
+Envigado,La Abadia,apartamento,3,,7716000,8673000,9490000,81
+Envigado,La Abadia,apartamento,4 o más,,5995000,6849000,7466000,15
+Envigado,La Abadia,casa,,,6166000,7108000,8073000,15
+Envigado,La Abadia,casa,4 o más,,5949000,6348000,7483000,8
+Envigado,La Calleja,casa,,,7048000,8889000,10914000,15
+Envigado,La Calleja,casa,3,,7737000,10277000,10960000,12
+Envigado,La Catedral,casa,,,6500000,7500000,9412000,25
+Envigado,La Catedral,casa,4 o más,,6314000,6840000,7824000,14
+Envigado,La Catedral,casa,3,,7111000,7619000,10000000,9
+Envigado,La Cuenca,apartamento,,,6970000,7538000,8081000,132
+Envigado,La Cuenca,apartamento,3,,7015000,7592000,8090000,102
+Envigado,La Cuenca,apartamento,2,,7270000,7561000,8411000,16
+Envigado,La Cuenca,apartamento,4 o más,,3592000,3639000,3677000,8
+Envigado,La Frontera,apartamento,,,6853000,8053000,8915000,77
+Envigado,La Frontera,apartamento,3,,7081000,8053000,8800000,43
+Envigado,La Frontera,apartamento,2,,8861000,9578000,11024000,14
+Envigado,La Frontera,apartamento,4 o más,,5905000,6550000,7749000,18
+Envigado,La Inmaculada,apartamento,,,7399000,8354000,9627000,79
+Envigado,La Inmaculada,apartamento,2,,7061000,8989000,10000000,23
+Envigado,La Inmaculada,apartamento,3,,7641000,8500000,9345000,51
+Envigado,La Inmaculada,casa,,,5032000,6677000,7836000,14
+Envigado,La Inmaculada,casa,3,,5304000,7063000,7836000,10
+Envigado,La Intermedia,casa,,,6347000,6869000,7903000,11
+Envigado,La Intermedia,casa,3,,6452000,6843000,7892000,8
+Envigado,La Magnolia,apartamento,,,5415000,6549000,7967000,55
+Envigado,La Magnolia,apartamento,3,,5897000,6549000,7396000,39
+Envigado,La Magnolia,apartamento,4 o más,,4375000,4783000,4968000,9
+Envigado,La Magnolia,casa,,,4706000,5655000,5928000,34
+Envigado,La Magnolia,casa,3,,4870000,5907000,6000000,9
+Envigado,La Magnolia,casa,4 o más,,4706000,5179000,5896000,21
+Envigado,La Mina,apartamento,,,5100000,5899000,7210000,94
+Envigado,La Mina,apartamento,3,,5000000,5545000,6364000,65
+Envigado,La Mina,apartamento,2,,5830000,7325000,7936000,24
+Envigado,La Mina,casa,,,3333000,3571000,4712000,11
+Envigado,La Orquidea,apartamento,,,6942000,7790000,10151000,22
+Envigado,La Orquidea,apartamento,3,,5974000,7024000,7593000,11
+Envigado,La Orquidea,apartamento,2,,9804000,10181000,10319000,8
+Envigado,La Paz,apartamento,,,5573000,6847000,7604000,90
+Envigado,La Paz,apartamento,3,,5529000,6906000,7703000,66
+Envigado,La Paz,apartamento,2,,6341000,6884000,8438000,13
+Envigado,La Paz,apartamento,4 o más,,5022000,5678000,6827000,10
+Envigado,La Paz,casa,,,4644000,4859000,6436000,18
+Envigado,La Paz,casa,4 o más,,4268000,4754000,4918000,9
+Envigado,La Pradera,apartamento,,,6467000,7930000,8944000,41
+Envigado,La Pradera,apartamento,3,,6000000,7755000,8696000,29
+Envigado,La Pradera,apartamento,2,,8509000,9196000,9496000,10
+Envigado,La Pradera,casa,,,5040000,5602000,7642000,26
+Envigado,La Pradera,casa,3,,5015000,5864000,7875000,15
+Envigado,La Pradera,casa,4 o más,,5046000,5499000,5977000,10
+Envigado,La Sebastiana,apartamento,,,5333000,7209000,7850000,27
+Envigado,La Sebastiana,apartamento,3,,6520000,7402000,7992000,18
+Envigado,La Sebastiana,casa,,,5457000,6476000,8037000,58
+Envigado,La Sebastiana,casa,3,,5694000,6545000,8163000,30
+Envigado,La Sebastiana,casa,4 o más,,5419000,6349000,7989000,27
+Envigado,Las Antillas,apartamento,,,6923000,7368000,8033000,173
+Envigado,Las Antillas,apartamento,3,,7012000,7394000,8014000,102
+Envigado,Las Antillas,apartamento,2,,6929000,7377000,8101000,67
+Envigado,Las Antillas,casa,,,5372000,6071000,6968000,48
+Envigado,Las Antillas,casa,3,,5626000,6617000,7274000,26
+Envigado,Las Antillas,casa,4 o más,,5105000,5662000,6439000,20
+Envigado,Las Brujas,apartamento,,,8129000,8844000,9388000,115
+Envigado,Las Brujas,apartamento,3,,8313000,8827000,9334000,76
+Envigado,Las Brujas,apartamento,2,,8739000,9286000,10000000,23
+Envigado,Las Brujas,apartamento,4 o más,,6333000,7967000,9200000,13
+Envigado,Las Brujas,casa,,,5412000,7035000,7606000,25
+Envigado,Las Brujas,casa,3,,5498000,7137000,7553000,11
+Envigado,Las Brujas,casa,4 o más,,5350000,6715000,7771000,14
+Envigado,Las Casitas,apartamento,,,8770000,9468000,9959000,10
+Envigado,Las Cometas,apartamento,,,6207000,6667000,7586000,31
+Envigado,Las Cometas,apartamento,3,,6199000,6667000,7500000,23
+Envigado,Las Cometas,apartamento,2,,6247000,6693000,7720000,8
+Envigado,Las Flores,apartamento,,,5506000,6403000,8362000,38
+Envigado,Las Flores,apartamento,3,,5660000,6421000,8333000,21
+Envigado,Las Flores,apartamento,2,,6229000,8249000,9917000,8
+Envigado,Las Orquideas,apartamento,,,6099000,7778000,10273000,27
+Envigado,Las Orquideas,apartamento,3,,6239000,7738000,7778000,13
+Envigado,Las Orquideas,apartamento,2,,9325000,10428000,10669000,10
+Envigado,Las Palmas,apartamento,,,8768000,10610000,11478000,48
+Envigado,Las Palmas,apartamento,1,,10333000,11438000,12361000,19
+Envigado,Las Palmas,apartamento,2,,8626000,10223000,11076000,23
+Envigado,Las Palmas,casa,,,8680000,10222000,11588000,187
+Envigado,Las Palmas,casa,3,,9563000,10930000,12324000,71
+Envigado,Las Palmas,casa,4 o más,,8182000,9412000,11111000,113
+Envigado,Las Vegas,apartamento,,,8963000,10000000,10707000,168
+Envigado,Las Vegas,apartamento,3,,8666000,9863000,10592000,107
+Envigado,Las Vegas,apartamento,2,,9986000,10522000,11071000,51
+Envigado,Loma Benedictinos,apartamento,,,7332000,8507000,9631000,95
+Envigado,Loma Benedictinos,apartamento,3,,7332000,8507000,9629000,71
+Envigado,Loma Benedictinos,apartamento,2,,8317000,9117000,10455000,16
+Envigado,Loma Benedictinos,casa,,,6136000,7167000,7970000,55
+Envigado,Loma Benedictinos,casa,4 o más,,6271000,7167000,7923000,21
+Envigado,Loma Benedictinos,casa,3,,5926000,7247000,8032000,34
+Envigado,Loma de Benedictinos,apartamento,,,8864000,9216000,9810000,25
+Envigado,Loma de Benedictinos,apartamento,3,,8876000,9240000,9811000,20
+Envigado,Loma de Benedictinos,casa,,,7074000,7827000,9220000,14
+Envigado,Loma de Benedictinos,casa,3,,6838000,7547000,9174000,12
+Envigado,Loma de Cumbres,apartamento,,,8459000,8584000,9232000,12
+Envigado,Loma de las Brujas,apartaestudio,,,8970000,9922000,10405000,10
+Envigado,Loma de las Brujas,apartaestudio,1,,8745000,9737000,10246000,8
+Envigado,Loma de las Brujas,apartamento,,,8233000,8929000,9885000,520
+Envigado,Loma de las Brujas,apartamento,2,,8586000,9214000,10000000,117
+Envigado,Loma de las Brujas,apartamento,3,,8132000,8881000,9827000,329
+Envigado,Loma de las Brujas,apartamento,1,,9074000,9468000,10871000,14
+Envigado,Loma de las Brujas,apartamento,4 o más,,6526000,8519000,9837000,55
+Envigado,Loma de las Brujas,casa,,,5870000,7071000,8000000,105
+Envigado,Loma de las Brujas,casa,3,,5879000,7040000,8220000,36
+Envigado,Loma de las Brujas,casa,4 o más,,5824000,7071000,7975000,67
+Envigado,Loma de los Benedictinos,apartamento,,,7865000,9091000,9773000,49
+Envigado,Loma de los Benedictinos,apartamento,3,,8260000,9220000,9825000,36
+Envigado,Loma de los Benedictinos,apartamento,4 o más,,7363000,8149000,9355000,12
+Envigado,Loma de los Benedictinos,casa,,,7433000,7911000,9265000,20
+Envigado,Loma de los Benedictinos,casa,3,,7678000,8395000,9951000,10
+Envigado,Loma de los Benedictinos,casa,4 o más,,7167000,7749000,8424000,9
+Envigado,Loma de los Mesa,apartamento,,,9533000,10191000,10726000,96
+Envigado,Loma de los Mesa,apartamento,2,,9936000,10547000,11327000,53
+Envigado,Loma de los Mesa,apartamento,3,,9137000,9723000,10342000,38
+Envigado,Loma de los Mesa,casa,,,4966000,5266000,5571000,8
+Envigado,Loma del Atravesado,casa,,,6833000,7388000,8450000,36
+Envigado,Loma del Atravesado,casa,4 o más,,6659000,7244000,7814000,16
+Envigado,Loma del Atravesado,casa,3,,7133000,8067000,9143000,18
+Envigado,Loma del Barro,apartamento,,,6049000,7014000,7866000,98
+Envigado,Loma del Barro,apartamento,3,,6022000,6880000,7744000,70
+Envigado,Loma del Barro,apartamento,2,,6543000,7599000,7929000,16
+Envigado,Loma del Chocho,apartamento,,,8083000,9029000,9859000,185
+Envigado,Loma del Chocho,apartamento,3,,7949000,8706000,9356000,116
+Envigado,Loma del Chocho,apartamento,2,,8804000,9500000,10201000,39
+Envigado,Loma del Chocho,apartamento,1,,10699000,12000000,12531000,19
+Envigado,Loma del Chocho,apartamento,4 o más,,7862000,8989000,9937000,11
+Envigado,Loma del Chocho,casa,,,5913000,7500000,9267000,167
+Envigado,Loma del Chocho,casa,3,,5950000,7848000,9985000,83
+Envigado,Loma del Chocho,casa,4 o más,,5859000,7251000,9143000,79
+Envigado,Loma del Escobero,apartaestudio,,,9788000,10691000,11313000,16
+Envigado,Loma del Escobero,apartaestudio,1,,10005000,10897000,11419000,15
+Envigado,Loma del Escobero,apartamento,,,8433000,9857000,11239000,330
+Envigado,Loma del Escobero,apartamento,3,,7815000,9103000,10347000,159
+Envigado,Loma del Escobero,apartamento,1,,10809000,11580000,13184000,28
+Envigado,Loma del Escobero,apartamento,2,,9846000,10849000,12054000,112
+Envigado,Loma del Escobero,apartamento,4 o más,,6518000,7328000,8538000,28
+Envigado,Loma del Escobero,casa,,,5800000,7333000,9447000,313
+Envigado,Loma del Escobero,casa,4 o más,,5526000,6805000,8663000,197
+Envigado,Loma del Escobero,casa,3,,6607000,8511000,10370000,101
+Envigado,Loma del Escobero,casa,2,,6967000,8368000,10870000,10
+Envigado,Loma del Esmeraldal,apartaestudio,,,7412000,11876000,12012000,9
+Envigado,Loma del Esmeraldal,apartaestudio,1,,7412000,11876000,12012000,9
+Envigado,Loma del Esmeraldal,apartamento,,,8116000,8967000,9755000,323
+Envigado,Loma del Esmeraldal,apartamento,3,,7907000,8649000,9543000,182
+Envigado,Loma del Esmeraldal,apartamento,1,,7403000,8906000,9717000,16
+Envigado,Loma del Esmeraldal,apartamento,2,,8815000,9485000,10192000,108
+Envigado,Loma del Esmeraldal,apartamento,4 o más,,7957000,8747000,9427000,16
+Envigado,Loma del Esmeraldal,casa,,,5833000,6928000,7848000,57
+Envigado,Loma del Esmeraldal,casa,4 o más,,5632000,6579000,7237000,29
+Envigado,Loma del Esmeraldal,casa,3,,6234000,7395000,8610000,24
+Envigado,Loma el Atravesado,apartamento,,,8917000,9695000,10540000,14
+Envigado,Loma el Atravesado,apartamento,3,,7100000,9000000,9596000,9
+Envigado,Loma el Atravesado,casa,,,5600000,6818000,7903000,97
+Envigado,Loma el Atravesado,casa,3,,5818000,7217000,8494000,62
+Envigado,Loma el Atravesado,casa,4 o más,,5400000,6652000,6928000,34
+Envigado,Loma el Chocho,apartamento,,,8701000,9086000,9648000,18
+Envigado,Loma el Chocho,apartamento,3,,8428000,9019000,9310000,14
+Envigado,Loma el Chocho,casa,,,5985000,7436000,7806000,16
+Envigado,Loma el Chocho,casa,3,,6761000,7544000,7839000,11
+Envigado,Loma el Escobero,apartamento,,,8538000,10376000,11091000,14
+Envigado,Loma el Escobero,casa,,,5609000,6667000,8665000,17
+Envigado,Loma el Escobero,casa,3,,5609000,6288000,9667000,9
+Envigado,Loma el Escobero,casa,4 o más,,5643000,6690000,8555000,8
+Envigado,Loma las Brujas,apartamento,,,8495000,9200000,9865000,37
+Envigado,Loma las Brujas,apartamento,3,,8468000,9154000,10000000,28
+Envigado,Loma las Brujas Envigado,apartamento,,,8108000,8716000,8989000,8
+Envigado,Loma los Mesa,apartamento,,,9451000,9922000,10716000,32
+Envigado,Loma los Mesa,apartamento,2,,9994000,10559000,11364000,18
+Envigado,Loma los Mesa,apartamento,3,,9231000,9558000,9771000,14
+Envigado,Los Almendros,apartamento,,,5538000,7576000,8054000,17
+Envigado,Los Almendros,apartamento,3,,6087000,7576000,7871000,13
+Envigado,Los Mesa,apartamento,,,8319000,10000000,10963000,9
+Envigado,Los Naranjos,apartamento,,,4464000,5577000,6489000,11
+Envigado,Mayorca,apartamento,,,7824000,9623000,10278000,20
+Envigado,Mayorca,apartamento,2,,7710000,9645000,10862000,11
+Envigado,Mesa,apartamento,,,6029000,8139000,9691000,198
+Envigado,Mesa,apartamento,3,,5854000,7872000,9326000,109
+Envigado,Mesa,apartamento,2,,8242000,9420000,11064000,55
+Envigado,Mesa,apartamento,4 o más,,5488000,5868000,7134000,26
+Envigado,Mesa,casa,,,5393000,6920000,8477000,60
+Envigado,Mesa,casa,3,,5946000,7192000,8679000,30
+Envigado,Mesa,casa,4 o más,,5285000,6254000,8413000,27
+Envigado,Milan,apartamento,,,5427000,6090000,6458000,9
+Envigado,Milán Vallejuelos,apartamento,,,5682000,6087000,7169000,11
+Envigado,Milán Vallejuelos,apartamento,3,,5953000,6317000,7192000,10
+Envigado,Montessori,apartamento,,,7459000,8790000,9761000,10
+Envigado,Montessori,casa,,,6323000,7719000,8670000,35
+Envigado,Montessori,casa,3,,6761000,7827000,9231000,24
+Envigado,Montessori,casa,4 o más,,5751000,6928000,7954000,11
+Envigado,Mugá,apartamento,,,7710000,8710000,9722000,40
+Envigado,Mugá,apartamento,2,,7967000,9130000,9515000,11
+Envigado,Mugá,apartamento,3,,7532000,8611000,9345000,25
+Envigado,Norte,apartamento,,,8139000,11871000,12500000,9
+Envigado,Obrero,apartamento,,,6461000,7058000,8559000,18
+Envigado,Obrero,apartamento,3,,4333000,6600000,6667000,9
+Envigado,Otra Parte,apartamento,,,6780000,7899000,9181000,52
+Envigado,Otra Parte,apartamento,3,,7424000,7971000,9175000,37
+Envigado,Otra Parte,apartamento,4 o más,,5617000,6341000,8006000,12
+Envigado,Otraparte,apartamento,,,6813000,7880000,9422000,115
+Envigado,Otraparte,apartamento,3,,6944000,7917000,9150000,85
+Envigado,Otraparte,apartamento,2,,9779000,10294000,11596000,11
+Envigado,Otraparte,apartamento,4 o más,,5976000,6786000,7647000,17
+Envigado,Otraparte,casa,,,4783000,5952000,6775000,9
+Envigado,Palmas,apartamento,,,8482000,10360000,11184000,9
+Envigado,Palmas,casa,,,8736000,10575000,13081000,34
+Envigado,Palmas,casa,3,,9904000,11818000,13330000,15
+Envigado,Palmas,casa,4 o más,,7962000,9886000,11005000,19
+Envigado,Pantanillo,apartamento,,,7394000,8890000,12601000,8
+Envigado,Pantanillo,casa,,,7711000,9844000,11453000,37
+Envigado,Pantanillo,casa,3,,9338000,10625000,12500000,16
+Envigado,Pantanillo,casa,4 o más,,6433000,8000000,11321000,19
+Envigado,Pontevedra,apartamento,,,7053000,9263000,10436000,36
+Envigado,Pontevedra,apartamento,3,,7114000,9593000,10517000,27
+Envigado,Portal Norte,apartamento,,,6000000,7195000,8006000,13
+Envigado,Primavera,apartamento,,,5774000,6882000,7500000,28
+Envigado,Primavera,apartamento,3,,5685000,6306000,7214000,18
+Envigado,Primavera,casa,,,4484000,4873000,7794000,20
+Envigado,Primavera,casa,4 o más,,4484000,4833000,7740000,16
+Envigado,San Jose,apartamento,,,4437000,5644000,6459000,22
+Envigado,San Jose,apartamento,3,,4894000,5714000,6519000,11
+Envigado,San Lucas,casa,,,6198000,7025000,9132000,40
+Envigado,San Lucas,casa,3,,6401000,7790000,9452000,27
+Envigado,San Lucas,casa,4 o más,,5936000,6826000,7396000,13
+Envigado,San Marcos,apartamento,,,5654000,6617000,7597000,26
+Envigado,San Marcos,apartamento,2,,5654000,6420000,7349000,10
+Envigado,San Marcos,apartamento,3,,6517000,7327000,7736000,10
+Envigado,San Marcos,casa,,,5615000,5946000,6420000,19
+Envigado,San Marcos,casa,4 o más,,5725000,5914000,6847000,10
+Envigado,San Marcos,casa,3,,5223000,5961000,6219000,8
+Envigado,San Rafael,apartamento,,,5008000,5879000,7383000,42
+Envigado,San Rafael,apartamento,2,,6787000,7443000,7843000,18
+Envigado,San Rafael,apartamento,3,,4700000,5385000,5849000,21
+Envigado,Santa Catalina,casa,,,7833000,9426000,11639000,16
+Envigado,Santa Catalina,casa,3,,7797000,9212000,9880000,10
+Envigado,Santa Maria de los Angeles,apartamento,,,6397000,7403000,9147000,8
+Envigado,Señorial,apartamento,,,6937000,7864000,8795000,120
+Envigado,Señorial,apartamento,3,,6485000,7563000,8178000,76
+Envigado,Señorial,apartamento,2,,8026000,8948000,9519000,31
+Envigado,Sur,apartamento,,,7190000,8922000,10714000,17
+Envigado,Sur,casa,,,6747000,7705000,10714000,9
+Envigado,Suroriente,apartamento,,,8478000,8959000,9719000,16
+Envigado,Suroriente,apartamento,3,,8245000,8706000,9780000,11
+Envigado,Trans. Intermedia,apartamento,,,8323000,8567000,9159000,8
+Envigado,Transversal Intermedia,apartamento,,,7716000,9515000,10176000,35
+Envigado,Transversal Intermedia,apartamento,3,,7600000,9101000,9752000,25
+Envigado,Transversal Intermedia,apartamento,2,,10264000,10679000,11758000,8
+Envigado,Transversal Intermedia,casa,,,5952000,6818000,7238000,25
+Envigado,Transversal Intermedia,casa,3,,6437000,6875000,7063000,15
+Envigado,Transversal Intermedia,casa,4 o más,,5290000,6641000,8214000,10
+Envigado,Trianon,apartamento,,,7308000,8941000,9718000,55
+Envigado,Trianon,apartamento,3,,5375000,8594000,9390000,25
+Envigado,Trianon,apartamento,2,,8308000,9552000,9779000,25
+Envigado,Trianon,casa,,,6110000,6706000,8849000,10
+Envigado,Uribe Angel,apartamento,,,5892000,6774000,7179000,23
+Envigado,Uribe Angel,apartamento,3,,6107000,6830000,7165000,16
+Envigado,Vallano,casa,,,6589000,7407000,10820000,8
+Envigado,Vía las Palmas,apartamento,,,10053000,11250000,12569000,31
+Envigado,Vía las Palmas,apartamento,1,,10080000,10611000,12226000,12
+Envigado,Vía las Palmas,apartamento,2,,10560000,11529000,12505000,11
+Envigado,Vía las Palmas,casa,,,8955000,10238000,11447000,98
+Envigado,Vía las Palmas,casa,4 o más,,8560000,9578000,10664000,48
+Envigado,Vía las Palmas,casa,3,,9167000,10731000,12742000,45
+Envigado,Villa Grande,apartamento,,,6566000,7527000,9189000,13
+Envigado,Villa Grande,apartamento,3,,6793000,8155000,8956000,8
+Envigado,Villa Santa Teresa,apartamento,,,7134000,8000000,8710000,11
+Envigado,Villa Santa Teresa,apartamento,3,,6991000,7963000,8202000,9
+Envigado,Villagrande,apartamento,,,6768000,7207000,8784000,21
+Envigado,Villagrande,apartamento,3,,7109000,8200000,8853000,12
+Envigado,Zona Centro,apartamento,,,7000000,8245000,9461000,121
+Envigado,Zona Centro,apartamento,2,,7662000,8685000,9846000,28
+Envigado,Zona Centro,apartamento,4 o más,,4286000,5862000,7523000,9
+Envigado,Zona Centro,apartamento,3,,7067000,8185000,9076000,80
+Envigado,Zona Centro,casa,,,5474000,6883000,9125000,50
+Envigado,Zona Centro,casa,3,,5643000,6883000,8902000,26
+Envigado,Zona Centro,casa,4 o más,,5400000,6474000,8817000,18
+Envigado,Zuñiga,apartamento,,,6786000,7929000,9043000,273
+Envigado,Zuñiga,apartamento,2,,7002000,9024000,10163000,52
+Envigado,Zuñiga,apartamento,3,,6684000,7792000,8883000,168
+Envigado,Zuñiga,apartamento,4 o más,,6378000,7071000,8165000,41
+Envigado,Zuñiga,casa,,,6046000,6871000,7635000,32
+Envigado,Zuñiga,casa,3,,5683000,7515000,8801000,17
+Envigado,Zuñiga,casa,4 o más,,6351000,6681000,7096000,14

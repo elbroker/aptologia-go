@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,ahorro_apartaestudio,mediana_apartaestudio,mediana_apartamento_1_2,m2_apartaestudio,m2_apartamento,avisos_apartaestudio,avisos_apartamento
+apartaestudio-vs-apartamento/sabaneta,ciudad,sabaneta,Sabaneta,,0.2632,2100000,2850000,44444,41667,211,2843
+apartaestudio-vs-apartamento/sabaneta/prados-de-sabaneta,barrio,sabaneta/prados-de-sabaneta,Prados de Sabaneta,,0.2271,2280000,2950000,50000,46212,16,97
+apartaestudio-vs-apartamento/sabaneta/pan-de-azucar,barrio,sabaneta/pan-de-azucar,Pan de Azucar,,0.2000,2400000,3000000,45833,42000,19,162
+apartaestudio-vs-apartamento/sabaneta/calle-larga,barrio,sabaneta/calle-larga,Calle Larga,,0.2000,2000000,2500000,44000,43243,21,113

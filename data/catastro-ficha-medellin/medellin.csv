@@ -1,0 +1,78 @@
+lugar,metrica,segmento,periodo,valor,n,fuente
+Medellín (Antioquia),arriendo-m2-mediano,estrato-1,2026-11,53684,29,Aptologia
+Medellín (Antioquia),arriendo-m2-mediano,estrato-2,2026-11,27907,240,Aptologia
+Medellín (Antioquia),arriendo-m2-mediano,estrato-3,2026-11,33846,2479,Aptologia
+Medellín (Antioquia),arriendo-m2-mediano,estrato-4,2026-11,42500,5167,Aptologia
+Medellín (Antioquia),arriendo-m2-mediano,estrato-5,2026-11,47826,9476,Aptologia
+Medellín (Antioquia),arriendo-m2-mediano,estrato-6,2026-11,56250,18448,Aptologia
+Medellín (Antioquia),arriendo-m2-mediano,,2026-11,50000,44046,Aptologia
+Medellín (Antioquia),arriendo-mediano,estrato-1,2026-11,4700000,29,Aptologia
+Medellín (Antioquia),arriendo-mediano,estrato-2,2026-11,1500000,240,Aptologia
+Medellín (Antioquia),arriendo-mediano,estrato-3,2026-11,2000000,2479,Aptologia
+Medellín (Antioquia),arriendo-mediano,estrato-4,2026-11,3000000,5167,Aptologia
+Medellín (Antioquia),arriendo-mediano,estrato-5,2026-11,4300000,9476,Aptologia
+Medellín (Antioquia),arriendo-mediano,estrato-6,2026-11,6200000,18448,Aptologia
+Medellín (Antioquia),arriendo-mediano,,2026-11,4700000,44046,Aptologia
+Medellín (Antioquia),avisos-arriendo,estrato-1,2026-11,29,29,Aptologia
+Medellín (Antioquia),avisos-arriendo,estrato-2,2026-11,240,240,Aptologia
+Medellín (Antioquia),avisos-arriendo,estrato-3,2026-11,2479,2479,Aptologia
+Medellín (Antioquia),avisos-arriendo,estrato-4,2026-11,5167,5167,Aptologia
+Medellín (Antioquia),avisos-arriendo,estrato-5,2026-11,9476,9476,Aptologia
+Medellín (Antioquia),avisos-arriendo,estrato-6,2026-11,18448,18448,Aptologia
+Medellín (Antioquia),avisos-arriendo,,2026-11,44046,44046,Aptologia
+Medellín (Antioquia),dias-publicado-mediano,estrato-1,2026-11,31,29,Aptologia
+Medellín (Antioquia),dias-publicado-mediano,estrato-2,2026-11,17,240,Aptologia
+Medellín (Antioquia),dias-publicado-mediano,estrato-3,2026-11,17,2479,Aptologia
+Medellín (Antioquia),dias-publicado-mediano,estrato-4,2026-11,31,5167,Aptologia
+Medellín (Antioquia),dias-publicado-mediano,estrato-5,2026-11,31,9476,Aptologia
+Medellín (Antioquia),dias-publicado-mediano,estrato-6,2026-11,31,18448,Aptologia
+Medellín (Antioquia),dias-publicado-mediano,,2026-11,31,44046,Aptologia
+Medellín (Antioquia),dispersion-arriendo,estrato-1,2026-11,44.68,29,Aptologia
+Medellín (Antioquia),dispersion-arriendo,estrato-2,2026-11,40,240,Aptologia
+Medellín (Antioquia),dispersion-arriendo,estrato-3,2026-11,42.5,2479,Aptologia
+Medellín (Antioquia),dispersion-arriendo,estrato-4,2026-11,43.33,5167,Aptologia
+Medellín (Antioquia),dispersion-arriendo,estrato-5,2026-11,46.51,9476,Aptologia
+Medellín (Antioquia),dispersion-arriendo,estrato-6,2026-11,61.29,18448,Aptologia
+Medellín (Antioquia),dispersion-arriendo,,2026-11,68.09,44046,Aptologia
+Medellín (Antioquia),predios,,2026,981151,981151,Catastro de Medellín
+Medellín (Antioquia),pct-predios-residenciales,,2026,61.33,981151,Catastro de Medellín
+Medellín (Antioquia),pct-predios-comerciales,,2026,10.08,981151,Catastro de Medellín
+Medellín (Antioquia),pct-propiedad-horizontal,,2026,79.75,981151,Catastro de Medellín
+Medellín (Antioquia),avaluo-vivienda-mediano,,2026,51463000,601759,Catastro de Medellín
+Medellín (Antioquia),viviendas-por-hectarea,,2026,76.09,981151,Catastro de Medellín
+Medellín (Antioquia),pct-predios-estrato-2,,2026,26.05,605797,Catastro de Medellín
+Medellín (Antioquia),pct-predios-estrato-1,,2026,9.4,605797,Catastro de Medellín
+Medellín (Antioquia),pct-predios-estrato-4,,2026,15.05,605797,Catastro de Medellín
+Medellín (Antioquia),pct-predios-estrato-6,,2026,6.63,605797,Catastro de Medellín
+Medellín (Antioquia),pct-predios-estrato-3,,2026,32.17,605797,Catastro de Medellín
+Medellín (Antioquia),pct-predios-estrato-5,,2026,10.71,605797,Catastro de Medellín
+Medellín (Antioquia),area-terreno-mediana,,2026,99,287680,Catastro de Medellín
+Medellín (Antioquia),pct-lotes-sin-construir,,2026,13.62,287680,Catastro de Medellín
+Medellín (Antioquia),pct-1-2-pisos,,2026,73.6,1939201,Catastro de Medellín
+Medellín (Antioquia),pct-6-9-pisos,,2026,2.16,1939201,Catastro de Medellín
+Medellín (Antioquia),pisos-maximos,,2026,39,1939201,Catastro de Medellín
+Medellín (Antioquia),pct-10-pisos-o-mas,,2026,2.32,1939201,Catastro de Medellín
+Medellín (Antioquia),pct-3-5-pisos,,2026,21.92,1939201,Catastro de Medellín
+Medellín (Antioquia),pisos-promedio,,2026,2.3,1939201,Catastro de Medellín
+Medellín (Antioquia),valor-suelo-m2,,2026,807871,10332,Catastro de Medellín
+Medellín (Antioquia),precio-venta-m2,,2026-11,7211538,103307,Aptologia
+Medellín (Antioquia),precio-venta-m2-apartamento,,2026-11,7595238,83805,Aptologia
+Medellín (Antioquia),precio-venta-apartamento,,2026-11,780000000,83805,Aptologia
+Medellín (Antioquia),precio-venta-m2,estrato-5,2026-11,7272727,15087,Aptologia
+Medellín (Antioquia),precio-venta-m2,tipo-apartamento,2026-11,7595238,83805,Aptologia
+Medellín (Antioquia),precio-venta-m2,tipo-casa,2026-11,5571429,19502,Aptologia
+Medellín (Antioquia),precio-venta-m2,estrato-4,2026-11,6482928,9580,Aptologia
+Medellín (Antioquia),precio-venta-m2,estrato-6,2026-11,8636364,17589,Aptologia
+Medellín (Antioquia),precio-venta-m2,estrato-3,2026-11,4821429,5228,Aptologia
+Medellín (Antioquia),precio-venta-m2,estrato-2,2026-11,3652174,755,Aptologia
+Medellín (Antioquia),precio-venta-m2,estrato-1,2026-11,3723404,121,Aptologia
+Medellín (Antioquia),rentabilidad-bruta-anual,estrato-1,2026-11,17.24,29,Aptologia
+Medellín (Antioquia),rentabilidad-bruta-anual,estrato-2,2026-11,8.54,240,Aptologia
+Medellín (Antioquia),rentabilidad-bruta-anual,estrato-3,2026-11,7.84,2479,Aptologia
+Medellín (Antioquia),rentabilidad-bruta-anual,estrato-4,2026-11,7.47,5167,Aptologia
+Medellín (Antioquia),rentabilidad-bruta-anual,estrato-5,2026-11,7.6,9476,Aptologia
+Medellín (Antioquia),rentabilidad-bruta-anual,estrato-6,2026-11,7.56,14735,Aptologia
+Medellín (Antioquia),rentabilidad-bruta-anual,,2026-11,7.9,44046,Aptologia
+Medellín (Antioquia),veces-valor-suelo,,2026-11,8.93,103307,UAECD/IGAC y Aptologia
+Medellín (Antioquia),avisos-por-mil-predios,,2026-11,44.89,44046,UAECD/IGAC y Aptologia
+Medellín (Antioquia),meses-arriendo-por-m2-suelo,,2026-11,16.16,44046,UAECD/IGAC y Aptologia

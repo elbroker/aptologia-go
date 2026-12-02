@@ -1,0 +1,21 @@
+lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante
+La calera,La calera,2026-12-01,foto_diaria,indice_aptologia_apartamentos,103,2500000,,
+La calera,La calera,2026-10,mes,todos,348,11000000,31400,31500
+La calera,La calera,2026-10,mes,apartamento,55,2200000,31000,
+La calera,La calera,2026-10,mes,casa,285,12000000,31400,
+La calera,La calera,2026-10,mes,apartaestudio,8,2400000,48000,
+La calera,La calera,2026-10,mes,1-habitaciones,9,1800000,35500,
+La calera,La calera,2026-10,mes,2-habitaciones,27,1525000,27500,
+La calera,La calera,2026-10,mes,3+-habitaciones,304,11855000,31400,
+La calera,La calera,2026-11,mes,todos,371,11000000,31900,32100
+La calera,La calera,2026-11,mes,apartamento,59,2200000,31000,
+La calera,La calera,2026-11,mes,casa,304,12428000,31800,
+La calera,La calera,2026-11,mes,apartaestudio,8,2400000,48000,
+La calera,La calera,2026-11,mes,1-habitaciones,14,2345000,34200,
+La calera,La calera,2026-11,mes,2-habitaciones,29,2000000,28000,
+La calera,La calera,2026-11,mes,3+-habitaciones,320,12000000,31900,
+La calera,La calera,2026-10-12,semana,todos,330,11000000,31300,31400
+La calera,La calera,2026-10-19,semana,todos,314,11000000,31300,31500
+La calera,La calera,2026-10-26,semana,todos,319,11000000,31400,31500
+La calera,La calera,2026-11-02,semana,todos,362,11000000,31900,31900
+La calera,La calera,2026-11-09,semana,todos,331,11000000,31600,31800

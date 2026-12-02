@@ -1,0 +1,87 @@
+﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos
+Palmira,,casa,,3,1750000,2368000,3109000,223
+Palmira,,casa,,,1812000,2433000,3333000,1090
+Palmira,Acacias,apartamento,,,4767000,5315000,7217000,11
+Palmira,,apartamento,,,3171000,4000000,4683000,385
+Palmira,,casa,,2,1747000,2297000,3044000,86
+Palmira,,apartamento,,5,3939000,5000000,5690000,37
+Palmira,,apartamento,,3,3258000,3940000,4436000,74
+Palmira,,apartamento,,4,3247000,4070000,4684000,64
+Palmira,,casa,,4,2147000,2731000,3723000,105
+Palmira,,casa,,5,2425000,3077000,3736000,61
+Palmira,Altamira,apartamento,,,3010000,3231000,3458000,10
+Palmira,Altamira,casa,,,1946000,2782000,3639000,16
+Palmira,Altamira,casa,4 o más,,1821000,2443000,2964000,11
+Palmira,Barrio las Mercedes,casa,,,2374000,3077000,3889000,11
+Palmira,Barrio Nuevo,apartamento,,,1726000,2669000,4281000,8
+Palmira,Barrio Nuevo,casa,,,1313000,1491000,1863000,30
+Palmira,Barrio Nuevo,casa,4 o más,,1272000,1438000,1667000,22
+Palmira,Bolo - la Italia,apartamento,,,3650000,4127000,4641000,11
+Palmira,Bolo - la Italia,casa,,,2366000,2633000,3000000,17
+Palmira,Bolo - la Italia,casa,4 o más,,2321000,2433000,2934000,8
+Palmira,Bolo - la Italia,casa,3,,2296000,2650000,3277000,8
+Palmira,Bosques de Morelia,apartamento,,,2526000,3680000,4101000,11
+Palmira,Bosques de Morelia,casa,,,1875000,2270000,3026000,38
+Palmira,Bosques de Morelia,casa,4 o más,,1856000,2127000,2318000,24
+Palmira,Bosques de Morelia,casa,3,,2124000,2763000,3958000,14
+Palmira,Campestre,casa,,,2000000,2833000,3299000,13
+Palmira,Campestre,casa,4 o más,,1958000,2758000,3556000,12
+Palmira,Ciudad del Campo,casa,,,2125000,2542000,3354000,8
+Palmira,Ciudad Santa Barbara,apartamento,,,5153000,5360000,6904000,8
+Palmira,Colombia,casa,,,2585000,2906000,3670000,8
+Palmira,El Prado,casa,,,1800000,2241000,2517000,13
+Palmira,El Prado,casa,4 o más,,1618000,1903000,2310000,10
+Palmira,El Recreo,casa,,,1525000,1718000,1885000,12
+Palmira,El Sembrador,casa,,,2111000,2385000,2950000,13
+Palmira,El Sembrador,casa,4 o más,,2060000,2236000,2418000,10
+Palmira,Estonia,apartamento,,,3370000,4388000,5307000,12
+Palmira,Estonia,apartamento,3,,4133000,4397000,5276000,9
+Palmira,Estonia,casa,,,1986000,2500000,3429000,21
+Palmira,Estonia,casa,4 o más,,1620000,2196000,2895000,14
+Palmira,Juanchito,casa,,,2205000,2875000,4319000,10
+Palmira,La Italia,casa,,,2032000,2667000,3203000,15
+Palmira,La Italia,casa,4 o más,,2300000,2447000,3143000,9
+Palmira,Las Americas,casa,,,1547000,2085000,2653000,16
+Palmira,Las Americas,casa,4 o más,,1724000,2085000,2524000,12
+Palmira,Las Mercedes,apartamento,,,3991000,4586000,5365000,32
+Palmira,Las Mercedes,apartamento,2,,3974000,4767000,5183000,10
+Palmira,Las Mercedes,apartamento,3,,4251000,4586000,5474000,22
+Palmira,Las Mercedes,casa,,,2443000,2868000,3603000,80
+Palmira,Las Mercedes,casa,3,,2731000,3333000,3789000,25
+Palmira,Las Mercedes,casa,4 o más,,2324000,2750000,3339000,53
+Palmira,Luis Carlos Galán,casa,,,1480000,1915000,2108000,19
+Palmira,Luis Carlos Galán,casa,3,,1818000,2060000,2441000,8
+Palmira,Luis Carlos Galán,casa,4 o más,,1483000,1826000,1970000,9
+Palmira,Mirriñao,apartamento,,,3803000,4076000,4692000,8
+Palmira,Mirriñao,casa,,,1908000,3843000,4949000,18
+Palmira,Mirriñao,casa,3,,2574000,4116000,4961000,12
+Palmira,Obrero,casa,,,1229000,1611000,2205000,8
+Palmira,Palmira,casa,,,1455000,2333000,2955000,17
+Palmira,Palmira,casa,4 o más,,1230000,2333000,2667000,9
+Palmira,Parques de la Italia,apartamento,,,3392000,3940000,4237000,20
+Palmira,Parques de la Italia,apartamento,2,,3700000,3940000,4237000,12
+Palmira,Parques de la Italia,casa,,,2133000,2300000,2789000,17
+Palmira,Parques de la Italia,casa,4 o más,,2163000,2283000,2634000,10
+Palmira,Poblado de Lourdes,apartamento,,,3558000,3964000,4421000,10
+Palmira,Poblado de Lourdes,casa,,,2567000,2918000,3939000,24
+Palmira,Poblado de Lourdes,casa,3,,3187000,3813000,4027000,10
+Palmira,Poblado de Lourdes,casa,4 o más,,2372000,2728000,2979000,14
+Palmira,Rozo,casa,,,1776000,3229000,4183000,100
+Palmira,Rozo,casa,4 o más,,1709000,3365000,5195000,61
+Palmira,Rozo,casa,3,,2010000,3027000,4000000,31
+Palmira,San Pedro,casa,,,1123000,2063000,2257000,8
+Palmira,Santa Ana,casa,,,2600000,3023000,3135000,9
+Palmira,Santa Ana,casa,4 o más,,2667000,3024000,3143000,8
+Palmira,Santa Rita,casa,,,1848000,2586000,2798000,10
+Palmira,Santa Rita,casa,4 o más,,1773000,2305000,2838000,8
+Palmira,Sesquicentenario,casa,,,1982000,2633000,3210000,11
+Palmira,Sin Datos,apartamento,,,3650000,4379000,5194000,15
+Palmira,Sin Datos,apartamento,3,,4312000,4654000,5142000,8
+Palmira,Sin Datos,casa,,,1982000,2400000,4000000,13
+Palmira,Tablones,casa,,,944000,1658000,7273000,9
+Palmira,Urb. las Américas,casa,,,1944000,2263000,2783000,18
+Palmira,Urb. las Américas,casa,4 o más,,1944000,2263000,2659000,16
+Palmira,Urb. Santa Ana,casa,,,2813000,3080000,3272000,10
+Palmira,Urb. Santa Ana,casa,4 o más,,2814000,3080000,3202000,8
+Palmira,Zamorano,apartamento,,,3948000,4048000,4269000,8
+Palmira,Zamorano,casa,,,1612000,2294000,2738000,11

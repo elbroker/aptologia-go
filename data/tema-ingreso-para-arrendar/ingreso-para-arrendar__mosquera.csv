@@ -1,0 +1,9 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/mosquera,ciudad,mosquera,Mosquera,,5000000,2.86,1500000,266
+ingreso-para-arrendar/mosquera/apartamentos,ciudad,mosquera,Mosquera,apartamentos,5000000,2.86,1500000,244
+ingreso-para-arrendar/mosquera/2-habitaciones,ciudad,mosquera,Mosquera,2-habitaciones,4500000,2.57,1350000,76
+ingreso-para-arrendar/mosquera/3-habitaciones,ciudad,mosquera,Mosquera,3-habitaciones,5666667,3.24,1700000,161
+ingreso-para-arrendar/mosquera/estrato-3,ciudad,mosquera,Mosquera,estrato-3,4514250,2.58,1354275,70
+ingreso-para-arrendar/mosquera/estrato-4,ciudad,mosquera,Mosquera,estrato-4,6000000,3.43,1800000,130
+ingreso-para-arrendar/mosquera/novaterra,barrio,mosquera/novaterra,Novaterra,,5666667,3.24,1700000,25
+ingreso-para-arrendar/mosquera/san-jorge,barrio,mosquera/san-jorge,San Jorge,,4500000,2.57,1350000,26

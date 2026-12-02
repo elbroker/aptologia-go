@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/puerto-colombia,ciudad,puerto-colombia,Puerto Colombia,,-0.0964,32158,642,40 a 60 m²:30120:227|60 a 80 m²:33333:129|80 a 120 m²:33786:148|Más de 120 m²:33333:136
+arriendo-m2-tamano/puerto-colombia/apartamentos,ciudad,puerto-colombia,Puerto Colombia,apartamentos,-0.1982,32237,535,40 a 60 m²:30000:223|60 a 80 m²:33333:125|80 a 120 m²:34343:137|Más de 120 m²:37417:48
+arriendo-m2-tamano/puerto-colombia/2-habitaciones,ciudad,puerto-colombia,Puerto Colombia,2-habitaciones,-0.1798,30909,317,40 a 60 m²:29825:201|60 a 80 m²:32895:90|80 a 120 m²:36364:23
+arriendo-m2-tamano/puerto-colombia/3-habitaciones,ciudad,puerto-colombia,Puerto Colombia,3-habitaciones,-0.1466,33898,191,60 a 80 m²:33772:30|80 a 120 m²:32978:110|Más de 120 m²:39571:40

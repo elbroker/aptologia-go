@@ -1,0 +1,40 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-amoblado/barranquilla,ciudad,barranquilla,Barranquilla,,0.3750,0.1480,3400000,2900000,11454,1695,9759
+prima-amoblado/barranquilla/apartamentos,ciudad,barranquilla,Barranquilla,apartamentos,0.3871,0.1574,3500000,2550000,8908,1402,7506
+prima-amoblado/barranquilla/apartaestudios,ciudad,barranquilla,Barranquilla,apartaestudios,0.2222,0.3017,2500000,1720000,769,232,537
+prima-amoblado/barranquilla/casas,ciudad,barranquilla,Barranquilla,casas,0.1399,0.0343,8500000,8000000,1777,61,1716
+prima-amoblado/barranquilla/1-habitacion,ciudad,barranquilla,Barranquilla,1-habitacion,0.2632,0.3422,2800000,1900000,941,322,619
+prima-amoblado/barranquilla/2-habitaciones,ciudad,barranquilla,Barranquilla,2-habitaciones,0.4704,0.1619,3400000,2000000,3341,541,2800
+prima-amoblado/barranquilla/3-habitaciones,ciudad,barranquilla,Barranquilla,3-habitaciones,0.3750,0.1169,4450000,3199000,4345,508,3837
+prima-amoblado/barranquilla/estrato-3,ciudad,barranquilla,Barranquilla,estrato-3,0.4930,0.0957,2393000,1500000,1254,120,1134
+prima-amoblado/barranquilla/estrato-4,ciudad,barranquilla,Barranquilla,estrato-4,0.4857,0.1202,3000000,2500000,2588,311,2277
+prima-amoblado/barranquilla/estrato-5,ciudad,barranquilla,Barranquilla,estrato-5,0.4063,0.1582,3400000,3230000,2636,417,2219
+prima-amoblado/barranquilla/estrato-6,ciudad,barranquilla,Barranquilla,estrato-6,0.3062,0.1890,4500000,4900000,1947,368,1579
+prima-amoblado/barranquilla/localidad-norte-centro-historico,barrio,barranquilla/localidad-norte-centro-historico,Localidad Norte Centro Histórico,,0.8750,0.1429,3082737,1900000,231,33,198
+prima-amoblado/barranquilla/paraiso,barrio,barranquilla/paraiso,Paraiso,,0.6574,0.1355,2550000,2400000,251,34,217
+prima-amoblado/barranquilla/miramar,barrio,barranquilla/miramar,Miramar,,0.6114,0.1357,3200000,2000000,280,38,242
+prima-amoblado/barranquilla/alameda-del-rio,barrio,barranquilla/alameda-del-rio,Alameda del Rio,,0.5385,0.0916,2000000,1350000,382,35,347
+prima-amoblado/barranquilla/villa-carolina,barrio,barranquilla/villa-carolina,Villa Carolina,,0.4800,0.1284,3700000,2437000,257,33,224
+prima-amoblado/barranquilla/villa-santos,barrio,barranquilla/villa-santos,Villa Santos,,0.4704,0.2530,3950000,3300000,755,191,564
+prima-amoblado/barranquilla/buenavista,barrio,barranquilla/buenavista,Buenavista,,0.4545,0.2583,5800000,5450000,120,31,89
+prima-amoblado/barranquilla/ciudad-mallorquin,barrio,barranquilla/ciudad-mallorquin,Ciudad Mallorquin,,0.4118,0.1486,2500000,1700000,222,33,189
+prima-amoblado/barranquilla/ciudad-jardin,barrio,barranquilla/ciudad-jardin,Ciudad Jardin,,0.3874,0.1034,2550000,2400000,406,42,364
+prima-amoblado/barranquilla/altos-de-riomar,barrio,barranquilla/altos-de-riomar,Altos de Riomar,,0.3750,0.1834,4500000,3800000,698,128,570
+prima-amoblado/barranquilla/el-poblado,barrio,barranquilla/el-poblado,El Poblado,,0.3518,0.2941,3100000,3319000,136,40,96
+prima-amoblado/barranquilla/villa-campestre,barrio,barranquilla/villa-campestre,Villa Campestre,,0.3500,0.1200,4550000,3500000,250,30,220
+prima-amoblado/barranquilla/nuevo-horizonte,barrio,barranquilla/nuevo-horizonte,Nuevo Horizonte,,0.3253,0.1944,2295000,2700000,108,21,87
+prima-amoblado/barranquilla/alto-prado,barrio,barranquilla/alto-prado,Alto Prado,,0.3118,0.1801,3300000,3800000,633,114,519
+prima-amoblado/barranquilla/rio-alto,barrio,barranquilla/rio-alto,Rio Alto,,0.3097,0.1210,4500000,3375000,157,19,138
+prima-amoblado/barranquilla/los-alpes,barrio,barranquilla/los-alpes,Los Alpes,,0.2941,0.1831,2000000,2500000,142,26,116
+prima-amoblado/barranquilla/andalucia,barrio,barranquilla/andalucia,Andalucia,,0.2915,0.1667,2630000,2790000,138,23,115
+prima-amoblado/barranquilla/riomar,barrio,barranquilla/riomar,Riomar,,0.2750,0.1183,4580000,3900000,482,57,425
+prima-amoblado/barranquilla/san-vicente,barrio,barranquilla/san-vicente,San Vicente,,0.2632,0.2372,2750000,2322500,312,74,238
+prima-amoblado/barranquilla/san-salvador,barrio,barranquilla/san-salvador,San Salvador,,0.2442,0.1061,5800000,4000000,198,21,177
+prima-amoblado/barranquilla/altos-del-prado,barrio,barranquilla/altos-del-prado,Altos del Prado,,0.2383,0.2296,3620000,4000000,379,87,292
+prima-amoblado/barranquilla/el-tabor,barrio,barranquilla/el-tabor,El Tabor,,0.2000,0.2167,3640000,3000000,203,44,159
+prima-amoblado/barranquilla/altamira,barrio,barranquilla/altamira,Altamira,,0.1842,0.3874,2800000,2700000,111,43,68
+prima-amoblado/barranquilla/altos-del-limon,barrio,barranquilla/altos-del-limon,Altos del Limon,,0.1250,0.2260,3800000,3220000,146,33,113
+prima-amoblado/barranquilla/el-golf,barrio,barranquilla/el-golf,El Golf,,0.0487,0.1270,3985000,3300000,189,24,165
+prima-amoblado/barranquilla/villa-country,barrio,barranquilla/villa-country,Villa Country,,0.0469,0.1161,3250000,3500000,224,26,198
+prima-amoblado/barranquilla/el-porvenir,barrio,barranquilla/el-porvenir,El Porvenir,,0.0370,0.1304,1700000,2700000,230,30,200
+prima-amoblado/barranquilla/granadillo,barrio,barranquilla/granadillo,Granadillo,,-0.0833,0.2000,2200000,2668000,170,34,136

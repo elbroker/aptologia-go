@@ -1,0 +1,31 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/bello,ciudad,bello,Bello,,6666667,3.81,2000000,2682
+ingreso-para-arrendar/bello/apartamentos,ciudad,bello,Bello,apartamentos,6666667,3.81,2000000,2475
+ingreso-para-arrendar/bello/apartaestudios,ciudad,bello,Bello,apartaestudios,4333333,2.47,1300000,88
+ingreso-para-arrendar/bello/casas,ciudad,bello,Bello,casas,7666667,4.38,2300000,119
+ingreso-para-arrendar/bello/1-habitacion,ciudad,bello,Bello,1-habitacion,5500000,3.14,1650000,65
+ingreso-para-arrendar/bello/2-habitaciones,ciudad,bello,Bello,2-habitaciones,6000000,3.43,1800000,691
+ingreso-para-arrendar/bello/3-habitaciones,ciudad,bello,Bello,3-habitaciones,7333333,4.19,2200000,1674
+ingreso-para-arrendar/bello/estrato-2,ciudad,bello,Bello,estrato-2,5333333,3.05,1600000,62
+ingreso-para-arrendar/bello/estrato-3,ciudad,bello,Bello,estrato-3,6166667,3.52,1850000,1147
+ingreso-para-arrendar/bello/estrato-4,ciudad,bello,Bello,estrato-4,8000000,4.57,2400000,786
+ingreso-para-arrendar/bello/san-jose-obrero,barrio,bello/san-jose-obrero,San Jose Obrero,,10000000,5.71,3000000,61
+ingreso-para-arrendar/bello/fabricato,barrio,bello/fabricato,Fabricato,,9666667,5.52,2900000,31
+ingreso-para-arrendar/bello/barrio-cabanas,barrio,bello/barrio-cabanas,Barrio Cabañas,,8166667,4.66,2450000,40
+ingreso-para-arrendar/bello/amazonia,barrio,bello/amazonia,Amazonia,,8000000,4.57,2400000,59
+ingreso-para-arrendar/bello/niquia,barrio,bello/niquia,Niquia,,7666667,4.38,2300000,231
+ingreso-para-arrendar/bello/santa-ana,barrio,bello/santa-ana,Santa Ana,,7666667,4.38,2300000,219
+ingreso-para-arrendar/bello/cabanas,barrio,bello/cabanas,Cabañas,,7333333,4.19,2200000,75
+ingreso-para-arrendar/bello/ciudad-niquia,barrio,bello/ciudad-niquia,Ciudad Niquía,,7333333,4.19,2200000,34
+ingreso-para-arrendar/bello/la-madera,barrio,bello/la-madera,La Madera,,7333333,4.19,2200000,31
+ingreso-para-arrendar/bello/madera,barrio,bello/madera,Madera,,7000000,4.00,2100000,44
+ingreso-para-arrendar/bello/la-gabriela,barrio,bello/la-gabriela,La Gabriela,,6333333,3.62,1900000,80
+ingreso-para-arrendar/bello/centro,barrio,bello/centro,Centro,,6333333,3.62,1900000,76
+ingreso-para-arrendar/bello/bellavista,barrio,bello/bellavista,Bellavista,,6333333,3.62,1900000,43
+ingreso-para-arrendar/bello/bucaros,barrio,bello/bucaros,Bucaros,,6166667,3.52,1850000,120
+ingreso-para-arrendar/bello/serramonte,barrio,bello/serramonte,Serramonte,,6166667,3.52,1850000,35
+ingreso-para-arrendar/bello/la-navarra,barrio,bello/la-navarra,La Navarra,,6066667,3.46,1820000,76
+ingreso-para-arrendar/bello/los-bucaros,barrio,bello/los-bucaros,Los Búcaros,,6000000,3.43,1800000,36
+ingreso-para-arrendar/bello/navarra,barrio,bello/navarra,Navarra,,6000000,3.43,1800000,85
+ingreso-para-arrendar/bello/el-trapiche,barrio,bello/el-trapiche,El Trapiche,,5666667,3.24,1700000,33
+ingreso-para-arrendar/bello/san-gabriel,barrio,bello/san-gabriel,San Gabriel,,5666667,3.24,1700000,33

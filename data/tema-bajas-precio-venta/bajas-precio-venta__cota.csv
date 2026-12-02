@@ -1,0 +1,3 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/cota,ciudad,cota,Cota,,0.0326,0.0664,0.0348,460,15
+bajas-precio-venta/cota/casas,ciudad,cota,Cota,casas,0.0344,0.0664,0.0367,436,15

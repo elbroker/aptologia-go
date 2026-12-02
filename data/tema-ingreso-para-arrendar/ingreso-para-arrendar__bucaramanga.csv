@@ -1,0 +1,25 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/bucaramanga,ciudad,bucaramanga,Bucaramanga,,9333333,5.33,2800000,1319
+ingreso-para-arrendar/bucaramanga/apartamentos,ciudad,bucaramanga,Bucaramanga,apartamentos,8666667,4.95,2600000,853
+ingreso-para-arrendar/bucaramanga/apartaestudios,ciudad,bucaramanga,Bucaramanga,apartaestudios,4500000,2.57,1350000,112
+ingreso-para-arrendar/bucaramanga/casas,ciudad,bucaramanga,Bucaramanga,casas,16666667,9.52,5000000,354
+ingreso-para-arrendar/bucaramanga/1-habitacion,ciudad,bucaramanga,Bucaramanga,1-habitacion,5000000,2.86,1500000,58
+ingreso-para-arrendar/bucaramanga/2-habitaciones,ciudad,bucaramanga,Bucaramanga,2-habitaciones,6856667,3.92,2057000,213
+ingreso-para-arrendar/bucaramanga/3-habitaciones,ciudad,bucaramanga,Bucaramanga,3-habitaciones,9600000,5.48,2880000,477
+ingreso-para-arrendar/bucaramanga/estrato-3,ciudad,bucaramanga,Bucaramanga,estrato-3,5333333,3.05,1600000,185
+ingreso-para-arrendar/bucaramanga/estrato-4,ciudad,bucaramanga,Bucaramanga,estrato-4,8666667,4.95,2600000,356
+ingreso-para-arrendar/bucaramanga/estrato-5,ciudad,bucaramanga,Bucaramanga,estrato-5,13108333,7.49,3932500,134
+ingreso-para-arrendar/bucaramanga/estrato-6,ciudad,bucaramanga,Bucaramanga,estrato-6,20000000,11.42,6000000,156
+ingreso-para-arrendar/bucaramanga/lagos-del-cacique,barrio,bucaramanga/lagos-del-cacique,Lagos del Cacique,,30185000,17.24,9055500,24
+ingreso-para-arrendar/bucaramanga/cabecera-del-llano,barrio,bucaramanga/cabecera-del-llano,Cabecera del Llano,,15320000,8.75,4596000,189
+ingreso-para-arrendar/bucaramanga/la-aurora,barrio,bucaramanga/la-aurora,La Aurora,,11671445,6.67,3501434,36
+ingreso-para-arrendar/bucaramanga/sotomayor,barrio,bucaramanga/sotomayor,Sotomayor,,11666667,6.66,3500000,85
+ingreso-para-arrendar/bucaramanga/el-tejar,barrio,bucaramanga/el-tejar,El Tejar,,10833333,6.19,3250000,29
+ingreso-para-arrendar/bucaramanga/mejoras-publicas,barrio,bucaramanga/mejoras-publicas,Mejoras Publicas,,10706667,6.11,3212000,64
+ingreso-para-arrendar/bucaramanga/la-floresta,barrio,bucaramanga/la-floresta,La Floresta,,10560000,6.03,3168000,28
+ingreso-para-arrendar/bucaramanga/san-alonso,barrio,bucaramanga/san-alonso,San Alonso,,10000000,5.71,3000000,59
+ingreso-para-arrendar/bucaramanga/sin-datos,barrio,bucaramanga/sin-datos,Sin Datos,,8333333,4.76,2500000,48
+ingreso-para-arrendar/bucaramanga/provenza,barrio,bucaramanga/provenza,Provenza,,7759833,4.43,2327950,48
+ingreso-para-arrendar/bucaramanga/el-prado,barrio,bucaramanga/el-prado,El Prado,,5833333,3.33,1750000,69
+ingreso-para-arrendar/bucaramanga/san-francisco,barrio,bucaramanga/san-francisco,San Francisco,,5525000,3.16,1657500,66
+ingreso-para-arrendar/bucaramanga/antonia-santos-centro,barrio,bucaramanga/antonia-santos-centro,Antonia Santos Centro,,5216667,2.98,1565000,26

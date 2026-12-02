@@ -1,0 +1,6 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,Floridablanca,El Recreo,2170000,2170000,30500,5270000,6.9,1270000,3240000,60,0,3,85,40,42
+2,Floridablanca,Los Andes,2370000,2370000,32700,5410000,7.3,1350000,3000000,58,0,3,79,39,29
+3,Floridablanca,Mediterrane,2510000,2510000,30400,5500000,6.6,1250000,3500000,53,0,3,88,60,41
+4,Floridablanca,El Bosque,2520000,2520000,32500,5030000,7.8,1410000,2860000,58,1.8,3,88,64,53
+5,Floridablanca,Anillo Vial,2700000,2700000,30700,5440000,6.8,1410000,3000000,64,3.5,3,109,98,66

@@ -1,0 +1,14 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/bello,ciudad,bello,Bello,,0.0476,0.6130,2000000,1900000,2682,1644,1038
+prima-balcon/bello/apartamentos,ciudad,bello,Bello,apartamentos,0.0476,0.6319,2050000,1900000,2475,1564,911
+prima-balcon/bello/2-habitaciones,ciudad,bello,Bello,2-habitaciones,0.0556,0.6266,1850000,1700000,691,433,258
+prima-balcon/bello/3-habitaciones,ciudad,bello,Bello,3-habitaciones,0.0345,0.6589,2200000,2100000,1674,1103,571
+prima-balcon/bello/estrato-3,ciudad,bello,Bello,estrato-3,0.0526,0.7350,1900000,1700000,1147,843,304
+prima-balcon/bello/estrato-4,ciudad,bello,Bello,estrato-4,-0.0099,0.8142,2400000,2400000,786,640,146
+prima-balcon/bello/navarra,barrio,bello/navarra,Navarra,,0.1475,0.7647,1840000,1750000,85,65,20
+prima-balcon/bello/cabanas,barrio,bello/cabanas,Cabañas,,0.1429,0.6000,2300000,1800000,75,45,30
+prima-balcon/bello/la-navarra,barrio,bello/la-navarra,La Navarra,,0.0968,0.7105,1950000,1650000,76,54,22
+prima-balcon/bello/bucaros,barrio,bello/bucaros,Bucaros,,0.0667,0.8250,1880000,1800000,120,99,21
+prima-balcon/bello/santa-ana,barrio,bello/santa-ana,Santa Ana,,0.0337,0.8767,2300000,2250000,219,192,27
+prima-balcon/bello/niquia,barrio,bello/niquia,Niquia,,-0.0417,0.7403,2300000,2050000,231,171,60
+prima-balcon/bello/san-jose-obrero,barrio,bello/san-jose-obrero,San Jose Obrero,,-0.0588,0.6885,3000000,3100000,61,42,19

@@ -1,0 +1,9 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/pereira,ciudad,pereira,Pereira,,0.0052,0.0714,0.0111,9110,47
+bajas-precio-venta/pereira/apartamentos,ciudad,pereira,Pereira,apartamentos,0.0045,0.0571,0.0064,4686,21
+bajas-precio-venta/pereira/casas,ciudad,pereira,Pereira,casas,0.0057,0.0714,0.0152,4068,23
+bajas-precio-venta/pereira/3-habitaciones,ciudad,pereira,Pereira,3-habitaciones,0.0043,0.0411,0.0065,2766,12
+bajas-precio-venta/pereira/estrato-4,ciudad,pereira,Pereira,estrato-4,0.0067,0.0402,0.0140,1502,10
+bajas-precio-venta/pereira/estrato-5,ciudad,pereira,Pereira,estrato-5,0.0076,0.0571,0.0091,2515,19
+bajas-precio-venta/pereira/estrato-6,ciudad,pereira,Pereira,estrato-6,0.0040,0.1056,0.0100,4014,16
+bajas-precio-venta/pereira/cerritos,barrio,pereira/cerritos,Cerritos,,0.0138,0.0800,0.0095,1372,19

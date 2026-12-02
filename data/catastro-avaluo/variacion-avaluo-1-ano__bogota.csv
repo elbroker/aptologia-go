@@ -1,0 +1,929 @@
+lugar,nivel,metrica,segmento,periodo,valor,n,fuente
+Bogotá,municipio,variacion-avaluo-1-ano,,2025-2026,6.73,38534,UAECD
+La Esperanza Sur I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,442.94,8,UAECD
+El Mochuelo Urbano,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,106.46,15,UAECD
+Juan Xxiii,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,93.05,17,UAECD
+Siberia Central,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,90.2,47,UAECD
+San Isidro Rural,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,58.99,5,UAECD
+Ingemar Oriental I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,56.66,7,UAECD
+Estrella del Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,53.15,85,UAECD
+Lucero Alto,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,51.99,84,UAECD
+Brisas del Volador,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,50.24,17,UAECD
+Paramo Urbano,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,46.18,5,UAECD
+Bosque Izquierdo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,44.78,14,UAECD
+Bella Flor,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,38.28,61,UAECD
+El Paraiso,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,38.17,20,UAECD
+Las Acacias,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,37.82,8,UAECD
+Renania Urapanes,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,37.23,18,UAECD
+Las Brisas,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,36.69,9,UAECD
+Sotavento,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,36.18,36,UAECD
+Perdomo Alto,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,35.67,18,UAECD
+Los Alpes Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,35.35,50,UAECD
+Vision de Oriente,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,34.83,31,UAECD
+La Torre,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,34.76,29,UAECD
+Lucero del Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,34.7,94,UAECD
+Arrayanes V,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,33.93,53,UAECD
+Bella Flor Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,33.76,27,UAECD
+El Bosque Sur Oriental Rural III,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,33.65,13,UAECD
+Arabia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,33.61,63,UAECD
+El Guavio,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,33.01,26,UAECD
+Compartir,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,32.12,64,UAECD
+La Pena,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,31.79,13,UAECD
+Naciones Unidas,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,31.4,61,UAECD
+San Pedro Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,30.59,21,UAECD
+La Huerta,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,30.13,6,UAECD
+Los Laches,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,29.67,44,UAECD
+El Mirador de la Estancia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,29.49,14,UAECD
+Cordillera del Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,29.28,38,UAECD
+Carmen del Sol,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,28.83,27,UAECD
+Duitama,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,28.76,5,UAECD
+Villas el Diamante,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,28.53,42,UAECD
+Siberia II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,28.45,5,UAECD
+Serranias,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,28.3,17,UAECD
+Saucedal,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,28.26,10,UAECD
+Quiba Urbano,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,28.02,18,UAECD
+Casa de Teja,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,27.1,40,UAECD
+El Minuto de Maria,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,26.76,40,UAECD
+San Francisco Rural,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,26.66,26,UAECD
+Danubio II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,26.03,21,UAECD
+El Dorado,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,25.63,31,UAECD
+Arborizadora Alta  II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,25.57,50,UAECD
+Gibraltar Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,25.34,84,UAECD
+La Fiscala,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,25.08,22,UAECD
+La Esperanza,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,24.8,12,UAECD
+El Tesoro,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,24.66,43,UAECD
+Las Violetas,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,24.43,9,UAECD
+San Rafael,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,24.19,80,UAECD
+San Antonio Noroccidental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,24.03,45,UAECD
+Alaska,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,24,15,UAECD
+Ramirez,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,23.85,38,UAECD
+Moralba,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,23.71,29,UAECD
+Class,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,23.65,41,UAECD
+San Gabriel,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,23.56,22,UAECD
+Guadalupe,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,23.38,7,UAECD
+Villa Gloria,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,23.33,68,UAECD
+Belen,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,23.28,20,UAECD
+Santa Rita de Suba,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,23.24,86,UAECD
+Benjamin Herrera,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,23.23,15,UAECD
+Colmena I los Pinares,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,23.14,38,UAECD
+Quiba I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,23.09,41,UAECD
+Lourdes,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,23.02,28,UAECD
+Maria Paz,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,23.02,77,UAECD
+Buenavista,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,22.98,71,UAECD
+Llano Grande,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,22.85,33,UAECD
+Cundinamarca,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,22.84,15,UAECD
+La Belleza,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,22.83,26,UAECD
+Danubio,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,22.47,76,UAECD
+Millan,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,22.27,42,UAECD
+Espino I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,22.17,18,UAECD
+El Nevado,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,22.14,12,UAECD
+Villabel,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,22.12,6,UAECD
+Verbenal San Antonio,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,22.11,52,UAECD
+Lago de Suba,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,22.09,54,UAECD
+Ramajal,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,21.99,17,UAECD
+Girardot,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,21.8,32,UAECD
+Quiba,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,21.59,46,UAECD
+La Resurreccion I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,21.5,25,UAECD
+Quinta Ramos,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,20.92,7,UAECD
+Sumapaz,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,20.88,76,UAECD
+Corabastos,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,20.87,6,UAECD
+San Felipe de Usme,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,20.81,58,UAECD
+Ciudad Londres I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,20.64,13,UAECD
+La Cecilia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,20.47,57,UAECD
+Aguas Claras I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,20.39,44,UAECD
+Quindio,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,20.29,20,UAECD
+Altos del Zuque,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,20.25,24,UAECD
+Brisas del Llano,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,20.22,9,UAECD
+Bellavista Lucero Alto,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,20.07,60,UAECD
+El Tuno,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,19.93,14,UAECD
+Las Cruces,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,19.86,45,UAECD
+Los Laureles Sur Oriental I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,19.83,14,UAECD
+El Mochuelo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,19.68,50,UAECD
+Los Olivares,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,19.56,17,UAECD
+Cedritos del Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,19.45,49,UAECD
+Berlin,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,19.31,58,UAECD
+Vergel Occidental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,19.29,84,UAECD
+Horizontes Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,19.24,57,UAECD
+Monte Carlo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,19.24,15,UAECD
+Arrayanes I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,18.98,11,UAECD
+La Pampa,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,18.8,8,UAECD
+El Portal del Divino,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,18.79,36,UAECD
+Catalina,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,18.76,88,UAECD
+Olarte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,18.66,79,UAECD
+Villa de los Alpes,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,18.54,60,UAECD
+Palermo Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,18.47,46,UAECD
+Argelia II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,18.4,32,UAECD
+El Curubo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,18.37,15,UAECD
+La Alameda,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,18.33,46,UAECD
+Centro Usme,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,18.03,7,UAECD
+Alqueria la Fragua,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,17.99,54,UAECD
+Juan Pablo II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,17.92,78,UAECD
+Nueva York,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,17.71,21,UAECD
+Calandaima,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,17.62,73,UAECD
+Hipotecho Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,17.55,78,UAECD
+El Rincon,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,17.53,54,UAECD
+Las Guacamayas IV,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,17.45,57,UAECD
+Sierra Morena,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,17.37,28,UAECD
+Los Tres Reyes I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,17.09,28,UAECD
+Los Almendros,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,17.08,74,UAECD
+Granjas de Santa Sofia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,17.07,51,UAECD
+La Maria,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,16.99,20,UAECD
+Villa Candelaria,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,16.9,21,UAECD
+San Agustin,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,16.83,39,UAECD
+Roma,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,16.8,70,UAECD
+Pastrana,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,16.73,62,UAECD
+Venecia Occidental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,16.56,45,UAECD
+Autopista Muzu,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,16.52,77,UAECD
+El Mirador,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,16.52,60,UAECD
+El Vergel Oriental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,16.46,9,UAECD
+Arborizadora Alta I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,16.44,36,UAECD
+Gustavo Restrepo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,16.43,79,UAECD
+Juan Jose Rondon,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,16.38,80,UAECD
+Campo Hermoso,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,16.24,26,UAECD
+Venecia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,16.22,63,UAECD
+Buenos Aires,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,16.2,39,UAECD
+La Campina,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,16.2,77,UAECD
+Diana Turbay Arrayanes,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,16.19,62,UAECD
+Las Manas,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,16.15,13,UAECD
+Villa Anita,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,16.11,29,UAECD
+El Jazmin,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,15.99,49,UAECD
+Tocaimita Oriental I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,15.85,13,UAECD
+Monteblanco,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,15.84,79,UAECD
+Ismael Perdomo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,15.77,29,UAECD
+Los Arrayanes II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,15.6,33,UAECD
+San Isidro,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,15.55,15,UAECD
+Jimenez de Quesada II Sector,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,15.55,59,UAECD
+Chuniza,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,15.47,82,UAECD
+El Vergel,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,15.43,20,UAECD
+Villa de los Alpes I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,15.42,38,UAECD
+Colombia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,15.36,37,UAECD
+Provivienda Occidental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,15.32,72,UAECD
+Dona Liliana,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,15.23,37,UAECD
+Industrial Centenario,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,15.23,13,UAECD
+Catalina II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,15.21,61,UAECD
+San Jose Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,15.12,55,UAECD
+San Pedro,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,15.11,58,UAECD
+Centro Fontibon,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,15.08,68,UAECD
+Provivienda Oriental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,15.03,76,UAECD
+El Rubi,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,14.96,53,UAECD
+Jacqueline,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,14.89,74,UAECD
+Marruecos,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,14.88,70,UAECD
+El Rocio,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,14.79,80,UAECD
+Lagunitas Urbano,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,14.72,70,UAECD
+Lisboa,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,14.69,84,UAECD
+Baquero,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,14.66,21,UAECD
+Santa Viviana,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,14.64,46,UAECD
+San Luis,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,14.58,42,UAECD
+Altos del Poblado,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,14.48,18,UAECD
+Calvo Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,14.47,20,UAECD
+La Estancia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,14.29,72,UAECD
+Alqueria la Fragua Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,14.19,44,UAECD
+La Cabana,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,14.11,25,UAECD
+El Vervenal,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,14.05,43,UAECD
+El Nuevo Portal II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,14.02,31,UAECD
+Pensilvania,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,14,54,UAECD
+Diana Turbay,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,13.97,88,UAECD
+Galan,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,13.96,55,UAECD
+Abraham Lincoln,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,13.76,43,UAECD
+La Florida Occidental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,13.74,7,UAECD
+Luis Carlos Galan,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,13.63,29,UAECD
+Hospital San Carlos,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,13.62,61,UAECD
+Gualoche,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,13.48,66,UAECD
+Popular Modelo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,13.46,57,UAECD
+Ciudad Kennedy Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,13.36,83,UAECD
+San Rafael,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,13.32,12,UAECD
+Arborizadora Baja,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,13.32,51,UAECD
+Sosiego Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,13.28,47,UAECD
+Nuevo San Andres,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,13.22,26,UAECD
+San Rafael Usme,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,13.2,19,UAECD
+Bolonia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,13.13,44,UAECD
+Charles de Gaulle,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,13.06,6,UAECD
+Alqueria la Fragua II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,13,48,UAECD
+La Cabana,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.94,47,UAECD
+San Bernardo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.85,29,UAECD
+Gran Britalia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.84,62,UAECD
+Tocarema,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.83,48,UAECD
+Paraiso Quiba,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.83,75,UAECD
+Dintalito,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.77,52,UAECD
+Chucua de la Vaca III,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.77,34,UAECD
+Modelo Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.71,14,UAECD
+Tunjuelito,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.68,60,UAECD
+Patio Bonito II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.67,66,UAECD
+El Remanso I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.66,72,UAECD
+Jimenez de Quesada,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.65,29,UAECD
+Santa Cecilia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.65,97,UAECD
+Casa Blanca Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.63,74,UAECD
+Gran Britalia I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.61,89,UAECD
+Juan Xxiii,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.59,23,UAECD
+La Fiscala Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.54,48,UAECD
+Sociego,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.52,25,UAECD
+Centro Usme Urbano,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.41,60,UAECD
+La Pradera,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.4,91,UAECD
+Jorge Uribe Botero,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.38,32,UAECD
+La Independencia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.37,70,UAECD
+Los Soches,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.36,41,UAECD
+Florida Blanca,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.28,80,UAECD
+San Benito,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.24,51,UAECD
+Alcazares,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.19,29,UAECD
+Santa Ana Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.12,28,UAECD
+Canaima,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.12,16,UAECD
+Las Guacamayas II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.08,61,UAECD
+El Pinar,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.07,51,UAECD
+San Felipe,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,12.01,35,UAECD
+El Paraiso,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,11.93,19,UAECD
+El Jardin,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,11.76,46,UAECD
+San Jorge Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,11.72,45,UAECD
+La Perseverancia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,11.71,39,UAECD
+San Pablo Bosa,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,11.64,85,UAECD
+San Vicente Ferrer,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,11.55,86,UAECD
+Patio Bonito,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,11.51,88,UAECD
+Quinta Mutis,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,11.5,14,UAECD
+Salazar Gomez,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,11.44,36,UAECD
+El Penon del Cortijo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,11.44,52,UAECD
+Ciudad de Cali,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,11.43,92,UAECD
+La Granja,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,11.41,45,UAECD
+Vitelma,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,11.36,51,UAECD
+Juan Rey (la Paz),dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,11.36,44,UAECD
+Costa Azul,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,11.35,70,UAECD
+Santa Sofia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,11.34,31,UAECD
+Las Mercedes I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,11.33,13,UAECD
+Narino Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,11.32,22,UAECD
+Autopista Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,11.31,50,UAECD
+Rafael Uribe,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,11.31,13,UAECD
+Mexico,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,11.3,40,UAECD
+San Carlos,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,11.29,40,UAECD
+La Orquidea de Usme,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,11.19,20,UAECD
+Samper Mendoza,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,11.09,21,UAECD
+Sierra Morena II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,11.06,26,UAECD
+Jose Antonio Galan,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,11.01,71,UAECD
+Bavaria,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,11.01,51,UAECD
+Molinos de Oriente,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.98,9,UAECD
+San Antonio,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.95,60,UAECD
+Villa Maria,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.95,55,UAECD
+San Javier,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.93,8,UAECD
+Estacion Central,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.93,27,UAECD
+Fatima,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.89,67,UAECD
+El Carmen,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.88,46,UAECD
+Antonia Santos,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.87,45,UAECD
+Meissen,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.81,29,UAECD
+San Ignacio,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.77,56,UAECD
+Desarrollo Brazuelos,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.77,15,UAECD
+Sabana de Tibabuyes Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.76,29,UAECD
+Las Guacamayas III,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.68,65,UAECD
+Santa Catalina,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.62,54,UAECD
+Tejar,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.61,34,UAECD
+Centro Industrial,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.52,17,UAECD
+Barranquillita,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.51,72,UAECD
+Andalucia II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.5,54,UAECD
+Samore,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.49,61,UAECD
+Primavera II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.49,74,UAECD
+El Ejido,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.46,12,UAECD
+Colon,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.42,50,UAECD
+Primero de Mayo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.4,11,UAECD
+Juan Jose Rondon I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.4,41,UAECD
+Quintas del Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.35,23,UAECD
+Dindalito,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.31,97,UAECD
+La Paz Bosa,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.24,72,UAECD
+Potosi,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.23,93,UAECD
+Gorgonzola,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.23,27,UAECD
+Autopista Muzu Oriental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.2,31,UAECD
+Callejon Santa Barbara,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.16,56,UAECD
+Tabora,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.15,51,UAECD
+La Paz,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.09,81,UAECD
+Barcelona,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,10.05,23,UAECD
+Nueva Gloria,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.99,31,UAECD
+Atenas,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.96,31,UAECD
+Santa Rita Sur Oriental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.96,60,UAECD
+San Carlos de Suba,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.95,33,UAECD
+Velodromo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.94,9,UAECD
+Los Laureles II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.94,55,UAECD
+La Picota Oriental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.92,52,UAECD
+San Eusebio,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.91,62,UAECD
+Boita,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.9,48,UAECD
+El Virrey,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.89,87,UAECD
+La Reforma,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.86,35,UAECD
+San Vicente,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.85,32,UAECD
+La Camelia II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.77,9,UAECD
+Alcala,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.77,41,UAECD
+Marco Fidel Suarez,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.73,53,UAECD
+Yomasa,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.71,32,UAECD
+Santa Ines Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.7,57,UAECD
+Salazar Usme,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.68,8,UAECD
+Primavera Occidental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.62,64,UAECD
+Arboleda Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.61,77,UAECD
+San Martin Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.6,70,UAECD
+Marco Fidel Suarez I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.58,92,UAECD
+Santa Matilde,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.56,29,UAECD
+La Concordia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.53,13,UAECD
+Ciudad Jardin Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.53,74,UAECD
+La Esperanza,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.5,23,UAECD
+Santa Barbara,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.48,31,UAECD
+San Diego-Bosa,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.45,46,UAECD
+Brazuelos Occidental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.44,6,UAECD
+El Refugio,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.4,69,UAECD
+Rincon de Santa Ines,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.33,37,UAECD
+Verona,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.31,82,UAECD
+La Picota,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.28,65,UAECD
+Jerusalen,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.27,65,UAECD
+Suramerica,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.26,16,UAECD
+La Camelia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.23,31,UAECD
+Belen Fontibon,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.22,72,UAECD
+Ronda,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.22,31,UAECD
+La Cita,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.18,26,UAECD
+Molinos del Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.12,74,UAECD
+Granada Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.12,38,UAECD
+Alcazares Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.1,13,UAECD
+Santo Domingo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.09,49,UAECD
+Aures II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.06,72,UAECD
+Campo Verde,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,9.01,18,UAECD
+Patio Bonito III,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,8.97,35,UAECD
+San Francisco,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,8.95,57,UAECD
+Parcela el Porvenir,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,8.95,37,UAECD
+La Esperanza Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,8.9,56,UAECD
+San Francisco,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,8.89,68,UAECD
+Galan,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,8.82,84,UAECD
+Pinos de Lombardia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,8.76,38,UAECD
+Puerto Rico,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,8.74,41,UAECD
+San Luis Altos del Cabo Rural II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,8.7,23,UAECD
+La Gloria Occidental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,8.62,44,UAECD
+Chucua de la Vaca II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,8.42,82,UAECD
+Paramo Urbano I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,8.42,10,UAECD
+Dindalito,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,8.41,40,UAECD
+La Estacion Bosa,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,8.38,49,UAECD
+Villa Alcazar,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,8.36,47,UAECD
+La Resurreccion,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,8.34,58,UAECD
+La Gloria Oriental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,8.26,81,UAECD
+Tuna Baja,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,8.26,59,UAECD
+Escuela de Infanteria,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,8.26,5,UAECD
+La Giralda,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,8.24,36,UAECD
+Villa Maria I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,8.24,35,UAECD
+Campin,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,8.23,17,UAECD
+Bochica,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,8.16,25,UAECD
+La Libertad,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,8.16,29,UAECD
+Los Ejidos,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,8.14,42,UAECD
+Osorio X Urbano,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,8.14,41,UAECD
+El Rincon Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,8.12,51,UAECD
+Voto Nacional,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,8.04,22,UAECD
+Veinte de Julio,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,8.03,60,UAECD
+Bosa,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,8.01,61,UAECD
+El Corzo I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.97,15,UAECD
+Quirigua I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.96,38,UAECD
+Cementerio Jardines Apogeo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.93,48,UAECD
+Rincon de Galicia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.86,42,UAECD
+Las Acacias,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.85,98,UAECD
+Gran Yomasa,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.79,65,UAECD
+Ospina Perez,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.78,58,UAECD
+Lusitania,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.73,19,UAECD
+La Andrea,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.7,83,UAECD
+Ciudad Kennedy,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.69,82,UAECD
+El Dorado Industrial,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.67,12,UAECD
+La Esperanza de Usme,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.63,50,UAECD
+El Carmelo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.62,59,UAECD
+Santa Librada,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.61,80,UAECD
+La Chucua,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.6,56,UAECD
+Interindustrial,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.56,19,UAECD
+La Estanzuela,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.53,51,UAECD
+Rincon Altamar,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.48,46,UAECD
+Valladolid,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.47,72,UAECD
+El Plan,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.44,29,UAECD
+Salitre Suba,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.43,47,UAECD
+Muzu,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.41,20,UAECD
+Sagrado Corazon,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.41,16,UAECD
+Las Delicias,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.37,76,UAECD
+Caracoli,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.31,84,UAECD
+La Cabana Fontibon,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.3,61,UAECD
+Villas del Progreso,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.29,45,UAECD
+Las Ferias Occidental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.27,46,UAECD
+Chucua de la Vaca I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.26,78,UAECD
+El Paraiso Bosa,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.2,27,UAECD
+Juan Rey Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.18,70,UAECD
+Teusaquillo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.17,45,UAECD
+Las Margaritas,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.14,83,UAECD
+Villa Carmenza,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.14,29,UAECD
+San Jose de Usaquen,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.14,24,UAECD
+La Vega San Bernardino,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.13,6,UAECD
+Tintalito,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.1,31,UAECD
+Ciudad Salitre Nor-Oriental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.09,16,UAECD
+Tihuaque,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.05,32,UAECD
+Eduardo Santos,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.02,62,UAECD
+Tibabuyes Occidental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7.02,78,UAECD
+Suba Cerros,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7,61,UAECD
+Ciudad Hunza,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,7,54,UAECD
+San Cristobal Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.98,61,UAECD
+Ciudad Bachue II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.97,31,UAECD
+Las Orquideas,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.92,38,UAECD
+Las Americas,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.89,24,UAECD
+Brasilia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.88,84,UAECD
+San Fernando,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.87,52,UAECD
+Nuevo Muzu,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.84,80,UAECD
+San Bernardino Potreritos,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.84,61,UAECD
+San Blas II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.84,36,UAECD
+Nueva Delhi,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.83,36,UAECD
+Arborizadora Alta,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.83,35,UAECD
+Maria Cristina,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.78,27,UAECD
+Lisboa,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.78,39,UAECD
+Prado Veraniego Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.78,75,UAECD
+Atenas,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.78,12,UAECD
+Suba Urbano,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.72,50,UAECD
+La Aurora,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.71,81,UAECD
+El Satelite,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.71,34,UAECD
+Primavera,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.67,54,UAECD
+El Playon,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.64,59,UAECD
+Casablanca Suba Urbano,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.63,37,UAECD
+Barlovento,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.62,22,UAECD
+La Cabana,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.61,35,UAECD
+Desarrollo Brazuelos I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.57,14,UAECD
+Siete de Agosto,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.54,36,UAECD
+Bellavista,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.54,70,UAECD
+Ciudad Kennedy Occidental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.52,56,UAECD
+La Aurora,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.52,24,UAECD
+Cantagallo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.51,14,UAECD
+Tairona,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.51,10,UAECD
+Las Gaviotas,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.5,17,UAECD
+Tibabuyes II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.5,12,UAECD
+Santa Fe,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.48,62,UAECD
+Quiroga Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.47,36,UAECD
+Las Brisas,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.46,85,UAECD
+Santa Rosa,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.45,38,UAECD
+Ospina Perez Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.43,77,UAECD
+Villa Diana,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.43,60,UAECD
+La Carolina de Suba,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.41,36,UAECD
+Quirigua II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.4,44,UAECD
+La Merced Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.4,21,UAECD
+Sierra Morena,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.39,57,UAECD
+La Pepita,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.36,35,UAECD
+San Jose Sur Oriental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.35,37,UAECD
+Nueva Tibabuyes,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.32,24,UAECD
+Boyaca,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.3,73,UAECD
+El Chircal Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.29,68,UAECD
+Puente Colorado,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.28,16,UAECD
+Escuela de Carabineros,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.28,9,UAECD
+El Rocio Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.27,8,UAECD
+Granada Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.25,50,UAECD
+Aures,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.18,56,UAECD
+La Favorita,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.15,34,UAECD
+Garces Navas,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.14,79,UAECD
+Cedro Salazar,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.12,43,UAECD
+San Pedro,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.07,38,UAECD
+Guiparma,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.07,18,UAECD
+El Gaco,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.07,24,UAECD
+Sierra Morena,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.05,63,UAECD
+Provivienda,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.04,89,UAECD
+Pio Xii,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.04,24,UAECD
+Ciudad Kennedy Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6.02,65,UAECD
+Ciudad Bachue,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,6,62,UAECD
+Barrancas,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.95,54,UAECD
+San Juan Bautista,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.92,32,UAECD
+Julio Florez,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.91,70,UAECD
+San Victorino,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.9,13,UAECD
+Potrerillo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.9,23,UAECD
+El Real,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.89,29,UAECD
+Puerta Al Llano de Usme,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.88,61,UAECD
+La Sabana,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.86,17,UAECD
+Muequeta,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.86,16,UAECD
+Nicolas de Federman,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.83,50,UAECD
+San Bernardino II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.81,21,UAECD
+San Fernando Occidental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.79,54,UAECD
+Nueva Granada Bosa,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.78,43,UAECD
+Montevideo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.77,21,UAECD
+Quesada,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.77,21,UAECD
+San Pablo Jerico,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.76,74,UAECD
+La Coruna,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.73,47,UAECD
+Ciudad Salitre Sur-Oriental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.73,31,UAECD
+La Estrellita I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.73,46,UAECD
+La Granja Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.71,20,UAECD
+San Bernardino I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.69,51,UAECD
+Armenia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.68,18,UAECD
+San Bernardino Xix,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.67,15,UAECD
+La Victoria,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.66,53,UAECD
+El Contador,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.66,37,UAECD
+Candelaria la Nueva,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.66,53,UAECD
+Florencia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.64,52,UAECD
+Sabana de Tibabuyes,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.64,52,UAECD
+Los Laureles,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.59,14,UAECD
+Los Alpes,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.56,49,UAECD
+Murillo Toro,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.52,31,UAECD
+Santa Ines,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.5,13,UAECD
+Brisas Aldea Fontibon,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.47,48,UAECD
+Los Sauces,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.46,52,UAECD
+El Carmen Fontibon,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.45,69,UAECD
+Arborizadora Alta,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.45,46,UAECD
+Cordoba,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.42,34,UAECD
+Las Aguas,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.39,34,UAECD
+San Blas,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.39,31,UAECD
+Centro Administrativo Occ.,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.39,5,UAECD
+Ricaurte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.38,54,UAECD
+Garces Navas Oriental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.38,83,UAECD
+Quinta Paredes,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.38,21,UAECD
+Simon Bolivar,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.37,37,UAECD
+Bosque de Modelia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.36,8,UAECD
+La Magdalena,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.36,25,UAECD
+Las Guacamayas I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.32,78,UAECD
+Claret,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.29,40,UAECD
+Gran Colombiano,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.29,83,UAECD
+Acacias Usaquen,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.25,19,UAECD
+Gran Granada,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.22,18,UAECD
+Engativa Zona Urbana,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.19,74,UAECD
+Puerta de Teja,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.17,29,UAECD
+Concepcion Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.14,19,UAECD
+Las Dos Avenidas,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.11,36,UAECD
+Chapinero Central,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.09,36,UAECD
+Santa Monica,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.08,6,UAECD
+El Vergel,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.07,32,UAECD
+Bello Horizonte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.06,89,UAECD
+El Paraiso,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.05,27,UAECD
+Los Naranjos,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.05,44,UAECD
+Hipotecho Occidental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.02,47,UAECD
+San Gabriel Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.02,35,UAECD
+Arborizadora Alta,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5.02,48,UAECD
+Banco Central,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,5,25,UAECD
+Tibabita I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.95,10,UAECD
+Atlanta,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.94,9,UAECD
+San Martin,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.93,11,UAECD
+Prado Pinzon,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.93,56,UAECD
+Mirandela,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.93,25,UAECD
+Santa Fe Bosa,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.92,93,UAECD
+Santa Cecilia Puente Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.91,31,UAECD
+Cerros de Oriente,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.9,67,UAECD
+Provivienda Occidental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.89,86,UAECD
+Tibabita,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.88,38,UAECD
+Villa Hermosa,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.87,50,UAECD
+Egipto,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.85,13,UAECD
+La Pradera,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.84,29,UAECD
+Caobos Salazar,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.84,39,UAECD
+Ingles,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.79,59,UAECD
+Villas de Granada I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.77,76,UAECD
+La Soledad Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.75,46,UAECD
+La Carolina,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.74,21,UAECD
+Estoril,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.73,49,UAECD
+Santa Bibiana,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.67,49,UAECD
+Las Ferias,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.65,43,UAECD
+El Poa,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.65,58,UAECD
+Bosa Nova el Porvenir,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.64,43,UAECD
+Franco,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.63,23,UAECD
+Polo Club,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.61,55,UAECD
+Monaco,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.61,58,UAECD
+Villa Elisa,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.61,67,UAECD
+Bilbao,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.6,40,UAECD
+Diana Turbay Cultivos,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.58,31,UAECD
+Altos del Zipa,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.57,17,UAECD
+Prado Veraniego Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.54,44,UAECD
+Palo Blanco,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.53,21,UAECD
+Samper,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.53,13,UAECD
+La Asuncion,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.52,44,UAECD
+El Nuevo Portal,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.51,77,UAECD
+Osorio III,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.45,8,UAECD
+Jorge Gaitan Cortes,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.44,69,UAECD
+Tibabuyes,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.44,58,UAECD
+Paris,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.43,55,UAECD
+Timiza,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.39,40,UAECD
+El Refugio I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.39,30,UAECD
+Niza Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.38,39,UAECD
+Timiza C,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.33,52,UAECD
+Las Villas,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.3,27,UAECD
+San Antonio Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.26,14,UAECD
+Santa Lucia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.23,60,UAECD
+Bravo Paez,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.23,22,UAECD
+Lech Walesa,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.22,51,UAECD
+Tundama,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.2,13,UAECD
+Centenario,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.17,35,UAECD
+Los Cedros,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.16,63,UAECD
+El Toberin,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.12,50,UAECD
+Bosque de Pinos,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.1,62,UAECD
+Santa Ines Sur II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.07,28,UAECD
+El Portal del Brasil,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.07,9,UAECD
+El Recuerdo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.06,47,UAECD
+Altos de Chozica,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.06,38,UAECD
+Timiza B,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.05,52,UAECD
+Salitre Occidental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.04,34,UAECD
+Tuna Alta,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.03,30,UAECD
+El Tintal Central,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4.02,23,UAECD
+Charco Urbano,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,4,9,UAECD
+Canodromo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.99,55,UAECD
+San Cristobal Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.97,85,UAECD
+Rincon de Suba,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.97,35,UAECD
+Canaveralejo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.95,44,UAECD
+Las Mercedes,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.93,58,UAECD
+Quiroga I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.93,40,UAECD
+San Luis,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.93,63,UAECD
+San Joaquin,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.92,40,UAECD
+San Diego,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.91,21,UAECD
+El Corzo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.9,68,UAECD
+Puente Aranda,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.89,42,UAECD
+Villa Amalia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.87,76,UAECD
+Granada Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.85,28,UAECD
+Bosa Nova,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.84,21,UAECD
+La Faena,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.8,45,UAECD
+Porvenir,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.77,39,UAECD
+Jorge Eliecer Gaitan,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.77,50,UAECD
+Los Cerezos,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.77,61,UAECD
+Santa Teresita,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.76,34,UAECD
+Libertador,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.73,41,UAECD
+Olaya,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.71,33,UAECD
+San Pedro,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.71,29,UAECD
+Islandia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.7,62,UAECD
+Canada O Guira,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.69,54,UAECD
+Puente Largo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.69,54,UAECD
+Santa Teresa,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.68,16,UAECD
+Ttes de Colombia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.68,49,UAECD
+Santa Librada Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.66,93,UAECD
+La Estrada,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.66,80,UAECD
+Santa Barbara Occidental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.66,83,UAECD
+Eduardo Frey,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.65,29,UAECD
+El Danubio Azul,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.61,34,UAECD
+San Martin,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.6,16,UAECD
+Doce de Octubre,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.58,39,UAECD
+Perdomo Alto,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.57,31,UAECD
+Granjas San Pablo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.54,93,UAECD
+El Rosario,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.54,14,UAECD
+Ciudad Hayuelos,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.52,30,UAECD
+Villa Anny I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.5,15,UAECD
+Lombardia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.48,57,UAECD
+San Bernardino Xviii,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.47,13,UAECD
+Quiroga Central,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.46,55,UAECD
+Bonanza,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.45,80,UAECD
+La Fragua,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.44,51,UAECD
+Ciudad Techo II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.44,21,UAECD
+San Isidro Rural II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.38,14,UAECD
+Seminario,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.37,8,UAECD
+Quiroga,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.36,40,UAECD
+Bellavista Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.31,35,UAECD
+Chapinero Occidental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.31,39,UAECD
+Puerta del Sol,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.31,52,UAECD
+La Esmeralda,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.29,45,UAECD
+La Cabana,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.27,29,UAECD
+La Catedral,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.21,31,UAECD
+Chicala,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.2,16,UAECD
+Chapinero Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.2,27,UAECD
+La Primavera I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.19,28,UAECD
+Rincon de la Valvanera,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.18,11,UAECD
+El Laurel,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.18,25,UAECD
+Campanella,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.17,11,UAECD
+Galicia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.16,22,UAECD
+Villas de Alcala,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.14,76,UAECD
+Batan,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.12,61,UAECD
+Alfonso Lopez,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.09,40,UAECD
+La Comuna,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.08,54,UAECD
+Vereda Suba Naranjos,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.07,17,UAECD
+Usminia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.06,75,UAECD
+Normandia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.06,58,UAECD
+Centro Administrativo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,3.03,26,UAECD
+El Progreso,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.99,47,UAECD
+Las Margaritas,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.95,44,UAECD
+Montebello,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.88,19,UAECD
+Quinta Camacho,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.84,29,UAECD
+San Jose de Bavaria,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.84,33,UAECD
+Almirante Colon,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.8,28,UAECD
+Ciudad Berna,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.78,30,UAECD
+Villa Alsacia II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.77,41,UAECD
+El Chanco I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.77,12,UAECD
+Palermo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.76,45,UAECD
+La Valvanera,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.69,19,UAECD
+Chico Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.68,82,UAECD
+Betania,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.67,36,UAECD
+Santiago Perez,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.64,13,UAECD
+La Marichuela,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.64,80,UAECD
+Britalia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.58,56,UAECD
+Villa del Cerro,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.57,32,UAECD
+El Progreso Usme,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.57,69,UAECD
+Ciudadela el Recreo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.56,43,UAECD
+Porciuncula,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.52,22,UAECD
+Restrepo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.51,65,UAECD
+Villemar,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.51,37,UAECD
+Barrancas Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.49,79,UAECD
+Santa Helena,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.48,12,UAECD
+Gilmar,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.44,32,UAECD
+La Capuchina,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.4,24,UAECD
+Pasadena,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.36,19,UAECD
+La Fraguita,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.33,27,UAECD
+El Minuto de Dios,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.33,63,UAECD
+Sabana del Dorado,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.33,87,UAECD
+El Bosque Central I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.33,14,UAECD
+La Merced,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.3,8,UAECD
+Brasil,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.28,68,UAECD
+Santander Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.27,31,UAECD
+San Antonio Urbano,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.27,31,UAECD
+Bochica II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.26,15,UAECD
+La Paz,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.25,36,UAECD
+Chico Norte III Sector,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.23,41,UAECD
+La Castellana,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.21,47,UAECD
+La Esperanza Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.14,5,UAECD
+Las Flores,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.14,60,UAECD
+Puente Grande,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.13,27,UAECD
+Castilla,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.13,62,UAECD
+Tibabuyes,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.12,77,UAECD
+Barcelona Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.11,35,UAECD
+Antonio Jose de Sucre,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.11,47,UAECD
+El Retazo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.06,76,UAECD
+El Liston,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.06,20,UAECD
+Las Nieves,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.05,35,UAECD
+Los Alamos,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.05,47,UAECD
+Bolivia Oriental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.04,11,UAECD
+Los Libertadores,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.03,61,UAECD
+El Pino,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.02,35,UAECD
+Entrerios,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,2.02,15,UAECD
+Rincon del Chico,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.99,27,UAECD
+La Liberia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.95,17,UAECD
+Remanso Urbano,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.94,12,UAECD
+Paso Ancho,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.92,58,UAECD
+Remanso,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.87,60,UAECD
+El Bosque,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.86,16,UAECD
+San Jose de Fontibon,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.85,80,UAECD
+Cooperativa de Sub-Oficiales,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.82,7,UAECD
+Veracruz,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.79,25,UAECD
+Villa Gladys,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.79,18,UAECD
+Espartillal,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.76,18,UAECD
+Espino,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.76,19,UAECD
+Casa Blanca Suba I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.75,20,UAECD
+El Encanto,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.74,38,UAECD
+Granjas de Techo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.73,6,UAECD
+Ciudadela el Recreo II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.7,33,UAECD
+Ferrocaja Fontibon,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.69,84,UAECD
+San Miguel,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.67,24,UAECD
+Marly,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.63,29,UAECD
+Toscana,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.63,60,UAECD
+La Laguna Fontibon,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.61,22,UAECD
+La Patria,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.56,35,UAECD
+La Alameda,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.55,22,UAECD
+Policarpa,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.5,27,UAECD
+Santa Helenita,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.5,90,UAECD
+Isla del Sol,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.49,66,UAECD
+Escocia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.48,87,UAECD
+Guadual Fontibon,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.48,32,UAECD
+Potosi,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.45,70,UAECD
+El Cerezo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.44,22,UAECD
+Normandia Occidental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.43,65,UAECD
+El Muelle,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.4,83,UAECD
+Bellavista Occidental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.35,51,UAECD
+Jose Maria Carbonel,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.29,86,UAECD
+Gran America,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.29,16,UAECD
+Veraguas,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.28,41,UAECD
+Capellania,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.28,37,UAECD
+Paris Gaitan,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.22,73,UAECD
+Acevedo Tejada,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.21,25,UAECD
+Kasandra,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.19,17,UAECD
+Ciudad Kennedy Central,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.12,80,UAECD
+San Cayetano,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.12,69,UAECD
+Chico Norte II Sector,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1.01,54,UAECD
+Versalles Fontibon,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,1,82,UAECD
+Santa Barbara Central,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.98,68,UAECD
+Villas de Granada,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.97,79,UAECD
+Escocia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.96,86,UAECD
+Quirigua Oriental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.95,29,UAECD
+Once de Noviembre,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.95,21,UAECD
+La Calleja,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.89,33,UAECD
+Bosques de San Jorge,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.85,15,UAECD
+Ciudad Jardin Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.83,76,UAECD
+Las Lomas,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.83,49,UAECD
+La Pradera Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.76,49,UAECD
+El Ensueno,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.75,13,UAECD
+Los Alamos,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.74,74,UAECD
+Florida,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.67,13,UAECD
+San Patricio,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.67,58,UAECD
+Chico Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.65,50,UAECD
+La Gaitana Oriental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.65,23,UAECD
+Bochica,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.63,25,UAECD
+Chapinerito,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.63,16,UAECD
+Ciudadela Colsubsidio,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.61,43,UAECD
+Ortezal,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.6,55,UAECD
+Santa Barbara Oriental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.6,30,UAECD
+Casablanca,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.59,16,UAECD
+Villa Nelly III Sector,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.58,17,UAECD
+Modelia Occidental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.56,75,UAECD
+Emaus,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.53,13,UAECD
+Terminal de Transportes,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.52,10,UAECD
+El Refugio,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.52,30,UAECD
+Vereda Suba Cerros II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.51,8,UAECD
+Metropolis,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.49,11,UAECD
+El Redil,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.49,10,UAECD
+Pablo VI Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.46,16,UAECD
+Nueva Zelandia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.46,46,UAECD
+La Libertad,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.45,54,UAECD
+Autopista Medellin,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.39,63,UAECD
+Molinos Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.39,51,UAECD
+Las Margaritas,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.38,15,UAECD
+Mazuren,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.34,17,UAECD
+Maria Cano,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.32,64,UAECD
+El Chico,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.32,57,UAECD
+Altamira,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.29,73,UAECD
+Cedritos,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.28,26,UAECD
+Restrepo Occidental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.24,71,UAECD
+Centro Engativa II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.14,56,UAECD
+Nuevo Techo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.11,14,UAECD
+Comuneros,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.1,48,UAECD
+Santa Maria,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0.1,46,UAECD
+Club de los Lagartos,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,0,26,UAECD
+Jose Joaquin Vargas,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.03,45,UAECD
+Andes Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.04,18,UAECD
+San Antonio,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.05,70,UAECD
+Villa Anny II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.09,24,UAECD
+Marsella,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.12,84,UAECD
+La Estrellita,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.21,7,UAECD
+Ciudad Bachue I Etapa,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.22,70,UAECD
+Zona Franca,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.23,5,UAECD
+Lago Gaitan,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.37,23,UAECD
+La Trinidad,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.41,24,UAECD
+San Antonio Engativa,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.42,76,UAECD
+Sevilla,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.44,12,UAECD
+Paloquemao,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.51,21,UAECD
+Vereda el Tintal Urbano,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.52,18,UAECD
+Tintala,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.56,23,UAECD
+El Cortijo,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.58,19,UAECD
+La Soledad,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.6,65,UAECD
+Tibabuyes Universal,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.6,37,UAECD
+Comuneros,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.64,45,UAECD
+Portales del Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.65,32,UAECD
+Modelia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.67,46,UAECD
+Country Club,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.67,6,UAECD
+Villa del Mar,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.69,65,UAECD
+Los Molinos,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.69,82,UAECD
+Villa Sagrario,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.81,15,UAECD
+Santander,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.82,14,UAECD
+Serranias I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.87,47,UAECD
+Los Andes,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.9,52,UAECD
+Santa Ana Occidental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.91,34,UAECD
+Antiguo Country,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.92,29,UAECD
+El Remanso,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-0.99,8,UAECD
+San Jose del Prado,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-1.09,69,UAECD
+Usaquen,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-1.11,48,UAECD
+Santa Cecilia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-1.12,64,UAECD
+Niza Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-1.12,53,UAECD
+Tibana,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-1.13,26,UAECD
+Timiza A,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-1.18,44,UAECD
+Rionegro,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-1.22,52,UAECD
+Alqueria,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-1.24,47,UAECD
+Bosque Popular,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-1.28,46,UAECD
+Estrella del Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-1.3,52,UAECD
+El Salitre,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-1.31,29,UAECD
+La Magdalena I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-1.36,13,UAECD
+Madelena,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-1.44,78,UAECD
+Iberia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-1.47,24,UAECD
+Estrella,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-1.5,13,UAECD
+La Macarena,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-1.5,22,UAECD
+El Retiro,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-1.58,19,UAECD
+Cedro Narvaez,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-1.71,11,UAECD
+Niza Suba,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-1.71,47,UAECD
+La Gaitana,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-1.73,71,UAECD
+Galerias,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-1.78,24,UAECD
+Tunal Oriental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-1.8,34,UAECD
+Marandu,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-1.81,74,UAECD
+Granada,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-1.93,20,UAECD
+Caracas,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-1.96,9,UAECD
+Pardo Rubio,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-1.99,25,UAECD
+Remanso Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-2.02,35,UAECD
+Villa del Rio,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-2.15,78,UAECD
+Ingemar,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-2.19,12,UAECD
+Villa Luz,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-2.2,70,UAECD
+San Pedro de los Robles,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-2.24,9,UAECD
+Villa Alsacia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-2.27,9,UAECD
+Sabana Grande,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-2.39,23,UAECD
+Charala,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-2.51,47,UAECD
+Santa Cecilia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-2.54,23,UAECD
+Victoria Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-2.69,30,UAECD
+Sucre,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-2.7,18,UAECD
+Villa del Prado,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-2.7,87,UAECD
+Bosque Calderon,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-2.78,35,UAECD
+Bolivia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-2.79,78,UAECD
+Bolonia I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-2.91,7,UAECD
+La Cabrera,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-3.02,21,UAECD
+Cataluna,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-3.03,9,UAECD
+Bolivia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-3.09,31,UAECD
+La Salle,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-3.12,12,UAECD
+Montes,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-3.16,52,UAECD
+Prado Veraniego,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-3.25,65,UAECD
+Los Angeles,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-3.27,70,UAECD
+La Uribe,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-3.31,13,UAECD
+El Cedro,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-3.5,48,UAECD
+Moravia,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-3.57,11,UAECD
+Los Tres Reyes,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-3.69,40,UAECD
+Bosque de Pinos III,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-3.8,21,UAECD
+Ciudad Kennedy Oriental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-3.82,85,UAECD
+Villa Israel,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-3.9,60,UAECD
+Paulo VI,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-4.01,10,UAECD
+La Serena,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-4.04,52,UAECD
+Alamos,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-4.08,21,UAECD
+Belalcazar,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-4.22,28,UAECD
+Ginebra,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-4.24,12,UAECD
+Bella Suiza,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-4.25,35,UAECD
+Villa Mayor Oriental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-4.27,29,UAECD
+El Nogal,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-4.38,20,UAECD
+La Esperanza Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-4.5,26,UAECD
+El Chanco II,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-4.55,7,UAECD
+Bellavista,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-4.79,30,UAECD
+Santa Ana,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-4.84,35,UAECD
+Campin Occidental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-5.08,23,UAECD
+Villa Mayor,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-5.2,18,UAECD
+Casablanca Suba,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-5.47,7,UAECD
+El Madrigal,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-5.84,48,UAECD
+Provivienda Norte,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-6.1,33,UAECD
+Los Rosales,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-6.39,24,UAECD
+Santa Isabel,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-6.81,46,UAECD
+Mandalay,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-7.99,28,UAECD
+La Estradita,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-8.57,24,UAECD
+Bosque de Pinos I,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-8.89,10,UAECD
+Las Acacias,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-9.2,15,UAECD
+Hipotecho,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-9.34,79,UAECD
+Garces Navas Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-9.56,26,UAECD
+La Riviera,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-10.92,44,UAECD
+Santa Isabel Sur,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-11.35,60,UAECD
+Tocaimita Oriental,dentro de Bogotá,variacion-avaluo-1-ano,,2025-2026,-41.86,7,UAECD

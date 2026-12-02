@@ -1,0 +1,6 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,Envigado,Loma el atravesado,4350000,4350000,51300,,,1900000,5070000,84,1.2,6,69,16,34
+2,Envigado,Alto de Palmas,4400000,4400000,49500,12280000,4.8,2920000,,65,1.5,6,47,29,23
+3,Envigado,San Lucas,4500000,4500000,46700,,,,5500000,63,5.5,6,45,8,37
+4,Envigado,Las Palmas,5680000,5680000,65300,10560000,7.4,3790000,5110000,90,7.2,6,124,67,44
+5,Envigado,El Poblado,6200000,6200000,56700,8910000,7.6,,7180000,85,2.2,6,79,57,40

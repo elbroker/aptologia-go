@@ -1,0 +1,25 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-amoblado/envigado,ciudad,envigado,Envigado,,0.4286,0.0686,6650000,4500000,19032,1305,17727
+prima-amoblado/envigado/apartamentos,ciudad,envigado,Envigado,apartamentos,0.4286,0.0629,6000000,4300000,15208,957,14251
+prima-amoblado/envigado/casas,ciudad,envigado,Envigado,casas,0.5789,0.1026,19000000,10900000,3254,334,2920
+prima-amoblado/envigado/1-habitacion,ciudad,envigado,Envigado,1-habitacion,0.3111,0.1774,6000000,3900000,451,80,371
+prima-amoblado/envigado/2-habitaciones,ciudad,envigado,Envigado,2-habitaciones,0.4464,0.0771,5900000,4200000,5342,412,4930
+prima-amoblado/envigado/3-habitaciones,ciudad,envigado,Envigado,3-habitaciones,0.3750,0.0502,6000000,4500000,8903,447,8456
+prima-amoblado/envigado/estrato-3,ciudad,envigado,Envigado,estrato-3,0.2349,0.0435,4320000,2900000,1402,61,1341
+prima-amoblado/envigado/estrato-4,ciudad,envigado,Envigado,estrato-4,0.2398,0.0605,5200000,3800000,3734,226,3508
+prima-amoblado/envigado/estrato-5,ciudad,envigado,Envigado,estrato-5,0.4141,0.0654,6650000,4700000,8813,576,8237
+prima-amoblado/envigado/estrato-6,ciudad,envigado,Envigado,estrato-6,0.4440,0.1363,12500000,8000000,1966,268,1698
+prima-amoblado/envigado/loma-del-escobero,barrio,envigado/loma-del-escobero,Loma del Escobero,,1.1094,0.0568,12500000,4800000,881,50,831
+prima-amoblado/envigado/loma-del-chocho,barrio,envigado/loma-del-chocho,Loma del Chocho,,0.4943,0.0866,12825000,5500000,531,46,485
+prima-amoblado/envigado/escobero,barrio,envigado/escobero,Escobero,,0.4911,0.0985,11600000,5000000,325,32,293
+prima-amoblado/envigado/alto-de-las-palmas,barrio,envigado/alto-de-las-palmas,Alto de las Palmas,,0.4875,0.1731,18250000,13650000,104,18,86
+prima-amoblado/envigado/las-palmas,barrio,envigado/las-palmas,Las Palmas,,0.4706,0.2404,12250000,10500000,183,44,139
+prima-amoblado/envigado/el-esmeraldal,barrio,envigado/el-esmeraldal,El Esmeraldal,,0.4286,0.0459,5700000,4400000,392,18,374
+prima-amoblado/envigado/el-trianon,barrio,envigado/el-trianon,El Trianon,,0.3286,0.1016,4300000,3500000,187,19,168
+prima-amoblado/envigado/mesa,barrio,envigado/mesa,Mesa,,0.2791,0.0727,7575000,4350000,330,24,306
+prima-amoblado/envigado/zuniga,barrio,envigado/zuniga,Zuñiga,,0.2300,0.0480,6150000,5000000,479,23,456
+prima-amoblado/envigado/loma-benedictinos,barrio,envigado/loma-benedictinos,Loma Benedictinos,,0.2120,0.0647,6275000,5350000,278,18,260
+prima-amoblado/envigado/loma-del-esmeraldal,barrio,envigado/loma-del-esmeraldal,Loma del Esmeraldal,,0.0465,0.0694,6000000,4400000,807,56,751
+prima-amoblado/envigado/cumbres,barrio,envigado/cumbres,Cumbres,,0.0361,0.0588,5900000,4500000,936,55,881
+prima-amoblado/envigado/la-cuenca,barrio,envigado/la-cuenca,La Cuenca,,0.0000,0.1385,3000000,3000000,231,32,199
+prima-amoblado/envigado/loma-de-las-brujas,barrio,envigado/loma-de-las-brujas,Loma de las Brujas,,-0.0163,0.0663,5550000,5500000,814,54,760

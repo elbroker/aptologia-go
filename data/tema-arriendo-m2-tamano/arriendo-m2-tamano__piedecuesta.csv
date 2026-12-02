@@ -1,0 +1,4 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/piedecuesta,ciudad,piedecuesta,Piedecuesta,,-0.3576,19692,186,40 a 60 m²:16247:52|60 a 80 m²:19231:65|80 a 120 m²:29939:38|Más de 120 m²:25291:30
+arriendo-m2-tamano/piedecuesta/apartamentos,ciudad,piedecuesta,Piedecuesta,apartamentos,-0.4978,18519,143,40 a 60 m²:16071:47|60 a 80 m²:17143:61|80 a 120 m²:32001:32
+arriendo-m2-tamano/piedecuesta/3-habitaciones,ciudad,piedecuesta,Piedecuesta,3-habitaciones,-0.5059,18350,100,40 a 60 m²:16148:27|60 a 80 m²:17033:50|80 a 120 m²:32683:21

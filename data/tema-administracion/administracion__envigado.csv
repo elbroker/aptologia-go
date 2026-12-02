@@ -1,0 +1,8 @@
+estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos
+administracion/envigado,ciudad,envigado,Envigado,,690000,0.0783,8400000,267
+administracion/envigado/apartamentos,ciudad,envigado,Envigado,apartamentos,583500,0.0962,5700000,134
+administracion/envigado/casas,ciudad,envigado,Envigado,casas,761000,0.0455,15500000,127
+administracion/envigado/2-habitaciones,ciudad,envigado,Envigado,2-habitaciones,560000,0.1080,5900000,44
+administracion/envigado/3-habitaciones,ciudad,envigado,Envigado,3-habitaciones,590000,0.0929,5700000,81
+administracion/envigado/estrato-5,ciudad,envigado,Envigado,estrato-5,669000,0.0861,7500000,150
+administracion/envigado/estrato-6,ciudad,envigado,Envigado,estrato-6,786700,0.0577,15000000,67

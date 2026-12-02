@@ -1,0 +1,7 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,Pereira,Condina,1750000,1750000,30200,5100000,7.1,1750000,1650000,83,4.5,4,165,493,79
+2,Pereira,El Poblado,2430000,2430000,37500,5330000,8.4,1560000,3570000,65,2.9,4,56,67,45
+3,Pereira,Jardín I,2570000,2570000,37400,5370000,8.4,,,53,0,4,42,123,19
+4,Pereira,30 de Agosto - del Café,2830000,2830000,38100,5610000,8.1,1680000,4000000,57,0,4,54,75,22
+5,Pereira,San José,2840000,2840000,38000,,,1680000,3780000,55,1.9,4,39,14,19
+6,Pereira,Cambulos,2920000,2920000,37700,6200000,7.3,1510000,3880000,58,0,4,47,28,27

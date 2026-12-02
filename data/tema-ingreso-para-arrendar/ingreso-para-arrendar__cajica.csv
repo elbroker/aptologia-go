@@ -1,0 +1,16 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/cajica,ciudad,cajica,Cajicá,,16666667,9.52,5000000,1309
+ingreso-para-arrendar/cajica/apartamentos,ciudad,cajica,Cajicá,apartamentos,7333333,4.19,2200000,558
+ingreso-para-arrendar/cajica/casas,ciudad,cajica,Cajicá,casas,25000000,14.28,7500000,721
+ingreso-para-arrendar/cajica/1-habitacion,ciudad,cajica,Cajicá,1-habitacion,6083333,3.47,1825000,48
+ingreso-para-arrendar/cajica/2-habitaciones,ciudad,cajica,Cajicá,2-habitaciones,6500000,3.71,1950000,301
+ingreso-para-arrendar/cajica/3-habitaciones,ciudad,cajica,Cajicá,3-habitaciones,9000000,5.14,2700000,209
+ingreso-para-arrendar/cajica/estrato-3,ciudad,cajica,Cajicá,estrato-3,5970000,3.41,1791000,127
+ingreso-para-arrendar/cajica/estrato-4,ciudad,cajica,Cajicá,estrato-4,9000000,5.14,2700000,457
+ingreso-para-arrendar/cajica/estrato-5,ciudad,cajica,Cajicá,estrato-5,23333333,13.33,7000000,398
+ingreso-para-arrendar/cajica/estrato-6,ciudad,cajica,Cajicá,estrato-6,38866667,22.20,11660000,142
+ingreso-para-arrendar/cajica/canelon,barrio,cajica/canelon,Canelon,,20666667,11.80,6200000,130
+ingreso-para-arrendar/cajica/chuntame,barrio,cajica/chuntame,Chuntame,,20000000,11.42,6000000,121
+ingreso-para-arrendar/cajica/calahorra,barrio,cajica/calahorra,Calahorra,,12333333,7.04,3700000,198
+ingreso-para-arrendar/cajica/el-misterio,barrio,cajica/el-misterio,El Misterio,,9333333,5.33,2800000,33
+ingreso-para-arrendar/cajica/centro,barrio,cajica/centro,Centro,,8666667,4.95,2600000,63

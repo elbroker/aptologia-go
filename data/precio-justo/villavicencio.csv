@@ -1,0 +1,109 @@
+﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos
+Villavicencio,,apartamento,,3,3241000,3889000,4464000,209
+Villavicencio,,apartamento,,,3077000,3880000,4905000,875
+Villavicencio,,apartamento,,4,3469000,3889000,4911000,57
+Villavicencio,,apartamento,,6,4688000,5461000,6586000,33
+Villavicencio,,casa,,3,2230000,2857000,3505000,231
+Villavicencio,,casa,,,2000000,2661000,3500000,1429
+Villavicencio,,casa,,2,1721000,2155000,2769000,42
+Villavicencio,,casa,,4,2689000,3219000,4097000,102
+Villavicencio,,casa,,1,1806000,2602000,3056000,17
+Villavicencio,,apartamento,,5,5260000,5963000,6472000,32
+Villavicencio,,apartaestudio,,,4000000,5196000,7619000,8
+Villavicencio,Amarilo,apartamento,,,3962000,4500000,4794000,27
+Villavicencio,Amarilo,apartamento,2,,3910000,4237000,4442000,8
+Villavicencio,Amarilo,apartamento,3,,3995000,4556000,4903000,19
+Villavicencio,,apartamento,,2,2786000,3333000,3846000,35
+Villavicencio,Anillo Vial,apartamento,,,3480000,5181000,5838000,12
+Villavicencio,Apiay,casa,,,2756000,3352000,4083000,11
+Villavicencio,,casa,,5,3256000,4118000,4717000,73
+Villavicencio,Balatá,casa,,,3316000,3700000,4688000,10
+Villavicencio,,casa,,6,2848000,3778000,5870000,23
+Villavicencio,Barzal,casa,,,3752000,4244000,4538000,8
+Villavicencio,Buque,apartamento,,,5138000,5946000,6318000,31
+Villavicencio,Buque,apartamento,3,,5144000,5946000,6207000,25
+Villavicencio,Buque,casa,,,3536000,4036000,5271000,40
+Villavicencio,Buque,casa,3,,3552000,3819000,6417000,17
+Villavicencio,Buque,casa,4 o más,,3580000,4214000,4959000,23
+Villavicencio,Caños Negros,apartamento,,,3366000,3622000,4055000,18
+Villavicencio,Caños Negros,apartamento,3,,3441000,3684000,4013000,11
+Villavicencio,Cataluña,apartamento,,,2745000,3617000,4408000,36
+Villavicencio,Cataluña,apartamento,3,,2635000,3356000,3967000,30
+Villavicencio,Cataluña,casa,,,1850000,2226000,2786000,108
+Villavicencio,Cataluña,casa,2,,1556000,1757000,2230000,13
+Villavicencio,Cataluña,casa,3,,1850000,2222000,2623000,55
+Villavicencio,Cataluña,casa,4 o más,,2017000,2389000,3167000,39
+Villavicencio,Catumare,casa,,,1989000,2229000,2847000,39
+Villavicencio,Catumare,casa,3,,1989000,2222000,3066000,27
+Villavicencio,Caudal,apartamento,,,4524000,5598000,6006000,48
+Villavicencio,Caudal,apartamento,2,,4750000,6000000,7627000,13
+Villavicencio,Caudal,apartamento,3,,4524000,5511000,5849000,32
+Villavicencio,Caudal,casa,,,2157000,2744000,3825000,50
+Villavicencio,Caudal,casa,3,,2115000,3724000,4119000,14
+Villavicencio,Caudal,casa,4 o más,,2286000,2690000,3565000,34
+Villavicencio,Caudal Norte Oriental,apartamento,,,4541000,5455000,5815000,12
+Villavicencio,Caudal Norte Oriental,casa,,,2448000,2919000,4226000,10
+Villavicencio,Centro,casa,,,1082000,2011000,2979000,10
+Villavicencio,Centro Norte,casa,,,2083000,2556000,3301000,49
+Villavicencio,Centro Norte,casa,3,,1992000,2500000,2921000,25
+Villavicencio,Centro Norte,casa,4 o más,,2330000,2808000,3942000,20
+Villavicencio,Cr Gratamira,apartamento,,,3601000,3756000,4491000,12
+Villavicencio,Cr Mapire Hd. Rosablanca,apartamento,,,3659000,3752000,3900000,12
+Villavicencio,Cr Okavango,apartamento,,,2364000,2520000,2982000,14
+Villavicencio,Cr Okavango,apartamento,3,,2364000,2520000,2982000,14
+Villavicencio,Doña Luz,casa,,,1863000,2367000,2919000,26
+Villavicencio,Doña Luz,casa,3,,1889000,2222000,2455000,9
+Villavicencio,Doña Luz,casa,4 o más,,1711000,2533000,3400000,17
+Villavicencio,El Buque,apartamento,,,5075000,5972000,7728000,13
+Villavicencio,El Buque,casa,,,3975000,4545000,5740000,10
+Villavicencio,Kirpas,apartamento,,,2232000,2660000,2880000,26
+Villavicencio,Kirpas,apartamento,3,,2188000,2292000,3613000,8
+Villavicencio,Kirpas,apartamento,2,,2340000,2667000,2854000,17
+Villavicencio,Kirpas,casa,,,1722000,1959000,2222000,97
+Villavicencio,Kirpas,casa,2,,1596000,1788000,2140000,16
+Villavicencio,Kirpas,casa,3,,1697000,1952000,2186000,62
+Villavicencio,Kirpas,casa,4 o más,,1947000,2083000,2517000,19
+Villavicencio,Los Centauros,apartamento,,,2849000,3409000,4028000,79
+Villavicencio,Los Centauros,apartamento,2,,3074000,3452000,3718000,23
+Villavicencio,Los Centauros,apartamento,3,,2677000,3333000,4061000,55
+Villavicencio,Los Centauros,casa,,,2133000,2551000,3111000,53
+Villavicencio,Los Centauros,casa,3,,2271000,2500000,3044000,28
+Villavicencio,Los Centauros,casa,4 o más,,2545000,2984000,3125000,17
+Villavicencio,Montecarlo,apartamento,,,1930000,2259000,2490000,14
+Villavicencio,Montecarlo,apartamento,3,,2100000,2372000,2469000,8
+Villavicencio,Montecarlo,casa,,,1746000,2222000,2589000,57
+Villavicencio,Montecarlo,casa,3,,1751000,2257000,2583000,34
+Villavicencio,Montecarlo,casa,4 o más,,2069000,2326000,2792000,14
+Villavicencio,Montecarlo,casa,2,,1600000,1780000,2024000,8
+Villavicencio,Porfia,casa,,,1444000,1722000,2361000,17
+Villavicencio,Porfia,casa,3,,1667000,1852000,2361000,9
+Villavicencio,Rosa Blanca,apartamento,,,3333000,3880000,4630000,69
+Villavicencio,Rosa Blanca,apartamento,3,,3319000,3774000,5035000,46
+Villavicencio,Rosa Blanca,apartamento,2,,3441000,3785000,4335000,22
+Villavicencio,Rosa Blanca,casa,,,2526000,2964000,3847000,22
+Villavicencio,Rosa Blanca,casa,3,,2286000,2856000,3764000,16
+Villavicencio,Rosablanca,apartamento,,,3768000,4113000,5212000,11
+Villavicencio,San Benito,casa,,,1847000,2946000,3553000,19
+Villavicencio,San Benito,casa,4 o más,,1874000,3012000,3633000,12
+Villavicencio,Santa Helena,apartamento,,,2441000,2982000,3617000,28
+Villavicencio,Santa Helena,apartamento,2,,2619000,2981000,3793000,9
+Villavicencio,Santa Helena,apartamento,3,,2368000,2943000,3551000,18
+Villavicencio,Santa Helena,casa,,,1810000,2079000,2662000,90
+Villavicencio,Santa Helena,casa,4 o más,,1956000,2333000,3355000,30
+Villavicencio,Santa Helena,casa,3,,1824000,2014000,2361000,53
+Villavicencio,Santa Rosa,casa,,,2256000,2800000,3917000,10
+Villavicencio,Sector Amarilo,apartamento,,,4375000,4600000,5277000,9
+Villavicencio,Sector Amarilo,apartamento,3,,4142000,4933000,5312000,8
+Villavicencio,Vanguardia,casa,,,2217000,2813000,3746000,8
+Villavicencio,Vía Catama,apartamento,,,3326000,3508000,4018000,12
+Villavicencio,Vía Catama,casa,,,2111000,2832000,3118000,11
+Villavicencio,Villa Julia,apartamento,,,2694000,3285000,3903000,22
+Villavicencio,Villa Julia,apartamento,3,,2580000,2894000,3466000,14
+Villavicencio,Villa Julia,casa,,,2048000,2681000,3580000,69
+Villavicencio,Villa Julia,casa,3,,2028000,2857000,3646000,43
+Villavicencio,Villa Julia,casa,4 o más,,2163000,2879000,3488000,19
+Villavicencio,Vizcaya,apartamento,,,2971000,3269000,4205000,12
+Villavicencio,Vizcaya,apartamento,3,,2985000,3205000,4113000,9
+Villavicencio,Vizcaya,casa,,,2289000,2688000,3267000,112
+Villavicencio,Vizcaya,casa,3,,2263000,2605000,2986000,70
+Villavicencio,Vizcaya,casa,4 o más,,2441000,3000000,3523000,35

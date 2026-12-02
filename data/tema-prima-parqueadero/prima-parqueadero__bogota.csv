@@ -1,0 +1,40 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-parqueadero/bogota,ciudad,bogota,Bogotá,,0.2118,0.7830,5508000,1700000,20760,16255,4505
+prima-parqueadero/bogota/apartamentos,ciudad,bogota,Bogotá,apartamentos,0.2118,0.7969,5400000,1650000,15547,12389,3158
+prima-parqueadero/bogota/apartaestudios,ciudad,bogota,Bogotá,apartaestudios,0.2400,0.5504,2700000,1780000,2529,1392,1137
+prima-parqueadero/bogota/casas,ciudad,bogota,Bogotá,casas,-0.0526,0.9218,11000000,10000000,2684,2474,210
+prima-parqueadero/bogota/1-habitacion,ciudad,bogota,Bogotá,1-habitacion,0.2118,0.6527,3200000,1800000,4097,2674,1423
+prima-parqueadero/bogota/2-habitaciones,ciudad,bogota,Bogotá,2-habitaciones,0.1852,0.7290,4500000,1500000,4963,3618,1345
+prima-parqueadero/bogota/3-habitaciones,ciudad,bogota,Bogotá,3-habitaciones,0.6100,0.9361,8600000,1500000,5305,4966,339
+prima-parqueadero/bogota/estrato-2,ciudad,bogota,Bogotá,estrato-2,0.0556,0.3412,1550000,1130000,425,145,280
+prima-parqueadero/bogota/estrato-3,ciudad,bogota,Bogotá,estrato-3,0.1034,0.4091,2100000,1500000,3437,1406,2031
+prima-parqueadero/bogota/estrato-4,ciudad,bogota,Bogotá,estrato-4,0.1940,0.7059,3100000,1900000,5033,3553,1480
+prima-parqueadero/bogota/estrato-5,ciudad,bogota,Bogotá,estrato-5,0.3731,0.9219,5000000,2440000,3203,2953,250
+prima-parqueadero/bogota/estrato-6,ciudad,bogota,Bogotá,estrato-6,0.2672,0.9725,9610000,3100000,8156,7932,224
+prima-parqueadero/bogota/el-nogal,barrio,bogota/el-nogal,El Nogal,,0.8354,0.9008,10000000,4133000,252,227,25
+prima-parqueadero/bogota/usaquen,barrio,bogota/usaquen,Usaquen,,0.7500,0.7500,8500000,2200000,168,126,42
+prima-parqueadero/bogota/el-redil,barrio,bogota/el-redil,El Redil,,0.5909,0.2662,1700000,1100000,154,41,113
+prima-parqueadero/bogota/montevideo,barrio,bogota/montevideo,Montevideo,,0.5556,0.5094,3400000,1800000,53,27,26
+prima-parqueadero/bogota/pasadena,barrio,bogota/pasadena,Pasadena,,0.4286,0.8467,3820000,2224000,150,127,23
+prima-parqueadero/bogota/chapinero-alto,barrio,bogota/chapinero-alto,Chapinero Alto,,0.3889,0.7789,3500000,2000000,303,236,67
+prima-parqueadero/bogota/barrios-unidos,barrio,bogota/barrios-unidos,Barrios Unidos,,0.3333,0.5495,4500000,1550000,111,61,50
+prima-parqueadero/bogota/chico,barrio,bogota/chico,Chico,,0.2759,0.9440,7500000,3000000,554,523,31
+prima-parqueadero/bogota/la-candelaria,barrio,bogota/la-candelaria,La Candelaria,,0.2459,0.4151,2305000,1850000,53,22,31
+prima-parqueadero/bogota/polo-club,barrio,bogota/polo-club,Polo Club,,0.2400,0.6471,6149500,2150000,68,44,24
+prima-parqueadero/bogota/la-castellana,barrio,bogota/la-castellana,La Castellana,,0.2300,0.7143,6000000,1942500,133,95,38
+prima-parqueadero/bogota/chapinero-central,barrio,bogota/chapinero-central,Chapinero Central,,0.2222,0.3432,2200000,1700000,169,58,111
+prima-parqueadero/bogota/san-jose-de-bavaria,barrio,bogota/san-jose-de-bavaria,San Jose de Bavaria,,0.2222,0.8701,11000000,1800000,231,201,30
+prima-parqueadero/bogota/chapinero,barrio,bogota/chapinero,Chapinero,,0.2118,0.7876,4300000,1930500,499,393,106
+prima-parqueadero/bogota/santa-barbara,barrio,bogota/santa-barbara,Santa Barbara,,0.2000,0.9589,4900000,2600000,584,560,24
+prima-parqueadero/bogota/colina-campestre,barrio,bogota/colina-campestre,Colina Campestre,,0.1989,0.8057,3600000,1800000,211,170,41
+prima-parqueadero/bogota/fontibon,barrio,bogota/fontibon,Fontibon,,0.1852,0.5108,2800000,1400000,186,95,91
+prima-parqueadero/bogota/teusaquillo,barrio,bogota/teusaquillo,Teusaquillo,,0.1667,0.5597,5200000,1900000,134,75,59
+prima-parqueadero/bogota/lagos-de-torca,barrio,bogota/lagos-de-torca,Lagos de Torca,,0.1667,0.5417,2400000,1500000,192,104,88
+prima-parqueadero/bogota/cedritos,barrio,bogota/cedritos,Cedritos,,0.1659,0.9141,2800000,2000000,617,564,53
+prima-parqueadero/bogota/chico-norte,barrio,bogota/chico-norte,Chico Norte,,0.1515,0.9330,5800000,2630000,1074,1002,72
+prima-parqueadero/bogota/ciudad-salitre,barrio,bogota/ciudad-salitre,Ciudad Salitre,,0.1224,0.8140,3840000,2465000,129,105,24
+prima-parqueadero/bogota/la-macarena,barrio,bogota/la-macarena,La Macarena,,0.1136,0.5600,3150000,2300000,75,42,33
+prima-parqueadero/bogota/centro-internacional,barrio,bogota/centro-internacional,Centro Internacional,,0.1111,0.5638,2900000,2125000,188,106,82
+prima-parqueadero/bogota/las-nieves,barrio,bogota/las-nieves,Las Nieves,,0.0873,0.4255,2000000,1750000,141,60,81
+prima-parqueadero/bogota/galerias,barrio,bogota/galerias,Galerias,,-0.0125,0.5510,2370000,1786500,49,27,22
+prima-parqueadero/bogota/modelia,barrio,bogota/modelia,Modelia,,-0.0667,0.5510,3035000,1825000,98,54,44

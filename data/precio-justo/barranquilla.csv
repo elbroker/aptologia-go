@@ -1,0 +1,607 @@
+﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos
+Barranquilla,,apartamento,,,3459000,4459000,5750000,13743
+Barranquilla,,apartamento,,6,3710000,5192000,7093000,1984
+Barranquilla,,casa,,3,1875000,2448000,3346000,634
+Barranquilla,,casa,,,2387000,3364000,4500000,5198
+Barranquilla,,apartaestudio,,3,2857000,3125000,3750000,9
+Barranquilla,,apartaestudio,,,4525000,5581000,6932000,382
+Barranquilla,,apartamento,,3,3333000,3889000,4619000,912
+Barranquilla,,apartamento,,5,3497000,4706000,6164000,1921
+Barranquilla,,apartamento,,4,3593000,4500000,5352000,2138
+Barranquilla,Abajo,casa,,,2165000,3200000,3556000,13
+Barranquilla,Abajo,casa,4 o más,,2165000,2218000,3330000,9
+Barranquilla,,casa,,2,1810000,2353000,3177000,139
+Barranquilla,,casa,,4,2370000,3111000,4020000,952
+Barranquilla,Alameda,apartamento,,,3586000,3961000,4630000,87
+Barranquilla,Alameda,apartamento,2,,3491000,3816000,4110000,46
+Barranquilla,,apartamento,,1,2791000,3593000,3888000,42
+Barranquilla,Alameda,apartamento,3,,3726000,4434000,4956000,40
+Barranquilla,,apartamento,,2,2307000,2687000,3196000,199
+Barranquilla,Alameda del Rio,apartamento,,,3683000,4231000,4845000,448
+Barranquilla,Alameda del Rio,apartamento,2,,3562000,3978000,4599000,238
+Barranquilla,Alameda del Rio,apartamento,3,,3856000,4444000,5000000,208
+Barranquilla,Alboraya,apartamento,,,3419000,3823000,4365000,11
+Barranquilla,Alboraya,casa,,,1537000,2000000,3122000,11
+Barranquilla,Alboraya,casa,4 o más,,1518000,1804000,2708000,10
+Barranquilla,Alfonso Lopez,casa,,,1388000,1800000,1943000,11
+Barranquilla,Altamira,apartaestudio,,,4792000,5792000,6444000,16
+Barranquilla,Altamira,apartaestudio,1,,4792000,5792000,6444000,16
+Barranquilla,,apartaestudio,,5,4740000,5667000,7471000,131
+Barranquilla,Altamira,apartamento,,,4358000,4928000,6086000,72
+Barranquilla,Altamira,apartamento,1,,4736000,5949000,6379000,16
+Barranquilla,Altamira,apartamento,3,,4198000,5000000,6055000,31
+Barranquilla,Altamira,apartamento,2,,4267000,4619000,5096000,24
+Barranquilla,Altamira,casa,,,2429000,3429000,4229000,13
+Barranquilla,Altamira,casa,4 o más,,2429000,3429000,4088000,11
+Barranquilla,,casa,,6,3960000,4890000,6000000,665
+Barranquilla,,casa,,5,3043000,3860000,4844000,708
+Barranquilla,Alto de Riomar,apartamento,,,5408000,6588000,7273000,19
+Barranquilla,Alto de Riomar,apartamento,3,,5960000,6633000,7241000,13
+Barranquilla,,casa,,1,2000000,2647000,4596000,17
+Barranquilla,Alto Prado,apartaestudio,,,4011000,5431000,6712000,31
+Barranquilla,Alto Prado,apartaestudio,1,,4000000,5431000,6667000,29
+Barranquilla,,apartaestudio,,4,4581000,5675000,6619000,68
+Barranquilla,,apartaestudio,,6,5431000,6000000,7031000,53
+Barranquilla,Alto Prado,apartamento,,,3207000,4000000,5556000,1178
+Barranquilla,Alto Prado,apartamento,3,,3111000,3897000,5321000,805
+Barranquilla,Alto Prado,apartamento,2,,3699000,4671000,6548000,170
+Barranquilla,Alto Prado,apartamento,1,,4525000,5500000,7253000,51
+Barranquilla,Alto Prado,apartamento,4 o más,,2917000,3762000,4921000,142
+Barranquilla,Alto Prado,casa,,,2508000,3455000,4806000,143
+Barranquilla,Alto Prado,casa,3,,2607000,3826000,5231000,52
+Barranquilla,Alto Prado,casa,4 o más,,2335000,3306000,4573000,82
+Barranquilla,Altos de Buenavista,apartamento,,,6853000,7317000,7790000,10
+Barranquilla,Altos de los Rosales,apartamento,,,5858000,6058000,6549000,20
+Barranquilla,Altos de los Rosales,apartamento,3,,5983000,6218000,6825000,12
+Barranquilla,Altos de Miramar,apartamento,,,4728000,5163000,5392000,17
+Barranquilla,Altos de Miramar,apartamento,3,,4719000,5107000,5380000,16
+Barranquilla,Altos de Riomar,apartaestudio,,,4504000,5000000,5986000,26
+Barranquilla,Altos de Riomar,apartaestudio,1,,4545000,5000000,5973000,23
+Barranquilla,Altos de Riomar,apartamento,,,3454000,4751000,6339000,1076
+Barranquilla,Altos de Riomar,apartamento,3,,3412000,4750000,6383000,785
+Barranquilla,Altos de Riomar,apartamento,1,,4838000,5958000,6630000,24
+Barranquilla,Altos de Riomar,apartamento,2,,3889000,5366000,6739000,130
+Barranquilla,Altos de Riomar,apartamento,4 o más,,3098000,4341000,5302000,132
+Barranquilla,Altos de Riomar,casa,,,3641000,4375000,5281000,252
+Barranquilla,Altos de Riomar,casa,3,,3761000,4357000,5094000,136
+Barranquilla,Altos de Riomar,casa,4 o más,,3481000,4390000,5771000,112
+Barranquilla,Altos del Limon,apartamento,,,4497000,5872000,7267000,152
+Barranquilla,Altos del Limon,apartamento,2,,4480000,6408000,7447000,27
+Barranquilla,Altos del Limon,apartamento,3,,4246000,5882000,7246000,106
+Barranquilla,Altos del Limon,apartamento,4 o más,,4630000,4856000,6522000,17
+Barranquilla,Altos del Limon,casa,,,4339000,4686000,5306000,54
+Barranquilla,Altos del Limon,casa,3,,4417000,4717000,5259000,35
+Barranquilla,Altos del Limon,casa,4 o más,,3761000,4456000,5537000,19
+Barranquilla,Altos del Parque,apartamento,,,5925000,6944000,7771000,72
+Barranquilla,Altos del Parque,apartamento,3,,6017000,7099000,7746000,55
+Barranquilla,Altos del Parque,apartamento,2,,6532000,7325000,8803000,8
+Barranquilla,Altos del Parque,casa,,,4824000,5556000,6161000,11
+Barranquilla,Altos del Prado,apartaestudio,,,5205000,5892000,7438000,12
+Barranquilla,Altos del Prado,apartaestudio,1,,4938000,5641000,6852000,11
+Barranquilla,Altos del Prado,apartamento,,,3083000,3793000,5037000,500
+Barranquilla,Altos del Prado,apartamento,1,,4445000,5469000,7253000,22
+Barranquilla,Altos del Prado,apartamento,2,,3378000,4239000,5944000,56
+Barranquilla,Altos del Prado,apartamento,4 o más,,2778000,3397000,4680000,68
+Barranquilla,Altos del Prado,apartamento,3,,3061000,3729000,4789000,354
+Barranquilla,Altos del Prado,casa,,,2935000,4099000,5589000,38
+Barranquilla,Altos del Prado,casa,3,,3822000,4083000,5000000,12
+Barranquilla,Altos del Prado,casa,4 o más,,2885000,4318000,6003000,24
+Barranquilla,Altos del Prado (Norte),apartamento,,,3182000,3543000,4615000,13
+Barranquilla,Altos del Prado (Norte),apartamento,3,,3142000,3390000,4495000,11
+Barranquilla,America,apartamento,,,3176000,3961000,4255000,9
+Barranquilla,Andalucia,apartaestudio,,,5244000,5627000,5917000,12
+Barranquilla,Andalucia,apartaestudio,1,,5244000,5627000,5917000,12
+Barranquilla,Andalucia,apartamento,,,3273000,4429000,5289000,157
+Barranquilla,Andalucia,apartamento,2,,3456000,4905000,5369000,48
+Barranquilla,Andalucia,apartamento,3,,3066000,4100000,5128000,89
+Barranquilla,Andalucia,apartamento,1,,5333000,5667000,5833000,9
+Barranquilla,Andalucia,apartamento,4 o más,,3348000,4524000,5087000,11
+Barranquilla,Andalucia,casa,,,2609000,3641000,4466000,36
+Barranquilla,Andalucia,casa,3,,3215000,3615000,4353000,19
+Barranquilla,Andalucia,casa,4 o más,,2974000,3900000,4662000,15
+Barranquilla,Barranquilla,apartamento,,,3711000,4624000,5830000,82
+Barranquilla,Barranquilla,apartamento,3,,3399000,4520000,5267000,58
+Barranquilla,Barranquilla,apartamento,2,,4076000,5586000,6018000,12
+Barranquilla,Barranquilla,apartamento,4 o más,,4143000,5085000,5141000,9
+Barranquilla,Barranquillita,apartamento,,,3431000,3930000,5134000,25
+Barranquilla,Barranquillita,apartamento,3,,3359000,4079000,5155000,13
+Barranquilla,Barranquillita,apartamento,2,,3579000,3930000,4220000,11
+Barranquilla,Barranquillita,casa,,,2236000,3333000,4333000,9
+Barranquilla,Batallon Infanteria,apartamento,,,5132000,9495000,11523000,13
+Barranquilla,Bellavista,apartamento,,,4018000,4737000,5444000,97
+Barranquilla,Bellavista,apartamento,2,,4167000,4909000,5692000,21
+Barranquilla,Bellavista,apartamento,3,,3939000,4686000,5467000,72
+Barranquilla,Bellavista,casa,,,2128000,2564000,3962000,70
+Barranquilla,Bellavista,casa,4 o más,,2183000,2619000,4041000,47
+Barranquilla,Bellavista,casa,3,,1933000,2521000,3263000,23
+Barranquilla,Betania,apartamento,,,4006000,4356000,4659000,84
+Barranquilla,Betania,apartamento,3,,4009000,4353000,4615000,73
+Barranquilla,Betania,casa,,,2190000,2778000,3367000,55
+Barranquilla,Betania,casa,4 o más,,2036000,2726000,3355000,40
+Barranquilla,Betania,casa,3,,2359000,2973000,3318000,15
+Barranquilla,Boston,apartamento,,,3098000,4063000,4794000,171
+Barranquilla,Boston,apartamento,2,,3081000,3857000,4713000,37
+Barranquilla,Boston,apartamento,3,,3236000,4089000,4849000,122
+Barranquilla,Boston,apartamento,4 o más,,2394000,2596000,4324000,11
+Barranquilla,Boston,casa,,,1965000,2303000,3228000,98
+Barranquilla,Boston,casa,4 o más,,1849000,2122000,2692000,66
+Barranquilla,Boston,casa,3,,2837000,3125000,3818000,25
+Barranquilla,Buena Esperanza,casa,,,1747000,2155000,2571000,13
+Barranquilla,Buena Vista,apartamento,,,5744000,6587000,8470000,12
+Barranquilla,Buena Vista,apartamento,3,,5744000,6587000,8470000,12
+Barranquilla,Buenavista,apartamento,,,5841000,6780000,7678000,320
+Barranquilla,Buenavista,apartamento,3,,5867000,6844000,7681000,222
+Barranquilla,Buenavista,apartamento,1,,6013000,6718000,9150000,10
+Barranquilla,Buenavista,apartamento,2,,6081000,6813000,7676000,53
+Barranquilla,Buenavista,apartamento,4 o más,,5507000,6608000,6944000,33
+Barranquilla,Buenavista,casa,,,5006000,5870000,6309000,39
+Barranquilla,Buenavista,casa,3,,5172000,5255000,5919000,17
+Barranquilla,Buenavista,casa,4 o más,,4962000,6111000,7519000,22
+Barranquilla,Campo Alegre,casa,,,2235000,2703000,3412000,13
+Barranquilla,Caribe Verde,apartamento,,,2333000,2708000,3115000,72
+Barranquilla,Caribe Verde,apartamento,3,,2286000,2615000,3033000,53
+Barranquilla,Caribe Verde,apartamento,2,,2647000,2900000,3235000,19
+Barranquilla,Caribe Verde,casa,,,2817000,3191000,3605000,21
+Barranquilla,Caribe Verde,casa,3,,2537000,3113000,3333000,17
+Barranquilla,Castellana,apartamento,,,5625000,5964000,6897000,14
+Barranquilla,Castellana,casa,,,5264000,5405000,6908000,11
+Barranquilla,Cevillar,apartamento,,,3686000,5000000,8240000,31
+Barranquilla,Cevillar,apartamento,3,,3112000,4500000,6004000,19
+Barranquilla,Cevillar,apartamento,2,,5000000,8584000,11450000,9
+Barranquilla,Cevillar,casa,,,2096000,2535000,4699000,41
+Barranquilla,Cevillar,casa,3,,2038000,3248000,4868000,25
+Barranquilla,Cevillar,casa,4 o más,,2098000,2353000,3224000,16
+Barranquilla,Chiquinquira,apartamento,,,2591000,3366000,3788000,32
+Barranquilla,Chiquinquira,apartamento,2,,2534000,3767000,3931000,11
+Barranquilla,Chiquinquira,apartamento,3,,2597000,3366000,3682000,20
+Barranquilla,Chiquinquira,casa,,,1397000,2043000,2605000,34
+Barranquilla,Chiquinquira,casa,4 o más,,1414000,1859000,2457000,20
+Barranquilla,Chiquinquira,casa,3,,1964000,2348000,3056000,11
+Barranquilla,Chiquinquira (Suroccidente),casa,,,1824000,2348000,2625000,9
+Barranquilla,Ciudad de Mallorquin,apartamento,,,4474000,4682000,5018000,21
+Barranquilla,Ciudad de Mallorquin,apartamento,2,,4454000,4671000,5074000,20
+Barranquilla,Ciudad del Rio,apartamento,,,9692000,9742000,10692000,9
+Barranquilla,Ciudad Jardín,apartaestudio,,,4444000,5000000,5400000,33
+Barranquilla,Ciudad Jardín,apartaestudio,1,,4458000,5000000,5385000,31
+Barranquilla,Ciudad Jardín,apartamento,,,3483000,4167000,4922000,475
+Barranquilla,Ciudad Jardín,apartamento,2,,3454000,4072000,5246000,90
+Barranquilla,Ciudad Jardín,apartamento,1,,4512000,5306000,5806000,27
+Barranquilla,Ciudad Jardín,apartamento,3,,3452000,4148000,4848000,312
+Barranquilla,Ciudad Jardín,apartamento,4 o más,,3414000,4040000,4537000,40
+Barranquilla,Ciudad Jardín,casa,,,2500000,3471000,4167000,293
+Barranquilla,Ciudad Jardín,casa,3,,3064000,3956000,4417000,124
+Barranquilla,Ciudad Jardín,casa,4 o más,,2416000,3081000,3821000,158
+Barranquilla,Ciudad Mallorquin,apartamento,,,4610000,4992000,5722000,154
+Barranquilla,Ciudad Mallorquin,apartamento,2,,4478000,4911000,5369000,122
+Barranquilla,Ciudad Mallorquin,apartamento,3,,4980000,5965000,6133000,29
+Barranquilla,Ciudadela 20 de Julio,apartamento,,,2083000,2466000,2961000,15
+Barranquilla,Ciudadela 20 de Julio,apartamento,3,,1865000,2423000,2632000,12
+Barranquilla,Ciudadela 20 de Julio,casa,,,1939000,2357000,3155000,14
+Barranquilla,Ciudadela 20 de Julio,casa,4 o más,,1868000,2075000,2788000,8
+Barranquilla,Colombia,apartamento,,,3021000,3111000,3690000,19
+Barranquilla,Colombia,apartamento,2,,3034000,3231000,3438000,9
+Barranquilla,Colombia,apartamento,3,,2847000,3111000,3836000,9
+Barranquilla,Colombia,casa,,,2337000,2892000,3259000,26
+Barranquilla,Colombia,casa,3,,2458000,3081000,3823000,12
+Barranquilla,Colombia,casa,4 o más,,2286000,2892000,3098000,12
+Barranquilla,Conjunto Residencial Villa Campestre,apartamento,,,4581000,5245000,6303000,92
+Barranquilla,Conjunto Residencial Villa Campestre,apartamento,2,,4195000,4709000,5488000,22
+Barranquilla,Conjunto Residencial Villa Campestre,apartamento,3,,4636000,5303000,6575000,67
+Barranquilla,Conjunto Residencial Villa Campestre,casa,,,4314000,5223000,6710000,58
+Barranquilla,Conjunto Residencial Villa Campestre,casa,3,,4365000,5758000,6500000,29
+Barranquilla,Conjunto Residencial Villa Campestre,casa,4 o más,,3992000,4950000,6780000,29
+Barranquilla,Corregimiento Juan Mina,apartamento,,,3392000,4167000,5228000,15
+Barranquilla,Corregimiento Juan Mina,apartamento,3,,3451000,3776000,4483000,9
+Barranquilla,Cr.la Castellana,apartamento,,,6322000,7075000,7690000,54
+Barranquilla,Cr.la Castellana,apartamento,2,,5813000,6962000,7820000,12
+Barranquilla,Cr.la Castellana,apartamento,3,,6522000,7177000,7692000,37
+Barranquilla,Cr.la Castellana,casa,,,5364000,6061000,7220000,27
+Barranquilla,Cr.la Castellana,casa,3,,5100000,5500000,6132000,17
+Barranquilla,Cr.la Castellana,casa,4 o más,,6152000,7606000,8582000,10
+Barranquilla,Cr. Puerta del Sol,apartamento,,,3535000,4145000,4412000,8
+Barranquilla,Delicias,apartamento,,,2828000,3243000,4135000,37
+Barranquilla,Delicias,apartamento,2,,3151000,3750000,5000000,9
+Barranquilla,Delicias,apartamento,3,,2894000,3272000,3933000,22
+Barranquilla,Delicias,casa,,,2117000,2500000,3500000,23
+Barranquilla,Delicias,casa,3,,2446000,2625000,3774000,11
+Barranquilla,Delicias,casa,4 o más,,2117000,2333000,2824000,11
+Barranquilla,El Carmen,apartamento,,,2831000,4437000,6384000,26
+Barranquilla,El Carmen,apartamento,2,,3100000,5051000,5874000,12
+Barranquilla,El Carmen,apartamento,3,,3194000,5000000,7921000,9
+Barranquilla,El Carmen,casa,,,1918000,2358000,2998000,35
+Barranquilla,El Carmen,casa,3,,2609000,2958000,3211000,12
+Barranquilla,El Carmen,casa,4 o más,,1309000,2000000,2604000,22
+Barranquilla,El Country,apartamento,,,3947000,4342000,6969000,28
+Barranquilla,El Country,apartamento,3,,3682000,4306000,6566000,17
+Barranquilla,El Golf,apartamento,,,3602000,4396000,6162000,414
+Barranquilla,El Golf,apartamento,2,,3471000,3904000,4477000,120
+Barranquilla,El Golf,apartamento,3,,3712000,4824000,6693000,226
+Barranquilla,El Golf,apartamento,1,,9131000,12868000,15628000,8
+Barranquilla,El Golf,apartamento,4 o más,,3272000,5002000,6809000,58
+Barranquilla,El Golf,casa,,,3367000,4289000,6606000,34
+Barranquilla,El Golf,casa,3,,3361000,3700000,6250000,21
+Barranquilla,El Golf,casa,4 o más,,3842000,4890000,6724000,13
+Barranquilla,El Limoncito,apartamento,,,3960000,6164000,7287000,62
+Barranquilla,El Limoncito,apartamento,2,,6053000,7129000,7511000,27
+Barranquilla,El Limoncito,apartamento,3,,3747000,5701000,6985000,32
+Barranquilla,El Limoncito,casa,,,2577000,3101000,3900000,41
+Barranquilla,El Limoncito,casa,4 o más,,2357000,2643000,3125000,13
+Barranquilla,El Limoncito,casa,3,,2854000,3713000,3979000,28
+Barranquilla,El Oasis,apartamento,,,10341000,11154000,11833000,20
+Barranquilla,El Oasis,apartamento,2,,9763000,10731000,11308000,12
+Barranquilla,El Paraiso,apartamento,,,4128000,5112000,5398000,12
+Barranquilla,El Paraiso,apartamento,2,,3806000,5224000,5352000,9
+Barranquilla,El Paraiso,casa,,,2592000,3257000,4059000,8
+Barranquilla,El Poblado,apartaestudio,,,6734000,8333000,8906000,24
+Barranquilla,El Poblado,apartaestudio,1,,6724000,8333000,8969000,22
+Barranquilla,El Poblado,apartamento,,,4179000,5635000,6824000,132
+Barranquilla,El Poblado,apartamento,3,,3540000,4688000,5949000,41
+Barranquilla,El Poblado,apartamento,2,,4652000,5640000,6257000,51
+Barranquilla,El Poblado,apartamento,1,,7097000,7953000,8434000,30
+Barranquilla,El Poblado,apartamento,4 o más,,2595000,2870000,4313000,10
+Barranquilla,El Poblado,casa,,,3013000,3825000,4517000,80
+Barranquilla,El Poblado,casa,3,,3599000,4065000,4588000,24
+Barranquilla,El Poblado,casa,4 o más,,2900000,3472000,4475000,55
+Barranquilla,El Porvenir,apartamento,,,3088000,3636000,4288000,111
+Barranquilla,El Porvenir,apartamento,2,,3568000,4288000,4500000,30
+Barranquilla,El Porvenir,apartamento,3,,2979000,3489000,4002000,72
+Barranquilla,El Porvenir,casa,,,2578000,3291000,4114000,96
+Barranquilla,El Porvenir,casa,4 o más,,2578000,3175000,4167000,72
+Barranquilla,El Porvenir,casa,3,,2865000,3449000,3913000,15
+Barranquilla,El Prado,apartaestudio,,,3151000,3397000,3696000,8
+Barranquilla,El Prado,apartaestudio,1,,3151000,3397000,3696000,8
+Barranquilla,El Prado,apartamento,,,2666000,3261000,3796000,323
+Barranquilla,El Prado,apartamento,2,,3231000,3600000,4167000,61
+Barranquilla,El Prado,apartamento,3,,2611000,3169000,3748000,212
+Barranquilla,El Prado,apartamento,1,,3587000,3642000,4000000,9
+Barranquilla,El Prado,apartamento,4 o más,,2454000,2742000,3356000,39
+Barranquilla,El Prado,casa,,,2279000,3495000,5108000,190
+Barranquilla,El Prado,casa,3,,2400000,3241000,4941000,53
+Barranquilla,El Prado,casa,4 o más,,2272000,3362000,4904000,111
+Barranquilla,El Prado,casa,0,,2680000,4973000,9417000,10
+Barranquilla,El Pueblo,apartamento,,,2595000,3350000,3890000,12
+Barranquilla,El Pueblo,apartamento,2,,3083000,3415000,3879000,9
+Barranquilla,El Recreo,apartamento,,,3292000,3750000,4159000,168
+Barranquilla,El Recreo,apartamento,2,,3385000,3820000,4168000,48
+Barranquilla,El Recreo,apartamento,3,,3292000,3719000,4188000,112
+Barranquilla,El Recreo,apartamento,4 o más,,2255000,2559000,3726000,8
+Barranquilla,El Recreo,casa,,,2030000,2645000,3484000,106
+Barranquilla,El Recreo,casa,3,,1920000,2949000,3664000,31
+Barranquilla,El Recreo,casa,4 o más,,2037000,2439000,3395000,69
+Barranquilla,El Rosario,apartamento,,,4090000,4815000,5392000,19
+Barranquilla,El Rosario,apartamento,3,,4531000,4817000,5432000,13
+Barranquilla,El Silencio,apartamento,,,2763000,3398000,4414000,39
+Barranquilla,El Silencio,apartamento,3,,2788000,3572000,4634000,24
+Barranquilla,El Silencio,apartamento,2,,2821000,3306000,4349000,12
+Barranquilla,El Silencio,casa,,,2333000,3159000,3685000,32
+Barranquilla,El Silencio,casa,3,,2224000,2975000,3406000,14
+Barranquilla,El Silencio,casa,4 o más,,2600000,3369000,4009000,18
+Barranquilla,El Tabor,apartaestudio,,,4083000,5462000,6590000,8
+Barranquilla,El Tabor,apartaestudio,1,,4083000,5462000,6590000,8
+Barranquilla,El Tabor,apartamento,,,3233000,3818000,4667000,201
+Barranquilla,El Tabor,apartamento,3,,3158000,3684000,4286000,125
+Barranquilla,El Tabor,apartamento,2,,4125000,4767000,5066000,39
+Barranquilla,El Tabor,apartamento,1,,4681000,5405000,6000000,8
+Barranquilla,El Tabor,apartamento,4 o más,,3250000,3552000,3704000,25
+Barranquilla,El Tabor,casa,,,2686000,3305000,4031000,142
+Barranquilla,El Tabor,casa,4 o más,,2774000,3283000,4037000,82
+Barranquilla,El Tabor,casa,3,,2667000,3429000,3985000,57
+Barranquilla,Gran Malecón del Rio,apartamento,,,10846000,11397000,11923000,8
+Barranquilla,Granadillo,apartamento,,,3561000,4191000,4654000,131
+Barranquilla,Granadillo,apartamento,1,,4466000,4896000,5194000,10
+Barranquilla,Granadillo,apartamento,2,,3677000,4204000,4516000,42
+Barranquilla,Granadillo,apartamento,3,,3471000,4049000,4506000,74
+Barranquilla,Granadillo,casa,,,2583000,3714000,4441000,46
+Barranquilla,Granadillo,casa,3,,2833000,3696000,4542000,11
+Barranquilla,Granadillo,casa,4 o más,,2560000,3714000,4427000,32
+Barranquilla,La Campiña,apartamento,,,4135000,4649000,5168000,109
+Barranquilla,La Campiña,apartamento,1,,4385000,4954000,6425000,10
+Barranquilla,La Campiña,apartamento,2,,4227000,4708000,5146000,46
+Barranquilla,La Campiña,apartamento,3,,3911000,4559000,5203000,47
+Barranquilla,La Campiña,casa,,,2506000,3084000,4440000,47
+Barranquilla,La Campiña,casa,4 o más,,2303000,2844000,3734000,36
+Barranquilla,La Campiña,casa,3,,3288000,4570000,5802000,10
+Barranquilla,La Castellana,apartamento,,,6187000,6859000,7527000,90
+Barranquilla,La Castellana,apartamento,2,,5750000,6186000,7077000,25
+Barranquilla,La Castellana,apartamento,3,,6495000,7012000,7739000,58
+Barranquilla,La Castellana,casa,,,5209000,6090000,7416000,58
+Barranquilla,La Castellana,casa,3,,4875000,5437000,6414000,34
+Barranquilla,La Castellana,casa,4 o más,,6311000,7093000,8015000,24
+Barranquilla,La Ceiba,casa,,,1500000,1634000,2033000,10
+Barranquilla,La Concepcion,apartamento,,,3645000,3953000,4488000,112
+Barranquilla,La Concepcion,apartamento,3,,3513000,3829000,4085000,59
+Barranquilla,La Concepcion,apartamento,2,,3888000,4173000,4646000,43
+Barranquilla,La Concepcion,apartamento,4 o más,,3188000,3559000,3889000,9
+Barranquilla,La Concepcion,casa,,,2228000,2960000,3741000,62
+Barranquilla,La Concepcion,casa,3,,2245000,2892000,3472000,24
+Barranquilla,La Concepcion,casa,4 o más,,2202000,2984000,3938000,34
+Barranquilla,La Cumbre,apartamento,,,2662000,3512000,4918000,62
+Barranquilla,La Cumbre,apartamento,3,,2556000,3316000,4563000,35
+Barranquilla,La Cumbre,apartamento,2,,2616000,3846000,4945000,13
+Barranquilla,La Cumbre,casa,,,2518000,3151000,3719000,107
+Barranquilla,La Cumbre,casa,4 o más,,2429000,2888000,3453000,73
+Barranquilla,La Cumbre,casa,3,,3035000,3676000,4342000,31
+Barranquilla,La Floresta,apartamento,,,3119000,3458000,3729000,13
+Barranquilla,La Floresta,apartamento,3,,3062000,3451000,3515000,10
+Barranquilla,La Floresta,casa,,,2946000,3778000,4374000,11
+Barranquilla,La Magdalena,casa,,,1709000,2394000,3147000,14
+Barranquilla,La Magdalena,casa,3,,1794000,2336000,2773000,8
+Barranquilla,La Paz,apartamento,,,6212000,7064000,7583000,14
+Barranquilla,La Paz,apartamento,3,,6389000,7064000,7539000,10
+Barranquilla,La Playa,casa,,,2098000,2433000,2885000,8
+Barranquilla,La Pradera,apartamento,,,3433000,4173000,5910000,14
+Barranquilla,La Pradera,apartamento,2,,3458000,4135000,5941000,11
+Barranquilla,La Pradera,casa,,,1481000,1726000,2000000,9
+Barranquilla,La Union,apartamento,,,2317000,2430000,2703000,12
+Barranquilla,La Union,apartamento,3,,2232000,2378000,2487000,8
+Barranquilla,La Union,casa,,,1554000,2444000,2893000,27
+Barranquilla,La Union,casa,4 o más,,1587000,2501000,3210000,18
+Barranquilla,La Union,casa,3,,1500000,2409000,2736000,9
+Barranquilla,La Victoria,apartamento,,,2600000,3255000,3767000,17
+Barranquilla,La Victoria,casa,,,1750000,2044000,2340000,36
+Barranquilla,La Victoria,casa,4 o más,,1962000,2124000,2475000,28
+Barranquilla,La Victoria,casa,3,,1588000,1826000,2075000,8
+Barranquilla,Lago Alto,apartamento,,,4025000,5460000,7242000,82
+Barranquilla,Lago Alto,apartamento,2,,6627000,7051000,7286000,21
+Barranquilla,Lago Alto,apartamento,3,,3900000,4921000,7253000,51
+Barranquilla,Lago Alto,apartamento,4 o más,,3284000,3850000,4579000,9
+Barranquilla,Las Delicias,apartamento,,,3001000,3667000,4645000,83
+Barranquilla,Las Delicias,apartamento,3,,3015000,3681000,4642000,64
+Barranquilla,Las Delicias,apartamento,2,,2912000,3142000,4706000,14
+Barranquilla,Las Delicias,casa,,,2176000,2815000,3333000,56
+Barranquilla,Las Delicias,casa,3,,2896000,3333000,3982000,19
+Barranquilla,Las Delicias,casa,4 o más,,1933000,2414000,2882000,35
+Barranquilla,Las Estrellas,apartamento,,,2078000,2307000,2354000,13
+Barranquilla,Las Estrellas,apartamento,3,,2078000,2247000,2319000,8
+Barranquilla,Las Granjas,apartamento,,,2793000,3070000,3275000,38
+Barranquilla,Las Granjas,apartamento,2,,2781000,2993000,3132000,16
+Barranquilla,Las Granjas,apartamento,3,,2818000,3244000,3353000,22
+Barranquilla,Las Malvinas,apartamento,,,2817000,4336000,4688000,12
+Barranquilla,Las Malvinas,apartamento,3,,4042000,4505000,4688000,10
+Barranquilla,Las Mercedes,apartamento,,,3639000,4715000,4804000,13
+Barranquilla,Las Mercedes,casa,,,2557000,2931000,3375000,26
+Barranquilla,Las Mercedes,casa,3,,2534000,3011000,3515000,8
+Barranquilla,Las Mercedes,casa,4 o más,,2557000,2889000,3346000,18
+Barranquilla,Las Nieves,casa,,,1135000,1333000,1991000,9
+Barranquilla,Las Palmas,apartamento,,,2685000,3710000,4159000,14
+Barranquilla,Las Palmas,apartamento,3,,3077000,3710000,4114000,12
+Barranquilla,Las Palmas,casa,,,1993000,2444000,2978000,19
+Barranquilla,Las Palmas,casa,3,,2188000,2444000,2978000,11
+Barranquilla,Las Tres Avemarias,apartamento,,,3802000,5186000,6302000,34
+Barranquilla,Las Tres Avemarias,apartamento,3,,3636000,4316000,6320000,17
+Barranquilla,Las Tres Avemarias,apartamento,2,,4501000,5241000,5870000,10
+Barranquilla,Localidad Norte Centro Histórico,apartamento,,,3463000,4209000,4948000,250
+Barranquilla,Localidad Norte Centro Histórico,apartamento,2,,3789000,4552000,5000000,49
+Barranquilla,Localidad Norte Centro Histórico,apartamento,3,,3411000,4203000,4860000,184
+Barranquilla,Localidad Norte Centro Histórico,apartamento,4 o más,,2590000,3583000,4789000,11
+Barranquilla,Localidad Norte Centro Histórico,casa,,,2269000,2978000,4345000,80
+Barranquilla,Localidad Norte Centro Histórico,casa,3,,2432000,3000000,4470000,31
+Barranquilla,Localidad Norte Centro Histórico,casa,4 o más,,2250000,2932000,3826000,44
+Barranquilla,Localidad Sur Occidente,casa,,,2777000,3022000,3750000,8
+Barranquilla,Localidad Sur Oriente,apartamento,,,2404000,2915000,3769000,18
+Barranquilla,Localidad Sur Oriente,apartamento,3,,2273000,3646000,3800000,9
+Barranquilla,Localidad Sur Oriente,casa,,,1865000,2000000,2686000,23
+Barranquilla,Localidad Sur Oriente,casa,4 o más,,1763000,1995000,3089000,16
+Barranquilla,Los Alpes,apartamento,,,3590000,4180000,4720000,125
+Barranquilla,Los Alpes,apartamento,3,,3248000,4131000,4554000,76
+Barranquilla,Los Alpes,apartamento,2,,3868000,4286000,4764000,35
+Barranquilla,Los Alpes,apartamento,4 o más,,3848000,4412000,4729000,8
+Barranquilla,Los Alpes,casa,,,2459000,3356000,4058000,113
+Barranquilla,Los Alpes,casa,3,,3267000,3611000,4287000,47
+Barranquilla,Los Alpes,casa,4 o más,,2258000,2733000,3698000,60
+Barranquilla,Los Altos del Prado,apartamento,,,3360000,3810000,5720000,23
+Barranquilla,Los Altos del Prado,apartamento,3,,2870000,3400000,3754000,10
+Barranquilla,Los Andes,apartamento,,,2640000,3121000,3675000,44
+Barranquilla,Los Andes,apartamento,3,,2935000,3166000,3805000,38
+Barranquilla,Los Andes,casa,,,1748000,2171000,3099000,55
+Barranquilla,Los Andes,casa,3,,1886000,2274000,3152000,15
+Barranquilla,Los Andes,casa,4 o más,,1720000,2109000,2999000,34
+Barranquilla,Los Angeles,apartamento,,,2391000,3224000,4357000,47
+Barranquilla,Los Angeles,apartamento,3,,2300000,2797000,4070000,31
+Barranquilla,Los Angeles,apartamento,2,,2791000,3921000,4524000,16
+Barranquilla,Los Angeles,casa,,,2154000,2807000,3298000,14
+Barranquilla,Los Angeles,casa,3,,1775000,2745000,3298000,10
+Barranquilla,Los Jobos,casa,,,2455000,2587000,4285000,16
+Barranquilla,Los Jobos,casa,3,,2443000,2587000,4285000,8
+Barranquilla,Los Jobos,casa,4 o más,,2455000,2570000,3964000,8
+Barranquilla,Los Nogales,apartamento,,,2942000,3599000,4690000,18
+Barranquilla,Los Nogales,apartamento,3,,2962000,4000000,4555000,11
+Barranquilla,Los Nogales,casa,,,2342000,3042000,3571000,63
+Barranquilla,Los Nogales,casa,3,,2703000,3135000,4057000,20
+Barranquilla,Los Nogales,casa,4 o más,,2286000,2853000,3224000,42
+Barranquilla,Los Pinos,casa,,,1679000,2120000,3287000,11
+Barranquilla,Los Pinos,casa,4 o más,,1429000,2023000,2960000,9
+Barranquilla,Lucero,apartamento,,,2755000,3218000,3460000,22
+Barranquilla,Lucero,apartamento,3,,2916000,3235000,3513000,15
+Barranquilla,Lucero,casa,,,1671000,2187000,2515000,23
+Barranquilla,Lucero,casa,3,,1538000,2458000,2693000,12
+Barranquilla,Lucero,casa,4 o más,,1711000,1931000,2077000,8
+Barranquilla,Mallorquin,apartamento,,,4829000,4980000,5111000,11
+Barranquilla,Mallorquin,apartamento,2,,4827000,4955000,5116000,10
+Barranquilla,Mercedes Norte,apartamento,,,3256000,4583000,5414000,9
+Barranquilla,Mercedes Norte,casa,,,2029000,2247000,2670000,10
+Barranquilla,Miramar,apartamento,,,3793000,4672000,5322000,435
+Barranquilla,Miramar,apartamento,2,,4583000,5000000,5545000,69
+Barranquilla,Miramar,apartamento,3,,3773000,4587000,5274000,343
+Barranquilla,Miramar,apartamento,4 o más,,3214000,3632000,4419000,21
+Barranquilla,Miramar,casa,,,3645000,4073000,4421000,20
+Barranquilla,Miramar,casa,3,,3976000,4186000,4540000,14
+Barranquilla,Modelo,apartamento,,,3659000,4347000,4578000,16
+Barranquilla,Modelo,apartamento,3,,3732000,4347000,4528000,14
+Barranquilla,Modelo,casa,,,1980000,2202000,3010000,36
+Barranquilla,Modelo,casa,4 o más,,1931000,2125000,2687000,23
+Barranquilla,Modelo,casa,3,,2217000,2571000,3346000,13
+Barranquilla,Montes,apartamento,,,2158000,2857000,2946000,13
+Barranquilla,Montes,casa,,,1500000,1817000,2222000,17
+Barranquilla,Montes,casa,4 o más,,1637000,2202000,2299000,11
+Barranquilla,Norte,apartamento,,,4654000,5897000,6328000,11
+Barranquilla,Norte,apartamento,3,,5198000,6174000,6575000,8
+Barranquilla,Nueva Granada,apartamento,,,2268000,2536000,3120000,10
+Barranquilla,Nueva Granada,apartamento,3,,2305000,2704000,3349000,8
+Barranquilla,Nueva Granada,casa,,,1865000,2408000,3012000,16
+Barranquilla,Nueva Granada,casa,4 o más,,1875000,2783000,3048000,9
+Barranquilla,Nuevo Horizonte,apartaestudio,,,5174000,5814000,6953000,19
+Barranquilla,Nuevo Horizonte,apartaestudio,1,,5174000,5814000,6953000,19
+Barranquilla,Nuevo Horizonte,apartamento,,,3682000,4237000,4735000,158
+Barranquilla,Nuevo Horizonte,apartamento,2,,3966000,4390000,5156000,45
+Barranquilla,Nuevo Horizonte,apartamento,1,,4671000,5854000,6686000,15
+Barranquilla,Nuevo Horizonte,apartamento,3,,3529000,4049000,4484000,97
+Barranquilla,Nuevo Horizonte,casa,,,2635000,3208000,3887000,80
+Barranquilla,Nuevo Horizonte,casa,3,,2804000,3404000,4025000,30
+Barranquilla,Nuevo Horizonte,casa,4 o más,,2551000,3111000,3691000,48
+Barranquilla,Olaya,apartamento,,,2992000,3480000,3678000,18
+Barranquilla,Olaya,apartamento,3,,2878000,3291000,3555000,12
+Barranquilla,Olaya,casa,,,2234000,2972000,3371000,36
+Barranquilla,Olaya,casa,3,,2783000,3223000,4433000,11
+Barranquilla,Olaya,casa,4 o más,,2073000,2882000,3164000,23
+Barranquilla,Olaya Herrera,apartamento,,,3053000,3514000,3901000,29
+Barranquilla,Olaya Herrera,apartamento,2,,3201000,3611000,3814000,11
+Barranquilla,Olaya Herrera,apartamento,3,,2819000,3371000,3864000,12
+Barranquilla,Olaya Herrera,casa,,,2104000,2500000,3235000,61
+Barranquilla,Olaya Herrera,casa,3,,2769000,3224000,3605000,15
+Barranquilla,Olaya Herrera,casa,4 o más,,1981000,2273000,3085000,43
+Barranquilla,Paraiso,apartaestudio,,,5488000,6178000,10339000,10
+Barranquilla,Paraiso,apartamento,,,3947000,4706000,5428000,283
+Barranquilla,Paraiso,apartamento,2,,4206000,4731000,5357000,112
+Barranquilla,Paraiso,apartamento,3,,3619000,4687000,5513000,148
+Barranquilla,Paraiso,apartamento,4 o más,,2715000,3012000,4616000,16
+Barranquilla,Paraiso,casa,,,2375000,2951000,4009000,171
+Barranquilla,Paraiso,casa,4 o más,,2359000,2867000,3733000,91
+Barranquilla,Paraiso,casa,3,,2391000,3023000,4551000,76
+Barranquilla,Portal de Genovés,apartaestudio,,,6702000,7358000,8245000,11
+Barranquilla,Portal de Genovés,apartaestudio,1,,6702000,7358000,8245000,11
+Barranquilla,Portal de Genovés,apartamento,,,6028000,6556000,7223000,88
+Barranquilla,Portal de Genovés,apartamento,2,,6223000,6947000,7242000,25
+Barranquilla,Portal de Genovés,apartamento,1,,6081000,6234000,6635000,9
+Barranquilla,Portal de Genovés,apartamento,3,,5963000,6513000,7185000,48
+Barranquilla,Portal de Genovez,apartamento,,,5367000,6186000,6355000,13
+Barranquilla,Portal del Genoves,apartamento,,,5401000,5981000,6347000,15
+Barranquilla,Portal del Genoves,apartamento,3,,5504000,5981000,6355000,13
+Barranquilla,Portal Genoves,apartamento,,,5443000,6108000,6638000,8
+Barranquilla,Porvenir,apartamento,,,3104000,3615000,4008000,38
+Barranquilla,Porvenir,apartamento,2,,3333000,3551000,4091000,9
+Barranquilla,Porvenir,apartamento,3,,3082000,3577000,3870000,26
+Barranquilla,Porvenir,casa,,,2892000,3462000,3816000,22
+Barranquilla,Porvenir,casa,4 o más,,2865000,3212000,3722000,16
+Barranquilla,Prado,apartamento,,,2632000,3333000,4439000,11
+Barranquilla,Prado,apartamento,3,,2407000,3083000,3629000,9
+Barranquilla,Puerta Dorada,apartamento,,,2935000,3260000,3940000,90
+Barranquilla,Puerta Dorada,apartamento,2,,3000000,3540000,4222000,43
+Barranquilla,Puerta Dorada,apartamento,3,,2877000,3152000,3405000,44
+Barranquilla,Puerto Colombia,apartamento,,,5983000,7203000,7708000,9
+Barranquilla,Recreo,apartamento,,,3200000,3448000,3970000,8
+Barranquilla,Recreo Norte,apartamento,,,3004000,3375000,3657000,23
+Barranquilla,Recreo Norte,apartamento,3,,3375000,3488000,3665000,13
+Barranquilla,Recreo Norte,casa,,,1969000,2292000,3407000,22
+Barranquilla,Recreo Norte,casa,4 o más,,2074000,2206000,2752000,14
+Barranquilla,Recreo Norte,casa,3,,1693000,3236000,3829000,8
+Barranquilla,Rio Alto,apartamento,,,6111000,6870000,7436000,194
+Barranquilla,Rio Alto,apartamento,2,,6535000,7011000,7422000,70
+Barranquilla,Rio Alto,apartamento,3,,5975000,6684000,7436000,118
+Barranquilla,Riomar,apartaestudio,,,5237000,6268000,7660000,20
+Barranquilla,Riomar,apartaestudio,1,,5496000,6310000,7660000,16
+Barranquilla,Riomar,apartamento,,,3583000,5114000,6701000,805
+Barranquilla,Riomar,apartamento,2,,4395000,5753000,7042000,162
+Barranquilla,Riomar,apartamento,1,,5532000,6750000,8582000,27
+Barranquilla,Riomar,apartamento,3,,3444000,4958000,6524000,549
+Barranquilla,Riomar,apartamento,4 o más,,3296000,4511000,5442000,62
+Barranquilla,Riomar,casa,,,3443000,4505000,5556000,160
+Barranquilla,Riomar,casa,3,,3685000,4745000,5825000,83
+Barranquilla,Riomar,casa,4 o más,,3239000,4178000,5092000,75
+Barranquilla,Rosario,apartamento,,,3732000,4815000,5650000,29
+Barranquilla,Rosario,apartamento,3,,3929000,4816000,5804000,22
+Barranquilla,Rosario,casa,,,1686000,2724000,3602000,12
+Barranquilla,Sabanilla,apartamento,,,4456000,4831000,6717000,11
+Barranquilla,Sabanilla,apartamento,3,,4575000,4763000,5791000,8
+Barranquilla,San Felipe,apartamento,,,2511000,3676000,6167000,31
+Barranquilla,San Felipe,apartamento,3,,2457000,3333000,6250000,13
+Barranquilla,San Felipe,apartamento,2,,3358000,4211000,6103000,13
+Barranquilla,San Felipe,casa,,,1897000,2243000,2712000,48
+Barranquilla,San Felipe,casa,3,,2236000,2400000,3125000,13
+Barranquilla,San Felipe,casa,4 o más,,1816000,2166000,2668000,32
+Barranquilla,San Francisco,apartamento,,,4159000,4851000,5278000,13
+Barranquilla,San Francisco,apartamento,2,,4167000,5070000,5370000,9
+Barranquilla,San Isidro,apartamento,,,2471000,2952000,3486000,39
+Barranquilla,San Isidro,apartamento,3,,2578000,2944000,3371000,27
+Barranquilla,San Isidro,apartamento,2,,2365000,3448000,4892000,11
+Barranquilla,San Isidro,casa,,,1651000,2500000,3159000,51
+Barranquilla,San Isidro,casa,4 o más,,1491000,2025000,2748000,27
+Barranquilla,San Isidro,casa,3,,2392000,3215000,3474000,20
+Barranquilla,San José,apartamento,,,2672000,3429000,4798000,33
+Barranquilla,San José,apartamento,2,,2610000,3229000,3822000,12
+Barranquilla,San José,apartamento,3,,2794000,3674000,5005000,20
+Barranquilla,San José,casa,,,1823000,2333000,2832000,67
+Barranquilla,San José,casa,3,,1814000,2313000,2841000,27
+Barranquilla,San José,casa,4 o más,,1827000,2381000,2810000,38
+Barranquilla,San Roque,casa,,,1090000,1631000,2264000,22
+Barranquilla,San Roque,casa,4 o más,,1090000,1403000,1910000,14
+Barranquilla,San Salvador,apartamento,,,3626000,4750000,6142000,222
+Barranquilla,San Salvador,apartamento,2,,3871000,5102000,6618000,57
+Barranquilla,San Salvador,apartamento,3,,3550000,4662000,6008000,140
+Barranquilla,San Salvador,apartamento,4 o más,,2746000,4444000,5123000,15
+Barranquilla,San Salvador,casa,,,2756000,3724000,4884000,40
+Barranquilla,San Salvador,casa,4 o más,,2358000,3364000,4372000,18
+Barranquilla,San Salvador,casa,3,,3072000,3803000,5000000,21
+Barranquilla,San Vicente,apartaestudio,,,3876000,4898000,5525000,19
+Barranquilla,San Vicente,apartaestudio,1,,3874000,4704000,5382000,18
+Barranquilla,San Vicente,apartamento,,,3507000,4235000,5251000,201
+Barranquilla,San Vicente,apartamento,2,,4095000,4773000,5466000,48
+Barranquilla,San Vicente,apartamento,1,,4754000,6296000,8387000,18
+Barranquilla,San Vicente,apartamento,3,,3334000,3954000,4681000,112
+Barranquilla,San Vicente,apartamento,4 o más,,2899000,3301000,5094000,20
+Barranquilla,San Vicente,casa,,,3144000,4504000,5080000,29
+Barranquilla,San Vicente,casa,4 o más,,2963000,4480000,4844000,25
+Barranquilla,Santa Ana,apartamento,,,3900000,4545000,5320000,37
+Barranquilla,Santa Ana,apartamento,2,,4242000,4853000,5023000,12
+Barranquilla,Santa Ana,apartamento,3,,3413000,4463000,5357000,24
+Barranquilla,Santa Ana,casa,,,2552000,3367000,4434000,14
+Barranquilla,Santa Ana,casa,4 o más,,2448000,2586000,3400000,9
+Barranquilla,Santa Monica,apartamento,,,3581000,4194000,5345000,59
+Barranquilla,Santa Monica,apartamento,2,,3695000,4375000,5238000,16
+Barranquilla,Santa Monica,apartamento,3,,3566000,4137000,5136000,40
+Barranquilla,Santa Monica,casa,,,3035000,3856000,4616000,52
+Barranquilla,Santa Monica,casa,3,,3381000,4096000,4671000,30
+Barranquilla,Santa Monica,casa,4 o más,,3035000,3333000,4306000,21
+Barranquilla,Simon Bolivar,casa,,,1905000,1917000,2166000,9
+Barranquilla,Sin Datos,apartamento,,,2982000,3929000,5167000,35
+Barranquilla,Sin Datos,apartamento,3,,2982000,4300000,6218000,27
+Barranquilla,Sin Datos,casa,,,1852000,2625000,3307000,14
+Barranquilla,Tabor,casa,,,2937000,3470000,4171000,8
+Barranquilla,Ub. Altos de Parque,apartamento,,,5761000,6265000,7425000,35
+Barranquilla,Ub. Altos de Parque,apartamento,3,,4575000,6727000,7558000,21
+Barranquilla,Ub. Altos de Parque,apartamento,2,,5974000,6149000,6567000,13
+Barranquilla,Villa Campestre,apartamento,,,4000000,4620000,5422000,215
+Barranquilla,Villa Campestre,apartamento,3,,3972000,4568000,5297000,182
+Barranquilla,Villa Campestre,apartamento,2,,4788000,5507000,5943000,23
+Barranquilla,Villa Campestre,apartamento,4 o más,,3750000,4000000,4620000,9
+Barranquilla,Villa Campestre,casa,,,4224000,5000000,6115000,236
+Barranquilla,Villa Campestre,casa,3,,4412000,5000000,5822000,117
+Barranquilla,Villa Campestre,casa,4 o más,,4000000,4959000,6328000,118
+Barranquilla,Villa Carolina,apartamento,,,3874000,4643000,5608000,287
+Barranquilla,Villa Carolina,apartamento,3,,3839000,4524000,5079000,217
+Barranquilla,Villa Carolina,apartamento,2,,5201000,6125000,7125000,46
+Barranquilla,Villa Carolina,apartamento,4 o más,,3010000,3214000,3874000,17
+Barranquilla,Villa Carolina,casa,,,2954000,3846000,4586000,67
+Barranquilla,Villa Carolina,casa,3,,3459000,3938000,4650000,44
+Barranquilla,Villa Carolina,casa,4 o más,,2254000,3160000,4286000,21
+Barranquilla,Villa Country,apartamento,,,3443000,4151000,5744000,280
+Barranquilla,Villa Country,apartamento,3,,3214000,3953000,5250000,165
+Barranquilla,Villa Country,apartamento,2,,3860000,4762000,6333000,65
+Barranquilla,Villa Country,apartamento,4 o más,,3889000,4500000,14968000,45
+Barranquilla,Villa Country,casa,,,3027000,3636000,4107000,26
+Barranquilla,Villa Country,casa,3,,3114000,3750000,4107000,18
+Barranquilla,Villa del Este,apartamento,,,4391000,5420000,6515000,60
+Barranquilla,Villa del Este,apartamento,2,,4848000,5838000,6348000,16
+Barranquilla,Villa del Este,apartamento,3,,4209000,5154000,6623000,38
+Barranquilla,Villa del Este,casa,,,2414000,3304000,4234000,15
+Barranquilla,Villa del Este,casa,4 o más,,2374000,3514000,5004000,11
+Barranquilla,Villa Santos,apartaestudio,,,5139000,5692000,6486000,22
+Barranquilla,Villa Santos,apartaestudio,1,,5102000,5614000,6444000,21
+Barranquilla,Villa Santos,apartamento,,,3929000,4786000,5532000,621
+Barranquilla,Villa Santos,apartamento,1,,4971000,5688000,6168000,20
+Barranquilla,Villa Santos,apartamento,3,,3703000,4688000,5401000,403
+Barranquilla,Villa Santos,apartamento,2,,4571000,5078000,5625000,149
+Barranquilla,Villa Santos,apartamento,4 o más,,3312000,4442000,5651000,47
+Barranquilla,Villa Santos,casa,,,3664000,4336000,5307000,318
+Barranquilla,Villa Santos,casa,3,,3822000,4441000,5331000,196
+Barranquilla,Villa Santos,casa,4 o más,,3502000,4025000,5138000,113

@@ -1,0 +1,12 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/chia,ciudad,chia,Chía,,0.0267,0.0360,0.0126,5384,144
+bajas-precio-venta/chia/apartamentos,ciudad,chia,Chía,apartamentos,0.0341,0.0233,0.0138,1380,47
+bajas-precio-venta/chia/casas,ciudad,chia,Chía,casas,0.0239,0.0441,0.0126,3891,93
+bajas-precio-venta/chia/2-habitaciones,ciudad,chia,Chía,2-habitaciones,0.0320,0.0164,0.0152,593,19
+bajas-precio-venta/chia/3-habitaciones,ciudad,chia,Chía,3-habitaciones,0.0383,0.0367,0.0087,574,22
+bajas-precio-venta/chia/estrato-3,ciudad,chia,Chía,estrato-3,0.0322,0.0328,0.0107,1210,39
+bajas-precio-venta/chia/estrato-4,ciudad,chia,Chía,estrato-4,0.0315,0.0375,0.0135,2003,63
+bajas-precio-venta/chia/estrato-5,ciudad,chia,Chía,estrato-5,0.0212,0.0370,0.0134,898,19
+bajas-precio-venta/chia/estrato-6,ciudad,chia,Chía,estrato-6,0.0188,0.0294,0.0136,956,18
+bajas-precio-venta/chia/hacienda-fontanar,barrio,chia/hacienda-fontanar,Hacienda Fontanar,,0.0657,0.0237,0.0000,137,9
+bajas-precio-venta/chia/vereda-la-balsa,barrio,chia/vereda-la-balsa,Vereda la Balsa,,0.0491,0.0294,0.0075,265,13

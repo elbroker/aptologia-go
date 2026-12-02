@@ -1,0 +1,6 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,Manizales,La Sultana,1810000,1810000,29300,6220000,5.7,950000,2640000,49,2.3,3,71,137,62
+2,Manizales,La Enea,1880000,1880000,28700,6400000,5.4,1150000,2810000,41,0,3,49,56,33
+3,Manizales,Puerta del Sol,1900000,1900000,28800,4170000,8.3,,2930000,46,0,3,54,72,53
+4,Manizales,Versalles,1920000,1920000,30400,5570000,6.5,1140000,,48,0,3,41,84,32
+5,Manizales,El Bosque,1980000,1980000,33000,4560000,8.7,1330000,3570000,52,2.9,3,54,42,55

@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/jamundi,ciudad,jamundi,Jamundí,,0.0191,0.0615,0.0203,1724,33
+bajas-precio-venta/jamundi/casas,ciudad,jamundi,Jamundí,casas,0.0205,0.0641,0.0230,1220,25
+bajas-precio-venta/jamundi/estrato-4,ciudad,jamundi,Jamundí,estrato-4,0.0165,0.0588,0.0210,668,11
+bajas-precio-venta/jamundi/estrato-5,ciudad,jamundi,Jamundí,estrato-5,0.0178,0.0625,0.0258,619,11

@@ -1,0 +1,10 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-arriendo/rionegro,ciudad,rionegro,Rionegro,,0.0188,0.0741,0.0073,4794,90
+bajas-precio-arriendo/rionegro/apartamentos,ciudad,rionegro,Rionegro,apartamentos,0.0218,0.0733,0.0064,3256,71
+bajas-precio-arriendo/rionegro/casas,ciudad,rionegro,Rionegro,casas,0.0128,0.1167,0.0100,1404,18
+bajas-precio-arriendo/rionegro/2-habitaciones,ciudad,rionegro,Rionegro,2-habitaciones,0.0217,0.0667,0.0026,1892,41
+bajas-precio-arriendo/rionegro/3-habitaciones,ciudad,rionegro,Rionegro,3-habitaciones,0.0226,0.0714,0.0145,1107,25
+bajas-precio-arriendo/rionegro/estrato-4,ciudad,rionegro,Rionegro,estrato-4,0.0217,0.0741,0.0059,1518,33
+bajas-precio-arriendo/rionegro/estrato-5,ciudad,rionegro,Rionegro,estrato-5,0.0184,0.0741,0.0077,2341,43
+bajas-precio-arriendo/rionegro/san-antonio-de-pereira,barrio,rionegro/san-antonio-de-pereira,San Antonio de Pereira,,0.0402,0.0741,0.0134,224,9
+bajas-precio-arriendo/rionegro/el-porvenir,barrio,rionegro/el-porvenir,El Porvenir,,0.0182,0.0704,0.0013,769,14

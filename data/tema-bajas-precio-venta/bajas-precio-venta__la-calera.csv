@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/la-calera,ciudad,la-calera,La Calera,,0.0160,0.0761,0.0116,1379,22
+bajas-precio-venta/la-calera/apartamentos,ciudad,la-calera,La Calera,apartamentos,0.0794,0.0524,0.0317,126,10
+bajas-precio-venta/la-calera/casas,ciudad,la-calera,La Calera,casas,0.0096,0.1088,0.0096,1249,12
+bajas-precio-venta/la-calera/estrato-4,ciudad,la-calera,La Calera,estrato-4,0.0435,0.0559,0.0217,230,10

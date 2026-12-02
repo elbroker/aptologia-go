@@ -1,0 +1,8 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-mascotas/cartagena,ciudad,cartagena,Cartagena,,0.0690,0.0251,3925000,3700000,5664,142,5522
+prima-mascotas/cartagena/apartamentos,ciudad,cartagena,Cartagena,apartamentos,0.0690,0.0263,3925000,3514500,4938,130,4808
+prima-mascotas/cartagena/2-habitaciones,ciudad,cartagena,Cartagena,2-habitaciones,0.0955,0.0255,3402571,3200000,2393,61,2332
+prima-mascotas/cartagena/3-habitaciones,ciudad,cartagena,Cartagena,3-habitaciones,-0.0789,0.0291,5000000,4500000,1617,47,1570
+prima-mascotas/cartagena/estrato-5,ciudad,cartagena,Cartagena,estrato-5,-0.0959,0.0350,3790000,4000000,1570,55,1515
+prima-mascotas/cartagena/estrato-6,ciudad,cartagena,Cartagena,estrato-6,0.1154,0.0381,5600000,5110000,1234,47,1187
+prima-mascotas/cartagena/serena-del-mar,barrio,cartagena/serena-del-mar,Serena del Mar,,0.0690,0.0537,3200000,2900000,633,34,599

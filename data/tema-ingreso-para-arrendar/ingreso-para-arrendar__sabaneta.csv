@@ -1,0 +1,58 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/sabaneta,ciudad,sabaneta,Sabaneta,,10333333,5.90,3100000,8763
+ingreso-para-arrendar/sabaneta/apartamentos,ciudad,sabaneta,Sabaneta,apartamentos,10333333,5.90,3100000,8327
+ingreso-para-arrendar/sabaneta/apartaestudios,ciudad,sabaneta,Sabaneta,apartaestudios,7000000,4.00,2100000,211
+ingreso-para-arrendar/sabaneta/casas,ciudad,sabaneta,Sabaneta,casas,22166667,12.66,6650000,225
+ingreso-para-arrendar/sabaneta/1-habitacion,ciudad,sabaneta,Sabaneta,1-habitacion,8666667,4.95,2600000,248
+ingreso-para-arrendar/sabaneta/2-habitaciones,ciudad,sabaneta,Sabaneta,2-habitaciones,9500000,5.43,2850000,2595
+ingreso-para-arrendar/sabaneta/3-habitaciones,ciudad,sabaneta,Sabaneta,3-habitaciones,10666667,6.09,3200000,5384
+ingreso-para-arrendar/sabaneta/estrato-2,ciudad,sabaneta,Sabaneta,estrato-2,6666667,3.81,2000000,252
+ingreso-para-arrendar/sabaneta/estrato-3,ciudad,sabaneta,Sabaneta,estrato-3,8166667,4.66,2450000,1098
+ingreso-para-arrendar/sabaneta/estrato-4,ciudad,sabaneta,Sabaneta,estrato-4,10666667,6.09,3200000,5179
+ingreso-para-arrendar/sabaneta/estrato-5,ciudad,sabaneta,Sabaneta,estrato-5,12000000,6.85,3600000,267
+ingreso-para-arrendar/sabaneta/vegas-de-la-doctora,barrio,sabaneta/vegas-de-la-doctora,Vegas de la Doctora,,12000000,6.85,3600000,111
+ingreso-para-arrendar/sabaneta/la-barquerena,barrio,sabaneta/la-barquerena,La Barquereña,,12000000,6.85,3600000,33
+ingreso-para-arrendar/sabaneta/loma-de-la-doctora,barrio,sabaneta/loma-de-la-doctora,Loma de la Doctora,,11666667,6.66,3500000,67
+ingreso-para-arrendar/sabaneta/las-casitas,barrio,sabaneta/las-casitas,Las Casitas,,11666667,6.66,3500000,25
+ingreso-para-arrendar/sabaneta/aves-maria,barrio,sabaneta/aves-maria,Aves Maria,,11633333,6.64,3490000,612
+ingreso-para-arrendar/sabaneta/lagos-de-la-doctora,barrio,sabaneta/lagos-de-la-doctora,Lagos de la Doctora,,11500000,6.57,3450000,27
+ingreso-para-arrendar/sabaneta/las-lomitas,barrio,sabaneta/las-lomitas,Las Lomitas,,11000000,6.28,3300000,669
+ingreso-para-arrendar/sabaneta/san-remo,barrio,sabaneta/san-remo,San Remo,,11000000,6.28,3300000,95
+ingreso-para-arrendar/sabaneta/vegas-de-san-jose,barrio,sabaneta/vegas-de-san-jose,Vegas de San Jose,,11000000,6.28,3300000,88
+ingreso-para-arrendar/sabaneta/barrio-san-jose,barrio,sabaneta/barrio-san-jose,Barrio San Jose,,11000000,6.28,3300000,73
+ingreso-para-arrendar/sabaneta/loma-san-jose,barrio,sabaneta/loma-san-jose,Loma San Jose,,10833333,6.19,3250000,34
+ingreso-para-arrendar/sabaneta/san-jose,barrio,sabaneta/san-jose,San Jose,,10666667,6.09,3200000,424
+ingreso-para-arrendar/sabaneta/vereda-pan-de-azucar,barrio,sabaneta/vereda-pan-de-azucar,Vereda Pan de Azucar,,10666667,6.09,3200000,37
+ingreso-para-arrendar/sabaneta/vereda-las-lomitas,barrio,sabaneta/vereda-las-lomitas,Vereda las Lomitas,,10666667,6.09,3200000,31
+ingreso-para-arrendar/sabaneta/asdesillas,barrio,sabaneta/asdesillas,Asdesillas,,10666667,6.09,3200000,90
+ingreso-para-arrendar/sabaneta/alto-de-las-flores,barrio,sabaneta/alto-de-las-flores,Alto de las Flores,,10666667,6.09,3200000,26
+ingreso-para-arrendar/sabaneta/el-carmelo-ii,barrio,sabaneta/el-carmelo-ii,El Carmelo Ii,,10666667,6.09,3200000,29
+ingreso-para-arrendar/sabaneta/vereda-san-jose,barrio,sabaneta/vereda-san-jose,Vereda San Jose,,10666667,6.09,3200000,167
+ingreso-para-arrendar/sabaneta/la-doctora,barrio,sabaneta/la-doctora,La Doctora,,10333333,5.90,3100000,391
+ingreso-para-arrendar/sabaneta/pan-de-azucar,barrio,sabaneta/pan-de-azucar,Pan de Azucar,,10333333,5.90,3100000,304
+ingreso-para-arrendar/sabaneta/mayorca,barrio,sabaneta/mayorca,Mayorca,,10333333,5.90,3100000,260
+ingreso-para-arrendar/sabaneta/loma-de-san-jose,barrio,sabaneta/loma-de-san-jose,Loma de San Jose,,10333333,5.90,3100000,99
+ingreso-para-arrendar/sabaneta/el-carmelo,barrio,sabaneta/el-carmelo,El Carmelo,,10333333,5.90,3100000,128
+ingreso-para-arrendar/sabaneta/alto-las-flores,barrio,sabaneta/alto-las-flores,Alto las Flores,,10333333,5.90,3100000,47
+ingreso-para-arrendar/sabaneta/sabaneta-real,barrio,sabaneta/sabaneta-real,Sabaneta Real,,10333333,5.90,3100000,65
+ingreso-para-arrendar/sabaneta/san-rafael,barrio,sabaneta/san-rafael,San Rafael,,10333333,5.90,3100000,29
+ingreso-para-arrendar/sabaneta/prados-de-sabaneta,barrio,sabaneta/prados-de-sabaneta,Prados de Sabaneta,,10000000,5.71,3000000,296
+ingreso-para-arrendar/sabaneta/canaveralejo,barrio,sabaneta/canaveralejo,Cañaveralejo,,10000000,5.71,3000000,181
+ingreso-para-arrendar/sabaneta/los-alcazares,barrio,sabaneta/los-alcazares,Los Alcazares,,10000000,5.71,3000000,75
+ingreso-para-arrendar/sabaneta/ancon-sur,barrio,sabaneta/ancon-sur,Ancon Sur,,10000000,5.71,3000000,52
+ingreso-para-arrendar/sabaneta/tres-esquinas,barrio,sabaneta/tres-esquinas,Tres Esquinas,,10000000,5.71,3000000,133
+ingreso-para-arrendar/sabaneta/monteazul,barrio,sabaneta/monteazul,Monteazul,,10000000,5.71,3000000,173
+ingreso-para-arrendar/sabaneta/parque-principal,barrio,sabaneta/parque-principal,Parque Principal,,10000000,5.71,3000000,33
+ingreso-para-arrendar/sabaneta/vereda-la-doctora,barrio,sabaneta/vereda-la-doctora,Vereda la Doctora,,10000000,5.71,3000000,37
+ingreso-para-arrendar/sabaneta/holanda,barrio,sabaneta/holanda,Holanda,,9833333,5.62,2950000,62
+ingreso-para-arrendar/sabaneta/entre-amigos,barrio,sabaneta/entre-amigos,Entre Amigos,,9833333,5.62,2950000,40
+ingreso-para-arrendar/sabaneta/entreamigos,barrio,sabaneta/entreamigos,Entreamigos,,9666667,5.52,2900000,150
+ingreso-para-arrendar/sabaneta/betania,barrio,sabaneta/betania,Betania,,9666667,5.52,2900000,42
+ingreso-para-arrendar/sabaneta/la-florida,barrio,sabaneta/la-florida,La Florida,,9333333,5.33,2800000,163
+ingreso-para-arrendar/sabaneta/restrepo-naranjo,barrio,sabaneta/restrepo-naranjo,Restrepo Naranjo,,9333333,5.33,2800000,66
+ingreso-para-arrendar/sabaneta/las-vegas,barrio,sabaneta/las-vegas,Las Vegas,,9333333,5.33,2800000,58
+ingreso-para-arrendar/sabaneta/calle-larga,barrio,sabaneta/calle-larga,Calle Larga,,8666667,4.95,2600000,232
+ingreso-para-arrendar/sabaneta/san-joaquin,barrio,sabaneta/san-joaquin,San Joaquin,,8666667,4.95,2600000,39
+ingreso-para-arrendar/sabaneta/villas-del-carmen,barrio,sabaneta/villas-del-carmen,Villas del Carmen,,8500000,4.85,2550000,32
+ingreso-para-arrendar/sabaneta/santa-ana,barrio,sabaneta/santa-ana,Santa Ana,,8000000,4.57,2400000,59
+ingreso-para-arrendar/sabaneta/maria-auxiliadora,barrio,sabaneta/maria-auxiliadora,Maria Auxiliadora,,6666667,3.81,2000000,280

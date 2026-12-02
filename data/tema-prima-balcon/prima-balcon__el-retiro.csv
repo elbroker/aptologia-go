@@ -1,0 +1,15 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/el-retiro,ciudad,el-retiro,El Retiro,,-0.0800,0.3517,4750000,5975000,2172,764,1408
+prima-balcon/el-retiro/apartamentos,ciudad,el-retiro,El Retiro,apartamentos,-0.0843,0.3995,4000000,4000000,1134,453,681
+prima-balcon/el-retiro/apartaestudios,ciudad,el-retiro,El Retiro,apartaestudios,-0.0667,0.5068,3500000,3350000,73,37,36
+prima-balcon/el-retiro/casas,ciudad,el-retiro,El Retiro,casas,0.0000,0.2839,12400000,11000000,965,274,691
+prima-balcon/el-retiro/1-habitacion,ciudad,el-retiro,El Retiro,1-habitacion,0.0526,0.3629,4000000,3500000,259,94,165
+prima-balcon/el-retiro/2-habitaciones,ciudad,el-retiro,El Retiro,2-habitaciones,-0.0843,0.4231,3900000,4400000,702,297,405
+prima-balcon/el-retiro/3-habitaciones,ciudad,el-retiro,El Retiro,3-habitaciones,0.0500,0.3665,4200000,4000000,161,59,102
+prima-balcon/el-retiro/estrato-4,ciudad,el-retiro,El Retiro,estrato-4,-0.3696,0.5422,3850000,5650000,166,90,76
+prima-balcon/el-retiro/estrato-5,ciudad,el-retiro,El Retiro,estrato-5,-0.0833,0.5701,4700000,6700000,998,569,429
+prima-balcon/el-retiro/don-diego,barrio,el-retiro/don-diego,Don Diego,,0.0000,0.5672,7450000,8500000,67,38,29
+prima-balcon/el-retiro/pantanillo,barrio,el-retiro/pantanillo,Pantanillo,,0.0000,0.5163,3800000,12000000,153,79,74
+prima-balcon/el-retiro/santa-elena,barrio,el-retiro/santa-elena,Santa Elena,,-0.0188,0.6188,4300000,5500000,160,99,61
+prima-balcon/el-retiro/el-carmen,barrio,el-retiro/el-carmen,El Carmen,,-0.1026,0.5769,3750000,3800000,52,30,22
+prima-balcon/el-retiro/los-salados,barrio,el-retiro/los-salados,Los Salados,,-0.1167,0.5627,5250000,6000000,279,157,122

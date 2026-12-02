@@ -1,0 +1,281 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-mascotas/armenia,ciudad,armenia,Armenia,,-0.1250,0.0864,2300000,2350000,1123,97,1026
+prima-mascotas/armenia/apartamentos,ciudad,armenia,Armenia,apartamentos,-0.1250,0.0805,2300000,2300000,783,63,720
+prima-mascotas/barranquilla,ciudad,barranquilla,Barranquilla,,0.0253,0.0354,2675000,3000000,11454,406,11048
+prima-mascotas/barranquilla/1-habitacion,ciudad,barranquilla,Barranquilla,1-habitacion,-0.0187,0.0351,1950000,2208000,941,33,908
+prima-mascotas/barranquilla/2-habitaciones,ciudad,barranquilla,Barranquilla,2-habitaciones,-0.0125,0.0470,2250000,2200000,3341,157,3184
+prima-mascotas/barranquilla/3-habitaciones,ciudad,barranquilla,Barranquilla,3-habitaciones,0.1491,0.0382,3200000,3300000,4345,166,4179
+prima-mascotas/barranquilla/alameda-del-rio,barrio,barranquilla/alameda-del-rio,"Alameda del Rio, Barranquilla",,-0.0304,0.1047,1350000,1400000,382,40,342
+prima-mascotas/barranquilla/apartaestudios,ciudad,barranquilla,Barranquilla,apartaestudios,0.1212,0.0390,2500000,1928000,769,30,739
+prima-mascotas/barranquilla/apartamentos,ciudad,barranquilla,Barranquilla,apartamentos,0.0000,0.0407,2643660,2750000,8908,363,8545
+prima-mascotas/barranquilla/ciudad-mallorquin,barrio,barranquilla/ciudad-mallorquin,"Ciudad Mallorquin, Barranquilla",,0.0882,0.1081,2215000,1700000,222,24,198
+prima-mascotas/barranquilla/estrato-3,ciudad,barranquilla,Barranquilla,estrato-3,0.0000,0.0622,1591000,1550000,1254,78,1176
+prima-mascotas/barranquilla/estrato-4,ciudad,barranquilla,Barranquilla,estrato-4,0.0000,0.0475,2400000,2600000,2588,123,2465
+prima-mascotas/barranquilla/estrato-5,ciudad,barranquilla,Barranquilla,estrato-5,0.0000,0.0410,3025000,3300000,2636,108,2528
+prima-mascotas/barranquilla/estrato-6,ciudad,barranquilla,Barranquilla,estrato-6,0.0400,0.0462,4600000,4800000,1947,90,1857
+prima-mascotas/barranquilla/miramar,barrio,barranquilla/miramar,"Miramar, Barranquilla",,0.1491,0.1357,2377000,2150000,280,38,242
+prima-mascotas/barranquilla/villa-santos,barrio,barranquilla/villa-santos,"Villa Santos, Barranquilla",,0.0000,0.0252,3180000,3500000,755,19,736
+prima-mascotas/bello,ciudad,bello,Bello,,0.0000,0.0634,2150000,2000000,2682,170,2512
+prima-mascotas/bello/2-habitaciones,ciudad,bello,Bello,2-habitaciones,0.0000,0.0622,1800000,1800000,691,43,648
+prima-mascotas/bello/3-habitaciones,ciudad,bello,Bello,3-habitaciones,0.0109,0.0711,2300000,2200000,1674,119,1555
+prima-mascotas/bello/apartamentos,ciudad,bello,Bello,apartamentos,0.0000,0.0659,2100000,2000000,2475,163,2312
+prima-mascotas/bello/estrato-3,ciudad,bello,Bello,estrato-3,0.0441,0.0724,1800000,1850000,1147,83,1064
+prima-mascotas/bello/estrato-4,ciudad,bello,Bello,estrato-4,0.0100,0.1031,2500000,2400000,786,81,705
+prima-mascotas/bello/niquia,barrio,bello/niquia,"Niquia, Bello",,0.0109,0.1212,2300000,2300000,231,28,203
+prima-mascotas/bogota,ciudad,bogota,Bogotá,,-0.0370,0.1065,3100000,3200000,29424,3133,26291
+prima-mascotas/bogota/1-habitacion,ciudad,bogota,Bogotá,1-habitacion,-0.0459,0.1401,2050000,2420000,5946,833,5113
+prima-mascotas/bogota/2-habitaciones,ciudad,bogota,Bogotá,2-habitaciones,0.0000,0.1105,2500000,2421000,7359,813,6546
+prima-mascotas/bogota/3-habitaciones,ciudad,bogota,Bogotá,3-habitaciones,-0.0500,0.1054,7800000,6500000,6819,719,6100
+prima-mascotas/bogota/antiguo-country,barrio,bogota/antiguo-country,"Antiguo Country, Bogotá",,-0.3333,0.1163,4450000,5200000,172,20,152
+prima-mascotas/bogota/apartaestudios,ciudad,bogota,Bogotá,apartaestudios,0.0556,0.0711,2000000,1900000,4236,301,3935
+prima-mascotas/bogota/apartamentos,ciudad,bogota,Bogotá,apartamentos,-0.0431,0.1157,3000000,3300000,21729,2515,19214
+prima-mascotas/bogota/barrios-unidos,barrio,bogota/barrios-unidos,"Barrios Unidos, Bogotá",,-0.1781,0.3348,1500000,2000000,221,74,147
+prima-mascotas/bogota/bella-suiza,barrio,bogota/bella-suiza,"Bella Suiza, Bogotá",,-0.1019,0.1058,5028850,3975000,208,22,186
+prima-mascotas/bogota/casas,ciudad,bogota,Bogotá,casas,-0.0400,0.0916,10000000,10500000,3459,317,3142
+prima-mascotas/bogota/cedritos,barrio,bogota/cedritos,"Cedritos, Bogotá",,-0.2391,0.1248,2500000,2685000,745,93,652
+prima-mascotas/bogota/centro-internacional,barrio,bogota/centro-internacional,"Centro Internacional, Bogotá",,-0.1555,0.0815,2325000,2400000,270,22,248
+prima-mascotas/bogota/chapinero,barrio,bogota/chapinero,"Chapinero, Bogotá",,0.1325,0.1139,2399303,2500000,764,87,677
+prima-mascotas/bogota/chapinero-alto,barrio,bogota/chapinero-alto,"Chapinero Alto, Bogotá",,-0.0370,0.0529,3182000,3000000,473,25,448
+prima-mascotas/bogota/chapinero-central,barrio,bogota/chapinero-central,"Chapinero Central, Bogotá",,0.1250,0.0672,1775000,1800000,357,24,333
+prima-mascotas/bogota/chico,barrio,bogota/chico,"Chico, Bogotá",,0.0460,0.1261,6500000,6550000,579,73,506
+prima-mascotas/bogota/chico-navarra,barrio,bogota/chico-navarra,"Chicó Navarra, Bogotá",,-0.0912,0.1095,5850000,6000000,274,30,244
+prima-mascotas/bogota/chico-norte,barrio,bogota/chico-norte,"Chico Norte, Bogotá",,-0.0500,0.0872,5000000,5410000,1330,116,1214
+prima-mascotas/bogota/chico-reservado,barrio,bogota/chico-reservado,"Chicó Reservado, Bogotá",,-0.0625,0.1064,9619300,11500000,451,48,403
+prima-mascotas/bogota/ciudad-salitre,barrio,bogota/ciudad-salitre,"Ciudad Salitre, Bogotá",,0.1756,0.1548,3599535,2901000,168,26,142
+prima-mascotas/bogota/colina-campestre,barrio,bogota/colina-campestre,"Colina Campestre, Bogotá",,-0.0682,0.1317,1970000,2400000,334,44,290
+prima-mascotas/bogota/el-nogal,barrio,bogota/el-nogal,"El Nogal, Bogotá",,-0.0917,0.0898,6524500,9000000,334,30,304
+prima-mascotas/bogota/el-redil,barrio,bogota/el-redil,"El Redil, Bogotá",,-0.1250,0.2390,1100000,1400000,205,49,156
+prima-mascotas/bogota/engativa,barrio,bogota/engativa,"Engativá, Bogotá",,0.1563,0.1429,2250000,1700000,175,25,150
+prima-mascotas/bogota/estrato-3,ciudad,bogota,Bogotá,estrato-3,0.0000,0.1083,1500000,1600000,5550,601,4949
+prima-mascotas/bogota/estrato-4,ciudad,bogota,Bogotá,estrato-4,-0.0370,0.1140,2300000,2500000,6509,742,5767
+prima-mascotas/bogota/estrato-5,ciudad,bogota,Bogotá,estrato-5,-0.0765,0.1250,4400000,4590000,3464,433,3031
+prima-mascotas/bogota/estrato-6,ciudad,bogota,Bogotá,estrato-6,-0.0444,0.1259,8500000,9500000,8373,1054,7319
+prima-mascotas/bogota/fontibon,barrio,bogota/fontibon,"Fontibon, Bogotá",,-0.1534,0.1303,1530000,1535000,399,52,347
+prima-mascotas/bogota/la-cabrera,barrio,bogota/la-cabrera,"La Cabrera, Bogotá",,-0.0483,0.0911,14800000,15000000,571,52,519
+prima-mascotas/bogota/la-carolina,barrio,bogota/la-carolina,"La Carolina, Bogotá",,0.2000,0.1453,11500000,8300000,172,25,147
+prima-mascotas/bogota/lagos-de-torca,barrio,bogota/lagos-de-torca,"Lagos de Torca, Bogotá",,0.0000,0.1309,1650000,1610000,275,36,239
+prima-mascotas/bogota/las-nieves,barrio,bogota/las-nieves,"Las Nieves, Bogotá",,0.0457,0.1298,1844000,1800000,262,34,228
+prima-mascotas/bogota/los-rosales,barrio,bogota/los-rosales,"Los Rosales, Bogotá",,-0.0877,0.0816,10350000,11000000,637,52,585
+prima-mascotas/bogota/mirandela,barrio,bogota/mirandela,"Mirandela, Bogotá",,-0.1801,0.2308,1380000,1725000,78,18,60
+prima-mascotas/bogota/pasadena,barrio,bogota/pasadena,"Pasadena, Bogotá",,-0.1372,0.1304,3106200,3250000,207,27,180
+prima-mascotas/bogota/rosales,barrio,bogota/rosales,"Rosales, Bogotá",,-0.1220,0.2667,10000000,10800000,165,44,121
+prima-mascotas/bogota/san-jose-de-bavaria,barrio,bogota/san-jose-de-bavaria,"San Jose de Bavaria, Bogotá",,0.1379,0.1213,12500000,8400000,272,33,239
+prima-mascotas/bogota/santa-ana-oriental,barrio,bogota/santa-ana-oriental,"Santa Ana Oriental, Bogotá",,0.0509,0.2014,11500000,16000000,144,29,115
+prima-mascotas/bogota/santa-barbara,barrio,bogota/santa-barbara,"Santa Barbara, Bogotá",,-0.0982,0.0889,4500000,4600000,619,55,564
+prima-mascotas/bogota/santa-barbara-alta,barrio,bogota/santa-barbara-alta,"Santa Barbara Alta, Bogotá",,-0.0167,0.1272,14500000,18500000,173,22,151
+prima-mascotas/bogota/santa-barbara-central,barrio,bogota/santa-barbara-central,"Santa Barbara Central, Bogotá",,-0.2551,0.1518,4099998,5000000,224,34,190
+prima-mascotas/bogota/santa-barbara-occidental,barrio,bogota/santa-barbara-occidental,"Santa Barbara Occidental, Bogotá",,-0.0859,0.1484,4000000,4750000,155,23,132
+prima-mascotas/bogota/santa-paula,barrio,bogota/santa-paula,"Santa Paula, Bogotá",,-0.0874,0.0989,5700000,4825000,273,27,246
+prima-mascotas/bogota/suba,barrio,bogota/suba,"Suba, Bogotá",,0.1344,0.4935,1905000,1806500,77,38,39
+prima-mascotas/bogota/teusaquillo,barrio,bogota/teusaquillo,"Teusaquillo, Bogotá",,-0.1500,0.1207,1951000,2399950,232,28,204
+prima-mascotas/bogota/usaquen,barrio,bogota/usaquen,"Usaquen, Bogotá",,-0.3492,0.2087,3710000,5400000,230,48,182
+prima-mascotas/cajica,ciudad,cajica,Cajicá,,-0.0386,0.1696,5300000,4800000,1309,222,1087
+prima-mascotas/cajica/2-habitaciones,ciudad,cajica,Cajicá,2-habitaciones,-0.0740,0.1528,1800000,1800000,301,46,255
+prima-mascotas/cajica/3-habitaciones,ciudad,cajica,Cajicá,3-habitaciones,0.3485,0.1531,3145000,2590000,209,32,177
+prima-mascotas/cajica/apartamentos,ciudad,cajica,Cajicá,apartamentos,0.0375,0.1541,2200000,2000000,558,86,472
+prima-mascotas/cajica/casas,ciudad,cajica,Cajicá,casas,-0.0386,0.1803,6950000,7000000,721,130,591
+prima-mascotas/cajica/estrato-4,ciudad,cajica,Cajicá,estrato-4,0.0169,0.1947,3200000,2500000,457,89,368
+prima-mascotas/cajica/estrato-5,ciudad,cajica,Cajicá,estrato-5,-0.0769,0.2186,6400000,6499999,398,87,311
+prima-mascotas/cali,ciudad,cali,Cali,,0.0667,0.0372,3000000,2000000,6044,225,5819
+prima-mascotas/cali/2-habitaciones,ciudad,cali,Cali,2-habitaciones,0.0000,0.0345,1500000,1500000,1478,51,1427
+prima-mascotas/cali/3-habitaciones,ciudad,cali,Cali,3-habitaciones,0.0694,0.0434,5300000,2500000,1635,71,1564
+prima-mascotas/cali/apartaestudios,ciudad,cali,Cali,apartaestudios,-0.2000,0.0443,2000000,1250000,1016,45,971
+prima-mascotas/cali/apartamentos,ciudad,cali,Cali,apartamentos,0.0357,0.0374,2800000,1800000,3934,147,3787
+prima-mascotas/cali/estrato-4,ciudad,cali,Cali,estrato-4,0.0333,0.0449,1515000,1600000,1246,56,1190
+prima-mascotas/cali/estrato-6,ciudad,cali,Cali,estrato-6,0.0714,0.0804,7900000,6950000,1169,94,1075
+prima-mascotas/cali/pance,barrio,cali/pance,"Pance, Cali",,0.0667,0.0754,5750000,5000000,451,34,417
+prima-mascotas/cartagena,ciudad,cartagena,Cartagena,,0.0690,0.0251,3925000,3700000,5664,142,5522
+prima-mascotas/cartagena/2-habitaciones,ciudad,cartagena,Cartagena,2-habitaciones,0.0955,0.0255,3402571,3200000,2393,61,2332
+prima-mascotas/cartagena/3-habitaciones,ciudad,cartagena,Cartagena,3-habitaciones,-0.0789,0.0291,5000000,4500000,1617,47,1570
+prima-mascotas/cartagena/apartamentos,ciudad,cartagena,Cartagena,apartamentos,0.0690,0.0263,3925000,3514500,4938,130,4808
+prima-mascotas/cartagena/estrato-5,ciudad,cartagena,Cartagena,estrato-5,-0.0959,0.0350,3790000,4000000,1570,55,1515
+prima-mascotas/cartagena/estrato-6,ciudad,cartagena,Cartagena,estrato-6,0.1154,0.0381,5600000,5110000,1234,47,1187
+prima-mascotas/cartagena/serena-del-mar,barrio,cartagena/serena-del-mar,"Serena del Mar, Cartagena",,0.0690,0.0537,3200000,2900000,633,34,599
+prima-mascotas/chia,ciudad,chia,Chía,,-0.0870,0.1821,5815000,3500000,1724,314,1410
+prima-mascotas/chia/2-habitaciones,ciudad,chia,Chía,2-habitaciones,0.0357,0.1493,1600000,1500000,335,50,285
+prima-mascotas/chia/apartamentos,ciudad,chia,Chía,apartamentos,0.0357,0.1616,1888500,1650000,718,116,602
+prima-mascotas/chia/casas,ciudad,chia,Chía,casas,-0.2110,0.2060,8500000,8000000,898,185,713
+prima-mascotas/chia/estrato-3,ciudad,chia,Chía,estrato-3,-0.0542,0.1598,1532500,1550000,438,70,368
+prima-mascotas/chia/estrato-4,ciudad,chia,Chía,estrato-4,0.0294,0.1774,3300000,3200000,434,77,357
+prima-mascotas/chia/estrato-5,ciudad,chia,Chía,estrato-5,-0.3818,0.2684,5958000,7000000,231,62,169
+prima-mascotas/chia/estrato-6,ciudad,chia,Chía,estrato-6,-0.0968,0.3052,11400000,12000000,308,94,214
+prima-mascotas/colombia,pais,colombia,Colombia,,0.0000,0.0615,3500000,3700000,187757,11543,176214
+prima-mascotas/colombia/1-habitacion,pais,colombia,Colombia,1-habitacion,-0.0227,0.0795,2380000,2800000,15972,1270,14702
+prima-mascotas/colombia/2-habitaciones,pais,colombia,Colombia,2-habitaciones,0.0204,0.0635,2900000,3000000,52077,3309,48768
+prima-mascotas/colombia/3-habitaciones,pais,colombia,Colombia,3-habitaciones,0.0000,0.0612,3700000,3900000,68616,4201,64415
+prima-mascotas/colombia/apartaestudios,pais,colombia,Colombia,apartaestudios,0.0000,0.0567,2200000,1950000,13312,755,12557
+prima-mascotas/colombia/apartamentos,pais,colombia,Colombia,apartamentos,0.0000,0.0640,3203000,3500000,143832,9212,134620
+prima-mascotas/colombia/casas,pais,colombia,Colombia,casas,-0.0386,0.0515,7500000,8000000,30613,1576,29037
+prima-mascotas/colombia/estrato-3,pais,colombia,Colombia,estrato-3,0.0000,0.0778,1600000,1760000,22170,1725,20445
+prima-mascotas/colombia/estrato-4,pais,colombia,Colombia,estrato-4,0.0000,0.0805,2800000,2900000,38043,3062,34981
+prima-mascotas/colombia/estrato-5,pais,colombia,Colombia,estrato-5,0.0000,0.0715,4200000,4400000,40229,2878,37351
+prima-mascotas/colombia/estrato-6,pais,colombia,Colombia,estrato-6,-0.0154,0.0739,6500000,6500000,42487,3141,39346
+prima-mascotas/el-retiro,ciudad,el-retiro,El Retiro,,0.0175,0.0631,4500000,5500000,2172,137,2035
+prima-mascotas/el-retiro/2-habitaciones,ciudad,el-retiro,El Retiro,2-habitaciones,0.0175,0.0855,3950000,4200000,702,60,642
+prima-mascotas/el-retiro/apartamentos,ciudad,el-retiro,El Retiro,apartamentos,0.0175,0.0785,4000000,4000000,1134,89,1045
+prima-mascotas/el-retiro/casas,ciudad,el-retiro,El Retiro,casas,-0.0323,0.0383,13000000,11500000,965,37,928
+prima-mascotas/el-retiro/estrato-5,ciudad,el-retiro,El Retiro,estrato-5,0.0172,0.1002,4500000,5900000,998,100,898
+prima-mascotas/el-retiro/los-salados,barrio,el-retiro/los-salados,"Los Salados, El Retiro",,0.0175,0.1039,5000000,5900000,279,29,250
+prima-mascotas/el-retiro/pantanillo,barrio,el-retiro/pantanillo,"Pantanillo, El Retiro",,0.0678,0.1242,3600000,7950000,153,19,134
+prima-mascotas/el-retiro/santa-elena,barrio,el-retiro/santa-elena,"Santa Elena, El Retiro",,0.1316,0.1250,4300000,4800000,160,20,140
+prima-mascotas/envigado,ciudad,envigado,Envigado,,0.0000,0.0453,4500000,4500000,19032,863,18169
+prima-mascotas/envigado/2-habitaciones,ciudad,envigado,Envigado,2-habitaciones,0.0000,0.0550,4200000,4200000,5342,294,5048
+prima-mascotas/envigado/3-habitaciones,ciudad,envigado,Envigado,3-habitaciones,0.0000,0.0487,4500000,4500000,8903,434,8469
+prima-mascotas/envigado/apartamentos,ciudad,envigado,Envigado,apartamentos,0.0000,0.0506,4300000,4400000,15208,770,14438
+prima-mascotas/envigado/camino-verde,barrio,envigado/camino-verde,"Camino Verde, Envigado",,-0.0513,0.0750,3900000,3800000,520,39,481
+prima-mascotas/envigado/casas,ciudad,envigado,Envigado,casas,0.0569,0.0212,11000000,12000000,3254,69,3185
+prima-mascotas/envigado/cumbres,barrio,envigado/cumbres,"Cumbres, Envigado",,0.0000,0.0737,4200000,4500000,936,69,867
+prima-mascotas/envigado/el-esmeraldal,barrio,envigado/el-esmeraldal,"El Esmeraldal, Envigado",,0.0595,0.0510,4450000,4475000,392,20,372
+prima-mascotas/envigado/estrato-3,ciudad,envigado,Envigado,estrato-3,-0.0588,0.0264,2400000,3000000,1402,37,1365
+prima-mascotas/envigado/estrato-4,ciudad,envigado,Envigado,estrato-4,0.0000,0.0627,3700000,3900000,3734,234,3500
+prima-mascotas/envigado/estrato-5,ciudad,envigado,Envigado,estrato-5,0.0000,0.0603,4600000,4800000,8813,531,8282
+prima-mascotas/envigado/estrato-6,ciudad,envigado,Envigado,estrato-6,0.0233,0.0264,6000000,8500000,1966,52,1914
+prima-mascotas/envigado/jardines,barrio,envigado/jardines,"Jardines, Envigado",,0.0778,0.0811,4600000,4475000,222,18,204
+prima-mascotas/envigado/la-cuenca,barrio,envigado/la-cuenca,"La Cuenca, Envigado",,0.0000,0.0909,3000000,3000000,231,21,210
+prima-mascotas/envigado/la-mina,barrio,envigado/la-mina,"La Mina, Envigado",,0.1429,0.0905,3000000,3000000,210,19,191
+prima-mascotas/envigado/las-antillas,barrio,envigado/las-antillas,"Las Antillas, Envigado",,0.0143,0.0936,3500000,3600000,235,22,213
+prima-mascotas/envigado/las-vegas,barrio,envigado/las-vegas,"Las Vegas, Envigado",,0.0000,0.0868,4500000,4300000,507,44,463
+prima-mascotas/envigado/loma-de-las-brujas,barrio,envigado/loma-de-las-brujas,"Loma de las Brujas, Envigado",,0.0122,0.0786,5350000,5500000,814,64,750
+prima-mascotas/envigado/loma-del-chocho,barrio,envigado/loma-del-chocho,"Loma del Chocho, Envigado",,0.0227,0.0621,4700000,6000000,531,33,498
+prima-mascotas/envigado/loma-del-escobero,barrio,envigado/loma-del-escobero,"Loma del Escobero, Envigado",,-0.0600,0.0885,4550000,5000000,881,78,803
+prima-mascotas/envigado/loma-del-esmeraldal,barrio,envigado/loma-del-esmeraldal,"Loma del Esmeraldal, Envigado",,-0.0233,0.0719,4400000,4500000,807,58,749
+prima-mascotas/envigado/senorial,barrio,envigado/senorial,"Señorial, Envigado",,0.0857,0.1374,3600000,3500000,131,18,113
+prima-mascotas/envigado/zuniga,barrio,envigado/zuniga,"Zuñiga, Envigado",,-0.0200,0.0459,5000000,5000000,479,22,457
+prima-mascotas/itagui,ciudad,itagui,Itagüí,,0.0000,0.0979,2900000,2700000,2003,196,1807
+prima-mascotas/itagui/2-habitaciones,ciudad,itagui,Itagüí,2-habitaciones,0.0000,0.0995,2800000,2550000,563,56,507
+prima-mascotas/itagui/3-habitaciones,ciudad,itagui,Itagüí,3-habitaciones,0.0000,0.1158,2900000,2800000,1140,132,1008
+prima-mascotas/itagui/apartamentos,ciudad,itagui,Itagüí,apartamentos,0.0000,0.1054,2900000,2700000,1802,190,1612
+prima-mascotas/itagui/ditaires,barrio,itagui/ditaires,"Ditaires, Itagüí",,0.0000,0.1299,2700000,2700000,154,20,134
+prima-mascotas/itagui/estrato-3,ciudad,itagui,Itagüí,estrato-3,0.0172,0.0967,2525000,2425000,662,64,598
+prima-mascotas/itagui/estrato-4,ciudad,itagui,Itagüí,estrato-4,0.0182,0.1546,3000000,2900000,744,115,629
+prima-mascotas/itagui/suramerica,barrio,itagui/suramerica,"Suramerica, Itagüí",,0.0000,0.1937,2800000,2800000,284,55,229
+prima-mascotas/la-calera,ciudad,la-calera,La Calera,,0.0567,0.0843,11132500,11000000,498,42,456
+prima-mascotas/la-ceja,ciudad,la-ceja,La Ceja,,0.0833,0.0782,2800000,2700000,1125,88,1037
+prima-mascotas/la-ceja/2-habitaciones,ciudad,la-ceja,La Ceja,2-habitaciones,0.0833,0.1093,2600000,2300000,302,33,269
+prima-mascotas/la-ceja/apartamentos,ciudad,la-ceja,La Ceja,apartamentos,0.0833,0.0934,2600000,2500000,664,62,602
+prima-mascotas/la-ceja/estrato-4,ciudad,la-ceja,La Ceja,estrato-4,0.0000,0.1522,2800000,2800000,322,49,273
+prima-mascotas/la-estrella,ciudad,la-estrella,La Estrella,,0.0217,0.0907,2600000,2500000,1378,125,1253
+prima-mascotas/la-estrella/2-habitaciones,ciudad,la-estrella,La Estrella,2-habitaciones,0.0204,0.1085,2400000,2400000,599,65,534
+prima-mascotas/la-estrella/3-habitaciones,ciudad,la-estrella,La Estrella,3-habitaciones,0.0370,0.0875,2800000,2700000,663,58,605
+prima-mascotas/la-estrella/apartamentos,ciudad,la-estrella,La Estrella,apartamentos,0.0217,0.0954,2600000,2500000,1289,123,1166
+prima-mascotas/la-estrella/estrato-3,ciudad,la-estrella,La Estrella,estrato-3,0.0000,0.1171,2200000,2100000,299,35,264
+prima-mascotas/la-estrella/estrato-4,ciudad,la-estrella,La Estrella,estrato-4,0.0120,0.1450,2700000,2700000,600,87,513
+prima-mascotas/la-estrella/la-aldea,barrio,la-estrella/la-aldea,"La Aldea, La Estrella",,0.0204,0.1071,2700000,2600000,308,33,275
+prima-mascotas/la-estrella/la-ferreria,barrio,la-estrella/la-ferreria,"La Ferreria, La Estrella",,0.0217,0.1565,2500000,2500000,115,18,97
+prima-mascotas/madrid,ciudad,madrid,Madrid,,0.0000,0.1402,1100000,1150000,585,82,503
+prima-mascotas/madrid/3-habitaciones,ciudad,madrid,Madrid,3-habitaciones,0.0000,0.1441,1100000,1106658,465,67,398
+prima-mascotas/madrid/apartamentos,ciudad,madrid,Madrid,apartamentos,0.0000,0.1421,1100000,1146984,577,82,495
+prima-mascotas/madrid/estrato-3,ciudad,madrid,Madrid,estrato-3,0.0476,0.2368,1037500,1200000,152,36,116
+prima-mascotas/madrid/estrato-4,ciudad,madrid,Madrid,estrato-4,0.0392,0.2324,1200000,1200000,185,43,142
+prima-mascotas/madrid/la-prosperidad,barrio,madrid/la-prosperidad,"La Prosperidad, Madrid",,0.0000,0.2376,1100000,1100000,181,43,138
+prima-mascotas/manizales,ciudad,manizales,Manizales,,0.2833,0.0286,1800000,1800000,1541,44,1497
+prima-mascotas/medellin,ciudad,medellin,Medellín,,0.0288,0.0405,5000000,4700000,57765,2337,55428
+prima-mascotas/medellin/1-habitacion,ciudad,medellin,Medellín,1-habitacion,0.0630,0.0339,3800000,3900000,4545,154,4391
+prima-mascotas/medellin/2-habitaciones,ciudad,medellin,Medellín,2-habitaciones,0.0288,0.0414,4500000,4200000,15175,629,14546
+prima-mascotas/medellin/3-habitaciones,ciudad,medellin,Medellín,3-habitaciones,0.0182,0.0440,5200000,5150000,23924,1053,22871
+prima-mascotas/medellin/alejandria,barrio,medellin/alejandria,"Alejandría, Medellín",,0.2464,0.0385,6750000,6400000,882,34,848
+prima-mascotas/medellin/altos-del-poblado,barrio,medellin/altos-del-poblado,"Altos del Poblado, Medellín",,0.0398,0.0386,5800000,5925000,1011,39,972
+prima-mascotas/medellin/apartaestudios,ciudad,medellin,Medellín,apartaestudios,-0.0375,0.0417,3200000,2500000,4221,176,4045
+prima-mascotas/medellin/apartamentos,ciudad,medellin,Medellín,apartamentos,0.0288,0.0427,5000000,4700000,46709,1993,44716
+prima-mascotas/medellin/belen,barrio,medellin/belen,"Belén, Medellín",,0.0324,0.0419,3720000,3250000,787,33,754
+prima-mascotas/medellin/calasanz,barrio,medellin/calasanz,"Calasanz, Medellín",,0.0667,0.0332,2700000,2800000,1296,43,1253
+prima-mascotas/medellin/calasanz-parte-alta,barrio,medellin/calasanz-parte-alta,"Calasanz Parte Alta, Medellín",,-0.1429,0.0597,3300000,4000000,318,19,299
+prima-mascotas/medellin/casas,ciudad,medellin,Medellín,casas,-0.0366,0.0246,10761500,8300000,6835,168,6667
+prima-mascotas/medellin/castropol,barrio,medellin/castropol,"Castropol, Medellín",,0.0182,0.0494,5500000,5350000,1901,94,1807
+prima-mascotas/medellin/ciudad-del-rio,barrio,medellin/ciudad-del-rio,"Ciudad del Rio, Medellín",,0.0710,0.0813,4800000,4435000,1021,83,938
+prima-mascotas/medellin/conquistadores,barrio,medellin/conquistadores,"Conquistadores, Medellín",,0.0357,0.0390,4072000,4200000,538,21,517
+prima-mascotas/medellin/el-poblado,barrio,medellin/el-poblado,"El Poblado, Medellín",,-0.0244,0.0365,5700000,5800000,7506,274,7232
+prima-mascotas/medellin/el-tesoro,barrio,medellin/el-tesoro,"El Tesoro, Medellín",,0.1364,0.0372,11500000,8000000,2041,76,1965
+prima-mascotas/medellin/estadio,barrio,medellin/estadio,"Estadio, Medellín",,0.1538,0.0472,3303000,3000000,381,18,363
+prima-mascotas/medellin/estrato-3,ciudad,medellin,Medellín,estrato-3,-0.0124,0.0291,2050000,2000000,3950,115,3835
+prima-mascotas/medellin/estrato-4,ciudad,medellin,Medellín,estrato-4,0.0200,0.0493,3300000,3055000,7652,377,7275
+prima-mascotas/medellin/estrato-5,ciudad,medellin,Medellín,estrato-5,0.0658,0.0554,4500000,4500000,13445,745,12700
+prima-mascotas/medellin/estrato-6,ciudad,medellin,Medellín,estrato-6,0.0042,0.0471,6500000,6450000,22407,1055,21352
+prima-mascotas/medellin/la-aguacatala,barrio,medellin/la-aguacatala,"La Aguacatala, Medellín",,0.0000,0.0651,2500000,4700000,384,25,359
+prima-mascotas/medellin/la-calera,barrio,medellin/la-calera,"La Calera, Medellín",,-0.0217,0.0697,12750000,12300000,287,20,267
+prima-mascotas/medellin/la-florida,barrio,medellin/la-florida,"La Florida, Medellín",,0.2174,0.0345,8800000,7000000,725,25,700
+prima-mascotas/medellin/lalinde,barrio,medellin/lalinde,"Lalinde, Medellín",,0.0250,0.0316,7500000,6200000,664,21,643
+prima-mascotas/medellin/las-palmas,barrio,medellin/las-palmas,"Las Palmas, Medellín",,0.0000,0.0633,5450000,4600000,1027,65,962
+prima-mascotas/medellin/laureles,barrio,medellin/laureles,"Laureles, Medellín",,0.1304,0.0358,4800000,4500000,3102,111,2991
+prima-mascotas/medellin/loma-de-los-bernal,barrio,medellin/loma-de-los-bernal,"Loma de los Bernal, Medellín",,-0.0294,0.1005,3200000,3350000,756,76,680
+prima-mascotas/medellin/loma-del-indio,barrio,medellin/loma-del-indio,"Loma del Indio, Medellín",,-0.0411,0.0638,3800000,3700000,376,24,352
+prima-mascotas/medellin/los-balsos,barrio,medellin/los-balsos,"Los Balsos, Medellín",,-0.0714,0.0336,6500000,6525000,2531,85,2446
+prima-mascotas/medellin/los-colores,barrio,medellin/los-colores,"Los Colores, Medellín",,0.1143,0.0488,4200000,3600000,430,21,409
+prima-mascotas/medellin/patio-bonito,barrio,medellin/patio-bonito,"Patio Bonito, Medellín",,-0.0246,0.0322,4250000,4500000,683,22,661
+prima-mascotas/medellin/poblado,barrio,medellin/poblado,"Poblado, Medellín",,-0.1538,0.0689,5600000,6150000,2394,165,2229
+prima-mascotas/medellin/robledo,barrio,medellin/robledo,"Robledo, Medellín",,-0.0444,0.0500,1900000,1800000,440,22,418
+prima-mascotas/medellin/rodeo-alto,barrio,medellin/rodeo-alto,"Rodeo Alto, Medellín",,-0.0400,0.0843,2400000,2500000,332,28,304
+prima-mascotas/medellin/san-german,barrio,medellin/san-german,"San German, Medellín",,-0.0571,0.0955,3100000,3300000,314,30,284
+prima-mascotas/medellin/san-lucas,barrio,medellin/san-lucas,"San Lucas, Medellín",,-0.0385,0.0289,7750000,7950000,1315,38,1277
+prima-mascotas/medellin/santa-maria-de-los-angeles,barrio,medellin/santa-maria-de-los-angeles,"Santa María de los Ángeles, Medellín",,0.0833,0.0483,6000000,5500000,1387,67,1320
+prima-mascotas/medellin/villa-carlota,barrio,medellin/villa-carlota,"Villa Carlota, Medellín",,0.2000,0.0551,5800000,4600000,345,19,326
+prima-mascotas/mosquera,ciudad,mosquera,Mosquera,,-0.0588,0.1165,1450000,1500000,266,31,235
+prima-mascotas/pereira,ciudad,pereira,Pereira,,-0.0111,0.1153,3000000,3300000,6512,751,5761
+prima-mascotas/pereira/2-habitaciones,ciudad,pereira,Pereira,2-habitaciones,-0.0500,0.1163,2600000,2600000,1316,153,1163
+prima-mascotas/pereira/3-habitaciones,ciudad,pereira,Pereira,3-habitaciones,-0.0101,0.1211,2950000,3000000,2271,275,1996
+prima-mascotas/pereira/alamos,barrio,pereira/alamos,"Alamos, Pereira",,-0.0101,0.2696,2900000,2950000,345,93,252
+prima-mascotas/pereira/apartaestudios,ciudad,pereira,Pereira,apartaestudios,-0.0476,0.1299,2000000,2000000,385,50,335
+prima-mascotas/pereira/apartamentos,ciudad,pereira,Pereira,apartamentos,-0.0101,0.1142,2700000,2800000,4097,468,3629
+prima-mascotas/pereira/belmonte,barrio,pereira/belmonte,"Belmonte, Pereira",,-0.0833,0.1881,2400000,3500000,101,19,82
+prima-mascotas/pereira/casas,ciudad,pereira,Pereira,casas,-0.0111,0.1148,4500000,6000000,2030,233,1797
+prima-mascotas/pereira/cerritos,barrio,pereira/cerritos,"Cerritos, Pereira",,0.0435,0.0724,5500000,4750000,1133,82,1051
+prima-mascotas/pereira/condina,barrio,pereira/condina,"Condina, Pereira",,0.0000,0.2500,1650000,1800000,140,35,105
+prima-mascotas/pereira/estrato-4,ciudad,pereira,Pereira,estrato-4,0.0000,0.1529,1900000,1900000,595,91,504
+prima-mascotas/pereira/estrato-5,ciudad,pereira,Pereira,estrato-5,-0.1020,0.1542,2775000,2900000,1401,216,1185
+prima-mascotas/pereira/estrato-6,ciudad,pereira,Pereira,estrato-6,-0.0281,0.1760,3500000,3950000,2358,415,1943
+prima-mascotas/pereira/galicia,barrio,pereira/galicia,"Galicia, Pereira",,-0.1522,0.2720,2100000,2325000,239,65,174
+prima-mascotas/pereira/los-alpes,barrio,pereira/los-alpes,"Los Alpes, Pereira",,-0.0141,0.1280,3100000,2995000,250,32,218
+prima-mascotas/pereira/pinares,barrio,pereira/pinares,"Pinares, Pereira",,-0.0585,0.2163,3150000,3550000,698,151,547
+prima-mascotas/pereira/pinares-alto,barrio,pereira/pinares-alto,"Pinares Alto, Pereira",,-0.0051,0.2138,4275000,4200000,159,34,125
+prima-mascotas/pereira/pueblito-cafetero,barrio,pereira/pueblito-cafetero,"Pueblito Cafetero, Pereira",,0.1364,0.2124,6650000,5500000,113,24,89
+prima-mascotas/rionegro,ciudad,rionegro,Rionegro,,0.0288,0.0539,2800000,2900000,10343,558,9785
+prima-mascotas/rionegro/2-habitaciones,ciudad,rionegro,Rionegro,2-habitaciones,0.0294,0.0605,2500000,2500000,4330,262,4068
+prima-mascotas/rionegro/3-habitaciones,ciudad,rionegro,Rionegro,3-habitaciones,0.0333,0.0628,2800000,2700000,2579,162,2417
+prima-mascotas/rionegro/apartamentos,ciudad,rionegro,Rionegro,apartamentos,0.0294,0.0611,2625000,2600000,7427,454,6973
+prima-mascotas/rionegro/barro-blanco,barrio,rionegro/barro-blanco,"Barro Blanco, Rionegro",,0.0333,0.0882,3000000,2800000,544,48,496
+prima-mascotas/rionegro/casas,ciudad,rionegro,Rionegro,casas,-0.0769,0.0325,10000000,10000000,2617,85,2532
+prima-mascotas/rionegro/centro,barrio,rionegro/centro,"Centro, Rionegro",,-0.0192,0.0875,2525000,2600000,297,26,271
+prima-mascotas/rionegro/el-porvenir,barrio,rionegro/el-porvenir,"El Porvenir, Rionegro",,0.1957,0.0567,2750000,2500000,1253,71,1182
+prima-mascotas/rionegro/estrato-4,ciudad,rionegro,Rionegro,estrato-4,0.0000,0.0666,2200000,2400000,2823,188,2635
+prima-mascotas/rionegro/estrato-5,ciudad,rionegro,Rionegro,estrato-5,0.0000,0.0725,2800000,3200000,3957,287,3670
+prima-mascotas/rionegro/estrato-6,ciudad,rionegro,Rionegro,estrato-6,-0.1071,0.0698,7000000,12000000,759,53,706
+prima-mascotas/rionegro/fontibon,barrio,rionegro/fontibon,"Fontibon, Rionegro",,0.0294,0.0936,1750000,1700000,267,25,242
+prima-mascotas/rionegro/llano-grande,barrio,rionegro/llano-grande,"Llano Grande, Rionegro",,-0.0125,0.0877,8000000,10000000,604,53,551
+prima-mascotas/rionegro/los-colegios,barrio,rionegro/los-colegios,"Los Colegios, Rionegro",,0.0370,0.0749,2800000,2700000,387,29,358
+prima-mascotas/rionegro/san-antonio-de-pereira,barrio,rionegro/san-antonio-de-pereira,"San Antonio de Pereira, Rionegro",,0.0385,0.1133,2700000,2700000,450,51,399
+prima-mascotas/rionegro/santa-ana,barrio,rionegro/santa-ana,"Santa Ana, Rionegro",,0.0000,0.1394,2500000,2600000,251,35,216
+prima-mascotas/sabaneta,ciudad,sabaneta,Sabaneta,,0.0175,0.0648,3200000,3100000,8763,568,8195
+prima-mascotas/sabaneta/2-habitaciones,ciudad,sabaneta,Sabaneta,2-habitaciones,0.0303,0.0721,3000000,2850000,2595,187,2408
+prima-mascotas/sabaneta/3-habitaciones,ciudad,sabaneta,Sabaneta,3-habitaciones,-0.0149,0.0617,3200000,3200000,5384,332,5052
+prima-mascotas/sabaneta/apartamentos,ciudad,sabaneta,Sabaneta,apartamentos,0.0175,0.0652,3200000,3100000,8327,543,7784
+prima-mascotas/sabaneta/aves-maria,barrio,sabaneta/aves-maria,"Aves Maria, Sabaneta",,-0.0357,0.0964,3400000,3480000,612,59,553
+prima-mascotas/sabaneta/estrato-2,ciudad,sabaneta,Sabaneta,estrato-2,0.0000,0.1508,1900000,2000000,252,38,214
+prima-mascotas/sabaneta/estrato-3,ciudad,sabaneta,Sabaneta,estrato-3,0.0000,0.0719,2500000,2400000,1098,79,1019
+prima-mascotas/sabaneta/estrato-4,ciudad,sabaneta,Sabaneta,estrato-4,0.0000,0.0797,3300000,3200000,5179,413,4766
+prima-mascotas/sabaneta/la-doctora,barrio,sabaneta/la-doctora,"La Doctora, Sabaneta",,0.0333,0.0665,3250000,3100000,391,26,365
+prima-mascotas/sabaneta/las-lomitas,barrio,sabaneta/las-lomitas,"Las Lomitas, Sabaneta",,-0.0221,0.1121,3300000,3300000,669,75,594
+prima-mascotas/sabaneta/maria-auxiliadora,barrio,sabaneta/maria-auxiliadora,"Maria Auxiliadora, Sabaneta",,0.0250,0.0964,2000000,1950000,280,27,253
+prima-mascotas/sabaneta/mayorca,barrio,sabaneta/mayorca,"Mayorca, Sabaneta",,0.0323,0.0731,3200000,3000000,260,19,241
+prima-mascotas/sabaneta/monteazul,barrio,sabaneta/monteazul,"Monteazul, Sabaneta",,0.0769,0.1156,3250000,2950000,173,20,153
+prima-mascotas/sabaneta/pan-de-azucar,barrio,sabaneta/pan-de-azucar,"Pan de Azucar, Sabaneta",,0.0167,0.1086,2850000,3100000,304,33,271
+prima-mascotas/sabaneta/prados-de-sabaneta,barrio,sabaneta/prados-de-sabaneta,"Prados de Sabaneta, Sabaneta",,0.2222,0.1757,3188000,3000000,296,52,244
+prima-mascotas/sabaneta/san-jose,barrio,sabaneta/san-jose,"San Jose, Sabaneta",,-0.0149,0.0967,3200000,3200000,424,41,383
+prima-mascotas/sabaneta/vereda-san-jose,barrio,sabaneta/vereda-san-jose,"Vereda San Jose, Sabaneta",,-0.1471,0.1677,2900000,3200000,167,28,139
+prima-mascotas/santa-marta,ciudad,santa-marta,Santa Marta,,-0.1429,0.1274,2200000,2900000,1523,194,1329
+prima-mascotas/santa-marta/1-habitacion,ciudad,santa-marta,Santa Marta,1-habitacion,0.0909,0.1218,2700000,2500000,386,47,339
+prima-mascotas/santa-marta/2-habitaciones,ciudad,santa-marta,Santa Marta,2-habitaciones,-0.1778,0.1154,1850000,3300000,494,57,437
+prima-mascotas/santa-marta/3-habitaciones,ciudad,santa-marta,Santa Marta,3-habitaciones,-0.2250,0.1605,2600000,3500000,349,56,293
+prima-mascotas/santa-marta/apartamentos,ciudad,santa-marta,Santa Marta,apartamentos,-0.1429,0.1286,2400000,2875000,1260,162,1098
+prima-mascotas/santa-marta/bello-horizonte,barrio,santa-marta/bello-horizonte,"Bello Horizonte, Santa Marta",,0.1000,0.1961,3775000,4550000,102,20,82
+prima-mascotas/santa-marta/estrato-3,ciudad,santa-marta,Santa Marta,estrato-3,-0.0917,0.3955,1600000,1700000,177,70,107
+prima-mascotas/santa-marta/estrato-6,ciudad,santa-marta,Santa Marta,estrato-6,0.0222,0.1095,4000000,3800000,539,59,480
+prima-mascotas/soacha,ciudad,soacha,Soacha,,-0.2021,0.0928,750000,850000,636,59,577
+prima-mascotas/soacha/2-habitaciones,ciudad,soacha,Soacha,2-habitaciones,-0.0172,0.1030,740000,800000,301,31,270
+prima-mascotas/soacha/apartamentos,ciudad,soacha,Soacha,apartamentos,-0.2021,0.0926,750000,840464,594,55,539
+prima-mascotas/soacha/estrato-3,ciudad,soacha,Soacha,estrato-3,-0.1994,0.1613,750000,850000,310,50,260
+prima-mascotas/zipaquira,ciudad,zipaquira,Zipaquirá,,-0.0500,0.2478,1150000,1400000,569,141,428
+prima-mascotas/zipaquira/3-habitaciones,ciudad,zipaquira,Zipaquirá,3-habitaciones,-0.0500,0.2592,1150000,1300000,436,113,323
+prima-mascotas/zipaquira/apartamentos,ciudad,zipaquira,Zipaquirá,apartamentos,-0.0500,0.2495,1133831,1350000,529,132,397
+prima-mascotas/zipaquira/estrato-3,ciudad,zipaquira,Zipaquirá,estrato-3,0.0000,0.3948,1100000,1100000,233,92,141
+prima-mascotas/zipaquira/las-villas,barrio,zipaquira/las-villas,"Las Villas, Zipaquirá",,-0.0870,0.3485,1200000,1314300,66,23,43
+prima-mascotas/zipaquira/san-rafael,barrio,zipaquira/san-rafael,"San Rafael, Zipaquirá",,0.0000,0.3919,1000000,1000000,74,29,45

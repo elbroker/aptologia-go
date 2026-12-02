@@ -1,0 +1,48 @@
+estudio,nivel,lugar,nombre,segmento,ahorro_apartaestudio,mediana_apartaestudio,mediana_apartamento_1_2,m2_apartaestudio,m2_apartamento,avisos_apartaestudio,avisos_apartamento
+apartaestudio-vs-apartamento/bogota,ciudad,bogota,Bogotá,,0.2083,1900000,2400000,63793,52778,4236,13305
+apartaestudio-vs-apartamento/bogota/el-nogal,barrio,bogota/el-nogal,El Nogal,,0.5789,2800000,6650000,84783,80000,27,150
+apartaestudio-vs-apartamento/bogota/antiguo-country,barrio,bogota/antiguo-country,Antiguo Country,,0.4137,2785000,4750000,86269,67368,18,96
+apartaestudio-vs-apartamento/bogota/chico,barrio,bogota/chico,Chico,,0.4126,3230500,5500000,97561,75871,68,316
+apartaestudio-vs-apartamento/bogota/chico-norte,barrio,bogota/chico-norte,Chico Norte,,0.3708,3020000,4800000,95778,78500,218,747
+apartaestudio-vs-apartamento/bogota/chapinero-alto,barrio,bogota/chapinero-alto,Chapinero Alto,,0.3220,2000000,2950000,62963,59667,112,265
+apartaestudio-vs-apartamento/bogota/chico-navarra,barrio,bogota/chico-navarra,Chicó Navarra,,0.3100,3170000,4594000,68627,64407,23,142
+apartaestudio-vs-apartamento/bogota/el-chico,barrio,bogota/el-chico,El Chico,,0.3067,3500000,5048000,118063,82029,26,217
+apartaestudio-vs-apartamento/bogota/galerias,barrio,bogota/galerias,Galerias,,0.3000,1400000,2000000,59091,49545,34,58
+apartaestudio-vs-apartamento/bogota/santa-barbara,barrio,bogota/santa-barbara,Santa Barbara,,0.2821,2800000,3900000,72732,62899,102,260
+apartaestudio-vs-apartamento/bogota/el-salitre,barrio,bogota/el-salitre,El Salitre,,0.2790,2956000,4100000,100000,77500,15,31
+apartaestudio-vs-apartamento/bogota/chico-reservado,barrio,bogota/chico-reservado,Chicó Reservado,,0.2647,5000000,6800000,97561,80208,27,186
+apartaestudio-vs-apartamento/bogota/ciudad-salitre,barrio,bogota/ciudad-salitre,Ciudad Salitre,,0.2613,2120000,2870000,69483,66667,30,87
+apartaestudio-vs-apartamento/bogota/prado-veraniego,barrio,bogota/prado-veraniego,Prado Veraniego,,0.2381,1600000,2100000,57692,46774,15,33
+apartaestudio-vs-apartamento/bogota/chapinero,barrio,bogota/chapinero,Chapinero,,0.2174,1800000,2300000,61667,58333,216,361
+apartaestudio-vs-apartamento/bogota/bella-suiza,barrio,bogota/bella-suiza,Bella Suiza,,0.2143,2750000,3500000,63953,56436,19,111
+apartaestudio-vs-apartamento/bogota/centro-internacional,barrio,bogota/centro-internacional,Centro Internacional,,0.2115,2050000,2600000,65608,63333,100,151
+apartaestudio-vs-apartamento/bogota/san-patricio,barrio,bogota/san-patricio,San Patricio,,0.2098,3450000,4366000,62295,66852,20,166
+apartaestudio-vs-apartamento/bogota/la-felicidad,barrio,bogota/la-felicidad,La Felicidad,,0.1945,1933100,2400000,53407,46868,19,57
+apartaestudio-vs-apartamento/bogota/rincon-del-chico,barrio,bogota/rincon-del-chico,Rincon del Chico,,0.1857,2850000,3500000,100000,62899,15,46
+apartaestudio-vs-apartamento/bogota/quinta-paredes,barrio,bogota/quinta-paredes,Quinta Paredes,,0.1771,2100000,2552000,67442,49180,51,34
+apartaestudio-vs-apartamento/bogota/marly,barrio,bogota/marly,Marly,,0.1736,1650000,1996500,59405,44898,21,34
+apartaestudio-vs-apartamento/bogota/la-castellana,barrio,bogota/la-castellana,La Castellana,,0.1591,1850000,2200000,75186,72500,38,50
+apartaestudio-vs-apartamento/bogota/santa-paula,barrio,bogota/santa-paula,Santa Paula,,0.1429,3000000,3500000,65277,64594,34,126
+apartaestudio-vs-apartamento/bogota/el-contador,barrio,bogota/el-contador,El Contador,,0.1333,2600000,3000000,62500,54124,17,32
+apartaestudio-vs-apartamento/bogota/la-macarena,barrio,bogota/la-macarena,La Macarena,,0.1200,2200000,2500000,64496,58333,34,74
+apartaestudio-vs-apartamento/bogota/paloquemao,barrio,bogota/paloquemao,Paloquemao,,0.1092,1550000,1740000,64516,50844,17,43
+apartaestudio-vs-apartamento/bogota/san-felipe,barrio,bogota/san-felipe,San Felipe,,0.1000,1800000,2000000,90000,51944,31,31
+apartaestudio-vs-apartamento/bogota/chapinero-central,barrio,bogota/chapinero-central,Chapinero Central,,0.0956,1628000,1800000,58800,56410,105,202
+apartaestudio-vs-apartamento/bogota/pasadena,barrio,bogota/pasadena,Pasadena,,0.0917,2725000,3000000,66667,60000,40,101
+apartaestudio-vs-apartamento/bogota/cedritos,barrio,bogota/cedritos,Cedritos,,0.0800,2300000,2500000,63109,46552,129,358
+apartaestudio-vs-apartamento/bogota/teusaquillo,barrio,bogota/teusaquillo,Teusaquillo,,0.0655,1869000,2000000,73913,61538,50,102
+apartaestudio-vs-apartamento/bogota/las-nieves,barrio,bogota/las-nieves,Las Nieves,,0.0556,1700000,1800000,67500,62033,105,144
+apartaestudio-vs-apartamento/bogota/modelia,barrio,bogota/modelia,Modelia,,0.0526,1800000,1900000,66667,58333,59,53
+apartaestudio-vs-apartamento/bogota/la-candelaria,barrio,bogota/la-candelaria,La Candelaria,,0.0526,1800000,1900000,64286,49290,33,59
+apartaestudio-vs-apartamento/bogota/jose-joaquin-vargas,barrio,bogota/jose-joaquin-vargas,Jose Joaquin Vargas,,0.0476,1800000,1890000,57667,63795,18,24
+apartaestudio-vs-apartamento/bogota/colina-campestre,barrio,bogota/colina-campestre,Colina Campestre,,0.0409,1800000,1876800,50724,50000,17,149
+apartaestudio-vs-apartamento/bogota/pardo-rubio,barrio,bogota/pardo-rubio,Pardo Rubio,,0.0391,2210000,2300000,68750,58929,26,33
+apartaestudio-vs-apartamento/bogota/la-veracruz,barrio,bogota/la-veracruz,La Veracruz,,0.0286,1700000,1750000,61034,58125,32,26
+apartaestudio-vs-apartamento/bogota/gran-america,barrio,bogota/gran-america,Gran America,,0.0000,1800000,1800000,75000,62500,39,29
+apartaestudio-vs-apartamento/bogota/polo-club,barrio,bogota/polo-club,Polo Club,,0.0000,2000000,2000000,68306,74205,39,30
+apartaestudio-vs-apartamento/bogota/las-aguas,barrio,bogota/las-aguas,Las Aguas,,0.0000,1800000,1800000,62057,48518,46,36
+apartaestudio-vs-apartamento/bogota/engativa,barrio,bogota/engativa,Engativá,,-0.0313,1650000,1600000,55086,50000,56,63
+apartaestudio-vs-apartamento/bogota/barrios-unidos,barrio,bogota/barrios-unidos,Barrios Unidos,,-0.0367,1750000,1688000,61667,56267,39,139
+apartaestudio-vs-apartamento/bogota/sin-datos,barrio,bogota/sin-datos,Sin Datos,,-0.1471,1950000,1700000,61667,40000,97,99
+apartaestudio-vs-apartamento/bogota/el-redil,barrio,bogota/el-redil,El Redil,,-0.2766,1500000,1175000,43080,30000,37,144
+apartaestudio-vs-apartamento/bogota/fontibon,barrio,bogota/fontibon,Fontibon,,-0.3627,1950000,1431000,64286,35714,34,235

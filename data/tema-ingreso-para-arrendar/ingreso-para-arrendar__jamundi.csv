@@ -1,0 +1,14 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/jamundi,ciudad,jamundi,Jamundí,,4000000,2.28,1200000,553
+ingreso-para-arrendar/jamundi/apartamentos,ciudad,jamundi,Jamundí,apartamentos,4000000,2.28,1200000,390
+ingreso-para-arrendar/jamundi/casas,ciudad,jamundi,Jamundí,casas,7666667,4.38,2300000,157
+ingreso-para-arrendar/jamundi/2-habitaciones,ciudad,jamundi,Jamundí,2-habitaciones,4000000,2.28,1200000,299
+ingreso-para-arrendar/jamundi/3-habitaciones,ciudad,jamundi,Jamundí,3-habitaciones,3900000,2.23,1170000,86
+ingreso-para-arrendar/jamundi/estrato-2,ciudad,jamundi,Jamundí,estrato-2,1916667,1.09,575000,50
+ingreso-para-arrendar/jamundi/estrato-3,ciudad,jamundi,Jamundí,estrato-3,3666667,2.09,1100000,76
+ingreso-para-arrendar/jamundi/estrato-4,ciudad,jamundi,Jamundí,estrato-4,4333333,2.47,1300000,159
+ingreso-para-arrendar/jamundi/estrato-5,ciudad,jamundi,Jamundí,estrato-5,15000000,8.57,4500000,42
+ingreso-para-arrendar/jamundi/la-pradera,barrio,jamundi/la-pradera,La Pradera,,4400000,2.51,1320000,49
+ingreso-para-arrendar/jamundi/parque-natura,barrio,jamundi/parque-natura,Parque Natura,,4333333,2.47,1300000,51
+ingreso-para-arrendar/jamundi/miravalle,barrio,jamundi/miravalle,Miravalle,,3666667,2.09,1100000,82
+ingreso-para-arrendar/jamundi/sin-datos,barrio,jamundi/sin-datos,Sin Datos,,3666667,2.09,1100000,143

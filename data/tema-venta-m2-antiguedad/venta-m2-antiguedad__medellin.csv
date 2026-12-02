@@ -1,0 +1,46 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_nuevo_viejo,venta_m2_mediana,avisos,bandas
+venta-m2-antiguedad/medellin,ciudad,medellin,Medellín,,0.3347,7627119,28666,Hasta 5 años:8050424:17416|6 a 15 años:7763932:6186|16 a 30 años:6428571:4787|Más de 30 años:6031746:277
+venta-m2-antiguedad/medellin/lalinde,barrio,medellin/lalinde,Lalinde,,0.6883,10000000,232,Hasta 5 años:12009259:160|6 a 15 años:9497088:45|16 a 30 años:7113402:27
+venta-m2-antiguedad/medellin/altos-del-poblado,barrio,medellin/altos-del-poblado,Altos del Poblado,,0.5958,11025641,417,Hasta 5 años:11398601:319|6 a 15 años:10184049:83|16 a 30 años:7142857:15
+venta-m2-antiguedad/medellin/poblado,barrio,medellin/poblado,Poblado,,0.5154,8716224,606,Hasta 5 años:10200000:231|6 a 15 años:9021179:182|16 a 30 años:7750000:178|Más de 30 años:6730769:15
+venta-m2-antiguedad/medellin/las-palmas,barrio,medellin/las-palmas,Las Palmas,,0.4821,10385546,475,Hasta 5 años:10617151:354|6 a 15 años:9848214:82|16 a 30 años:7163804:36
+venta-m2-antiguedad/medellin/los-colores,barrio,medellin/los-colores,Los Colores,,0.4012,7779412,369,Hasta 5 años:8838598:204|6 a 15 años:7349398:93|16 a 30 años:6307692:69
+venta-m2-antiguedad/medellin/el-campestre,barrio,medellin/el-campestre,El Campestre,,0.3840,8888889,181,Hasta 5 años:9473684:125|6 a 15 años:9192915:28|16 a 30 años:6845238:27
+venta-m2-antiguedad/medellin/los-naranjos,barrio,medellin/los-naranjos,Los Naranjos,,0.3488,8695652,202,Hasta 5 años:9100432:130|6 a 15 años:8974359:47|16 a 30 años:6746881:24
+venta-m2-antiguedad/medellin/conquistadores,barrio,medellin/conquistadores,Conquistadores,,0.3110,7234483,440,Hasta 5 años:7768595:249|6 a 15 años:7421429:89|16 a 30 años:5925926:91
+venta-m2-antiguedad/medellin/el-poblado,barrio,medellin/el-poblado,El Poblado,,0.2883,8840580,4169,Hasta 5 años:9015835:3422|6 a 15 años:9267788:370|16 a 30 años:7313433:349|Más de 30 años:6998362:28
+venta-m2-antiguedad/medellin/castropol,barrio,medellin/castropol,Castropol,,0.2643,8636364,838,Hasta 5 años:8823529:491|6 a 15 años:8900000:219|16 a 30 años:6979167:124
+venta-m2-antiguedad/medellin/los-conquistadores,barrio,medellin/los-conquistadores,Los Conquistadores,,0.2492,6388762,114,Hasta 5 años:7026707:46|6 a 15 años:6214286:41|16 a 30 años:5625000:26
+venta-m2-antiguedad/medellin/san-diego,barrio,medellin/san-diego,San Diego,,0.2423,8066667,129,Hasta 5 años:8281693:88|6 a 15 años:8461538:21|16 a 30 años:6666667:17
+venta-m2-antiguedad/medellin/el-tesoro,barrio,medellin/el-tesoro,El Tesoro,,0.2252,8750000,672,Hasta 5 años:9070982:368|6 a 15 años:8823529:184|16 a 30 años:7403846:118
+venta-m2-antiguedad/medellin/el-diamante-no-2,barrio,medellin/el-diamante-no-2,El Diamante No. 2,,0.2148,7333333,189,Hasta 5 años:7680000:109|6 a 15 años:7596879:36|16 a 30 años:6321839:43
+venta-m2-antiguedad/medellin/calasanz,barrio,medellin/calasanz,Calasanz,,0.2146,6851852,807,Hasta 5 años:7049180:471|6 a 15 años:6986842:180|16 a 30 años:5803571:143
+venta-m2-antiguedad/medellin/los-balsos,barrio,medellin/los-balsos,Los Balsos,,0.2138,8606061,996,Hasta 5 años:8974359:547|6 a 15 años:9040000:281|16 a 30 años:7393741:166
+venta-m2-antiguedad/medellin/las-lomas,barrio,medellin/las-lomas,Las Lomas,,0.2015,8381761,251,Hasta 5 años:9054422:144|6 a 15 años:9200000:47|16 a 30 años:7535714:58
+venta-m2-antiguedad/medellin/san-lucas,barrio,medellin/san-lucas,San Lucas,,0.1948,8013257,496,Hasta 5 años:8214286:249|6 a 15 años:8510638:129|16 a 30 años:6875000:113
+venta-m2-antiguedad/medellin/santa-maria-de-los-angeles,barrio,medellin/santa-maria-de-los-angeles,Santa María de los Ángeles,,0.1793,8376068,389,Hasta 5 años:8661417:219|6 a 15 años:8684561:118|16 a 30 años:7344633:51
+venta-m2-antiguedad/medellin/la-aguacatala,barrio,medellin/la-aguacatala,La Aguacatala,,0.1625,7647059,145,Hasta 5 años:8266667:87|6 a 15 años:8913187:22|16 a 30 años:7111278:34
+venta-m2-antiguedad/medellin/estadio,barrio,medellin/estadio,Estadio,,0.1611,5845070,126,Hasta 5 años:5909091:63|6 a 15 años:5997475:30|16 a 30 años:5089041:30
+venta-m2-antiguedad/medellin/las-acacias,barrio,medellin/las-acacias,Las Acacias,,0.1590,6283784,202,Hasta 5 años:6715686:92|6 a 15 años:6305088:44|16 a 30 años:5794393:63
+venta-m2-antiguedad/medellin/laureles,barrio,medellin/laureles,Laureles,,0.1550,6884058,2551,Hasta 5 años:7165418:1620|6 a 15 años:7135338:423|16 a 30 años:6116505:483|Más de 30 años:6203879:25
+venta-m2-antiguedad/medellin/la-florida,barrio,medellin/la-florida,La Florida,,0.1544,7598684,453,Hasta 5 años:8075729:228|6 a 15 años:8040000:110|16 a 30 años:6995575:112
+venta-m2-antiguedad/medellin/buenos-aires,barrio,medellin/buenos-aires,Buenos Aires,,0.1475,5205479,77,Hasta 5 años:5500000:25|6 a 15 años:5588235:19|16 a 30 años:4793033:30
+venta-m2-antiguedad/medellin/alejandria,barrio,medellin/alejandria,Alejandría,,0.1435,8000000,329,Hasta 5 años:7954545:173|6 a 15 años:9062500:95|16 a 30 años:6956522:59
+venta-m2-antiguedad/medellin/belen,barrio,medellin/belen,Belén,,0.1343,6852419,594,Hasta 5 años:7117052:406|6 a 15 años:6832661:112|16 a 30 años:6274510:71
+venta-m2-antiguedad/medellin/loma-del-indio,barrio,medellin/loma-del-indio,Loma del Indio,,0.1333,7972973,343,Hasta 5 años:8166667:183|6 a 15 años:7972973:125|16 a 30 años:7205882:33
+venta-m2-antiguedad/medellin/robledo,barrio,medellin/robledo,Robledo,,0.1244,5090909,337,Hasta 5 años:5326087:177|6 a 15 años:5208333:83|16 a 30 años:4736842:75
+venta-m2-antiguedad/medellin/loma-de-los-bernal,barrio,medellin/loma-de-los-bernal,Loma de los Bernal,,0.1213,7761194,591,Hasta 5 años:7852113:306|6 a 15 años:7926829:221|16 a 30 años:7002854:63
+venta-m2-antiguedad/medellin/la-america,barrio,medellin/la-america,La América,,0.1131,6071429,142,Hasta 5 años:6285714:69|6 a 15 años:5773810:32|16 a 30 años:5647059:41
+venta-m2-antiguedad/medellin/lorena,barrio,medellin/lorena,Lorena,,0.0893,7272727,194,Hasta 5 años:7450343:102|6 a 15 años:7288049:46|16 a 30 años:6839271:40
+venta-m2-antiguedad/medellin/la-castellana,barrio,medellin/la-castellana,La Castellana,,0.0805,7307692,379,Hasta 5 años:7428571:242|6 a 15 años:7205769:80|16 a 30 años:6875000:57
+venta-m2-antiguedad/medellin/simon-bolivar,barrio,medellin/simon-bolivar,Simon Bolivar,,0.0749,5410461,126,Hasta 5 años:5487805:61|6 a 15 años:6000000:27|16 a 30 años:5105586:36
+venta-m2-antiguedad/medellin/la-mota,barrio,medellin/la-mota,La Mota,,0.0737,6428571,72,Hasta 5 años:6789474:29|6 a 15 años:6428571:25|16 a 30 años:6323329:18
+venta-m2-antiguedad/medellin/provenza,barrio,medellin/provenza,Provenza,,0.0661,10098197,154,Hasta 5 años:9933775:89|6 a 15 años:11400000:33|16 a 30 años:9318182:29
+venta-m2-antiguedad/medellin/patio-bonito,barrio,medellin/patio-bonito,Patio Bonito,,0.0634,6787639,264,Hasta 5 años:6901324:130|6 a 15 años:7039683:30|16 a 30 años:6490000:99
+venta-m2-antiguedad/medellin/bolivariana,barrio,medellin/bolivariana,Bolivariana,,0.0632,6444444,142,Hasta 5 años:6613333:81|6 a 15 años:6580645:27|16 a 30 años:6220238:32
+venta-m2-antiguedad/medellin/florida-nueva,barrio,medellin/florida-nueva,Florida Nueva,,0.0572,6086420,115,Hasta 5 años:6145251:63|6 a 15 años:6611111:17|16 a 30 años:5813008:35
+venta-m2-antiguedad/medellin/milla-de-oro,barrio,medellin/milla-de-oro,Milla de Oro,,0.0403,8055556,137,Hasta 5 años:8058442:90|6 a 15 años:8554217:23|16 a 30 años:7745976:24
+venta-m2-antiguedad/medellin/san-joaquin,barrio,medellin/san-joaquin,San Joaquín,,0.0273,5939982,158,Hasta 5 años:5884615:85|6 a 15 años:6315499:28|16 a 30 años:5728155:45
+venta-m2-antiguedad/medellin/boston,barrio,medellin/boston,Boston,,0.0200,5192593,218,Hasta 5 años:5192593:136|6 a 15 años:5763889:35|16 a 30 años:5090909:45
+venta-m2-antiguedad/medellin/centro,barrio,medellin/centro,Centro,,0.0051,3809524,100,Hasta 5 años:3769231:25|6 a 15 años:3943089:15|16 a 30 años:3750000:55
+venta-m2-antiguedad/medellin/la-frontera,barrio,medellin/la-frontera,La Frontera,,-0.0012,7991531,114,Hasta 5 años:7986577:63|6 a 15 años:8167939:21|16 a 30 años:7996485:29

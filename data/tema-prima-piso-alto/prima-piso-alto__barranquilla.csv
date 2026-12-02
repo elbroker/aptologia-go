@@ -1,0 +1,20 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-piso-alto/barranquilla,ciudad,barranquilla,Barranquilla,,0.1500,0.6124,3400000,2860000,2002,1226,776
+prima-piso-alto/barranquilla/apartamentos,ciudad,barranquilla,Barranquilla,apartamentos,0.1500,0.6124,3400000,2860000,2002,1226,776
+prima-piso-alto/barranquilla/1-habitacion,ciudad,barranquilla,Barranquilla,1-habitacion,0.2000,0.5677,2585000,2280000,192,109,83
+prima-piso-alto/barranquilla/2-habitaciones,ciudad,barranquilla,Barranquilla,2-habitaciones,0.0909,0.6252,2900000,1900000,699,437,262
+prima-piso-alto/barranquilla/3-habitaciones,ciudad,barranquilla,Barranquilla,3-habitaciones,0.1632,0.6087,4000000,3500000,1035,630,405
+prima-piso-alto/barranquilla/estrato-3,ciudad,barranquilla,Barranquilla,estrato-3,0.0526,0.6223,1700000,1400000,278,173,105
+prima-piso-alto/barranquilla/estrato-4,ciudad,barranquilla,Barranquilla,estrato-4,0.1519,0.6250,3000000,2400000,584,365,219
+prima-piso-alto/barranquilla/estrato-5,ciudad,barranquilla,Barranquilla,estrato-5,0.1200,0.6003,3700000,3050000,603,362,241
+prima-piso-alto/barranquilla/estrato-6,ciudad,barranquilla,Barranquilla,estrato-6,0.3284,0.6262,5600000,4200000,503,315,188
+prima-piso-alto/barranquilla/las-tres-avemarias,barrio,barranquilla/las-tres-avemarias,Las Tres Avemarias,,0.4070,0.5962,5900000,4300000,52,31,21
+prima-piso-alto/barranquilla/villa-santos,barrio,barranquilla/villa-santos,Villa Santos,,0.3889,0.6111,4000000,3000000,144,88,56
+prima-piso-alto/barranquilla/miramar,barrio,barranquilla/miramar,Miramar,,0.2727,0.7191,2500000,2000000,89,64,25
+prima-piso-alto/barranquilla/altos-de-riomar,barrio,barranquilla/altos-de-riomar,Altos de Riomar,,0.2500,0.4457,5300000,4300000,92,41,51
+prima-piso-alto/barranquilla/altos-del-prado,barrio,barranquilla/altos-del-prado,Altos del Prado,,0.1500,0.6547,4736000,3625000,139,91,48
+prima-piso-alto/barranquilla/villa-country,barrio,barranquilla/villa-country,Villa Country,,0.0767,0.4200,3500000,3500000,50,21,29
+prima-piso-alto/barranquilla/riomar,barrio,barranquilla/riomar,Riomar,,0.0444,0.6729,4600000,4300000,107,72,35
+prima-piso-alto/barranquilla/ciudad-jardin,barrio,barranquilla/ciudad-jardin,Ciudad Jardin,,0.0383,0.6500,2550000,3000000,60,39,21
+prima-piso-alto/barranquilla/alameda-del-rio,barrio,barranquilla/alameda-del-rio,Alameda del Rio,,0.0179,0.6145,1500000,1400000,83,51,32
+prima-piso-alto/barranquilla/villa-campestre,barrio,barranquilla/villa-campestre,Villa Campestre,,-0.0933,0.7653,3400000,3500000,98,75,23

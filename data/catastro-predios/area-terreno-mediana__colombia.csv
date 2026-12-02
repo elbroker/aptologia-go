@@ -1,0 +1,803 @@
+lugar,nivel,metrica,segmento,periodo,valor,n,fuente
+Colombia,pais,area-terreno-mediana,,2026,166.87,801,IGAC
+Puerto Concordia,dentro de Colombia,area-terreno-mediana,,2026,3985,100,IGAC
+Margarita,dentro de Colombia,area-terreno-mediana,,2026,1447,1619,IGAC
+Caimito,dentro de Colombia,area-terreno-mediana,,2026,747.28,1707,IGAC
+San Fernando,dentro de Colombia,area-terreno-mediana,,2026,634.28,1375,IGAC
+Beltrán,dentro de Colombia,area-terreno-mediana,,2026,602.73,318,IGAC
+Puerto Nariño,dentro de Colombia,area-terreno-mediana,,2026,589.82,378,IGAC
+La Jagua del Pilar,dentro de Colombia,area-terreno-mediana,,2026,510.25,531,IGAC
+Tubará,dentro de Colombia,area-terreno-mediana,,2026,507.42,3149,IGAC
+Uribia,dentro de Colombia,area-terreno-mediana,,2026,479.7,2574,IGAC
+La Unión,dentro de Colombia,area-terreno-mediana,,2026,477.04,1839,IGAC
+Unguía,dentro de Colombia,area-terreno-mediana,,2026,468.27,1333,IGAC
+Calamar,dentro de Colombia,area-terreno-mediana,,2026,460.61,1110,IGAC
+Cravo Norte,dentro de Colombia,area-terreno-mediana,,2026,458.68,1045,IGAC
+Coveñas,dentro de Colombia,area-terreno-mediana,,2026,457.03,3887,IGAC
+Chalán,dentro de Colombia,area-terreno-mediana,,2026,456.36,435,IGAC
+Chíquiza,dentro de Colombia,area-terreno-mediana,,2026,453.55,173,IGAC
+El Peñol,dentro de Colombia,area-terreno-mediana,,2026,442.33,592,IGAC
+Tota,dentro de Colombia,area-terreno-mediana,,2026,441.63,374,IGAC
+Remolino,dentro de Colombia,area-terreno-mediana,,2026,436.07,1633,IGAC
+Tamalameque,dentro de Colombia,area-terreno-mediana,,2026,433.4,3351,IGAC
+San Benito Abad,dentro de Colombia,area-terreno-mediana,,2026,432.45,2876,IGAC
+San Sebastián de Buenavista,dentro de Colombia,area-terreno-mediana,,2026,432.33,3501,IGAC
+El Piñón,dentro de Colombia,area-terreno-mediana,,2026,420,3270,IGAC
+Coloso,dentro de Colombia,area-terreno-mediana,,2026,414.53,1065,IGAC
+El Paso,dentro de Colombia,area-terreno-mediana,,2026,413.39,8230,IGAC
+La Primavera,dentro de Colombia,area-terreno-mediana,,2026,412.38,2748,IGAC
+Puerto Escondido,dentro de Colombia,area-terreno-mediana,,2026,411.23,1508,IGAC
+Guamal,dentro de Colombia,area-terreno-mediana,,2026,411.11,4824,IGAC
+Barrancominas*,dentro de Colombia,area-terreno-mediana,,2026,410.62,170,IGAC
+Puerto Rondón,dentro de Colombia,area-terreno-mediana,,2026,404.99,834,IGAC
+Cotorra,dentro de Colombia,area-terreno-mediana,,2026,403.66,2096,IGAC
+San Zenón,dentro de Colombia,area-terreno-mediana,,2026,400.64,1418,IGAC
+Sora,dentro de Colombia,area-terreno-mediana,,2026,396.62,331,IGAC
+Hato Corozal,dentro de Colombia,area-terreno-mediana,,2026,394.61,1786,IGAC
+Zapayán,dentro de Colombia,area-terreno-mediana,,2026,386.68,1119,IGAC
+Sabanas de San Ángel,dentro de Colombia,area-terreno-mediana,,2026,386.48,1592,IGAC
+Barrancas,dentro de Colombia,area-terreno-mediana,,2026,379.51,5596,IGAC
+Algarrobo,dentro de Colombia,area-terreno-mediana,,2026,379.51,1840,IGAC
+Manaure,dentro de Colombia,area-terreno-mediana,,2026,376.63,2729,IGAC
+Santa Rosalía,dentro de Colombia,area-terreno-mediana,,2026,375.87,965,IGAC
+Pueblo Bello,dentro de Colombia,area-terreno-mediana,,2026,371.58,1938,IGAC
+Villavieja,dentro de Colombia,area-terreno-mediana,,2026,369.04,2008,IGAC
+Mahates,dentro de Colombia,area-terreno-mediana,,2026,368.08,4464,IGAC
+San Pelayo,dentro de Colombia,area-terreno-mediana,,2026,361.53,4404,IGAC
+Momil,dentro de Colombia,area-terreno-mediana,,2026,359.38,1636,IGAC
+Palmar,dentro de Colombia,area-terreno-mediana,,2026,357.7,196,IGAC
+Chimichagua,dentro de Colombia,area-terreno-mediana,,2026,357.34,5000,IGAC
+Puerto Carreño,dentro de Colombia,area-terreno-mediana,,2026,355.12,4781,IGAC
+Canalete,dentro de Colombia,area-terreno-mediana,,2026,354.24,981,IGAC
+Arroyohondo,dentro de Colombia,area-terreno-mediana,,2026,354.15,1525,IGAC
+Curumaní,dentro de Colombia,area-terreno-mediana,,2026,352.88,8245,IGAC
+El Roble,dentro de Colombia,area-terreno-mediana,,2026,351.84,1938,IGAC
+El Guacamayo,dentro de Colombia,area-terreno-mediana,,2026,348.52,204,IGAC
+Santa Catalina,dentro de Colombia,area-terreno-mediana,,2026,348.12,2344,IGAC
+Purísima de La Concepción,dentro de Colombia,area-terreno-mediana,,2026,347.98,1549,IGAC
+Mitú,dentro de Colombia,area-terreno-mediana,,2026,341.21,1659,IGAC
+Salamina,dentro de Colombia,area-terreno-mediana,,2026,341.17,2358,IGAC
+Valencia,dentro de Colombia,area-terreno-mediana,,2026,341.15,4012,IGAC
+Carurú,dentro de Colombia,area-terreno-mediana,,2026,340.01,182,IGAC
+Pinillos,dentro de Colombia,area-terreno-mediana,,2026,338.68,2620,IGAC
+San Estanislao,dentro de Colombia,area-terreno-mediana,,2026,338.12,1535,IGAC
+Oporapa,dentro de Colombia,area-terreno-mediana,,2026,337.36,630,IGAC
+Tuchín,dentro de Colombia,area-terreno-mediana,,2026,334.39,1596,IGAC
+San Carlos,dentro de Colombia,area-terreno-mediana,,2026,334.1,1323,IGAC
+Tenerife,dentro de Colombia,area-terreno-mediana,,2026,331.45,1989,IGAC
+San Cristóbal,dentro de Colombia,area-terreno-mediana,,2026,329.82,1686,IGAC
+El Guamo,dentro de Colombia,area-terreno-mediana,,2026,329.17,1023,IGAC
+Iza,dentro de Colombia,area-terreno-mediana,,2026,321.77,682,IGAC
+Pivijay,dentro de Colombia,area-terreno-mediana,,2026,317.11,8471,IGAC
+Uribe,dentro de Colombia,area-terreno-mediana,,2026,315.87,871,IGAC
+Concordia,dentro de Colombia,area-terreno-mediana,,2026,315.38,2376,IGAC
+Hatillo de Loba,dentro de Colombia,area-terreno-mediana,,2026,314.27,2243,IGAC
+Norosí,dentro de Colombia,area-terreno-mediana,,2026,309.6,723,IGAC
+Tiquisio,dentro de Colombia,area-terreno-mediana,,2026,307.62,1938,IGAC
+Maní,dentro de Colombia,area-terreno-mediana,,2026,306.66,3324,IGAC
+Cuítiva,dentro de Colombia,area-terreno-mediana,,2026,303.82,107,IGAC
+San Bernardo del Viento,dentro de Colombia,area-terreno-mediana,,2026,303.44,2751,IGAC
+Pedraza,dentro de Colombia,area-terreno-mediana,,2026,302.92,1952,IGAC
+Pelaya,dentro de Colombia,area-terreno-mediana,,2026,300.21,5320,IGAC
+Cepitá,dentro de Colombia,area-terreno-mediana,,2026,298.05,134,IGAC
+Guataquí,dentro de Colombia,area-terreno-mediana,,2026,296.7,718,IGAC
+Los Córdobas,dentro de Colombia,area-terreno-mediana,,2026,296.69,1111,IGAC
+San Martín de Loba,dentro de Colombia,area-terreno-mediana,,2026,296.19,2499,IGAC
+San Marcos,dentro de Colombia,area-terreno-mediana,,2026,295.55,10070,IGAC
+San Juan del Cesar,dentro de Colombia,area-terreno-mediana,,2026,294.63,14891,IGAC
+La Paz,dentro de Colombia,area-terreno-mediana,,2026,294.03,5115,IGAC
+Cácota,dentro de Colombia,area-terreno-mediana,,2026,294.01,268,IGAC
+Astrea,dentro de Colombia,area-terreno-mediana,,2026,291.3,3614,IGAC
+María La Baja,dentro de Colombia,area-terreno-mediana,,2026,290.98,1679,IGAC
+Sucre,dentro de Colombia,area-terreno-mediana,,2026,290.88,539,IGAC
+Piedras,dentro de Colombia,area-terreno-mediana,,2026,289.54,971,IGAC
+Tolú Viejo,dentro de Colombia,area-terreno-mediana,,2026,289.43,2819,IGAC
+Pijiño del Carmen,dentro de Colombia,area-terreno-mediana,,2026,288.76,1829,IGAC
+Villa Caro,dentro de Colombia,area-terreno-mediana,,2026,288.75,411,IGAC
+Córdoba,dentro de Colombia,area-terreno-mediana,,2026,288.55,752,IGAC
+Zambrano,dentro de Colombia,area-terreno-mediana,,2026,288.3,1761,IGAC
+Pore,dentro de Colombia,area-terreno-mediana,,2026,286.48,2030,IGAC
+Santa Rosa,dentro de Colombia,area-terreno-mediana,,2026,285.42,450,IGAC
+Pueblo Nuevo,dentro de Colombia,area-terreno-mediana,,2026,285.14,3606,IGAC
+Mutiscua,dentro de Colombia,area-terreno-mediana,,2026,282.81,207,IGAC
+Betéitiva,dentro de Colombia,area-terreno-mediana,,2026,281.88,117,IGAC
+Mapiripán,dentro de Colombia,area-terreno-mediana,,2026,281.77,1455,IGAC
+San Antero,dentro de Colombia,area-terreno-mediana,,2026,281.71,3928,IGAC
+Soplaviento,dentro de Colombia,area-terreno-mediana,,2026,281.13,1898,IGAC
+San Onofre,dentro de Colombia,area-terreno-mediana,,2026,279.79,10659,IGAC
+Mongua,dentro de Colombia,area-terreno-mediana,,2026,279.15,788,IGAC
+Viracachá,dentro de Colombia,area-terreno-mediana,,2026,278.6,359,IGAC
+Murillo,dentro de Colombia,area-terreno-mediana,,2026,278.46,862,IGAC
+Puerto Parra,dentro de Colombia,area-terreno-mediana,,2026,278.37,1141,IGAC
+Villa de Leyva,dentro de Colombia,area-terreno-mediana,,2026,278.29,2746,IGAC
+López de Micay,dentro de Colombia,area-terreno-mediana,,2026,277.36,246,IGAC
+Candelaria,dentro de Colombia,area-terreno-mediana,,2026,274.42,2962,IGAC
+Sotaquirá,dentro de Colombia,area-terreno-mediana,,2026,274.37,425,IGAC
+Ponedera,dentro de Colombia,area-terreno-mediana,,2026,274.28,4211,IGAC
+El Copey,dentro de Colombia,area-terreno-mediana,,2026,273.77,5886,IGAC
+Alpujarra,dentro de Colombia,area-terreno-mediana,,2026,273.7,1163,IGAC
+El Molino,dentro de Colombia,area-terreno-mediana,,2026,272.7,1849,IGAC
+Tutazá,dentro de Colombia,area-terreno-mediana,,2026,272.64,149,IGAC
+Guacamayas,dentro de Colombia,area-terreno-mediana,,2026,271.32,301,IGAC
+Santa Ana,dentro de Colombia,area-terreno-mediana,,2026,270.22,2984,IGAC
+Clemencia,dentro de Colombia,area-terreno-mediana,,2026,270.18,1801,IGAC
+San Juan de Arama,dentro de Colombia,area-terreno-mediana,,2026,268.95,1854,IGAC
+Inzá,dentro de Colombia,area-terreno-mediana,,2026,267.97,963,IGAC
+Suárez,dentro de Colombia,area-terreno-mediana,,2026,267.81,554,IGAC
+Polonuevo,dentro de Colombia,area-terreno-mediana,,2026,266.13,2487,IGAC
+Albania,dentro de Colombia,area-terreno-mediana,,2026,266.07,220,IGAC
+Cabuyaro,dentro de Colombia,area-terreno-mediana,,2026,264.83,985,IGAC
+Sucre,dentro de Colombia,area-terreno-mediana,,2026,264.38,2477,IGAC
+Mallama,dentro de Colombia,area-terreno-mediana,,2026,262.58,209,IGAC
+Coello,dentro de Colombia,area-terreno-mediana,,2026,262.26,1160,IGAC
+San Andrés Sotavento,dentro de Colombia,area-terreno-mediana,,2026,261.11,1950,IGAC
+Cicuco,dentro de Colombia,area-terreno-mediana,,2026,261.05,2813,IGAC
+Tópaga,dentro de Colombia,area-terreno-mediana,,2026,260.08,451,IGAC
+Sapuyes,dentro de Colombia,area-terreno-mediana,,2026,259.52,723,IGAC
+Villanueva,dentro de Colombia,area-terreno-mediana,,2026,258.69,6143,IGAC
+Valle de San Juan,dentro de Colombia,area-terreno-mediana,,2026,258.09,755,IGAC
+Palmar de Varela,dentro de Colombia,area-terreno-mediana,,2026,256.87,4983,IGAC
+Dibulla,dentro de Colombia,area-terreno-mediana,,2026,256.23,4895,IGAC
+Manatí,dentro de Colombia,area-terreno-mediana,,2026,255.52,3477,IGAC
+Ospina,dentro de Colombia,area-terreno-mediana,,2026,255.45,415,IGAC
+Achí,dentro de Colombia,area-terreno-mediana,,2026,254.71,2740,IGAC
+Distracción,dentro de Colombia,area-terreno-mediana,,2026,254.6,2337,IGAC
+Campo de La Cruz,dentro de Colombia,area-terreno-mediana,,2026,254.49,7455,IGAC
+Buenavista,dentro de Colombia,area-terreno-mediana,,2026,254.32,2455,IGAC
+Galeras,dentro de Colombia,area-terreno-mediana,,2026,253.9,3732,IGAC
+Luruaco,dentro de Colombia,area-terreno-mediana,,2026,253.5,4835,IGAC
+Saladoblanco,dentro de Colombia,area-terreno-mediana,,2026,253.43,553,IGAC
+Caldono,dentro de Colombia,area-terreno-mediana,,2026,252.32,767,IGAC
+San José de Uré,dentro de Colombia,area-terreno-mediana,,2026,251.68,1386,IGAC
+Sácama,dentro de Colombia,area-terreno-mediana,,2026,251.37,364,IGAC
+Totoró,dentro de Colombia,area-terreno-mediana,,2026,250.29,690,IGAC
+Nueva Granada,dentro de Colombia,area-terreno-mediana,,2026,250.04,2671,IGAC
+San Sebastián,dentro de Colombia,area-terreno-mediana,,2026,249.26,864,IGAC
+San Diego,dentro de Colombia,area-terreno-mediana,,2026,248.25,5294,IGAC
+Arjona,dentro de Colombia,area-terreno-mediana,,2026,246.7,9706,IGAC
+Ataco,dentro de Colombia,area-terreno-mediana,,2026,245.54,2121,IGAC
+Miraflores,dentro de Colombia,area-terreno-mediana,,2026,245.27,886,IGAC
+La Gloria,dentro de Colombia,area-terreno-mediana,,2026,244.11,3436,IGAC
+El Peñón,dentro de Colombia,area-terreno-mediana,,2026,242.7,1298,IGAC
+Cubará,dentro de Colombia,area-terreno-mediana,,2026,242.59,785,IGAC
+San Benito,dentro de Colombia,area-terreno-mediana,,2026,242.51,121,IGAC
+Plato,dentro de Colombia,area-terreno-mediana,,2026,242.1,10433,IGAC
+Santa Bárbara de Pinto,dentro de Colombia,area-terreno-mediana,,2026,241.89,1893,IGAC
+San Miguel,dentro de Colombia,area-terreno-mediana,,2026,241.38,166,IGAC
+Somondoco,dentro de Colombia,area-terreno-mediana,,2026,241.04,431,IGAC
+Moñitos,dentro de Colombia,area-terreno-mediana,,2026,240.27,2259,IGAC
+Manaure Balcón del Cesar,dentro de Colombia,area-terreno-mediana,,2026,240.22,2486,IGAC
+San José,dentro de Colombia,area-terreno-mediana,,2026,239.7,897,IGAC
+Silos,dentro de Colombia,area-terreno-mediana,,2026,239.13,440,IGAC
+Lorica,dentro de Colombia,area-terreno-mediana,,2026,237.51,12627,IGAC
+Santa Helena del Opón,dentro de Colombia,area-terreno-mediana,,2026,237.49,466,IGAC
+San Miguel,dentro de Colombia,area-terreno-mediana,,2026,236.6,1697,IGAC
+Baraya,dentro de Colombia,area-terreno-mediana,,2026,236.29,1152,IGAC
+Colón,dentro de Colombia,area-terreno-mediana,,2026,236.26,1206,IGAC
+Sáchica,dentro de Colombia,area-terreno-mediana,,2026,235.25,954,IGAC
+Zona Bananera,dentro de Colombia,area-terreno-mediana,,2026,234.7,9782,IGAC
+Chibolo,dentro de Colombia,area-terreno-mediana,,2026,234.38,3265,IGAC
+Ayapel,dentro de Colombia,area-terreno-mediana,,2026,234.37,7367,IGAC
+Nátaga,dentro de Colombia,area-terreno-mediana,,2026,233.74,735,IGAC
+Ciénaga de Oro,dentro de Colombia,area-terreno-mediana,,2026,233.61,6201,IGAC
+Jesús María,dentro de Colombia,area-terreno-mediana,,2026,233.39,208,IGAC
+Ariguaní,dentro de Colombia,area-terreno-mediana,,2026,233.33,5336,IGAC
+Tenjo,dentro de Colombia,area-terreno-mediana,,2026,233.03,2339,IGAC
+Inírida,dentro de Colombia,area-terreno-mediana,,2026,232.91,5140,IGAC
+Cerro de San Antonio,dentro de Colombia,area-terreno-mediana,,2026,232.78,1939,IGAC
+Consacá,dentro de Colombia,area-terreno-mediana,,2026,232.62,1305,IGAC
+Montecristo,dentro de Colombia,area-terreno-mediana,,2026,232.28,1254,IGAC
+Fonseca,dentro de Colombia,area-terreno-mediana,,2026,232.1,10619,IGAC
+Hato,dentro de Colombia,area-terreno-mediana,,2026,231.46,289,IGAC
+Santa Lucía,dentro de Colombia,area-terreno-mediana,,2026,231.34,2776,IGAC
+Ovejas,dentro de Colombia,area-terreno-mediana,,2026,229.96,5579,IGAC
+Leticia,dentro de Colombia,area-terreno-mediana,,2026,229.89,7304,IGAC
+Buenavista,dentro de Colombia,area-terreno-mediana,,2026,229.73,2052,IGAC
+Sabana de Torres,dentro de Colombia,area-terreno-mediana,,2026,229.34,5035,IGAC
+Taraira,dentro de Colombia,area-terreno-mediana,,2026,229.24,183,IGAC
+Cunday,dentro de Colombia,area-terreno-mediana,,2026,229.04,2364,IGAC
+Ráquira,dentro de Colombia,area-terreno-mediana,,2026,229.02,828,IGAC
+Talaigua Nuevo,dentro de Colombia,area-terreno-mediana,,2026,228.8,1342,IGAC
+Roberto Payán,dentro de Colombia,area-terreno-mediana,,2026,228.21,219,IGAC
+El Retén,dentro de Colombia,area-terreno-mediana,,2026,228.03,2533,IGAC
+Buenos Aires,dentro de Colombia,area-terreno-mediana,,2026,227.63,910,IGAC
+La Uvita,dentro de Colombia,area-terreno-mediana,,2026,226.99,573,IGAC
+Cuaspud Carlosama,dentro de Colombia,area-terreno-mediana,,2026,226.93,779,IGAC
+Galán,dentro de Colombia,area-terreno-mediana,,2026,226.52,422,IGAC
+Boyacá,dentro de Colombia,area-terreno-mediana,,2026,226.45,375,IGAC
+San Jacinto,dentro de Colombia,area-terreno-mediana,,2026,226.33,4086,IGAC
+Cucaita,dentro de Colombia,area-terreno-mediana,,2026,225.56,543,IGAC
+Urumita,dentro de Colombia,area-terreno-mediana,,2026,225.39,2406,IGAC
+Vistahermosa,dentro de Colombia,area-terreno-mediana,,2026,224.91,4073,IGAC
+Puracé,dentro de Colombia,area-terreno-mediana,,2026,224.87,737,IGAC
+Contratación,dentro de Colombia,area-terreno-mediana,,2026,224.39,1147,IGAC
+San Juan Nepomuceno,dentro de Colombia,area-terreno-mediana,,2026,224.17,7297,IGAC
+Milán,dentro de Colombia,area-terreno-mediana,,2026,224,1359,IGAC
+Tona,dentro de Colombia,area-terreno-mediana,,2026,223,527,IGAC
+Cumaribo,dentro de Colombia,area-terreno-mediana,,2026,222.68,1222,IGAC
+Herrán,dentro de Colombia,area-terreno-mediana,,2026,221.83,231,IGAC
+Regidor,dentro de Colombia,area-terreno-mediana,,2026,221.68,1320,IGAC
+Chámeza,dentro de Colombia,area-terreno-mediana,,2026,221.65,429,IGAC
+San Juan de Betulia,dentro de Colombia,area-terreno-mediana,,2026,220.98,2649,IGAC
+Bahía Solano,dentro de Colombia,area-terreno-mediana,,2026,220.89,1053,IGAC
+Santa Sofía,dentro de Colombia,area-terreno-mediana,,2026,220.84,431,IGAC
+San Luis de Gaceno,dentro de Colombia,area-terreno-mediana,,2026,220.71,1216,IGAC
+Firavitoba,dentro de Colombia,area-terreno-mediana,,2026,220.6,1113,IGAC
+Hatonuevo,dentro de Colombia,area-terreno-mediana,,2026,220.53,3187,IGAC
+Santo Tomás,dentro de Colombia,area-terreno-mediana,,2026,220.11,6112,IGAC
+Turbaná,dentro de Colombia,area-terreno-mediana,,2026,220.09,2490,IGAC
+Carcasí,dentro de Colombia,area-terreno-mediana,,2026,219.7,282,IGAC
+Agustín Codazzi,dentro de Colombia,area-terreno-mediana,,2026,219.43,12586,IGAC
+Natagaima,dentro de Colombia,area-terreno-mediana,,2026,219.14,3640,IGAC
+San Jacinto del Cauca,dentro de Colombia,area-terreno-mediana,,2026,218.95,1261,IGAC
+Falan,dentro de Colombia,area-terreno-mediana,,2026,218.89,612,IGAC
+Pailitas,dentro de Colombia,area-terreno-mediana,,2026,218.68,4169,IGAC
+La Sierra,dentro de Colombia,area-terreno-mediana,,2026,217.88,284,IGAC
+Ortega,dentro de Colombia,area-terreno-mediana,,2026,217.81,3130,IGAC
+Imués,dentro de Colombia,area-terreno-mediana,,2026,217.53,496,IGAC
+Tibasosa,dentro de Colombia,area-terreno-mediana,,2026,217.37,2267,IGAC
+Repelón,dentro de Colombia,area-terreno-mediana,,2026,217.12,3500,IGAC
+Ventaquemada,dentro de Colombia,area-terreno-mediana,,2026,215.8,983,IGAC
+Durania,dentro de Colombia,area-terreno-mediana,,2026,215.68,725,IGAC
+Suaita,dentro de Colombia,area-terreno-mediana,,2026,215.59,1168,IGAC
+Suratá,dentro de Colombia,area-terreno-mediana,,2026,215.59,422,IGAC
+Pesca,dentro de Colombia,area-terreno-mediana,,2026,215.22,1126,IGAC
+Molagavita,dentro de Colombia,area-terreno-mediana,,2026,215.11,242,IGAC
+Sabanalarga,dentro de Colombia,area-terreno-mediana,,2026,215.1,889,IGAC
+Labranzagrande,dentro de Colombia,area-terreno-mediana,,2026,214.28,509,IGAC
+Becerril,dentro de Colombia,area-terreno-mediana,,2026,213.96,2957,IGAC
+Topaipí,dentro de Colombia,area-terreno-mediana,,2026,213.17,344,IGAC
+San Pedro,dentro de Colombia,area-terreno-mediana,,2026,213.08,3900,IGAC
+San Luis de Sincé,dentro de Colombia,area-terreno-mediana,,2026,213.02,6595,IGAC
+Usiacurí,dentro de Colombia,area-terreno-mediana,,2026,212.47,2301,IGAC
+Sampués,dentro de Colombia,area-terreno-mediana,,2026,212.33,5963,IGAC
+Santiago,dentro de Colombia,area-terreno-mediana,,2026,212.11,214,IGAC
+Palmito,dentro de Colombia,area-terreno-mediana,,2026,211.64,1080,IGAC
+Nunchía,dentro de Colombia,area-terreno-mediana,,2026,211.59,682,IGAC
+Barranco de Loba,dentro de Colombia,area-terreno-mediana,,2026,211.55,2850,IGAC
+Salazar,dentro de Colombia,area-terreno-mediana,,2026,210.83,1505,IGAC
+San Pablo de Borbur,dentro de Colombia,area-terreno-mediana,,2026,210.53,437,IGAC
+Ragonvalia,dentro de Colombia,area-terreno-mediana,,2026,209.78,774,IGAC
+Guadalupe,dentro de Colombia,area-terreno-mediana,,2026,209.61,711,IGAC
+Los Palmitos,dentro de Colombia,area-terreno-mediana,,2026,209.09,3720,IGAC
+Togüí,dentro de Colombia,area-terreno-mediana,,2026,209.06,229,IGAC
+Monguí,dentro de Colombia,area-terreno-mediana,,2026,207.93,1193,IGAC
+Coyaima,dentro de Colombia,area-terreno-mediana,,2026,207.58,1793,IGAC
+Tabio,dentro de Colombia,area-terreno-mediana,,2026,207.57,1883,IGAC
+Santa María,dentro de Colombia,area-terreno-mediana,,2026,207.42,733,IGAC
+Cumbal,dentro de Colombia,area-terreno-mediana,,2026,207.35,2693,IGAC
+Puerto Rico,dentro de Colombia,area-terreno-mediana,,2026,207.14,1611,IGAC
+La Jagua de Ibirico,dentro de Colombia,area-terreno-mediana,,2026,206.78,10528,IGAC
+Puerto Caicedo,dentro de Colombia,area-terreno-mediana,,2026,206.36,1370,IGAC
+El Castillo,dentro de Colombia,area-terreno-mediana,,2026,206.17,1572,IGAC
+El Banco,dentro de Colombia,area-terreno-mediana,,2026,206.03,11248,IGAC
+Tello,dentro de Colombia,area-terreno-mediana,,2026,205.85,1861,IGAC
+La Macarena,dentro de Colombia,area-terreno-mediana,,2026,205.8,1438,IGAC
+Nobsa,dentro de Colombia,area-terreno-mediana,,2026,205.56,3021,IGAC
+Mompós,dentro de Colombia,area-terreno-mediana,,2026,205.56,11235,IGAC
+Gámbita,dentro de Colombia,area-terreno-mediana,,2026,204.86,332,IGAC
+Agrado,dentro de Colombia,area-terreno-mediana,,2026,204.82,2647,IGAC
+Acandí,dentro de Colombia,area-terreno-mediana,,2026,204.24,2915,IGAC
+Páez,dentro de Colombia,area-terreno-mediana,,2026,203.72,1158,IGAC
+Guachucal,dentro de Colombia,area-terreno-mediana,,2026,203.49,1052,IGAC
+Arboledas,dentro de Colombia,area-terreno-mediana,,2026,203.1,814,IGAC
+Rionegro,dentro de Colombia,area-terreno-mediana,,2026,202.99,2643,IGAC
+Magangué,dentro de Colombia,area-terreno-mediana,,2026,202.43,29463,IGAC
+Maripí,dentro de Colombia,area-terreno-mediana,,2026,202.34,252,IGAC
+Río Viejo,dentro de Colombia,area-terreno-mediana,,2026,202.31,1644,IGAC
+Sutatenza,dentro de Colombia,area-terreno-mediana,,2026,202.08,400,IGAC
+Tununguá,dentro de Colombia,area-terreno-mediana,,2026,201.69,100,IGAC
+Gachantivá,dentro de Colombia,area-terreno-mediana,,2026,201.43,233,IGAC
+Chinavita,dentro de Colombia,area-terreno-mediana,,2026,201.38,759,IGAC
+Útica,dentro de Colombia,area-terreno-mediana,,2026,200.72,987,IGAC
+Puerto Gaitán,dentro de Colombia,area-terreno-mediana,,2026,200,5296,IGAC
+Villarrica,dentro de Colombia,area-terreno-mediana,,2026,199.97,1062,IGAC
+Lérida,dentro de Colombia,area-terreno-mediana,,2026,199.89,6378,IGAC
+Majagual,dentro de Colombia,area-terreno-mediana,,2026,199.84,3401,IGAC
+Morales,dentro de Colombia,area-terreno-mediana,,2026,199.74,2504,IGAC
+San Miguel de Sema,dentro de Colombia,area-terreno-mediana,,2026,199.54,277,IGAC
+Floresta,dentro de Colombia,area-terreno-mediana,,2026,199.35,533,IGAC
+La Vega,dentro de Colombia,area-terreno-mediana,,2026,198.72,1034,IGAC
+Betulia,dentro de Colombia,area-terreno-mediana,,2026,198.34,1521,IGAC
+Puerto Lleras,dentro de Colombia,area-terreno-mediana,,2026,198.14,1464,IGAC
+Zapatoca,dentro de Colombia,area-terreno-mediana,,2026,198.06,3368,IGAC
+Aguada,dentro de Colombia,area-terreno-mediana,,2026,197.94,121,IGAC
+El Carmen de Bolívar,dentro de Colombia,area-terreno-mediana,,2026,197.83,6654,IGAC
+Monterrey,dentro de Colombia,area-terreno-mediana,,2026,196.53,4038,IGAC
+Briceño,dentro de Colombia,area-terreno-mediana,,2026,195.7,221,IGAC
+Ambalema,dentro de Colombia,area-terreno-mediana,,2026,195.63,2068,IGAC
+Mesetas,dentro de Colombia,area-terreno-mediana,,2026,195.2,1487,IGAC
+Villanueva,dentro de Colombia,area-terreno-mediana,,2026,195.07,6167,IGAC
+Támara,dentro de Colombia,area-terreno-mediana,,2026,194.94,624,IGAC
+Armero,dentro de Colombia,area-terreno-mediana,,2026,194.77,4099,IGAC
+Lejanías,dentro de Colombia,area-terreno-mediana,,2026,194.58,1334,IGAC
+Villanueva,dentro de Colombia,area-terreno-mediana,,2026,194.46,3026,IGAC
+Vetas,dentro de Colombia,area-terreno-mediana,,2026,194.31,226,IGAC
+El Peñón,dentro de Colombia,area-terreno-mediana,,2026,193.97,254,IGAC
+Sutamarchán,dentro de Colombia,area-terreno-mediana,,2026,193.6,949,IGAC
+Pachavita,dentro de Colombia,area-terreno-mediana,,2026,193.23,337,IGAC
+Maicao,dentro de Colombia,area-terreno-mediana,,2026,192.61,26766,IGAC
+Albania,dentro de Colombia,area-terreno-mediana,,2026,192.57,2692,IGAC
+Valle del Guamuez,dentro de Colombia,area-terreno-mediana,,2026,192.4,5687,IGAC
+Santiago de Tolú,dentro de Colombia,area-terreno-mediana,,2026,192.07,9468,IGAC
+Tibú,dentro de Colombia,area-terreno-mediana,,2026,190.89,5152,IGAC
+Potosí,dentro de Colombia,area-terreno-mediana,,2026,190.83,512,IGAC
+Piamonte,dentro de Colombia,area-terreno-mediana,,2026,190.56,185,IGAC
+Cerinza,dentro de Colombia,area-terreno-mediana,,2026,190.41,595,IGAC
+González,dentro de Colombia,area-terreno-mediana,,2026,190.4,532,IGAC
+Marulanda,dentro de Colombia,area-terreno-mediana,,2026,190.15,509,IGAC
+Coper,dentro de Colombia,area-terreno-mediana,,2026,189.91,351,IGAC
+Chachagüí,dentro de Colombia,area-terreno-mediana,,2026,189.8,1171,IGAC
+El Retorno,dentro de Colombia,area-terreno-mediana,,2026,189.78,1693,IGAC
+Cantagallo,dentro de Colombia,area-terreno-mediana,,2026,189.74,923,IGAC
+Cucutilla,dentro de Colombia,area-terreno-mediana,,2026,189.66,474,IGAC
+Suaza,dentro de Colombia,area-terreno-mediana,,2026,189.27,1361,IGAC
+Bosconia,dentro de Colombia,area-terreno-mediana,,2026,189.27,7764,IGAC
+Campohermoso,dentro de Colombia,area-terreno-mediana,,2026,189.18,477,IGAC
+San Carlos de Guaroa,dentro de Colombia,area-terreno-mediana,,2026,188.8,1998,IGAC
+Suan,dentro de Colombia,area-terreno-mediana,,2026,188.36,2157,IGAC
+El Tablón de Gómez,dentro de Colombia,area-terreno-mediana,,2026,187.92,1060,IGAC
+Siachoque,dentro de Colombia,area-terreno-mediana,,2026,187.91,671,IGAC
+Calamar,dentro de Colombia,area-terreno-mediana,,2026,187.91,1284,IGAC
+Planeta Rica,dentro de Colombia,area-terreno-mediana,,2026,187.85,11194,IGAC
+Turmequé,dentro de Colombia,area-terreno-mediana,,2026,187.76,1128,IGAC
+Puerres,dentro de Colombia,area-terreno-mediana,,2026,187.63,1494,IGAC
+Jenesano,dentro de Colombia,area-terreno-mediana,,2026,186.78,896,IGAC
+El Calvario,dentro de Colombia,area-terreno-mediana,,2026,186.19,308,IGAC
+La Belleza,dentro de Colombia,area-terreno-mediana,,2026,185.66,658,IGAC
+Matanza,dentro de Colombia,area-terreno-mediana,,2026,185.59,525,IGAC
+Aracataca,dentro de Colombia,area-terreno-mediana,,2026,185.39,7901,IGAC
+Alvarado,dentro de Colombia,area-terreno-mediana,,2026,185.31,1404,IGAC
+Caparrapí,dentro de Colombia,area-terreno-mediana,,2026,184.74,1385,IGAC
+San Antonio,dentro de Colombia,area-terreno-mediana,,2026,184.03,1976,IGAC
+San Andrés,dentro de Colombia,area-terreno-mediana,,2026,183.74,5849,IGAC
+Policarpa,dentro de Colombia,area-terreno-mediana,,2026,183.17,671,IGAC
+Cereté,dentro de Colombia,area-terreno-mediana,,2026,183.05,13148,IGAC
+Corrales,dentro de Colombia,area-terreno-mediana,,2026,182.84,778,IGAC
+Mercaderes,dentro de Colombia,area-terreno-mediana,,2026,181.3,2706,IGAC
+Santa Isabel,dentro de Colombia,area-terreno-mediana,,2026,180.49,684,IGAC
+Corozal,dentro de Colombia,area-terreno-mediana,,2026,180.43,13044,IGAC
+Pajarito,dentro de Colombia,area-terreno-mediana,,2026,180.13,243,IGAC
+Prado,dentro de Colombia,area-terreno-mediana,,2026,179.9,1502,IGAC
+Gualmatán,dentro de Colombia,area-terreno-mediana,,2026,179.78,1153,IGAC
+Venadillo,dentro de Colombia,area-terreno-mediana,,2026,178.46,3260,IGAC
+Santa Rosa,dentro de Colombia,area-terreno-mediana,,2026,178.1,3679,IGAC
+Sotará Paispamba,dentro de Colombia,area-terreno-mediana,,2026,178.08,657,IGAC
+Gámeza,dentro de Colombia,area-terreno-mediana,,2026,177.88,595,IGAC
+Morales,dentro de Colombia,area-terreno-mediana,,2026,177.73,740,IGAC
+Chivor,dentro de Colombia,area-terreno-mediana,,2026,177.26,192,IGAC
+San Eduardo,dentro de Colombia,area-terreno-mediana,,2026,176.14,498,IGAC
+Chinú,dentro de Colombia,area-terreno-mediana,,2026,176.03,7165,IGAC
+Saravena,dentro de Colombia,area-terreno-mediana,,2026,175.56,11499,IGAC
+Timaná,dentro de Colombia,area-terreno-mediana,,2026,174.97,2377,IGAC
+Puerto Wilches,dentro de Colombia,area-terreno-mediana,,2026,174.44,6255,IGAC
+Sitionuevo,dentro de Colombia,area-terreno-mediana,,2026,174.41,4142,IGAC
+Jambaló,dentro de Colombia,area-terreno-mediana,,2026,173.45,313,IGAC
+Simití,dentro de Colombia,area-terreno-mediana,,2026,172.25,4431,IGAC
+Santa Bárbara,dentro de Colombia,area-terreno-mediana,,2026,172.11,177,IGAC
+Rovira,dentro de Colombia,area-terreno-mediana,,2026,171.72,3632,IGAC
+California,dentro de Colombia,area-terreno-mediana,,2026,171.67,223,IGAC
+Jericó,dentro de Colombia,area-terreno-mediana,,2026,171.52,322,IGAC
+Ramiriquí,dentro de Colombia,area-terreno-mediana,,2026,171.42,2051,IGAC
+La Apartada,dentro de Colombia,area-terreno-mediana,,2026,171.3,1759,IGAC
+Aguachica,dentro de Colombia,area-terreno-mediana,,2026,170.78,22217,IGAC
+San Luis,dentro de Colombia,area-terreno-mediana,,2026,170.75,2444,IGAC
+Arenal,dentro de Colombia,area-terreno-mediana,,2026,170.37,1254,IGAC
+Aquitania,dentro de Colombia,area-terreno-mediana,,2026,170.17,1923,IGAC
+Contadero,dentro de Colombia,area-terreno-mediana,,2026,170.13,565,IGAC
+Santiago,dentro de Colombia,area-terreno-mediana,,2026,169.97,928,IGAC
+Rosas,dentro de Colombia,area-terreno-mediana,,2026,169.7,496,IGAC
+El Rosario,dentro de Colombia,area-terreno-mediana,,2026,169.32,449,IGAC
+Argelia,dentro de Colombia,area-terreno-mediana,,2026,169.28,1458,IGAC
+San Lorenzo,dentro de Colombia,area-terreno-mediana,,2026,168.98,755,IGAC
+Tauramena,dentro de Colombia,area-terreno-mediana,,2026,168.07,5109,IGAC
+Cajibío,dentro de Colombia,area-terreno-mediana,,2026,168.02,866,IGAC
+La Florida,dentro de Colombia,area-terreno-mediana,,2026,168.01,1332,IGAC
+Bolívar,dentro de Colombia,area-terreno-mediana,,2026,167.87,2697,IGAC
+Chinácota,dentro de Colombia,area-terreno-mediana,,2026,167.56,5376,IGAC
+Boavita,dentro de Colombia,area-terreno-mediana,,2026,167.53,922,IGAC
+Roncesvalles,dentro de Colombia,area-terreno-mediana,,2026,167.52,692,IGAC
+Chipatá,dentro de Colombia,area-terreno-mediana,,2026,167.45,359,IGAC
+Labateca,dentro de Colombia,area-terreno-mediana,,2026,167.42,455,IGAC
+Quípama,dentro de Colombia,area-terreno-mediana,,2026,167.19,395,IGAC
+El Cocuy,dentro de Colombia,area-terreno-mediana,,2026,166.87,1045,IGAC
+Machetá,dentro de Colombia,area-terreno-mediana,,2026,166.58,674,IGAC
+San José de Miranda,dentro de Colombia,area-terreno-mediana,,2026,166.56,394,IGAC
+Trinidad,dentro de Colombia,area-terreno-mediana,,2026,165.8,2069,IGAC
+Salamina,dentro de Colombia,area-terreno-mediana,,2026,165.62,3336,IGAC
+Sativanorte,dentro de Colombia,area-terreno-mediana,,2026,165.5,375,IGAC
+La Paz,dentro de Colombia,area-terreno-mediana,,2026,165.42,337,IGAC
+Solita,dentro de Colombia,area-terreno-mediana,,2026,165.25,1830,IGAC
+Toribío,dentro de Colombia,area-terreno-mediana,,2026,165.19,604,IGAC
+Úmbita,dentro de Colombia,area-terreno-mediana,,2026,165.15,576,IGAC
+Capitanejo,dentro de Colombia,area-terreno-mediana,,2026,164.83,1673,IGAC
+Aldana,dentro de Colombia,area-terreno-mediana,,2026,164.79,539,IGAC
+Saldaña,dentro de Colombia,area-terreno-mediana,,2026,164.59,3614,IGAC
+San Bernardo,dentro de Colombia,area-terreno-mediana,,2026,164.26,1321,IGAC
+Belalcázar,dentro de Colombia,area-terreno-mediana,,2026,164.23,987,IGAC
+Panqueba,dentro de Colombia,area-terreno-mediana,,2026,164.06,338,IGAC
+Toledo,dentro de Colombia,area-terreno-mediana,,2026,164.02,2363,IGAC
+Tinjacá,dentro de Colombia,area-terreno-mediana,,2026,163.8,385,IGAC
+Riosucio,dentro de Colombia,area-terreno-mediana,,2026,163.78,1048,IGAC
+Honda,dentro de Colombia,area-terreno-mediana,,2026,161.92,8990,IGAC
+Taminango,dentro de Colombia,area-terreno-mediana,,2026,161.22,2611,IGAC
+Riohacha,dentro de Colombia,area-terreno-mediana,,2026,161.13,42984,IGAC
+Gamarra,dentro de Colombia,area-terreno-mediana,,2026,160.99,3186,IGAC
+Valparaíso,dentro de Colombia,area-terreno-mediana,,2026,160.81,1534,IGAC
+Barichara,dentro de Colombia,area-terreno-mediana,,2026,160.71,3382,IGAC
+San Agustín,dentro de Colombia,area-terreno-mediana,,2026,160.69,3403,IGAC
+Belén de Los Andaquíes,dentro de Colombia,area-terreno-mediana,,2026,160.47,2251,IGAC
+Arcabuco,dentro de Colombia,area-terreno-mediana,,2026,160.04,804,IGAC
+Fuente de Oro,dentro de Colombia,area-terreno-mediana,,2026,160,3127,IGAC
+Fortul,dentro de Colombia,area-terreno-mediana,,2026,160,2683,IGAC
+Cabrera,dentro de Colombia,area-terreno-mediana,,2026,159.98,334,IGAC
+Arauquita,dentro de Colombia,area-terreno-mediana,,2026,159.87,5302,IGAC
+Icononzo,dentro de Colombia,area-terreno-mediana,,2026,159.85,1626,IGAC
+Morelia,dentro de Colombia,area-terreno-mediana,,2026,159.75,645,IGAC
+Ciénega,dentro de Colombia,area-terreno-mediana,,2026,159.45,778,IGAC
+Casabianca,dentro de Colombia,area-terreno-mediana,,2026,159.44,687,IGAC
+Anzoátegui,dentro de Colombia,area-terreno-mediana,,2026,159.26,646,IGAC
+Guapotá,dentro de Colombia,area-terreno-mediana,,2026,159.09,305,IGAC
+Ricaurte,dentro de Colombia,area-terreno-mediana,,2026,158.64,7436,IGAC
+La Montañita,dentro de Colombia,area-terreno-mediana,,2026,158.54,1734,IGAC
+San Andrés,dentro de Colombia,area-terreno-mediana,,2026,158.39,1128,IGAC
+Suesca,dentro de Colombia,area-terreno-mediana,,2026,158.26,2596,IGAC
+Encino,dentro de Colombia,area-terreno-mediana,,2026,158.08,178,IGAC
+Pupiales,dentro de Colombia,area-terreno-mediana,,2026,157.9,2768,IGAC
+Tibaná,dentro de Colombia,area-terreno-mediana,,2026,157.12,1025,IGAC
+Tame,dentro de Colombia,area-terreno-mediana,,2026,156.98,13804,IGAC
+Hobo,dentro de Colombia,area-terreno-mediana,,2026,156.89,1805,IGAC
+Susacón,dentro de Colombia,area-terreno-mediana,,2026,156.85,391,IGAC
+La Victoria,dentro de Colombia,area-terreno-mediana,,2026,156.54,168,IGAC
+El Espino,dentro de Colombia,area-terreno-mediana,,2026,156.08,573,IGAC
+La Capilla,dentro de Colombia,area-terreno-mediana,,2026,155.24,580,IGAC
+Dolores,dentro de Colombia,area-terreno-mediana,,2026,154.69,1601,IGAC
+Pisba,dentro de Colombia,area-terreno-mediana,,2026,154.65,266,IGAC
+Purificación,dentro de Colombia,area-terreno-mediana,,2026,154.63,5810,IGAC
+El Carmen de Atrato,dentro de Colombia,area-terreno-mediana,,2026,154.32,865,IGAC
+Acevedo,dentro de Colombia,area-terreno-mediana,,2026,154.15,1534,IGAC
+Tangua,dentro de Colombia,area-terreno-mediana,,2026,153.85,896,IGAC
+Nóvita,dentro de Colombia,area-terreno-mediana,,2026,153.56,357,IGAC
+Los Santos,dentro de Colombia,area-terreno-mediana,,2026,153.27,453,IGAC
+La Vega,dentro de Colombia,area-terreno-mediana,,2026,153.26,2179,IGAC
+Simacota,dentro de Colombia,area-terreno-mediana,,2026,153.19,849,IGAC
+Orito,dentro de Colombia,area-terreno-mediana,,2026,153.12,5919,IGAC
+Silvia,dentro de Colombia,area-terreno-mediana,,2026,152.73,3417,IGAC
+Tenza,dentro de Colombia,area-terreno-mediana,,2026,152.44,782,IGAC
+Puerto Asís,dentro de Colombia,area-terreno-mediana,,2026,152.31,16649,IGAC
+Tuta,dentro de Colombia,area-terreno-mediana,,2026,152.27,1222,IGAC
+Santacruz,dentro de Colombia,area-terreno-mediana,,2026,152.11,238,IGAC
+Buesaco,dentro de Colombia,area-terreno-mediana,,2026,151.51,2385,IGAC
+San José de Pare,dentro de Colombia,area-terreno-mediana,,2026,151.41,376,IGAC
+Agua de Dios,dentro de Colombia,area-terreno-mediana,,2026,151.36,5070,IGAC
+Rioblanco,dentro de Colombia,area-terreno-mediana,,2026,151.22,1479,IGAC
+Guamo,dentro de Colombia,area-terreno-mediana,,2026,150.5,6920,IGAC
+San Mateo,dentro de Colombia,area-terreno-mediana,,2026,150.42,598,IGAC
+Guachené,dentro de Colombia,area-terreno-mediana,,2026,150.15,1090,IGAC
+San José del Palmar,dentro de Colombia,area-terreno-mediana,,2026,149.99,530,IGAC
+Arauca,dentro de Colombia,area-terreno-mediana,,2026,149.98,15609,IGAC
+Toca,dentro de Colombia,area-terreno-mediana,,2026,149.77,1837,IGAC
+Gramalote,dentro de Colombia,area-terreno-mediana,,2026,149.71,2056,IGAC
+Chiscas,dentro de Colombia,area-terreno-mediana,,2026,149.57,360,IGAC
+Puebloviejo,dentro de Colombia,area-terreno-mediana,,2026,149.53,4418,IGAC
+Morroa,dentro de Colombia,area-terreno-mediana,,2026,149.49,2965,IGAC
+Tasco,dentro de Colombia,area-terreno-mediana,,2026,149.23,771,IGAC
+Orocué,dentro de Colombia,area-terreno-mediana,,2026,149.09,2171,IGAC
+La Calera,dentro de Colombia,area-terreno-mediana,,2026,148.78,3174,IGAC
+Villagarzón,dentro de Colombia,area-terreno-mediana,,2026,147.83,5348,IGAC
+Tipacoque,dentro de Colombia,area-terreno-mediana,,2026,147.74,662,IGAC
+Sucre,dentro de Colombia,area-terreno-mediana,,2026,147.66,406,IGAC
+Pital,dentro de Colombia,area-terreno-mediana,,2026,147.4,1946,IGAC
+Bugalagrande,dentro de Colombia,area-terreno-mediana,,2026,147.29,3749,IGAC
+Puerto Libertador,dentro de Colombia,area-terreno-mediana,,2026,147.05,3905,IGAC
+Puerto Guzmán,dentro de Colombia,area-terreno-mediana,,2026,146.97,1492,IGAC
+Carmen de Apicalá,dentro de Colombia,area-terreno-mediana,,2026,146.64,4957,IGAC
+Sogamoso,dentro de Colombia,area-terreno-mediana,,2026,146.36,34584,IGAC
+Fundación,dentro de Colombia,area-terreno-mediana,,2026,146.36,14800,IGAC
+Íquira,dentro de Colombia,area-terreno-mediana,,2026,146.26,1394,IGAC
+Busbanzá,dentro de Colombia,area-terreno-mediana,,2026,146.26,142,IGAC
+Puente Nacional,dentro de Colombia,area-terreno-mediana,,2026,145.99,1903,IGAC
+Güepsa,dentro de Colombia,area-terreno-mediana,,2026,144.57,1039,IGAC
+Bojayá,dentro de Colombia,area-terreno-mediana,,2026,144.5,456,IGAC
+Cerrito,dentro de Colombia,area-terreno-mediana,,2026,144.36,852,IGAC
+Bochalema,dentro de Colombia,area-terreno-mediana,,2026,144.24,1858,IGAC
+San Joaquín,dentro de Colombia,area-terreno-mediana,,2026,144.06,363,IGAC
+Ciénaga,dentro de Colombia,area-terreno-mediana,,2026,144.04,23944,IGAC
+Oicatá,dentro de Colombia,area-terreno-mediana,,2026,143.97,401,IGAC
+Coromoro,dentro de Colombia,area-terreno-mediana,,2026,143.77,494,IGAC
+Cartagena del Chairá,dentro de Colombia,area-terreno-mediana,,2026,143.63,4774,IGAC
+Concepción,dentro de Colombia,area-terreno-mediana,,2026,143.19,1017,IGAC
+Guapi,dentro de Colombia,area-terreno-mediana,,2026,143.11,2429,IGAC
+Solano,dentro de Colombia,area-terreno-mediana,,2026,143.01,1190,IGAC
+Zetaquira,dentro de Colombia,area-terreno-mediana,,2026,142.95,467,IGAC
+Melgar,dentro de Colombia,area-terreno-mediana,,2026,142.94,11553,IGAC
+Piendamó - Tunía,dentro de Colombia,area-terreno-mediana,,2026,142.8,6153,IGAC
+Ricaurte,dentro de Colombia,area-terreno-mediana,,2026,142.48,546,IGAC
+Rondón,dentro de Colombia,area-terreno-mediana,,2026,142.39,304,IGAC
+Paz de Río,dentro de Colombia,area-terreno-mediana,,2026,142.1,866,IGAC
+Palestina,dentro de Colombia,area-terreno-mediana,,2026,141.7,449,IGAC
+Tarqui,dentro de Colombia,area-terreno-mediana,,2026,141.61,2371,IGAC
+Florián,dentro de Colombia,area-terreno-mediana,,2026,141.57,545,IGAC
+Baranoa,dentro de Colombia,area-terreno-mediana,,2026,141.42,13134,IGAC
+Guaca,dentro de Colombia,area-terreno-mediana,,2026,141.38,738,IGAC
+Pauna,dentro de Colombia,area-terreno-mediana,,2026,141.1,807,IGAC
+Nilo,dentro de Colombia,area-terreno-mediana,,2026,140.45,1200,IGAC
+Puerto López,dentro de Colombia,area-terreno-mediana,,2026,140,10252,IGAC
+San Juanito,dentro de Colombia,area-terreno-mediana,,2026,139.78,439,IGAC
+San Francisco,dentro de Colombia,area-terreno-mediana,,2026,138.79,1516,IGAC
+La Merced,dentro de Colombia,area-terreno-mediana,,2026,138.64,822,IGAC
+La Tola,dentro de Colombia,area-terreno-mediana,,2026,138.49,995,IGAC
+Ulloa,dentro de Colombia,area-terreno-mediana,,2026,138.34,986,IGAC
+Moniquirá,dentro de Colombia,area-terreno-mediana,,2026,137.56,4850,IGAC
+Miraflores,dentro de Colombia,area-terreno-mediana,,2026,137.55,1949,IGAC
+Guavatá,dentro de Colombia,area-terreno-mediana,,2026,137.17,422,IGAC
+Paicol,dentro de Colombia,area-terreno-mediana,,2026,136.35,867,IGAC
+Sabanagrande,dentro de Colombia,area-terreno-mediana,,2026,136,6724,IGAC
+Albania,dentro de Colombia,area-terreno-mediana,,2026,135.96,939,IGAC
+San José del Fragua,dentro de Colombia,area-terreno-mediana,,2026,135.94,2609,IGAC
+El Tambo,dentro de Colombia,area-terreno-mediana,,2026,135.75,1378,IGAC
+Charta,dentro de Colombia,area-terreno-mediana,,2026,135.51,362,IGAC
+Bajo Baudó,dentro de Colombia,area-terreno-mediana,,2026,135.37,615,IGAC
+Villanueva,dentro de Colombia,area-terreno-mediana,,2026,135.26,1958,IGAC
+Saboyá,dentro de Colombia,area-terreno-mediana,,2026,135.22,701,IGAC
+Aguazul,dentro de Colombia,area-terreno-mediana,,2026,135.02,10626,IGAC
+Nuevo Colón,dentro de Colombia,area-terreno-mediana,,2026,134.93,496,IGAC
+Paz de Ariporo,dentro de Colombia,area-terreno-mediana,,2026,134.85,15798,IGAC
+Sibundoy,dentro de Colombia,area-terreno-mediana,,2026,134.71,5133,IGAC
+Cumaral,dentro de Colombia,area-terreno-mediana,,2026,134.64,4005,IGAC
+Chivatá,dentro de Colombia,area-terreno-mediana,,2026,134.51,281,IGAC
+Nariño,dentro de Colombia,area-terreno-mediana,,2026,134.39,837,IGAC
+Chimá,dentro de Colombia,area-terreno-mediana,,2026,134.13,366,IGAC
+Almeida,dentro de Colombia,area-terreno-mediana,,2026,134.13,251,IGAC
+Cértegui,dentro de Colombia,area-terreno-mediana,,2026,133.91,899,IGAC
+Patía,dentro de Colombia,area-terreno-mediana,,2026,133.2,5865,IGAC
+El Paujíl,dentro de Colombia,area-terreno-mediana,,2026,133.02,2565,IGAC
+Tesalia,dentro de Colombia,area-terreno-mediana,,2026,132.9,2215,IGAC
+Pueblo Rico,dentro de Colombia,area-terreno-mediana,,2026,132.8,1244,IGAC
+Guateque,dentro de Colombia,area-terreno-mediana,,2026,132.48,3483,IGAC
+Mocoa,dentro de Colombia,area-terreno-mediana,,2026,132.41,8497,IGAC
+Colón,dentro de Colombia,area-terreno-mediana,,2026,132.37,493,IGAC
+Guaranda,dentro de Colombia,area-terreno-mediana,,2026,132.36,1835,IGAC
+Samaná,dentro de Colombia,area-terreno-mediana,,2026,132.25,2117,IGAC
+Caloto,dentro de Colombia,area-terreno-mediana,,2026,132.09,1923,IGAC
+Bolívar,dentro de Colombia,area-terreno-mediana,,2026,131.94,692,IGAC
+Tierralta,dentro de Colombia,area-terreno-mediana,,2026,131.62,11658,IGAC
+Iles,dentro de Colombia,area-terreno-mediana,,2026,131.58,746,IGAC
+Balboa,dentro de Colombia,area-terreno-mediana,,2026,131.49,430,IGAC
+Francisco Pizarro,dentro de Colombia,area-terreno-mediana,,2026,131.31,581,IGAC
+Belén,dentro de Colombia,area-terreno-mediana,,2026,131.03,782,IGAC
+Planadas,dentro de Colombia,area-terreno-mediana,,2026,130.84,2813,IGAC
+Pacho,dentro de Colombia,area-terreno-mediana,,2026,130.49,5676,IGAC
+Rivera,dentro de Colombia,area-terreno-mediana,,2026,130.45,7119,IGAC
+Santa Bárbara,dentro de Colombia,area-terreno-mediana,,2026,130.33,381,IGAC
+Timbiquí,dentro de Colombia,area-terreno-mediana,,2026,130.13,1365,IGAC
+Montelíbano,dentro de Colombia,area-terreno-mediana,,2026,130.05,16553,IGAC
+El Doncello,dentro de Colombia,area-terreno-mediana,,2026,129.75,5081,IGAC
+San Martín,dentro de Colombia,area-terreno-mediana,,2026,129.59,5191,IGAC
+Palmas del Socorro,dentro de Colombia,area-terreno-mediana,,2026,129.35,324,IGAC
+Herveo,dentro de Colombia,area-terreno-mediana,,2026,129.2,1173,IGAC
+Funes,dentro de Colombia,area-terreno-mediana,,2026,129.06,1081,IGAC
+Vélez,dentro de Colombia,area-terreno-mediana,,2026,128.75,3599,IGAC
+Samacá,dentro de Colombia,area-terreno-mediana,,2026,128.74,2511,IGAC
+Buenavista,dentro de Colombia,area-terreno-mediana,,2026,128.5,307,IGAC
+Macanal,dentro de Colombia,area-terreno-mediana,,2026,128.48,386,IGAC
+Bojacá,dentro de Colombia,area-terreno-mediana,,2026,128.06,1550,IGAC
+San José del Guaviare,dentro de Colombia,area-terreno-mediana,,2026,128,12450,IGAC
+San Martín,dentro de Colombia,area-terreno-mediana,,2026,128,9563,IGAC
+Páez,dentro de Colombia,area-terreno-mediana,,2026,127.89,607,IGAC
+San Francisco,dentro de Colombia,area-terreno-mediana,,2026,127.79,1426,IGAC
+Pácora,dentro de Colombia,area-terreno-mediana,,2026,127.63,2476,IGAC
+Choachí,dentro de Colombia,area-terreno-mediana,,2026,127.48,2113,IGAC
+Atrato,dentro de Colombia,area-terreno-mediana,,2026,127.42,591,IGAC
+Yaguará,dentro de Colombia,area-terreno-mediana,,2026,127.26,2336,IGAC
+Cartagena de Indias,dentro de Colombia,area-terreno-mediana,,2026,127.18,170328,IGAC
+Güicán de La Sierra,dentro de Colombia,area-terreno-mediana,,2026,126.75,570,IGAC
+Puerto Santander,dentro de Colombia,area-terreno-mediana,,2026,126.69,1459,IGAC
+Pensilvania,dentro de Colombia,area-terreno-mediana,,2026,126.67,2574,IGAC
+Puerto Salgar,dentro de Colombia,area-terreno-mediana,,2026,126.51,3554,IGAC
+Unión Panamericana,dentro de Colombia,area-terreno-mediana,,2026,126.51,463,IGAC
+Cumbitara,dentro de Colombia,area-terreno-mediana,,2026,126.41,434,IGAC
+Pitalito,dentro de Colombia,area-terreno-mediana,,2026,126.16,25280,IGAC
+Nuquí,dentro de Colombia,area-terreno-mediana,,2026,125.86,1104,IGAC
+San Luis de Palenque,dentro de Colombia,area-terreno-mediana,,2026,125.77,1267,IGAC
+Alto Baudó,dentro de Colombia,area-terreno-mediana,,2026,125.45,477,IGAC
+Ocamonte,dentro de Colombia,area-terreno-mediana,,2026,125.34,352,IGAC
+Santa Rosa de Viterbo,dentro de Colombia,area-terreno-mediana,,2026,125.33,3120,IGAC
+Altamira,dentro de Colombia,area-terreno-mediana,,2026,125.12,998,IGAC
+La Celia,dentro de Colombia,area-terreno-mediana,,2026,124.24,793,IGAC
+El Charco,dentro de Colombia,area-terreno-mediana,,2026,124.22,856,IGAC
+Berbeo,dentro de Colombia,area-terreno-mediana,,2026,123.99,274,IGAC
+Olaya Herrera,dentro de Colombia,area-terreno-mediana,,2026,123.64,1100,IGAC
+Castilla la Nueva,dentro de Colombia,area-terreno-mediana,,2026,123.58,2008,IGAC
+Ancuya,dentro de Colombia,area-terreno-mediana,,2026,123.57,728,IGAC
+Gachancipá,dentro de Colombia,area-terreno-mediana,,2026,123.33,1227,IGAC
+Guasca,dentro de Colombia,area-terreno-mediana,,2026,123.15,1975,IGAC
+Garagoa,dentro de Colombia,area-terreno-mediana,,2026,123.06,5528,IGAC
+Aratoca,dentro de Colombia,area-terreno-mediana,,2026,122.04,541,IGAC
+Santana,dentro de Colombia,area-terreno-mediana,,2026,121.97,1095,IGAC
+Muzo,dentro de Colombia,area-terreno-mediana,,2026,121.86,1414,IGAC
+Juradó,dentro de Colombia,area-terreno-mediana,,2026,121.61,429,IGAC
+Chaparral,dentro de Colombia,area-terreno-mediana,,2026,121.59,9356,IGAC
+Turbaco,dentro de Colombia,area-terreno-mediana,,2026,121.43,24261,IGAC
+Villahermosa,dentro de Colombia,area-terreno-mediana,,2026,121.06,1156,IGAC
+Otanche,dentro de Colombia,area-terreno-mediana,,2026,120.9,885,IGAC
+Cómbita,dentro de Colombia,area-terreno-mediana,,2026,120.8,784,IGAC
+Santa Rosa del Sur,dentro de Colombia,area-terreno-mediana,,2026,120.7,6333,IGAC
+Villa del Rosario,dentro de Colombia,area-terreno-mediana,,2026,120.66,28602,IGAC
+Isnos,dentro de Colombia,area-terreno-mediana,,2026,120.18,1830,IGAC
+Génova,dentro de Colombia,area-terreno-mediana,,2026,120.02,1418,IGAC
+Chía,dentro de Colombia,area-terreno-mediana,,2026,119.89,15394,IGAC
+Padilla,dentro de Colombia,area-terreno-mediana,,2026,119.88,1354,IGAC
+Arboleda,dentro de Colombia,area-terreno-mediana,,2026,119.75,318,IGAC
+Guadalupe,dentro de Colombia,area-terreno-mediana,,2026,119.73,1766,IGAC
+San Vicente del Caguán,dentro de Colombia,area-terreno-mediana,,2026,119.7,9394,IGAC
+Timbío,dentro de Colombia,area-terreno-mediana,,2026,119.3,4296,IGAC
+La Unión,dentro de Colombia,area-terreno-mediana,,2026,119.06,2763,IGAC
+Acacías,dentro de Colombia,area-terreno-mediana,,2026,118.87,21692,IGAC
+Socha,dentro de Colombia,area-terreno-mediana,,2026,118.69,1725,IGAC
+Teruel,dentro de Colombia,area-terreno-mediana,,2026,118.66,1079,IGAC
+Simijaca,dentro de Colombia,area-terreno-mediana,,2026,118.65,3355,IGAC
+Onzaga,dentro de Colombia,area-terreno-mediana,,2026,118.17,599,IGAC
+Duitama,dentro de Colombia,area-terreno-mediana,,2026,118.04,27792,IGAC
+Guaitarilla,dentro de Colombia,area-terreno-mediana,,2026,117.92,1659,IGAC
+Victoria,dentro de Colombia,area-terreno-mediana,,2026,117.72,1832,IGAC
+Motavita,dentro de Colombia,area-terreno-mediana,,2026,117.68,358,IGAC
+Chocontá,dentro de Colombia,area-terreno-mediana,,2026,117.26,3675,IGAC
+La Esperanza,dentro de Colombia,area-terreno-mediana,,2026,117,853,IGAC
+San Cayetano,dentro de Colombia,area-terreno-mediana,,2026,116.97,4183,IGAC
+Palocabildo,dentro de Colombia,area-terreno-mediana,,2026,116.94,820,IGAC
+Covarachía,dentro de Colombia,area-terreno-mediana,,2026,116.88,216,IGAC
+Filadelfia,dentro de Colombia,area-terreno-mediana,,2026,116.46,1386,IGAC
+Valle de San José,dentro de Colombia,area-terreno-mediana,,2026,116.1,839,IGAC
+Yotoco,dentro de Colombia,area-terreno-mediana,,2026,116.06,3188,IGAC
+Barbacoas,dentro de Colombia,area-terreno-mediana,,2026,115.93,1315,IGAC
+Yacuanquer,dentro de Colombia,area-terreno-mediana,,2026,115.81,852,IGAC
+Andalucía,dentro de Colombia,area-terreno-mediana,,2026,115.77,5629,IGAC
+Suárez,dentro de Colombia,area-terreno-mediana,,2026,115.76,1538,IGAC
+Tocancipá,dentro de Colombia,area-terreno-mediana,,2026,115.55,4360,IGAC
+Guática,dentro de Colombia,area-terreno-mediana,,2026,115.41,1611,IGAC
+Puerto Rico,dentro de Colombia,area-terreno-mediana,,2026,115.25,6612,IGAC
+San Pedro,dentro de Colombia,area-terreno-mediana,,2026,115.08,3549,IGAC
+Pamplonita,dentro de Colombia,area-terreno-mediana,,2026,115.03,763,IGAC
+Quinchía,dentro de Colombia,area-terreno-mediana,,2026,114.76,2846,IGAC
+Aipe,dentro de Colombia,area-terreno-mediana,,2026,114.73,3799,IGAC
+Calima,dentro de Colombia,area-terreno-mediana,,2026,114.65,5435,IGAC
+Cajamarca,dentro de Colombia,area-terreno-mediana,,2026,114.33,2446,IGAC
+El Dorado,dentro de Colombia,area-terreno-mediana,,2026,114.28,1404,IGAC
+Socotá,dentro de Colombia,area-terreno-mediana,,2026,114.17,373,IGAC
+Gutiérrez,dentro de Colombia,area-terreno-mediana,,2026,113.66,365,IGAC
+Salento,dentro de Colombia,area-terreno-mediana,,2026,113.56,1512,IGAC
+Ginebra,dentro de Colombia,area-terreno-mediana,,2026,113.31,3848,IGAC
+Leiva,dentro de Colombia,area-terreno-mediana,,2026,112.83,865,IGAC
+San Andrés de Tumaco,dentro de Colombia,area-terreno-mediana,,2026,112.82,14968,IGAC
+Cimitarra,dentro de Colombia,area-terreno-mediana,,2026,112.72,3732,IGAC
+Istmina,dentro de Colombia,area-terreno-mediana,,2026,112.67,3108,IGAC
+Curillo,dentro de Colombia,area-terreno-mediana,,2026,112.62,2459,IGAC
+Pamplona,dentro de Colombia,area-terreno-mediana,,2026,112.62,11790,IGAC
+Belén,dentro de Colombia,area-terreno-mediana,,2026,112.57,2295,IGAC
+Paipa,dentro de Colombia,area-terreno-mediana,,2026,112.48,9245,IGAC
+Guamal,dentro de Colombia,area-terreno-mediana,,2026,112.44,2672,IGAC
+Córdoba,dentro de Colombia,area-terreno-mediana,,2026,112.44,1128,IGAC
+La Plata,dentro de Colombia,area-terreno-mediana,,2026,112.06,10728,IGAC
+Landázuri,dentro de Colombia,area-terreno-mediana,,2026,111.92,1401,IGAC
+Oiba,dentro de Colombia,area-terreno-mediana,,2026,111.85,1784,IGAC
+Florencia,dentro de Colombia,area-terreno-mediana,,2026,111.66,396,IGAC
+Tadó,dentro de Colombia,area-terreno-mediana,,2026,111.3,1958,IGAC
+Santa María,dentro de Colombia,area-terreno-mediana,,2026,110.91,1095,IGAC
+Enciso,dentro de Colombia,area-terreno-mediana,,2026,110.76,398,IGAC
+Pijao,dentro de Colombia,area-terreno-mediana,,2026,110.11,1098,IGAC
+Río Quito,dentro de Colombia,area-terreno-mediana,,2026,110.04,530,IGAC
+Santander de Quilichao,dentro de Colombia,area-terreno-mediana,,2026,110,18681,IGAC
+Soracá,dentro de Colombia,area-terreno-mediana,,2026,109.98,847,IGAC
+Albán,dentro de Colombia,area-terreno-mediana,,2026,109.98,628,IGAC
+Campoalegre,dentro de Colombia,area-terreno-mediana,,2026,109.65,8756,IGAC
+Mogotes,dentro de Colombia,area-terreno-mediana,,2026,108.72,1846,IGAC
+Quibdó,dentro de Colombia,area-terreno-mediana,,2026,108.27,18934,IGAC
+Los Patios,dentro de Colombia,area-terreno-mediana,,2026,108.1,21683,IGAC
+Viterbo,dentro de Colombia,area-terreno-mediana,,2026,108.09,4063,IGAC
+Cubarral,dentro de Colombia,area-terreno-mediana,,2026,107.89,1584,IGAC
+Puerto Tejada,dentro de Colombia,area-terreno-mediana,,2026,107.77,10734,IGAC
+El Zulia,dentro de Colombia,area-terreno-mediana,,2026,107.44,5315,IGAC
+Funza,dentro de Colombia,area-terreno-mediana,,2026,107.27,9763,IGAC
+Ocaña,dentro de Colombia,area-terreno-mediana,,2026,107.21,22959,IGAC
+Soatá,dentro de Colombia,area-terreno-mediana,,2026,107.19,2625,IGAC
+Granada,dentro de Colombia,area-terreno-mediana,,2026,106.76,20805,IGAC
+Norcasia,dentro de Colombia,area-terreno-mediana,,2026,106.74,1108,IGAC
+Charalá,dentro de Colombia,area-terreno-mediana,,2026,106.25,3203,IGAC
+San Alberto,dentro de Colombia,area-terreno-mediana,,2026,106.24,5459,IGAC
+Mosquera,dentro de Colombia,area-terreno-mediana,,2026,105.75,268,IGAC
+Páramo,dentro de Colombia,area-terreno-mediana,,2026,105.63,500,IGAC
+Puerto Leguízamo,dentro de Colombia,area-terreno-mediana,,2026,105.56,3414,IGAC
+Linares,dentro de Colombia,area-terreno-mediana,,2026,105.41,899,IGAC
+Gigante,dentro de Colombia,area-terreno-mediana,,2026,105,4884,IGAC
+Lourdes,dentro de Colombia,area-terreno-mediana,,2026,104.94,566,IGAC
+Espinal,dentro de Colombia,area-terreno-mediana,,2026,104.93,24541,IGAC
+San Vicente de Chucurí,dentro de Colombia,area-terreno-mediana,,2026,104.89,4658,IGAC
+La Argentina,dentro de Colombia,area-terreno-mediana,,2026,104.88,2113,IGAC
+Chitaraque,dentro de Colombia,area-terreno-mediana,,2026,104.79,423,IGAC
+Condoto,dentro de Colombia,area-terreno-mediana,,2026,104.61,1621,IGAC
+La Cruz,dentro de Colombia,area-terreno-mediana,,2026,104.57,2351,IGAC
+Chitagá,dentro de Colombia,area-terreno-mediana,,2026,104.44,1720,IGAC
+Túquerres,dentro de Colombia,area-terreno-mediana,,2026,104.22,6443,IGAC
+Confines,dentro de Colombia,area-terreno-mediana,,2026,103.84,315,IGAC
+Algeciras,dentro de Colombia,area-terreno-mediana,,2026,103.48,5960,IGAC
+Sandoná,dentro de Colombia,area-terreno-mediana,,2026,102.96,3838,IGAC
+Apía,dentro de Colombia,area-terreno-mediana,,2026,102.76,1566,IGAC
+San Pablo,dentro de Colombia,area-terreno-mediana,,2026,102.7,1367,IGAC
+Zarzal,dentro de Colombia,area-terreno-mediana,,2026,102.6,11795,IGAC
+La Unión,dentro de Colombia,area-terreno-mediana,,2026,102.39,8086,IGAC
+Providencia,dentro de Colombia,area-terreno-mediana,,2026,102.27,355,IGAC
+Mariquita,dentro de Colombia,area-terreno-mediana,,2026,102.05,10748,IGAC
+Miranda,dentro de Colombia,area-terreno-mediana,,2026,101.99,7649,IGAC
+Almaguer,dentro de Colombia,area-terreno-mediana,,2026,101.64,952,IGAC
+Risaralda,dentro de Colombia,area-terreno-mediana,,2026,101.51,1167,IGAC
+Corinto,dentro de Colombia,area-terreno-mediana,,2026,101.49,5195,IGAC
+Aranzazu,dentro de Colombia,area-terreno-mediana,,2026,101.19,1585,IGAC
+Santuario,dentro de Colombia,area-terreno-mediana,,2026,101.19,1688,IGAC
+El Tambo,dentro de Colombia,area-terreno-mediana,,2026,100.61,2046,IGAC
+Sativasur,dentro de Colombia,area-terreno-mediana,,2026,100,205,IGAC
+Caldas,dentro de Colombia,area-terreno-mediana,,2026,99.99,308,IGAC
+Líbano,dentro de Colombia,area-terreno-mediana,,2026,99.88,8445,IGAC
+El Carmen de Chucurí,dentro de Colombia,area-terreno-mediana,,2026,99.84,832,IGAC
+Medellín,dentro de Colombia,area-terreno-mediana,,2026,99,287680,IGAC
+Riofrío,dentro de Colombia,area-terreno-mediana,,2026,98.98,3705,IGAC
+Palermo,dentro de Colombia,area-terreno-mediana,,2026,98.77,6831,IGAC
+La Salina,dentro de Colombia,area-terreno-mediana,,2026,98.48,151,IGAC
+Restrepo,dentro de Colombia,area-terreno-mediana,,2026,98.41,4934,IGAC
+Marsella,dentro de Colombia,area-terreno-mediana,,2026,98.1,2563,IGAC
+Mistrató,dentro de Colombia,area-terreno-mediana,,2026,98.01,1339,IGAC
+Altos del Rosario,dentro de Colombia,area-terreno-mediana,,2026,97.99,190,IGAC
+Barranca de Upía,dentro de Colombia,area-terreno-mediana,,2026,97.97,2420,IGAC
+Aguadas,dentro de Colombia,area-terreno-mediana,,2026,97.96,4208,IGAC
+Flandes,dentro de Colombia,area-terreno-mediana,,2026,97.92,16484,IGAC
+Los Andes,dentro de Colombia,area-terreno-mediana,,2026,97.91,1086,IGAC
+Curití,dentro de Colombia,area-terreno-mediana,,2026,97.84,2717,IGAC
+Manzanares,dentro de Colombia,area-terreno-mediana,,2026,97.79,2482,IGAC
+El Cerrito,dentro de Colombia,area-terreno-mediana,,2026,97.67,14867,IGAC
+Riosucio,dentro de Colombia,area-terreno-mediana,,2026,97.59,6154,IGAC
+Marquetalia,dentro de Colombia,area-terreno-mediana,,2026,97.33,1404,IGAC
+Medio San Juan,dentro de Colombia,area-terreno-mediana,,2026,97.17,631,IGAC
+Ipiales,dentro de Colombia,area-terreno-mediana,,2026,97.15,26938,IGAC
+Buenaventura,dentro de Colombia,area-terreno-mediana,,2026,96.31,65625,IGAC
+San Pedro de Cartago,dentro de Colombia,area-terreno-mediana,,2026,96.24,353,IGAC
+Balboa,dentro de Colombia,area-terreno-mediana,,2026,95.94,1233,IGAC
+Samaniego,dentro de Colombia,area-terreno-mediana,,2026,95,2566,IGAC
+Vijes,dentro de Colombia,area-terreno-mediana,,2026,94.86,3404,IGAC
+Chimá,dentro de Colombia,area-terreno-mediana,,2026,94.55,4474,IGAC
+Barbosa,dentro de Colombia,area-terreno-mediana,,2026,94.39,7579,IGAC
+Puerto Boyacá,dentro de Colombia,area-terreno-mediana,,2026,93.32,11728,IGAC
+Neira,dentro de Colombia,area-terreno-mediana,,2026,92.39,2665,IGAC
+San Gil,dentro de Colombia,area-terreno-mediana,,2026,91.92,16825,IGAC
+Villa Rica,dentro de Colombia,area-terreno-mediana,,2026,91.59,4206,IGAC
+Guayatá,dentro de Colombia,area-terreno-mediana,,2026,91.18,894,IGAC
+Sibaté,dentro de Colombia,area-terreno-mediana,,2026,90.6,5176,IGAC
+Anserma,dentro de Colombia,area-terreno-mediana,,2026,90.42,5441,IGAC
+Pasto,dentro de Colombia,area-terreno-mediana,,2026,90.34,78115,IGAC
+San Bernardo,dentro de Colombia,area-terreno-mediana,,2026,90.25,778,IGAC
+Caicedonia,dentro de Colombia,area-terreno-mediana,,2026,90.1,7203,IGAC
+Chita,dentro de Colombia,area-terreno-mediana,,2026,90.07,1080,IGAC
+El Playón,dentro de Colombia,area-terreno-mediana,,2026,89.96,1797,IGAC
+Popayán,dentro de Colombia,area-terreno-mediana,,2026,89.94,72816,IGAC
+Supía,dentro de Colombia,area-terreno-mediana,,2026,89.11,3939,IGAC
+Guadalajara de Buga,dentro de Colombia,area-terreno-mediana,,2026,88.88,30474,IGAC
+Socorro,dentro de Colombia,area-terreno-mediana,,2026,88.81,8047,IGAC
+Lloró,dentro de Colombia,area-terreno-mediana,,2026,88.54,757,IGAC
+Fresno,dentro de Colombia,area-terreno-mediana,,2026,86.89,3908,IGAC
+La Dorada,dentro de Colombia,area-terreno-mediana,,2026,86.68,19272,IGAC
+Palmira,dentro de Colombia,area-terreno-mediana,,2026,85.34,80415,IGAC
+Bagadó,dentro de Colombia,area-terreno-mediana,,2026,84.03,538,IGAC
+La Llanada,dentro de Colombia,area-terreno-mediana,,2026,80.62,925,IGAC
+Marmato,dentro de Colombia,area-terreno-mediana,,2026,79.45,498,IGAC
+Madrid,dentro de Colombia,area-terreno-mediana,,2026,76.57,12410,IGAC
+Belén de Umbría,dentro de Colombia,area-terreno-mediana,,2026,76.49,3656,IGAC
+Santa Rosa de Cabal,dentro de Colombia,area-terreno-mediana,,2026,74.52,17301,IGAC
+Calarcá,dentro de Colombia,area-terreno-mediana,,2026,72.04,19082,IGAC
+La Tebaida,dentro de Colombia,area-terreno-mediana,,2026,72,8902,IGAC
+Mosquera,dentro de Colombia,area-terreno-mediana,,2026,71.96,22321,IGAC
+Lebrija,dentro de Colombia,area-terreno-mediana,,2026,71.88,4673,IGAC
+Pinchote,dentro de Colombia,area-terreno-mediana,,2026,71.88,860,IGAC
+Circasia,dentro de Colombia,area-terreno-mediana,,2026,70.37,6863,IGAC
+Chinchiná,dentro de Colombia,area-terreno-mediana,,2026,70.04,12282,IGAC
+Villamaría,dentro de Colombia,area-terreno-mediana,,2026,69.56,11724,IGAC
+Palestina,dentro de Colombia,area-terreno-mediana,,2026,64.91,2703,IGAC
+Sipí,dentro de Colombia,area-terreno-mediana,,2026,61.62,155,IGAC

@@ -1,0 +1,112 @@
+﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos
+Monteria,,apartamento,,,2686000,3593000,4143000,911
+Monteria,,apartamento,,2,1536000,2375000,3327000,19
+Monteria,,casa,,3,1921000,2488000,3122000,184
+Monteria,,casa,,,1785000,2500000,3333000,1447
+Monteria,,casa,,2,1939000,2455000,2857000,77
+Monteria,,apartamento,,3,2815000,3496000,3990000,115
+Monteria,,casa,,5,2347000,3125000,3636000,113
+Monteria,,casa,,1,1518000,1823000,2358000,18
+Monteria,,apartamento,,4,3292000,3722000,4174000,88
+Monteria,,casa,,4,2232000,2955000,3845000,103
+Monteria,,apartaestudio,,,3214000,4286000,5200000,37
+Monteria,,apartamento,,5,3486000,3844000,4460000,95
+Monteria,Buenavista,casa,,,1540000,1784000,2122000,10
+Monteria,,apartaestudio,,3,3020000,3750000,4535000,9
+Monteria,California,apartamento,,,3776000,3878000,4430000,9
+Monteria,Camilo Torres,casa,,,1605000,3157000,4119000,18
+Monteria,Camilo Torres,casa,3,,1340000,1882000,2656000,8
+Monteria,Camilo Torres,casa,4 o más,,3500000,4056000,4816000,10
+Monteria,Cantaclaro,casa,,,2060000,2924000,3804000,8
+Monteria,Castellana,apartamento,,,3538000,3824000,4254000,82
+Monteria,Castellana,apartamento,2,,3557000,3790000,4209000,18
+Monteria,Castellana,apartamento,3,,3582000,3825000,4198000,47
+Monteria,Castellana,apartamento,4 o más,,3171000,4118000,4593000,17
+Monteria,,apartamento,,6,3201000,3840000,4542000,39
+Monteria,Castellana,casa,,,2945000,3346000,4005000,50
+Monteria,Castellana,casa,3,,3095000,4000000,4691000,19
+Monteria,Castellana,casa,4 o más,,2717000,3243000,3671000,31
+Monteria,Centro,apartamento,,,1821000,2185000,2541000,16
+Monteria,Centro,casa,,,1850000,2600000,3600000,69
+Monteria,Centro,casa,3,,2086000,3241000,3667000,25
+Monteria,Centro,casa,4 o más,,1932000,2600000,3272000,35
+Monteria,Chambacú,casa,,,1837000,2555000,2986000,13
+Monteria,Chuchurubi,casa,,,1498000,2235000,2773000,12
+Monteria,Colon,casa,,,4286000,5663000,6292000,8
+Monteria,Costa de Oro,casa,,,1924000,2200000,3136000,11
+Monteria,El Centro,apartamento,,,1640000,2279000,2680000,63
+Monteria,El Centro,apartamento,2,,1574000,2100000,2654000,19
+Monteria,El Centro,apartamento,4 o más,,1146000,1907000,2352000,12
+Monteria,El Centro,apartamento,3,,1802000,2313000,2590000,27
+Monteria,El Centro,casa,,,1276000,1848000,2470000,193
+Monteria,El Centro,casa,3,,1197000,1633000,2437000,83
+Monteria,El Centro,casa,2,,1022000,1615000,2008000,26
+Monteria,El Centro,casa,4 o más,,1470000,1967000,2531000,73
+Monteria,El Eden,casa,,,1649000,1774000,2497000,20
+Monteria,El Eden,casa,4 o más,,1578000,1761000,1774000,9
+Monteria,El Recreo,apartaestudio,,,4138000,4800000,5217000,9
+Monteria,El Recreo,apartamento,,,3073000,3845000,4693000,118
+Monteria,El Recreo,apartamento,3,,3009000,3845000,4604000,60
+Monteria,El Recreo,apartamento,2,,3175000,3795000,4500000,13
+Monteria,El Recreo,apartamento,4 o más,,3245000,3850000,4615000,36
+Monteria,El Recreo,casa,,,2071000,2743000,3860000,43
+Monteria,El Recreo,casa,4 o más,,2332000,3000000,3469000,23
+Monteria,El Recreo,casa,3,,2030000,2600000,4780000,15
+Monteria,,casa,,6,2900000,3835000,4595000,16
+Monteria,La Castellana,apartamento,,,2799000,3556000,4065000,291
+Monteria,La Castellana,apartamento,2,,1816000,3365000,3916000,64
+Monteria,La Castellana,apartamento,4 o más,,2914000,3663000,4279000,60
+Monteria,La Castellana,apartamento,3,,3025000,3606000,3944000,150
+Monteria,La Castellana,casa,,,1735000,2536000,3388000,357
+Monteria,La Castellana,casa,3,,1538000,2500000,3348000,127
+Monteria,La Castellana,casa,2,,1325000,1604000,2406000,26
+Monteria,La Castellana,casa,4 o más,,2000000,2743000,3634000,191
+Monteria,La Julia,casa,,,2005000,2330000,2706000,27
+Monteria,La Julia,casa,3,,1914000,2330000,2565000,11
+Monteria,La Julia,casa,4 o más,,2129000,2368000,3030000,15
+Monteria,La Pradera,casa,,,2107000,2583000,2885000,21
+Monteria,La Pradera,casa,4 o más,,1844000,2437000,3044000,14
+Monteria,Los Laureles,apartamento,,,1868000,2689000,3300000,8
+Monteria,Los Laureles,casa,,,1501000,2000000,2741000,32
+Monteria,Los Laureles,casa,3,,1508000,1909000,2953000,12
+Monteria,Los Laureles,casa,4 o más,,1499000,2009000,2622000,20
+Monteria,Margen Izquierda,casa,,,1820000,2500000,3518000,19
+Monteria,Margen Izquierda,casa,3,,2533000,3503000,3676000,9
+Monteria,Mi Refugio,casa,,,2700000,3133000,3481000,14
+Monteria,Monteria Moderno,apartamento,,,2986000,3610000,4082000,14
+Monteria,Monteria Moderno,casa,,,2337000,2799000,3088000,19
+Monteria,Monteria Moderno,casa,3,,2735000,3021000,3253000,8
+Monteria,Monteria Moderno,casa,4 o más,,2113000,2437000,2630000,8
+Monteria,Monteverde,apartamento,,,3505000,3879000,4199000,59
+Monteria,Monteverde,apartamento,2,,3567000,3925000,4175000,12
+Monteria,Monteverde,apartamento,3,,3492000,3857000,4190000,42
+Monteria,Monteverde,casa,,,2515000,2959000,3596000,31
+Monteria,Monteverde,casa,3,,2522000,2760000,3385000,12
+Monteria,Monteverde,casa,4 o más,,2681000,3000000,3834000,19
+Monteria,Norte,apartamento,,,3788000,4175000,4850000,16
+Monteria,Norte,apartamento,3,,3668000,3954000,4339000,10
+Monteria,Norte,casa,,,2172000,2759000,4293000,27
+Monteria,Norte,casa,3,,1723000,2599000,3342000,10
+Monteria,Norte,casa,4 o más,,2560000,3000000,4739000,15
+Monteria,Ospina Perez,apartamento,,,2452000,3414000,4678000,8
+Monteria,Ospina Perez,casa,,,1143000,1633000,2762000,17
+Monteria,Ospina Perez,casa,3,,1460000,1667000,2762000,9
+Monteria,Pasatiempo,apartamento,,,2549000,3031000,3265000,8
+Monteria,Pasatiempo,casa,,,1615000,2034000,3033000,23
+Monteria,Pasatiempo,casa,4 o más,,1854000,2034000,3030000,15
+Monteria,Recreo,apartamento,,,3374000,4140000,5089000,27
+Monteria,Recreo,apartamento,3,,3366000,3998000,5150000,18
+Monteria,Santa Clara,casa,,,2706000,3032000,3683000,19
+Monteria,Santa Clara,casa,3,,2874000,3151000,3786000,10
+Monteria,Santa Clara,casa,4 o más,,2449000,2726000,3039000,8
+Monteria,Sevilla,apartamento,,,3678000,4322000,5067000,8
+Monteria,Sur,casa,,,1599000,1759000,2153000,11
+Monteria,Urb,casa,,,2201000,2567000,2832000,12
+Monteria,Urb. Vallejo,apartamento,,,3357000,3949000,4318000,13
+Monteria,Urb. Vallejo,apartamento,3,,3284000,3745000,4039000,8
+Monteria,Urb. Vallejo,casa,,,2275000,2464000,3398000,14
+Monteria,Vallejo,casa,,,2162000,2533000,2849000,18
+Monteria,Vallejo,casa,3,,2344000,2692000,2857000,13
+Monteria,Villa del Río,apartamento,,,2492000,3605000,4049000,15
+Monteria,Villa del Río,apartamento,3,,3548000,3800000,4028000,9
+Monteria,Villa del Río,casa,,,1645000,1938000,2330000,12

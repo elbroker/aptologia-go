@@ -1,0 +1,171 @@
+﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos
+Ibague,,apartamento,,2,2855000,3127000,3668000,144
+Ibague,,apartamento,,,3192000,4032000,4900000,2119
+Ibague,,casa,,4,2778000,3345000,3864000,148
+Ibague,,casa,,,2398000,3277000,4320000,906
+Ibague,,casa,,3,2220000,2712000,3500000,177
+Ibague,,casa,,1,1833000,2303000,3529000,29
+Ibague,,apartamento,,3,3019000,3462000,4127000,461
+Ibague,,apartaestudio,,,5155000,5817000,6309000,44
+Ibague,,apartamento,,4,3831000,4500000,5154000,574
+Ibague,,apartamento,,5,4110000,4973000,6095000,136
+Ibague,,casa,,5,3673000,4444000,5106000,105
+Ibague,,casa,,6,4339000,4667000,5840000,47
+Ibague,,casa,,2,1818000,2222000,2917000,73
+Ibague,Ambala,apartamento,,,3469000,3905000,4048000,22
+Ibague,Ambala,apartamento,2,,3527000,4013000,4411000,8
+Ibague,Ambala,apartamento,3,,3329000,3830000,3987000,14
+Ibague,Aparco,apartamento,,,3987000,4649000,4797000,21
+Ibague,Aparco,apartamento,3,,3896000,4595000,4752000,19
+Ibague,,apartamento,,6,5915000,6262000,7033000,27
+Ibague,Aparco,casa,,,3387000,3583000,4135000,15
+Ibague,Aparco,casa,4 o más,,3387000,3864000,4409000,11
+Ibague,Arboleda,apartamento,,,2976000,3095000,3452000,17
+Ibague,Arboleda,apartamento,2,,3008000,3274000,4263000,8
+Ibague,Arboleda,apartamento,3,,2857000,3095000,3362000,9
+Ibague,,apartamento,,1,3118000,3618000,4398000,20
+Ibague,,apartaestudio,,4,5369000,5833000,6539000,27
+Ibague,Arkamonica,apartamento,,,5105000,5622000,6274000,20
+Ibague,Arkamonica,apartamento,3,,4900000,5622000,6186000,14
+Ibague,Arkaniza I,apartamento,,,3645000,4086000,4746000,43
+Ibague,Arkaniza I,apartamento,3,,3667000,4183000,4733000,37
+Ibague,Arkaniza I,casa,,,2324000,2607000,3593000,15
+Ibague,Arkaniza I,casa,4 o más,,2233000,2498000,3220000,12
+Ibague,,apartaestudio,,3,4973000,5455000,6001000,8
+Ibague,Belen,apartamento,,,3512000,4017000,4344000,23
+Ibague,Belen,apartamento,3,,3826000,4154000,4334000,16
+Ibague,Belen,casa,,,1875000,2867000,3111000,13
+Ibague,Belen,casa,4 o más,,1700000,2398000,2989000,11
+Ibague,Cádiz,apartamento,,,3564000,5128000,6024000,23
+Ibague,Cádiz,apartamento,3,,3256000,5316000,6294000,12
+Ibague,Cádiz,apartamento,2,,4528000,4868000,5166000,8
+Ibague,Cádiz,casa,,,2876000,3423000,3668000,18
+Ibague,Cádiz,casa,4 o más,,3129000,3533000,3644000,12
+Ibague,Calambeo,apartamento,,,4295000,4545000,5156000,23
+Ibague,Calambeo,apartamento,3,,4392000,5067000,5498000,15
+Ibague,Calarcá,apartamento,,,3750000,4031000,4776000,9
+Ibague,Cd. Simon Bolivar Et. I,apartamento,,,3667000,4660000,5086000,9
+Ibague,Cd. Simon Bolivar Et. I,apartamento,3,,4014000,4721000,5087000,8
+Ibague,Centro,apartamento,,,2574000,2966000,3224000,39
+Ibague,Centro,apartamento,2,,2898000,3448000,4000000,8
+Ibague,Centro,apartamento,3,,2616000,2966000,3290000,19
+Ibague,Centro,apartamento,4 o más,,2395000,2824000,3037000,12
+Ibague,Cerro Azul del Vergel,casa,,,5134000,5381000,5882000,9
+Ibague,Ciudadela Comfenalco,casa,,,2727000,4494000,4667000,9
+Ibague,Ciudadela Comfenalco,casa,4 o más,,2985000,4547000,4813000,8
+Ibague,El Carmen,casa,,,2418000,2670000,4005000,11
+Ibague,El Limonar,apartamento,,,3718000,4382000,4724000,20
+Ibague,El Limonar,apartamento,3,,4021000,4440000,4987000,16
+Ibague,El Poblado,apartamento,,,3249000,3673000,4008000,12
+Ibague,El Poblado,apartamento,3,,3249000,3673000,4008000,12
+Ibague,El Salado,apartamento,,,2792000,2925000,3333000,29
+Ibague,El Salado,apartamento,3,,2806000,3001000,3365000,26
+Ibague,El Vergel,apartamento,,,4110000,5818000,6142000,17
+Ibague,El Vergel,apartamento,3,,3913000,5414000,6142000,13
+Ibague,El Vergel,casa,,,4444000,4833000,5788000,13
+Ibague,El Vergel,casa,4 o más,,4241000,4833000,5459000,11
+Ibague,Entrerios,apartamento,,,4654000,5152000,5932000,12
+Ibague,Entrerios,apartamento,3,,4842000,5492000,5932000,8
+Ibague,Hacienda Santa Cruz,apartamento,,,3824000,4125000,4500000,49
+Ibague,Hacienda Santa Cruz,apartamento,2,,3760000,4069000,4455000,26
+Ibague,Hacienda Santa Cruz,apartamento,3,,3907000,4264000,5021000,20
+Ibague,Ibague,apartamento,,,3431000,4046000,4594000,14
+Ibague,Ibague,apartamento,3,,3407000,3952000,4254000,12
+Ibague,Interlaken,apartamento,,,3598000,3848000,4900000,10
+Ibague,Jordan,apartamento,,,3498000,4286000,6131000,39
+Ibague,Jordan,apartamento,3,,3410000,4262000,6183000,32
+Ibague,Jordan,casa,,,2689000,3170000,3578000,15
+Ibague,Jordan,casa,4 o más,,2496000,3170000,3417000,11
+Ibague,La Florida,apartamento,,,3763000,4091000,4749000,14
+Ibague,La Florida,apartamento,3,,3930000,4256000,4847000,12
+Ibague,La Francia,casa,,,1692000,2742000,4800000,8
+Ibague,La Gaviota,apartamento,,,3799000,4122000,4583000,14
+Ibague,La Gaviota,apartamento,3,,3964000,4122000,4566000,10
+Ibague,La Gaviota,casa,,,2814000,3579000,4293000,18
+Ibague,La Gaviota,casa,4 o más,,2705000,3526000,4262000,15
+Ibague,La Pola,apartamento,,,2866000,3962000,4661000,53
+Ibague,La Pola,apartamento,3,,3393000,3982000,4652000,39
+Ibague,La Pola,apartamento,4 o más,,2067000,2772000,3553000,10
+Ibague,La Samaria,apartamento,,,4517000,4883000,5281000,54
+Ibague,La Samaria,apartamento,3,,4517000,4954000,5289000,42
+Ibague,La Samaria,apartamento,2,,4551000,4760000,4893000,10
+Ibague,La Samaria,casa,,,3473000,3672000,4017000,10
+Ibague,Los Lagos,casa,,,2382000,4030000,4700000,8
+Ibague,Los Parrales,apartamento,,,3377000,3986000,5615000,9
+Ibague,Los Parrales,apartamento,3,,3377000,3986000,5615000,9
+Ibague,Loteo San Francisco-Aparco,apartamento,,,4082000,4383000,4864000,26
+Ibague,Loteo San Francisco-Aparco,apartamento,2,,4225000,4375000,4700000,11
+Ibague,Loteo San Francisco-Aparco,apartamento,3,,3838000,4390000,4793000,11
+Ibague,Loteo San Francisco-Aparco,casa,,,2734000,3003000,3828000,10
+Ibague,Milla de Oro,apartamento,,,5101000,5751000,6504000,8
+Ibague,Mirolindo,apartamento,,,4041000,4719000,5174000,54
+Ibague,Mirolindo,apartamento,3,,3874000,4719000,5474000,44
+Ibague,Mirolindo,casa,,,3576000,4389000,5371000,14
+Ibague,Mirolindo,casa,4 o más,,3341000,4948000,5445000,10
+Ibague,Montecarlo,apartamento,,,2734000,3074000,3333000,64
+Ibague,Montecarlo,apartamento,3,,2808000,3081000,3333000,52
+Ibague,Montecarlo,apartamento,2,,2577000,2917000,3369000,11
+Ibague,Montecarlo,casa,,,2003000,2317000,2449000,14
+Ibague,Montecarlo,casa,4 o más,,1975000,2263000,2433000,9
+Ibague,Palma del Verge,apartamento,,,4909000,5909000,6409000,15
+Ibague,Palma del Verge,apartamento,3,,5912000,6325000,6692000,10
+Ibague,Palma del Verge,casa,,,4444000,4793000,5291000,9
+Ibague,Picaleña,apartamento,,,2892000,3118000,3820000,36
+Ibague,Picaleña,apartamento,2,,2961000,3123000,3410000,10
+Ibague,Picaleña,apartamento,3,,2889000,3125000,3833000,25
+Ibague,Picaleña,casa,,,3864000,4400000,4697000,21
+Ibague,Picaleña,casa,3,,4244000,4530000,4964000,8
+Ibague,Picaleña,casa,4 o más,,3764000,4350000,4960000,12
+Ibague,Picaleña y Mirolindo,apartamento,,,3170000,3939000,4718000,107
+Ibague,Picaleña y Mirolindo,apartamento,3,,3216000,4030000,4734000,82
+Ibague,Picaleña y Mirolindo,apartamento,2,,3095000,3404000,4655000,25
+Ibague,Picaleña y Mirolindo,casa,,,2192000,3269000,4130000,23
+Ibague,Picaleña y Mirolindo,casa,3,,2230000,3357000,4118000,9
+Ibague,Picaleña y Mirolindo,casa,4 o más,,1900000,3269000,4143000,13
+Ibague,Piedra Pintada,apartamento,,,3720000,4338000,5087000,38
+Ibague,Piedra Pintada,apartamento,2,,4182000,4667000,5089000,13
+Ibague,Piedra Pintada,apartamento,3,,3750000,4390000,5217000,21
+Ibague,Piedra Pintada,casa,,,2667000,3421000,3712000,15
+Ibague,Piedra Pintada,casa,4 o más,,2450000,3308000,3650000,14
+Ibague,Pueblo Nuevo,apartamento,,,3424000,4273000,4823000,10
+Ibague,Pueblo Nuevo,apartamento,3,,3734000,4472000,4852000,8
+Ibague,Rincón de Piedra Pintada,apartamento,,,3790000,4651000,5212000,50
+Ibague,Rincón de Piedra Pintada,apartamento,3,,3919000,4805000,5229000,33
+Ibague,Rincón de Piedra Pintada,apartamento,2,,4113000,5000000,5134000,11
+Ibague,Rincón de Piedra Pintada,casa,,,2578000,3767000,5206000,8
+Ibague,Salado,apartamento,,,2833000,3125000,3296000,25
+Ibague,Salado,apartamento,3,,2875000,3125000,3339000,23
+Ibague,Salado,casa,,,2179000,2521000,2732000,8
+Ibague,Samaria,apartamento,,,3696000,4375000,4730000,17
+Ibague,Samaria,apartamento,3,,3960000,4531000,4770000,12
+Ibague,San Diego,apartamento,,,3172000,3903000,4475000,26
+Ibague,San Diego,apartamento,3,,3338000,3903000,4459000,16
+Ibague,San Diego,casa,,,2207000,3021000,3759000,17
+Ibague,San Diego,casa,4 o más,,2207000,2520000,3425000,13
+Ibague,San Martin,apartamento,,,2778000,3150000,3452000,9
+Ibague,Santa Helena,apartamento,,,3071000,3871000,4834000,39
+Ibague,Santa Helena,apartamento,3,,3071000,3871000,4834000,31
+Ibague,Santa Helena,casa,,,1981000,2778000,3597000,35
+Ibague,Santa Helena,casa,4 o más,,1889000,2500000,3583000,25
+Ibague,Santa Rita,apartamento,,,3038000,3444000,4211000,25
+Ibague,Santa Rita,apartamento,2,,2951000,3198000,3542000,8
+Ibague,Santa Rita,apartamento,3,,3197000,3735000,4553000,15
+Ibague,Santa Rita,casa,,,2738000,3078000,4190000,10
+Ibague,Santa Rita,casa,4 o más,,2679000,3100000,4348000,9
+Ibague,Topacio Plan A,apartamento,,,2650000,2943000,3429000,18
+Ibague,Topacio Plan A,apartamento,3,,2650000,2943000,3304000,14
+Ibague,Urbanización Fuente los Rosales,apartamento,,,3489000,3898000,4243000,10
+Ibague,Urbanización Hacienda Calambeo,apartamento,,,4444000,4561000,5263000,9
+Ibague,Urbanización los Parrales,apartamento,,,3762000,5065000,5615000,33
+Ibague,Urbanización los Parrales,apartamento,3,,3762000,5013000,5614000,25
+Ibague,Urbanización los Parrales,casa,,,2043000,2739000,3392000,8
+Ibague,Valparaiso,apartamento,,,3185000,3456000,4179000,8
+Ibague,Valparaiso,apartamento,3,,3185000,3456000,4179000,8
+Ibague,Varsovia,apartamento,,,4703000,4955000,5326000,36
+Ibague,Varsovia,apartamento,3,,4699000,4911000,5350000,33
+Ibague,Vergel,apartamento,,,4438000,5400000,6586000,20
+Ibague,Vergel,apartamento,3,,4323000,5270000,6292000,15
+Ibague,Vergel,casa,,,3800000,4324000,4793000,17
+Ibague,Vergel,casa,4 o más,,4200000,4722000,5000000,13
+Ibague,Villa Café,apartamento,,,4647000,4833000,5381000,29
+Ibague,Villa Café,apartamento,3,,4640000,4777000,5180000,26

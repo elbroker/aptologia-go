@@ -1,0 +1,4 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/dosquebradas,ciudad,dosquebradas,Dosquebradas,,0.0000,0.3446,1950000,1800000,415,143,272
+prima-balcon/dosquebradas/apartamentos,ciudad,dosquebradas,Dosquebradas,apartamentos,0.0959,0.3333,1850000,1700000,303,101,202
+prima-balcon/dosquebradas/3-habitaciones,ciudad,dosquebradas,Dosquebradas,3-habitaciones,0.1818,0.3535,1850000,1700000,198,70,128

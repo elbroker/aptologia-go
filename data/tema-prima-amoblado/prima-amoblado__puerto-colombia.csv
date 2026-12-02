@@ -1,0 +1,3 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-amoblado/puerto-colombia,ciudad,puerto-colombia,Puerto Colombia,,0.4050,0.1053,3200000,2500000,665,70,595
+prima-amoblado/puerto-colombia/apartamentos,ciudad,puerto-colombia,Puerto Colombia,apartamentos,0.3364,0.1079,2900000,2200000,547,59,488

@@ -1,0 +1,9 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-mascotas/el-retiro,ciudad,el-retiro,El Retiro,,0.0175,0.0631,4500000,5500000,2172,137,2035
+prima-mascotas/el-retiro/apartamentos,ciudad,el-retiro,El Retiro,apartamentos,0.0175,0.0785,4000000,4000000,1134,89,1045
+prima-mascotas/el-retiro/casas,ciudad,el-retiro,El Retiro,casas,-0.0323,0.0383,13000000,11500000,965,37,928
+prima-mascotas/el-retiro/2-habitaciones,ciudad,el-retiro,El Retiro,2-habitaciones,0.0175,0.0855,3950000,4200000,702,60,642
+prima-mascotas/el-retiro/estrato-5,ciudad,el-retiro,El Retiro,estrato-5,0.0172,0.1002,4500000,5900000,998,100,898
+prima-mascotas/el-retiro/santa-elena,barrio,el-retiro/santa-elena,Santa Elena,,0.1316,0.1250,4300000,4800000,160,20,140
+prima-mascotas/el-retiro/pantanillo,barrio,el-retiro/pantanillo,Pantanillo,,0.0678,0.1242,3600000,7950000,153,19,134
+prima-mascotas/el-retiro/los-salados,barrio,el-retiro/los-salados,Los Salados,,0.0175,0.1039,5000000,5900000,279,29,250

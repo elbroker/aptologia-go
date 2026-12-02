@@ -1,0 +1,938 @@
+lugar,nivel,metrica,segmento,periodo,valor,n,fuente
+Bogotá,municipio,avaluo-mediano,,2023,168426500,37365,UAECD
+Bogotá,municipio,avaluo-mediano,,2024,185631000,38655,UAECD
+Bogotá,municipio,avaluo-mediano,,2025,202917500,38596,UAECD
+Bogotá,municipio,avaluo-mediano,,2026,218827000,38722,UAECD
+Centro Administrativo Occ.,dentro de Bogotá,avaluo-mediano,,2026,41377900000,5,UAECD
+Escuela de Infanteria,dentro de Bogotá,avaluo-mediano,,2026,10933602500,5,UAECD
+Granjas de Techo,dentro de Bogotá,avaluo-mediano,,2026,4856681750,6,UAECD
+Centro Industrial,dentro de Bogotá,avaluo-mediano,,2026,3630674500,17,UAECD
+La Florida Occidental,dentro de Bogotá,avaluo-mediano,,2026,3380024500,7,UAECD
+Montevideo,dentro de Bogotá,avaluo-mediano,,2026,3276488500,21,UAECD
+Franco,dentro de Bogotá,avaluo-mediano,,2026,3176812000,23,UAECD
+El Ejido,dentro de Bogotá,avaluo-mediano,,2026,3156108250,12,UAECD
+Lusitania,dentro de Bogotá,avaluo-mediano,,2026,3064772000,19,UAECD
+Industrial Centenario,dentro de Bogotá,avaluo-mediano,,2026,2541272000,13,UAECD
+Casablanca Suba Urbano,dentro de Bogotá,avaluo-mediano,,2026,2195498500,42,UAECD
+Gorgonzola,dentro de Bogotá,avaluo-mediano,,2026,2129563000,27,UAECD
+Los Ejidos,dentro de Bogotá,avaluo-mediano,,2026,2123660500,42,UAECD
+Estacion Central,dentro de Bogotá,avaluo-mediano,,2026,2122355000,28,UAECD
+Ciudad Salitre Nor-Oriental,dentro de Bogotá,avaluo-mediano,,2026,1897090500,16,UAECD
+Seminario,dentro de Bogotá,avaluo-mediano,,2026,1757514250,8,UAECD
+Vereda Suba Naranjos,dentro de Bogotá,avaluo-mediano,,2026,1665352000,17,UAECD
+Paloquemao,dentro de Bogotá,avaluo-mediano,,2026,1537628000,21,UAECD
+San Jose de Bavaria,dentro de Bogotá,avaluo-mediano,,2026,1537201000,33,UAECD
+La Magdalena,dentro de Bogotá,avaluo-mediano,,2026,1522854000,25,UAECD
+Centro Administrativo,dentro de Bogotá,avaluo-mediano,,2026,1433266000,27,UAECD
+Pensilvania,dentro de Bogotá,avaluo-mediano,,2026,1253031000,54,UAECD
+El Chanco II,dentro de Bogotá,avaluo-mediano,,2026,1251617000,7,UAECD
+Niza Norte,dentro de Bogotá,avaluo-mediano,,2026,1248204500,39,UAECD
+Santa Ana,dentro de Bogotá,avaluo-mediano,,2026,1191688500,35,UAECD
+Bosque de Pinos I,dentro de Bogotá,avaluo-mediano,,2026,1180914000,10,UAECD
+Niza Suba,dentro de Bogotá,avaluo-mediano,,2026,1070381500,47,UAECD
+Niza Sur,dentro de Bogotá,avaluo-mediano,,2026,1069723000,53,UAECD
+Corabastos,dentro de Bogotá,avaluo-mediano,,2026,904436500,6,UAECD
+Usaquen,dentro de Bogotá,avaluo-mediano,,2026,900655750,48,UAECD
+Potosi,dentro de Bogotá,avaluo-mediano,,2026,889971500,70,UAECD
+La Sabana,dentro de Bogotá,avaluo-mediano,,2026,851108000,17,UAECD
+Salazar Gomez,dentro de Bogotá,avaluo-mediano,,2026,845405750,36,UAECD
+Pablo VI Norte,dentro de Bogotá,avaluo-mediano,,2026,818815500,16,UAECD
+Puente Aranda,dentro de Bogotá,avaluo-mediano,,2026,815740000,42,UAECD
+Las Americas,dentro de Bogotá,avaluo-mediano,,2026,793404250,24,UAECD
+Cedro Narvaez,dentro de Bogotá,avaluo-mediano,,2026,768199000,11,UAECD
+La Esmeralda,dentro de Bogotá,avaluo-mediano,,2026,762817000,45,UAECD
+Samper Mendoza,dentro de Bogotá,avaluo-mediano,,2026,762070500,21,UAECD
+Voto Nacional,dentro de Bogotá,avaluo-mediano,,2026,752753000,23,UAECD
+Alcazares,dentro de Bogotá,avaluo-mediano,,2026,749956000,29,UAECD
+Santa Ana Occidental,dentro de Bogotá,avaluo-mediano,,2026,737525250,34,UAECD
+Las Orquideas,dentro de Bogotá,avaluo-mediano,,2026,717586750,38,UAECD
+El Retiro,dentro de Bogotá,avaluo-mediano,,2026,701762000,19,UAECD
+La Pampa,dentro de Bogotá,avaluo-mediano,,2026,692224000,8,UAECD
+Ricaurte,dentro de Bogotá,avaluo-mediano,,2026,686801250,54,UAECD
+Entrerios,dentro de Bogotá,avaluo-mediano,,2026,682802500,15,UAECD
+Cooperativa de Sub-Oficiales,dentro de Bogotá,avaluo-mediano,,2026,682762000,7,UAECD
+El Salitre,dentro de Bogotá,avaluo-mediano,,2026,682459500,30,UAECD
+Teusaquillo,dentro de Bogotá,avaluo-mediano,,2026,677954000,45,UAECD
+Benjamin Herrera,dentro de Bogotá,avaluo-mediano,,2026,672682000,15,UAECD
+Prado Veraniego,dentro de Bogotá,avaluo-mediano,,2026,672046500,65,UAECD
+Modelia,dentro de Bogotá,avaluo-mediano,,2026,669626750,46,UAECD
+San Felipe,dentro de Bogotá,avaluo-mediano,,2026,653713000,35,UAECD
+Armenia,dentro de Bogotá,avaluo-mediano,,2026,649080000,18,UAECD
+La Cabrera,dentro de Bogotá,avaluo-mediano,,2026,643548500,21,UAECD
+Polo Club,dentro de Bogotá,avaluo-mediano,,2026,634880000,55,UAECD
+La Pradera,dentro de Bogotá,avaluo-mediano,,2026,634238500,29,UAECD
+Cundinamarca,dentro de Bogotá,avaluo-mediano,,2026,633011500,15,UAECD
+Modelia Occidental,dentro de Bogotá,avaluo-mediano,,2026,632809000,75,UAECD
+La Paz,dentro de Bogotá,avaluo-mediano,,2026,622637500,36,UAECD
+La Merced,dentro de Bogotá,avaluo-mediano,,2026,621653000,8,UAECD
+Las Margaritas,dentro de Bogotá,avaluo-mediano,,2026,614131000,44,UAECD
+Santa Sofia,dentro de Bogotá,avaluo-mediano,,2026,609088000,31,UAECD
+La Estanzuela,dentro de Bogotá,avaluo-mediano,,2026,606067000,51,UAECD
+Jorge Eliecer Gaitan,dentro de Bogotá,avaluo-mediano,,2026,599404750,50,UAECD
+Alcazares Norte,dentro de Bogotá,avaluo-mediano,,2026,599101000,13,UAECD
+Alqueria,dentro de Bogotá,avaluo-mediano,,2026,598781000,47,UAECD
+La Uribe,dentro de Bogotá,avaluo-mediano,,2026,592793000,13,UAECD
+Sagrado Corazon,dentro de Bogotá,avaluo-mediano,,2026,592777000,16,UAECD
+Santa Cecilia,dentro de Bogotá,avaluo-mediano,,2026,592269000,65,UAECD
+Vereda el Tintal Urbano,dentro de Bogotá,avaluo-mediano,,2026,589582750,18,UAECD
+La Esperanza,dentro de Bogotá,avaluo-mediano,,2026,587313000,23,UAECD
+Normandia,dentro de Bogotá,avaluo-mediano,,2026,585200750,58,UAECD
+La Merced Norte,dentro de Bogotá,avaluo-mediano,,2026,575988500,21,UAECD
+Siete de Agosto,dentro de Bogotá,avaluo-mediano,,2026,574622750,36,UAECD
+El Progreso,dentro de Bogotá,avaluo-mediano,,2026,572865000,47,UAECD
+Las Ferias,dentro de Bogotá,avaluo-mediano,,2026,567275000,43,UAECD
+Mandalay,dentro de Bogotá,avaluo-mediano,,2026,563984000,28,UAECD
+Julio Florez,dentro de Bogotá,avaluo-mediano,,2026,561220000,70,UAECD
+Los Andes,dentro de Bogotá,avaluo-mediano,,2026,560749500,52,UAECD
+Juan Xxiii,dentro de Bogotá,avaluo-mediano,,2026,559055000,23,UAECD
+Normandia Occidental,dentro de Bogotá,avaluo-mediano,,2026,554043000,65,UAECD
+Prado Veraniego Sur,dentro de Bogotá,avaluo-mediano,,2026,551697000,75,UAECD
+Canodromo,dentro de Bogotá,avaluo-mediano,,2026,545233000,55,UAECD
+Provivienda,dentro de Bogotá,avaluo-mediano,,2026,541034000,89,UAECD
+Bavaria,dentro de Bogotá,avaluo-mediano,,2026,531879500,52,UAECD
+Rionegro,dentro de Bogotá,avaluo-mediano,,2026,530288500,52,UAECD
+La Trinidad,dentro de Bogotá,avaluo-mediano,,2026,530126750,24,UAECD
+Provivienda Occidental,dentro de Bogotá,avaluo-mediano,,2026,529600000,87,UAECD
+Estrella del Norte,dentro de Bogotá,avaluo-mediano,,2026,528066000,52,UAECD
+Santa Rosa,dentro de Bogotá,avaluo-mediano,,2026,528031000,38,UAECD
+Campin,dentro de Bogotá,avaluo-mediano,,2026,527533500,17,UAECD
+Las Ferias Occidental,dentro de Bogotá,avaluo-mediano,,2026,526509500,46,UAECD
+Espartillal,dentro de Bogotá,avaluo-mediano,,2026,514380250,18,UAECD
+El Refugio,dentro de Bogotá,avaluo-mediano,,2026,510547750,30,UAECD
+Vereda Suba Cerros II,dentro de Bogotá,avaluo-mediano,,2026,509521750,8,UAECD
+Rafael Uribe,dentro de Bogotá,avaluo-mediano,,2026,509170000,13,UAECD
+El Cerezo,dentro de Bogotá,avaluo-mediano,,2026,505094750,22,UAECD
+Colombia,dentro de Bogotá,avaluo-mediano,,2026,504888000,37,UAECD
+Jose Joaquin Vargas,dentro de Bogotá,avaluo-mediano,,2026,498585500,45,UAECD
+Doce de Octubre,dentro de Bogotá,avaluo-mediano,,2026,495509000,39,UAECD
+Santa Isabel Sur,dentro de Bogotá,avaluo-mediano,,2026,495143500,60,UAECD
+Quinta Camacho,dentro de Bogotá,avaluo-mediano,,2026,494020000,29,UAECD
+Provivienda Oriental,dentro de Bogotá,avaluo-mediano,,2026,493410250,76,UAECD
+Popular Modelo,dentro de Bogotá,avaluo-mediano,,2026,493139000,57,UAECD
+Restrepo Occidental,dentro de Bogotá,avaluo-mediano,,2026,487468500,71,UAECD
+Policarpa,dentro de Bogotá,avaluo-mediano,,2026,483732500,27,UAECD
+La Granja Norte,dentro de Bogotá,avaluo-mediano,,2026,483259000,21,UAECD
+Ciudad Jardin Sur,dentro de Bogotá,avaluo-mediano,,2026,483125250,76,UAECD
+Caracas,dentro de Bogotá,avaluo-mediano,,2026,476726250,10,UAECD
+La Aurora,dentro de Bogotá,avaluo-mediano,,2026,467603750,24,UAECD
+Quinta Mutis,dentro de Bogotá,avaluo-mediano,,2026,460800750,14,UAECD
+Santa Isabel,dentro de Bogotá,avaluo-mediano,,2026,460521500,46,UAECD
+San Miguel,dentro de Bogotá,avaluo-mediano,,2026,459752500,24,UAECD
+El Laurel,dentro de Bogotá,avaluo-mediano,,2026,451986000,25,UAECD
+Baquero,dentro de Bogotá,avaluo-mediano,,2026,451560000,21,UAECD
+Restrepo,dentro de Bogotá,avaluo-mediano,,2026,450797000,65,UAECD
+Ciudad Jardin Norte,dentro de Bogotá,avaluo-mediano,,2026,447696500,74,UAECD
+La Patria,dentro de Bogotá,avaluo-mediano,,2026,447126000,35,UAECD
+Marsella,dentro de Bogotá,avaluo-mediano,,2026,445060750,84,UAECD
+La Camelia II,dentro de Bogotá,avaluo-mediano,,2026,444810500,9,UAECD
+Santander,dentro de Bogotá,avaluo-mediano,,2026,442395500,14,UAECD
+Veinte de Julio,dentro de Bogotá,avaluo-mediano,,2026,437565750,60,UAECD
+Villa Luz,dentro de Bogotá,avaluo-mediano,,2026,436167000,70,UAECD
+Jorge Gaitan Cortes,dentro de Bogotá,avaluo-mediano,,2026,428183000,69,UAECD
+Estoril,dentro de Bogotá,avaluo-mediano,,2026,427190000,50,UAECD
+El Recuerdo,dentro de Bogotá,avaluo-mediano,,2026,426470500,47,UAECD
+Acevedo Tejada,dentro de Bogotá,avaluo-mediano,,2026,425663000,25,UAECD
+La Estradita,dentro de Bogotá,avaluo-mediano,,2026,425531000,24,UAECD
+Remanso,dentro de Bogotá,avaluo-mediano,,2026,422179500,60,UAECD
+Florida,dentro de Bogotá,avaluo-mediano,,2026,421836000,13,UAECD
+Venecia,dentro de Bogotá,avaluo-mediano,,2026,421408500,63,UAECD
+El Liston,dentro de Bogotá,avaluo-mediano,,2026,420510250,20,UAECD
+Hipotecho Sur,dentro de Bogotá,avaluo-mediano,,2026,419832750,78,UAECD
+Montes,dentro de Bogotá,avaluo-mediano,,2026,419501500,52,UAECD
+San Fernando,dentro de Bogotá,avaluo-mediano,,2026,419317500,52,UAECD
+La Castellana,dentro de Bogotá,avaluo-mediano,,2026,417779000,47,UAECD
+Sosiego Sur,dentro de Bogotá,avaluo-mediano,,2026,415493500,47,UAECD
+San Gabriel,dentro de Bogotá,avaluo-mediano,,2026,415481750,22,UAECD
+Bonanza,dentro de Bogotá,avaluo-mediano,,2026,413998000,80,UAECD
+Castilla,dentro de Bogotá,avaluo-mediano,,2026,413828500,62,UAECD
+Remanso Sur,dentro de Bogotá,avaluo-mediano,,2026,410996000,35,UAECD
+Vergel Occidental,dentro de Bogotá,avaluo-mediano,,2026,409304000,84,UAECD
+Once de Noviembre,dentro de Bogotá,avaluo-mediano,,2026,407444000,21,UAECD
+Autopista Sur,dentro de Bogotá,avaluo-mediano,,2026,405053250,50,UAECD
+Salitre Occidental,dentro de Bogotá,avaluo-mediano,,2026,403232000,35,UAECD
+Sociego,dentro de Bogotá,avaluo-mediano,,2026,403225000,25,UAECD
+Villa del Prado,dentro de Bogotá,avaluo-mediano,,2026,400706000,87,UAECD
+El Encanto,dentro de Bogotá,avaluo-mediano,,2026,400644250,38,UAECD
+San Francisco,dentro de Bogotá,avaluo-mediano,,2026,400013000,69,UAECD
+Prado Pinzon,dentro de Bogotá,avaluo-mediano,,2026,395400000,56,UAECD
+La Estrada,dentro de Bogotá,avaluo-mediano,,2026,394652750,80,UAECD
+Palo Blanco,dentro de Bogotá,avaluo-mediano,,2026,393483000,21,UAECD
+Santa Helenita,dentro de Bogotá,avaluo-mediano,,2026,393341000,90,UAECD
+El Rosario,dentro de Bogotá,avaluo-mediano,,2026,393275000,14,UAECD
+Sevilla,dentro de Bogotá,avaluo-mediano,,2026,393204250,12,UAECD
+Primavera Occidental,dentro de Bogotá,avaluo-mediano,,2026,392356500,64,UAECD
+Capellania,dentro de Bogotá,avaluo-mediano,,2026,391610000,37,UAECD
+Barcelona,dentro de Bogotá,avaluo-mediano,,2026,390814000,23,UAECD
+La Fraguita,dentro de Bogotá,avaluo-mediano,,2026,390613000,27,UAECD
+Autopista Muzu,dentro de Bogotá,avaluo-mediano,,2026,390120500,77,UAECD
+Bellavista Occidental,dentro de Bogotá,avaluo-mediano,,2026,388931500,51,UAECD
+Quinta Paredes,dentro de Bogotá,avaluo-mediano,,2026,387592500,21,UAECD
+Autopista Muzu Oriental,dentro de Bogotá,avaluo-mediano,,2026,385302500,32,UAECD
+Nicolas de Federman,dentro de Bogotá,avaluo-mediano,,2026,384586750,50,UAECD
+San Joaquin,dentro de Bogotá,avaluo-mediano,,2026,383412250,40,UAECD
+Bochica,dentro de Bogotá,avaluo-mediano,,2026,382223000,25,UAECD
+La Cabana,dentro de Bogotá,avaluo-mediano,,2026,382164000,30,UAECD
+Valladolid,dentro de Bogotá,avaluo-mediano,,2026,381075750,72,UAECD
+Alcala,dentro de Bogotá,avaluo-mediano,,2026,380811000,41,UAECD
+El Rocio Norte,dentro de Bogotá,avaluo-mediano,,2026,380050500,8,UAECD
+Paulo VI,dentro de Bogotá,avaluo-mediano,,2026,379530500,10,UAECD
+Boyaca,dentro de Bogotá,avaluo-mediano,,2026,379503000,73,UAECD
+Ortezal,dentro de Bogotá,avaluo-mediano,,2026,377877000,55,UAECD
+El Nogal,dentro de Bogotá,avaluo-mediano,,2026,375392500,20,UAECD
+Guadalupe,dentro de Bogotá,avaluo-mediano,,2026,374071000,7,UAECD
+Eduardo Frey,dentro de Bogotá,avaluo-mediano,,2026,372487000,29,UAECD
+Cataluna,dentro de Bogotá,avaluo-mediano,,2026,371960500,9,UAECD
+Vision de Oriente,dentro de Bogotá,avaluo-mediano,,2026,371081250,32,UAECD
+La Soledad,dentro de Bogotá,avaluo-mediano,,2026,368757500,65,UAECD
+Primero de Mayo,dentro de Bogotá,avaluo-mediano,,2026,367703500,11,UAECD
+Monaco,dentro de Bogotá,avaluo-mediano,,2026,367164500,58,UAECD
+Venecia Occidental,dentro de Bogotá,avaluo-mediano,,2026,367131500,45,UAECD
+Bosque Popular,dentro de Bogotá,avaluo-mediano,,2026,366782500,46,UAECD
+Santa Ana Sur,dentro de Bogotá,avaluo-mediano,,2026,366408250,28,UAECD
+El Real,dentro de Bogotá,avaluo-mediano,,2026,365827000,29,UAECD
+Colon,dentro de Bogotá,avaluo-mediano,,2026,365822500,50,UAECD
+Hipotecho Occidental,dentro de Bogotá,avaluo-mediano,,2026,364776000,47,UAECD
+Galan,dentro de Bogotá,avaluo-mediano,,2026,363917500,84,UAECD
+Santa Matilde,dentro de Bogotá,avaluo-mediano,,2026,363846000,29,UAECD
+Bosque de Pinos III,dentro de Bogotá,avaluo-mediano,,2026,363151000,21,UAECD
+Florida Blanca,dentro de Bogotá,avaluo-mediano,,2026,361432000,80,UAECD
+Class,dentro de Bogotá,avaluo-mediano,,2026,361421000,41,UAECD
+San Jose Sur,dentro de Bogotá,avaluo-mediano,,2026,358484500,55,UAECD
+La Fragua,dentro de Bogotá,avaluo-mediano,,2026,357618000,51,UAECD
+Tabora,dentro de Bogotá,avaluo-mediano,,2026,357366000,51,UAECD
+Santa Teresita,dentro de Bogotá,avaluo-mediano,,2026,355838000,34,UAECD
+Hipotecho,dentro de Bogotá,avaluo-mediano,,2026,354752500,79,UAECD
+Alamos,dentro de Bogotá,avaluo-mediano,,2026,354316500,21,UAECD
+La Maria,dentro de Bogotá,avaluo-mediano,,2026,354069000,20,UAECD
+La Granja,dentro de Bogotá,avaluo-mediano,,2026,350319000,45,UAECD
+Ciudad Kennedy,dentro de Bogotá,avaluo-mediano,,2026,350125000,82,UAECD
+Muequeta,dentro de Bogotá,avaluo-mediano,,2026,348580000,16,UAECD
+Tejar,dentro de Bogotá,avaluo-mediano,,2026,348332750,34,UAECD
+La Camelia,dentro de Bogotá,avaluo-mediano,,2026,347956000,31,UAECD
+Las Aguas,dentro de Bogotá,avaluo-mediano,,2026,345895000,35,UAECD
+Centro Fontibon,dentro de Bogotá,avaluo-mediano,,2026,342658500,68,UAECD
+Provivienda Norte,dentro de Bogotá,avaluo-mediano,,2026,340170000,33,UAECD
+Ingemar,dentro de Bogotá,avaluo-mediano,,2026,339699750,12,UAECD
+Bolivia,dentro de Bogotá,avaluo-mediano,,2026,338877000,31,UAECD
+Siberia Central,dentro de Bogotá,avaluo-mediano,,2026,336597000,47,UAECD
+Quinta Ramos,dentro de Bogotá,avaluo-mediano,,2026,336406000,7,UAECD
+Gustavo Restrepo,dentro de Bogotá,avaluo-mediano,,2026,336249000,79,UAECD
+La Libertad,dentro de Bogotá,avaluo-mediano,,2026,336200500,29,UAECD
+Verbenal San Antonio,dentro de Bogotá,avaluo-mediano,,2026,335292000,52,UAECD
+San Ignacio,dentro de Bogotá,avaluo-mediano,,2026,333767750,56,UAECD
+La Asuncion,dentro de Bogotá,avaluo-mediano,,2026,333291000,44,UAECD
+Country Club,dentro de Bogotá,avaluo-mediano,,2026,333234250,6,UAECD
+San Antonio,dentro de Bogotá,avaluo-mediano,,2026,332783750,70,UAECD
+El Cedro,dentro de Bogotá,avaluo-mediano,,2026,332573000,48,UAECD
+El Vergel,dentro de Bogotá,avaluo-mediano,,2026,331230500,32,UAECD
+San Cristobal Norte,dentro de Bogotá,avaluo-mediano,,2026,330244000,85,UAECD
+Santander Sur,dentro de Bogotá,avaluo-mediano,,2026,330216000,31,UAECD
+Olaya,dentro de Bogotá,avaluo-mediano,,2026,330125500,33,UAECD
+Gran Britalia,dentro de Bogotá,avaluo-mediano,,2026,329084000,63,UAECD
+El Vergel Oriental,dentro de Bogotá,avaluo-mediano,,2026,328474500,9,UAECD
+Gran Britalia I,dentro de Bogotá,avaluo-mediano,,2026,328248000,89,UAECD
+Veraguas,dentro de Bogotá,avaluo-mediano,,2026,327259000,41,UAECD
+Batan,dentro de Bogotá,avaluo-mediano,,2026,327219000,61,UAECD
+Las Delicias,dentro de Bogotá,avaluo-mediano,,2026,325859500,76,UAECD
+Metropolis,dentro de Bogotá,avaluo-mediano,,2026,325304000,11,UAECD
+Canaima,dentro de Bogotá,avaluo-mediano,,2026,324450000,16,UAECD
+San Antonio Noroccidental,dentro de Bogotá,avaluo-mediano,,2026,324415000,45,UAECD
+Andes Norte,dentro de Bogotá,avaluo-mediano,,2026,324340500,18,UAECD
+Prado Veraniego Norte,dentro de Bogotá,avaluo-mediano,,2026,323895000,44,UAECD
+Antiguo Country,dentro de Bogotá,avaluo-mediano,,2026,322278000,29,UAECD
+San Luis,dentro de Bogotá,avaluo-mediano,,2026,320400250,64,UAECD
+Paris Gaitan,dentro de Bogotá,avaluo-mediano,,2026,320022000,73,UAECD
+Quiroga Sur,dentro de Bogotá,avaluo-mediano,,2026,319961000,36,UAECD
+El Rincon,dentro de Bogotá,avaluo-mediano,,2026,319592250,54,UAECD
+Pio Xii,dentro de Bogotá,avaluo-mediano,,2026,319210250,24,UAECD
+Eduardo Santos,dentro de Bogotá,avaluo-mediano,,2026,318955500,62,UAECD
+Las Flores,dentro de Bogotá,avaluo-mediano,,2026,318607750,60,UAECD
+El Rincon Norte,dentro de Bogotá,avaluo-mediano,,2026,318463000,51,UAECD
+Santiago Perez,dentro de Bogotá,avaluo-mediano,,2026,317570000,13,UAECD
+Terminal de Transportes,dentro de Bogotá,avaluo-mediano,,2026,316990500,10,UAECD
+Villa Alsacia II,dentro de Bogotá,avaluo-mediano,,2026,315461750,42,UAECD
+Quirigua Oriental,dentro de Bogotá,avaluo-mediano,,2026,314806500,29,UAECD
+Nuevo Muzu,dentro de Bogotá,avaluo-mediano,,2026,314804000,81,UAECD
+Interindustrial,dentro de Bogotá,avaluo-mediano,,2026,314298000,19,UAECD
+Pastrana,dentro de Bogotá,avaluo-mediano,,2026,314245000,62,UAECD
+El Vervenal,dentro de Bogotá,avaluo-mediano,,2026,311013500,43,UAECD
+Paris,dentro de Bogotá,avaluo-mediano,,2026,310543500,55,UAECD
+Santa Ines,dentro de Bogotá,avaluo-mediano,,2026,308133000,13,UAECD
+Puerta de Teja,dentro de Bogotá,avaluo-mediano,,2026,305820000,29,UAECD
+Ciudad Kennedy Norte,dentro de Bogotá,avaluo-mediano,,2026,304725500,83,UAECD
+Jimenez de Quesada,dentro de Bogotá,avaluo-mediano,,2026,304715000,29,UAECD
+Atenas,dentro de Bogotá,avaluo-mediano,,2026,304313250,12,UAECD
+La Concordia,dentro de Bogotá,avaluo-mediano,,2026,304222000,13,UAECD
+San Isidro,dentro de Bogotá,avaluo-mediano,,2026,303955000,15,UAECD
+Las Dos Avenidas,dentro de Bogotá,avaluo-mediano,,2026,303311750,36,UAECD
+San Benito,dentro de Bogotá,avaluo-mediano,,2026,302349000,51,UAECD
+Granada,dentro de Bogotá,avaluo-mediano,,2026,302232500,20,UAECD
+La Pepita,dentro de Bogotá,avaluo-mediano,,2026,301210000,35,UAECD
+Las Villas,dentro de Bogotá,avaluo-mediano,,2026,301177000,27,UAECD
+Ciudad Kennedy Oriental,dentro de Bogotá,avaluo-mediano,,2026,300248000,85,UAECD
+San Rafael,dentro de Bogotá,avaluo-mediano,,2026,299144250,12,UAECD
+La Cabana Fontibon,dentro de Bogotá,avaluo-mediano,,2026,298519000,61,UAECD
+Villa Mayor Oriental,dentro de Bogotá,avaluo-mediano,,2026,297837000,29,UAECD
+Campin Occidental,dentro de Bogotá,avaluo-mediano,,2026,295465000,23,UAECD
+Lago de Suba,dentro de Bogotá,avaluo-mediano,,2026,295214500,55,UAECD
+Alqueria la Fragua Norte,dentro de Bogotá,avaluo-mediano,,2026,294985500,44,UAECD
+Maria Paz,dentro de Bogotá,avaluo-mediano,,2026,294974000,77,UAECD
+San Eusebio,dentro de Bogotá,avaluo-mediano,,2026,294561750,62,UAECD
+Gran America,dentro de Bogotá,avaluo-mediano,,2026,294177000,16,UAECD
+San Fernando Occidental,dentro de Bogotá,avaluo-mediano,,2026,293412500,54,UAECD
+La Giralda,dentro de Bogotá,avaluo-mediano,,2026,293269000,36,UAECD
+El Contador,dentro de Bogotá,avaluo-mediano,,2026,293194500,37,UAECD
+Versalles Fontibon,dentro de Bogotá,avaluo-mediano,,2026,293171000,82,UAECD
+Galerias,dentro de Bogotá,avaluo-mediano,,2026,293086500,24,UAECD
+La Favorita,dentro de Bogotá,avaluo-mediano,,2026,292897500,34,UAECD
+Gualoche,dentro de Bogotá,avaluo-mediano,,2026,292855000,66,UAECD
+Nueva Zelandia,dentro de Bogotá,avaluo-mediano,,2026,292498000,46,UAECD
+Lago Gaitan,dentro de Bogotá,avaluo-mediano,,2026,291712000,23,UAECD
+Marco Fidel Suarez,dentro de Bogotá,avaluo-mediano,,2026,291369500,53,UAECD
+La Chucua,dentro de Bogotá,avaluo-mediano,,2026,291219000,56,UAECD
+La Calleja,dentro de Bogotá,avaluo-mediano,,2026,291190000,33,UAECD
+Dintalito,dentro de Bogotá,avaluo-mediano,,2026,290654000,52,UAECD
+Bosque de Modelia,dentro de Bogotá,avaluo-mediano,,2026,290107750,8,UAECD
+Tocarema,dentro de Bogotá,avaluo-mediano,,2026,287286250,48,UAECD
+San Diego,dentro de Bogotá,avaluo-mediano,,2026,286914000,21,UAECD
+San Jose de Fontibon,dentro de Bogotá,avaluo-mediano,,2026,285287000,80,UAECD
+San Carlos,dentro de Bogotá,avaluo-mediano,,2026,284662000,40,UAECD
+Molinos Norte,dentro de Bogotá,avaluo-mediano,,2026,284403000,51,UAECD
+Quesada,dentro de Bogotá,avaluo-mediano,,2026,284277000,21,UAECD
+Madelena,dentro de Bogotá,avaluo-mediano,,2026,283531000,78,UAECD
+San Vicente Ferrer,dentro de Bogotá,avaluo-mediano,,2026,283524250,86,UAECD
+Ciudad de Cali,dentro de Bogotá,avaluo-mediano,,2026,282783000,92,UAECD
+Nueva York,dentro de Bogotá,avaluo-mediano,,2026,281761000,21,UAECD
+Tunjuelito,dentro de Bogotá,avaluo-mediano,,2026,281316500,60,UAECD
+Santa Lucia,dentro de Bogotá,avaluo-mediano,,2026,281030000,60,UAECD
+Santa Cecilia,dentro de Bogotá,avaluo-mediano,,2026,280847000,23,UAECD
+Villa Maria,dentro de Bogotá,avaluo-mediano,,2026,279826000,55,UAECD
+Concepcion Norte,dentro de Bogotá,avaluo-mediano,,2026,279470000,19,UAECD
+El Retazo,dentro de Bogotá,avaluo-mediano,,2026,279019500,76,UAECD
+Barlovento,dentro de Bogotá,avaluo-mediano,,2026,278843750,24,UAECD
+Santa Barbara Occidental,dentro de Bogotá,avaluo-mediano,,2026,278634000,84,UAECD
+Casablanca Suba,dentro de Bogotá,avaluo-mediano,,2026,278311000,7,UAECD
+Libertador,dentro de Bogotá,avaluo-mediano,,2026,278209000,41,UAECD
+Las Acacias,dentro de Bogotá,avaluo-mediano,,2026,278207000,98,UAECD
+Patio Bonito II,dentro de Bogotá,avaluo-mediano,,2026,277648250,66,UAECD
+Fatima,dentro de Bogotá,avaluo-mediano,,2026,277602500,67,UAECD
+Brisas Aldea Fontibon,dentro de Bogotá,avaluo-mediano,,2026,276835000,48,UAECD
+Simon Bolivar,dentro de Bogotá,avaluo-mediano,,2026,276777500,37,UAECD
+Saucedal,dentro de Bogotá,avaluo-mediano,,2026,276776250,10,UAECD
+Timiza,dentro de Bogotá,avaluo-mediano,,2026,276540500,41,UAECD
+Modelo Sur,dentro de Bogotá,avaluo-mediano,,2026,276102750,14,UAECD
+Banco Central,dentro de Bogotá,avaluo-mediano,,2026,275815000,25,UAECD
+San Antonio Urbano,dentro de Bogotá,avaluo-mediano,,2026,275472500,31,UAECD
+Santa Fe,dentro de Bogotá,avaluo-mediano,,2026,275409000,63,UAECD
+Narino Sur,dentro de Bogotá,avaluo-mediano,,2026,274647500,22,UAECD
+La Estacion Bosa,dentro de Bogotá,avaluo-mediano,,2026,273753500,49,UAECD
+Betania,dentro de Bogotá,avaluo-mediano,,2026,273394750,36,UAECD
+Villa Alsacia,dentro de Bogotá,avaluo-mediano,,2026,273372000,9,UAECD
+La Soledad Norte,dentro de Bogotá,avaluo-mediano,,2026,273189500,46,UAECD
+La Esperanza Norte,dentro de Bogotá,avaluo-mediano,,2026,272468500,26,UAECD
+Porciuncula,dentro de Bogotá,avaluo-mediano,,2026,272086500,22,UAECD
+San Jose del Prado,dentro de Bogotá,avaluo-mediano,,2026,271654000,69,UAECD
+Ciudad Kennedy Occidental,dentro de Bogotá,avaluo-mediano,,2026,271564500,56,UAECD
+Lisboa,dentro de Bogotá,avaluo-mediano,,2026,271485000,39,UAECD
+Tuna Alta,dentro de Bogotá,avaluo-mediano,,2026,270956000,30,UAECD
+La Gaitana Oriental,dentro de Bogotá,avaluo-mediano,,2026,270922000,23,UAECD
+San Francisco,dentro de Bogotá,avaluo-mediano,,2026,270510000,57,UAECD
+El Carmen,dentro de Bogotá,avaluo-mediano,,2026,269339500,46,UAECD
+Los Cedros,dentro de Bogotá,avaluo-mediano,,2026,268870000,63,UAECD
+Belalcazar,dentro de Bogotá,avaluo-mediano,,2026,268761750,28,UAECD
+Boita,dentro de Bogotá,avaluo-mediano,,2026,268480750,48,UAECD
+Samore,dentro de Bogotá,avaluo-mediano,,2026,268258000,61,UAECD
+Bravo Paez,dentro de Bogotá,avaluo-mediano,,2026,267269750,22,UAECD
+Ciudad Kennedy Central,dentro de Bogotá,avaluo-mediano,,2026,266158500,80,UAECD
+Montebello,dentro de Bogotá,avaluo-mediano,,2026,266022000,19,UAECD
+Egipto,dentro de Bogotá,avaluo-mediano,,2026,265977500,13,UAECD
+Ciudad Kennedy Sur,dentro de Bogotá,avaluo-mediano,,2026,265800500,65,UAECD
+Estrella,dentro de Bogotá,avaluo-mediano,,2026,265043000,13,UAECD
+Bella Suiza,dentro de Bogotá,avaluo-mediano,,2026,264894000,35,UAECD
+San Jorge Sur,dentro de Bogotá,avaluo-mediano,,2026,264442000,45,UAECD
+Llano Grande,dentro de Bogotá,avaluo-mediano,,2026,263908000,33,UAECD
+Aures II,dentro de Bogotá,avaluo-mediano,,2026,263673000,72,UAECD
+San Pablo Jerico,dentro de Bogotá,avaluo-mediano,,2026,263578000,74,UAECD
+Los Angeles,dentro de Bogotá,avaluo-mediano,,2026,263364500,70,UAECD
+Ferrocaja Fontibon,dentro de Bogotá,avaluo-mediano,,2026,263174500,84,UAECD
+Chapinero Occidental,dentro de Bogotá,avaluo-mediano,,2026,261714500,39,UAECD
+Bolivia,dentro de Bogotá,avaluo-mediano,,2026,261142250,78,UAECD
+Alqueria la Fragua,dentro de Bogotá,avaluo-mediano,,2026,261137500,54,UAECD
+Calvo Sur,dentro de Bogotá,avaluo-mediano,,2026,260811500,20,UAECD
+Escuela de Carabineros,dentro de Bogotá,avaluo-mediano,,2026,260564000,9,UAECD
+Villa Mayor,dentro de Bogotá,avaluo-mediano,,2026,260372000,19,UAECD
+San Antonio Engativa,dentro de Bogotá,avaluo-mediano,,2026,260222500,76,UAECD
+Ciudad Berna,dentro de Bogotá,avaluo-mediano,,2026,260052000,30,UAECD
+Dindalito,dentro de Bogotá,avaluo-mediano,,2026,259384750,40,UAECD
+El Madrigal,dentro de Bogotá,avaluo-mediano,,2026,259222000,48,UAECD
+Ospina Perez Sur,dentro de Bogotá,avaluo-mediano,,2026,259108250,78,UAECD
+Chucua de la Vaca I,dentro de Bogotá,avaluo-mediano,,2026,258978500,78,UAECD
+Villa Elisa,dentro de Bogotá,avaluo-mediano,,2026,258972000,67,UAECD
+Luis Carlos Galan,dentro de Bogotá,avaluo-mediano,,2026,258241500,29,UAECD
+Provivienda Occidental,dentro de Bogotá,avaluo-mediano,,2026,258172750,72,UAECD
+Pasadena,dentro de Bogotá,avaluo-mediano,,2026,257871000,19,UAECD
+Perdomo Alto,dentro de Bogotá,avaluo-mediano,,2026,257151000,31,UAECD
+Villa Carmenza,dentro de Bogotá,avaluo-mediano,,2026,256138000,29,UAECD
+La Salle,dentro de Bogotá,avaluo-mediano,,2026,255184250,12,UAECD
+El Muelle,dentro de Bogotá,avaluo-mediano,,2026,255102000,83,UAECD
+Tintalito,dentro de Bogotá,avaluo-mediano,,2026,255005000,32,UAECD
+Tibabuyes,dentro de Bogotá,avaluo-mediano,,2026,254851500,77,UAECD
+Santa Barbara Oriental,dentro de Bogotá,avaluo-mediano,,2026,254783000,30,UAECD
+Aures,dentro de Bogotá,avaluo-mediano,,2026,254702500,58,UAECD
+Barrancas Norte,dentro de Bogotá,avaluo-mediano,,2026,254242750,80,UAECD
+San Agustin,dentro de Bogotá,avaluo-mediano,,2026,253998000,39,UAECD
+Casa Blanca Suba I,dentro de Bogotá,avaluo-mediano,,2026,252167000,20,UAECD
+Ospina Perez,dentro de Bogotá,avaluo-mediano,,2026,251905500,58,UAECD
+San Pedro de los Robles,dentro de Bogotá,avaluo-mediano,,2026,251463500,12,UAECD
+Olarte,dentro de Bogotá,avaluo-mediano,,2026,251375000,79,UAECD
+Almirante Colon,dentro de Bogotá,avaluo-mediano,,2026,251346500,28,UAECD
+Guadual Fontibon,dentro de Bogotá,avaluo-mediano,,2026,251135000,32,UAECD
+Comuneros,dentro de Bogotá,avaluo-mediano,,2026,250836000,45,UAECD
+Belen Fontibon,dentro de Bogotá,avaluo-mediano,,2026,250771000,72,UAECD
+Patio Bonito,dentro de Bogotá,avaluo-mediano,,2026,250595500,88,UAECD
+La Pradera Norte,dentro de Bogotá,avaluo-mediano,,2026,250478500,49,UAECD
+Potrerillo,dentro de Bogotá,avaluo-mediano,,2026,250298000,23,UAECD
+San Javier,dentro de Bogotá,avaluo-mediano,,2026,250222750,8,UAECD
+Timiza C,dentro de Bogotá,avaluo-mediano,,2026,250159000,54,UAECD
+Puente Largo,dentro de Bogotá,avaluo-mediano,,2026,250026000,55,UAECD
+El Refugio,dentro de Bogotá,avaluo-mediano,,2026,248738500,69,UAECD
+San Pedro,dentro de Bogotá,avaluo-mediano,,2026,248445500,58,UAECD
+Timiza A,dentro de Bogotá,avaluo-mediano,,2026,248356000,45,UAECD
+Cedro Salazar,dentro de Bogotá,avaluo-mediano,,2026,247916000,43,UAECD
+Centenario,dentro de Bogotá,avaluo-mediano,,2026,246678000,35,UAECD
+Quirigua II,dentro de Bogotá,avaluo-mediano,,2026,245265000,44,UAECD
+La Laguna Fontibon,dentro de Bogotá,avaluo-mediano,,2026,244580750,22,UAECD
+Palermo,dentro de Bogotá,avaluo-mediano,,2026,244500000,45,UAECD
+Brasilia,dentro de Bogotá,avaluo-mediano,,2026,243784500,84,UAECD
+El Minuto de Dios,dentro de Bogotá,avaluo-mediano,,2026,243656000,63,UAECD
+El Carmen Fontibon,dentro de Bogotá,avaluo-mediano,,2026,243603000,69,UAECD
+Villa Sagrario,dentro de Bogotá,avaluo-mediano,,2026,243081500,15,UAECD
+Claret,dentro de Bogotá,avaluo-mediano,,2026,242856500,40,UAECD
+Suramerica,dentro de Bogotá,avaluo-mediano,,2026,242726500,16,UAECD
+El Rubi,dentro de Bogotá,avaluo-mediano,,2026,242088500,54,UAECD
+Tairona,dentro de Bogotá,avaluo-mediano,,2026,241613750,10,UAECD
+Cedritos,dentro de Bogotá,avaluo-mediano,,2026,241541000,26,UAECD
+San Patricio,dentro de Bogotá,avaluo-mediano,,2026,241139500,58,UAECD
+Chucua de la Vaca II,dentro de Bogotá,avaluo-mediano,,2026,241051250,82,UAECD
+Pardo Rubio,dentro de Bogotá,avaluo-mediano,,2026,240907500,26,UAECD
+Jacqueline,dentro de Bogotá,avaluo-mediano,,2026,240454250,74,UAECD
+Jose Antonio Galan,dentro de Bogotá,avaluo-mediano,,2026,239612000,71,UAECD
+Villa del Mar,dentro de Bogotá,avaluo-mediano,,2026,239606500,65,UAECD
+Granada Norte,dentro de Bogotá,avaluo-mediano,,2026,238991000,28,UAECD
+La Gaitana,dentro de Bogotá,avaluo-mediano,,2026,238583500,71,UAECD
+San Bernardo,dentro de Bogotá,avaluo-mediano,,2026,238395000,29,UAECD
+Catalina,dentro de Bogotá,avaluo-mediano,,2026,238152000,88,UAECD
+El Paraiso Bosa,dentro de Bogotá,avaluo-mediano,,2026,237876000,27,UAECD
+El Vergel,dentro de Bogotá,avaluo-mediano,,2026,237774500,20,UAECD
+Suba Urbano,dentro de Bogotá,avaluo-mediano,,2026,237353000,50,UAECD
+Gran Colombiano,dentro de Bogotá,avaluo-mediano,,2026,237123000,83,UAECD
+La Estancia,dentro de Bogotá,avaluo-mediano,,2026,237107250,72,UAECD
+Los Rosales,dentro de Bogotá,avaluo-mediano,,2026,236835750,24,UAECD
+Los Cerezos,dentro de Bogotá,avaluo-mediano,,2026,236666000,61,UAECD
+Rincon Altamar,dentro de Bogotá,avaluo-mediano,,2026,236369000,46,UAECD
+Bosa,dentro de Bogotá,avaluo-mediano,,2026,234876500,61,UAECD
+San Pablo Bosa,dentro de Bogotá,avaluo-mediano,,2026,234670000,85,UAECD
+Garces Navas Oriental,dentro de Bogotá,avaluo-mediano,,2026,234331000,83,UAECD
+Muzu,dentro de Bogotá,avaluo-mediano,,2026,234074000,20,UAECD
+Ciudadela Colsubsidio,dentro de Bogotá,avaluo-mediano,,2026,233924250,44,UAECD
+Dindalito,dentro de Bogotá,avaluo-mediano,,2026,233900000,97,UAECD
+Quirigua I,dentro de Bogotá,avaluo-mediano,,2026,233745750,38,UAECD
+El Paraiso,dentro de Bogotá,avaluo-mediano,,2026,233413000,27,UAECD
+La Alameda,dentro de Bogotá,avaluo-mediano,,2026,233041250,22,UAECD
+Santa Maria,dentro de Bogotá,avaluo-mediano,,2026,232770500,46,UAECD
+Villa Nelly III Sector,dentro de Bogotá,avaluo-mediano,,2026,232459500,17,UAECD
+Gilmar,dentro de Bogotá,avaluo-mediano,,2026,232037000,32,UAECD
+Campo Hermoso,dentro de Bogotá,avaluo-mediano,,2026,231599500,26,UAECD
+Ingles,dentro de Bogotá,avaluo-mediano,,2026,231430000,59,UAECD
+Garces Navas,dentro de Bogotá,avaluo-mediano,,2026,231082000,79,UAECD
+Marandu,dentro de Bogotá,avaluo-mediano,,2026,231058250,74,UAECD
+Abraham Lincoln,dentro de Bogotá,avaluo-mediano,,2026,231053000,43,UAECD
+Caobos Salazar,dentro de Bogotá,avaluo-mediano,,2026,230762000,39,UAECD
+Primavera,dentro de Bogotá,avaluo-mediano,,2026,230752250,54,UAECD
+Bosque Calderon,dentro de Bogotá,avaluo-mediano,,2026,229881000,35,UAECD
+Charles de Gaulle,dentro de Bogotá,avaluo-mediano,,2026,229181250,6,UAECD
+Los Alamos,dentro de Bogotá,avaluo-mediano,,2026,229138000,47,UAECD
+Mexico,dentro de Bogotá,avaluo-mediano,,2026,229069750,40,UAECD
+Villa Amalia,dentro de Bogotá,avaluo-mediano,,2026,228777750,76,UAECD
+Chucua de la Vaca III,dentro de Bogotá,avaluo-mediano,,2026,228749500,34,UAECD
+La Serena,dentro de Bogotá,avaluo-mediano,,2026,228729750,52,UAECD
+Nueva Granada Bosa,dentro de Bogotá,avaluo-mediano,,2026,228723500,43,UAECD
+Rincon de Suba,dentro de Bogotá,avaluo-mediano,,2026,228551000,35,UAECD
+Murillo Toro,dentro de Bogotá,avaluo-mediano,,2026,228213000,31,UAECD
+Autopista Medellin,dentro de Bogotá,avaluo-mediano,,2026,227960000,63,UAECD
+Berlin,dentro de Bogotá,avaluo-mediano,,2026,227934000,58,UAECD
+Altos de Chozica,dentro de Bogotá,avaluo-mediano,,2026,227863250,38,UAECD
+La Primavera I,dentro de Bogotá,avaluo-mediano,,2026,227211000,28,UAECD
+Andalucia II,dentro de Bogotá,avaluo-mediano,,2026,226397750,54,UAECD
+Atenas,dentro de Bogotá,avaluo-mediano,,2026,226185000,31,UAECD
+Bello Horizonte,dentro de Bogotá,avaluo-mediano,,2026,225597000,89,UAECD
+Victoria Norte,dentro de Bogotá,avaluo-mediano,,2026,225524000,31,UAECD
+Casa Blanca Sur,dentro de Bogotá,avaluo-mediano,,2026,225009250,76,UAECD
+Lisboa,dentro de Bogotá,avaluo-mediano,,2026,224695750,84,UAECD
+Bellavista,dentro de Bogotá,avaluo-mediano,,2026,224685000,30,UAECD
+San Luis,dentro de Bogotá,avaluo-mediano,,2026,224187000,43,UAECD
+El Toberin,dentro de Bogotá,avaluo-mediano,,2026,223872250,50,UAECD
+Villa del Rio,dentro de Bogotá,avaluo-mediano,,2026,223391500,78,UAECD
+El Carmelo,dentro de Bogotá,avaluo-mediano,,2026,223144000,59,UAECD
+Ttes de Colombia,dentro de Bogotá,avaluo-mediano,,2026,223090000,49,UAECD
+Puente Grande,dentro de Bogotá,avaluo-mediano,,2026,223062250,28,UAECD
+La Riviera,dentro de Bogotá,avaluo-mediano,,2026,223033500,44,UAECD
+Paso Ancho,dentro de Bogotá,avaluo-mediano,,2026,222832250,58,UAECD
+Chico Norte III Sector,dentro de Bogotá,avaluo-mediano,,2026,222780000,41,UAECD
+Patio Bonito III,dentro de Bogotá,avaluo-mediano,,2026,221460000,35,UAECD
+Lucero del Sur,dentro de Bogotá,avaluo-mediano,,2026,220467000,94,UAECD
+Chico Norte,dentro de Bogotá,avaluo-mediano,,2026,220128000,50,UAECD
+Tuna Baja,dentro de Bogotá,avaluo-mediano,,2026,220088000,59,UAECD
+Las Lomas,dentro de Bogotá,avaluo-mediano,,2026,220037000,49,UAECD
+Molinos del Sur,dentro de Bogotá,avaluo-mediano,,2026,219536750,74,UAECD
+San Cayetano,dentro de Bogotá,avaluo-mediano,,2026,219010500,69,UAECD
+Engativa Zona Urbana,dentro de Bogotá,avaluo-mediano,,2026,217970250,74,UAECD
+Granada Sur,dentro de Bogotá,avaluo-mediano,,2026,217759500,50,UAECD
+Ronda,dentro de Bogotá,avaluo-mediano,,2026,217188000,31,UAECD
+Charco Urbano,dentro de Bogotá,avaluo-mediano,,2026,216152000,9,UAECD
+La Andrea,dentro de Bogotá,avaluo-mediano,,2026,216048000,83,UAECD
+Quiroga Central,dentro de Bogotá,avaluo-mediano,,2026,215997000,55,UAECD
+Kasandra,dentro de Bogotá,avaluo-mediano,,2026,215661000,18,UAECD
+Catalina II,dentro de Bogotá,avaluo-mediano,,2026,215347500,63,UAECD
+Lech Walesa,dentro de Bogotá,avaluo-mediano,,2026,213231500,51,UAECD
+Santa Catalina,dentro de Bogotá,avaluo-mediano,,2026,213168500,55,UAECD
+Moravia,dentro de Bogotá,avaluo-mediano,,2026,212680000,11,UAECD
+San Antonio Norte,dentro de Bogotá,avaluo-mediano,,2026,212655000,14,UAECD
+La Campina,dentro de Bogotá,avaluo-mediano,,2026,212397000,77,UAECD
+La Victoria,dentro de Bogotá,avaluo-mediano,,2026,211986500,54,UAECD
+Alqueria la Fragua II,dentro de Bogotá,avaluo-mediano,,2026,211127500,48,UAECD
+San Martin,dentro de Bogotá,avaluo-mediano,,2026,211001500,16,UAECD
+Cementerio Jardines Apogeo,dentro de Bogotá,avaluo-mediano,,2026,210657000,48,UAECD
+La Carolina de Suba,dentro de Bogotá,avaluo-mediano,,2026,210424000,36,UAECD
+La Libertad,dentro de Bogotá,avaluo-mediano,,2026,210296250,54,UAECD
+Bosa Nova,dentro de Bogotá,avaluo-mediano,,2026,209984750,22,UAECD
+Antonia Santos,dentro de Bogotá,avaluo-mediano,,2026,209747000,45,UAECD
+La Esperanza Sur,dentro de Bogotá,avaluo-mediano,,2026,209685000,5,UAECD
+Bosa Nova el Porvenir,dentro de Bogotá,avaluo-mediano,,2026,208211500,44,UAECD
+San Carlos de Suba,dentro de Bogotá,avaluo-mediano,,2026,208151500,33,UAECD
+Santa Rita de Suba,dentro de Bogotá,avaluo-mediano,,2026,207861250,86,UAECD
+Roma,dentro de Bogotá,avaluo-mediano,,2026,207861000,70,UAECD
+Brasil,dentro de Bogotá,avaluo-mediano,,2026,207501000,68,UAECD
+Cordoba,dentro de Bogotá,avaluo-mediano,,2026,207307500,34,UAECD
+El Danubio Azul,dentro de Bogotá,avaluo-mediano,,2026,206899750,34,UAECD
+La Pradera,dentro de Bogotá,avaluo-mediano,,2026,206702500,91,UAECD
+Bilbao,dentro de Bogotá,avaluo-mediano,,2026,206663000,40,UAECD
+Timiza B,dentro de Bogotá,avaluo-mediano,,2026,206279250,52,UAECD
+Bosques de San Jorge,dentro de Bogotá,avaluo-mediano,,2026,206138000,15,UAECD
+Horizontes Norte,dentro de Bogotá,avaluo-mediano,,2026,205551000,57,UAECD
+Mirandela,dentro de Bogotá,avaluo-mediano,,2026,205439000,28,UAECD
+Marly,dentro de Bogotá,avaluo-mediano,,2026,205309000,29,UAECD
+Rincon del Chico,dentro de Bogotá,avaluo-mediano,,2026,204680000,27,UAECD
+Santa Cecilia,dentro de Bogotá,avaluo-mediano,,2026,204611750,98,UAECD
+La Cabana,dentro de Bogotá,avaluo-mediano,,2026,204385000,35,UAECD
+Escocia,dentro de Bogotá,avaluo-mediano,,2026,204059000,87,UAECD
+Las Mercedes I,dentro de Bogotá,avaluo-mediano,,2026,201251000,13,UAECD
+San Vicente,dentro de Bogotá,avaluo-mediano,,2026,200236000,32,UAECD
+Diana Turbay,dentro de Bogotá,avaluo-mediano,,2026,199966500,88,UAECD
+Galan,dentro de Bogotá,avaluo-mediano,,2026,199885000,55,UAECD
+Santa Barbara,dentro de Bogotá,avaluo-mediano,,2026,198840000,34,UAECD
+Centro Engativa II,dentro de Bogotá,avaluo-mediano,,2026,198568250,56,UAECD
+Ciudad Hunza,dentro de Bogotá,avaluo-mediano,,2026,198285500,55,UAECD
+La Faena,dentro de Bogotá,avaluo-mediano,,2026,197953000,45,UAECD
+Paramo Urbano I,dentro de Bogotá,avaluo-mediano,,2026,197787750,10,UAECD
+Salitre Suba,dentro de Bogotá,avaluo-mediano,,2026,197748500,47,UAECD
+Ciudad Techo II,dentro de Bogotá,avaluo-mediano,,2026,197392500,22,UAECD
+Sabana del Dorado,dentro de Bogotá,avaluo-mediano,,2026,197351000,87,UAECD
+Escocia,dentro de Bogotá,avaluo-mediano,,2026,196395000,87,UAECD
+Maria Cano,dentro de Bogotá,avaluo-mediano,,2026,195533000,65,UAECD
+Osorio X Urbano,dentro de Bogotá,avaluo-mediano,,2026,195176750,42,UAECD
+Villa Gladys,dentro de Bogotá,avaluo-mediano,,2026,194593250,18,UAECD
+Barrancas,dentro de Bogotá,avaluo-mediano,,2026,194486750,54,UAECD
+Ciudad Hayuelos,dentro de Bogotá,avaluo-mediano,,2026,194234500,32,UAECD
+Chapinero Norte,dentro de Bogotá,avaluo-mediano,,2026,194216000,27,UAECD
+Chico Sur,dentro de Bogotá,avaluo-mediano,,2026,194180500,82,UAECD
+El Portal del Brasil,dentro de Bogotá,avaluo-mediano,,2026,194097500,9,UAECD
+Isla del Sol,dentro de Bogotá,avaluo-mediano,,2026,193981250,66,UAECD
+Marco Fidel Suarez I,dentro de Bogotá,avaluo-mediano,,2026,193139250,92,UAECD
+El Chico,dentro de Bogotá,avaluo-mediano,,2026,193129000,57,UAECD
+Villa Hermosa,dentro de Bogotá,avaluo-mediano,,2026,192821500,50,UAECD
+La Macarena,dentro de Bogotá,avaluo-mediano,,2026,192680250,22,UAECD
+Ramajal,dentro de Bogotá,avaluo-mediano,,2026,192367000,17,UAECD
+Tundama,dentro de Bogotá,avaluo-mediano,,2026,191665500,13,UAECD
+Portales del Norte,dentro de Bogotá,avaluo-mediano,,2026,191535500,32,UAECD
+Los Molinos,dentro de Bogotá,avaluo-mediano,,2026,191385500,82,UAECD
+Santa Fe Bosa,dentro de Bogotá,avaluo-mediano,,2026,191145000,93,UAECD
+Las Brisas,dentro de Bogotá,avaluo-mediano,,2026,191060750,86,UAECD
+San Pedro,dentro de Bogotá,avaluo-mediano,,2026,190368500,29,UAECD
+Paramo Urbano,dentro de Bogotá,avaluo-mediano,,2026,189727000,5,UAECD
+Belen,dentro de Bogotá,avaluo-mediano,,2026,189550750,20,UAECD
+Meissen,dentro de Bogotá,avaluo-mediano,,2026,189488000,31,UAECD
+La Paz Bosa,dentro de Bogotá,avaluo-mediano,,2026,188056000,72,UAECD
+Villas de Granada,dentro de Bogotá,avaluo-mediano,,2026,187992000,79,UAECD
+San Antonio,dentro de Bogotá,avaluo-mediano,,2026,187936000,61,UAECD
+Calandaima,dentro de Bogotá,avaluo-mediano,,2026,187701000,73,UAECD
+Granjas San Pablo,dentro de Bogotá,avaluo-mediano,,2026,187429000,93,UAECD
+Jimenez de Quesada II Sector,dentro de Bogotá,avaluo-mediano,,2026,187332000,59,UAECD
+Ciudad Salitre Sur-Oriental,dentro de Bogotá,avaluo-mediano,,2026,185183250,34,UAECD
+Florencia,dentro de Bogotá,avaluo-mediano,,2026,184599000,52,UAECD
+Toscana,dentro de Bogotá,avaluo-mediano,,2026,184069500,60,UAECD
+Quiroga,dentro de Bogotá,avaluo-mediano,,2026,183819750,40,UAECD
+Monteblanco,dentro de Bogotá,avaluo-mediano,,2026,183228000,79,UAECD
+Villa Alcazar,dentro de Bogotá,avaluo-mediano,,2026,182488000,47,UAECD
+Danubio,dentro de Bogotá,avaluo-mediano,,2026,182243000,76,UAECD
+Puerto Rico,dentro de Bogotá,avaluo-mediano,,2026,182058000,41,UAECD
+La Alameda,dentro de Bogotá,avaluo-mediano,,2026,181747000,47,UAECD
+Los Naranjos,dentro de Bogotá,avaluo-mediano,,2026,181494500,44,UAECD
+La Independencia,dentro de Bogotá,avaluo-mediano,,2026,181402250,70,UAECD
+Villemar,dentro de Bogotá,avaluo-mediano,,2026,181100000,37,UAECD
+San Gabriel Norte,dentro de Bogotá,avaluo-mediano,,2026,180215000,35,UAECD
+San Jose Sur Oriental,dentro de Bogotá,avaluo-mediano,,2026,179559000,37,UAECD
+Arborizadora Baja,dentro de Bogotá,avaluo-mediano,,2026,179111500,51,UAECD
+El Remanso I,dentro de Bogotá,avaluo-mediano,,2026,178990000,72,UAECD
+San Martin Sur,dentro de Bogotá,avaluo-mediano,,2026,178473500,70,UAECD
+Villa Anny I,dentro de Bogotá,avaluo-mediano,,2026,178386500,15,UAECD
+Candelaria la Nueva,dentro de Bogotá,avaluo-mediano,,2026,177850000,53,UAECD
+Santa Teresa,dentro de Bogotá,avaluo-mediano,,2026,177795500,16,UAECD
+La Gloria Occidental,dentro de Bogotá,avaluo-mediano,,2026,177719000,45,UAECD
+Britalia,dentro de Bogotá,avaluo-mediano,,2026,177573750,56,UAECD
+Tibabita,dentro de Bogotá,avaluo-mediano,,2026,177506000,39,UAECD
+El Virrey,dentro de Bogotá,avaluo-mediano,,2026,177172000,87,UAECD
+Villa Candelaria,dentro de Bogotá,avaluo-mediano,,2026,177151500,21,UAECD
+San Jose de Usaquen,dentro de Bogotá,avaluo-mediano,,2026,177064000,25,UAECD
+Tibabuyes Occidental,dentro de Bogotá,avaluo-mediano,,2026,176919500,78,UAECD
+Santa Librada,dentro de Bogotá,avaluo-mediano,,2026,176429500,82,UAECD
+Villa Anny II,dentro de Bogotá,avaluo-mediano,,2026,176388500,24,UAECD
+Villas del Progreso,dentro de Bogotá,avaluo-mediano,,2026,176085000,45,UAECD
+El Jazmin,dentro de Bogotá,avaluo-mediano,,2026,175781000,49,UAECD
+El Jardin,dentro de Bogotá,avaluo-mediano,,2026,175705250,46,UAECD
+Islandia,dentro de Bogotá,avaluo-mediano,,2026,175102000,63,UAECD
+Canaveralejo,dentro de Bogotá,avaluo-mediano,,2026,174957000,44,UAECD
+Sucre,dentro de Bogotá,avaluo-mediano,,2026,174427500,18,UAECD
+Argelia II,dentro de Bogotá,avaluo-mediano,,2026,174343000,32,UAECD
+Sotavento,dentro de Bogotá,avaluo-mediano,,2026,174197750,36,UAECD
+Los Alamos,dentro de Bogotá,avaluo-mediano,,2026,174028500,74,UAECD
+Ciudad Bachue II,dentro de Bogotá,avaluo-mediano,,2026,173928500,31,UAECD
+Jose Maria Carbonel,dentro de Bogotá,avaluo-mediano,,2026,173841500,86,UAECD
+Bellavista,dentro de Bogotá,avaluo-mediano,,2026,173524000,71,UAECD
+San Bernardino I,dentro de Bogotá,avaluo-mediano,,2026,173127000,51,UAECD
+Nuevo San Andres,dentro de Bogotá,avaluo-mediano,,2026,172904000,26,UAECD
+San Blas,dentro de Bogotá,avaluo-mediano,,2026,172635000,31,UAECD
+Tibana,dentro de Bogotá,avaluo-mediano,,2026,172249000,26,UAECD
+Villa Maria I,dentro de Bogotá,avaluo-mediano,,2026,172229000,35,UAECD
+Las Acacias,dentro de Bogotá,avaluo-mediano,,2026,171773000,8,UAECD
+La Cabana,dentro de Bogotá,avaluo-mediano,,2026,171292500,47,UAECD
+Barcelona Sur,dentro de Bogotá,avaluo-mediano,,2026,171095500,35,UAECD
+San Victorino,dentro de Bogotá,avaluo-mediano,,2026,171007500,13,UAECD
+Callejon Santa Barbara,dentro de Bogotá,avaluo-mediano,,2026,170893250,56,UAECD
+Ciudad Bachue,dentro de Bogotá,avaluo-mediano,,2026,170483250,62,UAECD
+Jerusalen,dentro de Bogotá,avaluo-mediano,,2026,170348000,65,UAECD
+Gran Yomasa,dentro de Bogotá,avaluo-mediano,,2026,169764000,66,UAECD
+Los Sauces,dentro de Bogotá,avaluo-mediano,,2026,169294500,52,UAECD
+Velodromo,dentro de Bogotá,avaluo-mediano,,2026,169180000,9,UAECD
+San Bernardino Potreritos,dentro de Bogotá,avaluo-mediano,,2026,169085000,61,UAECD
+El Guavio,dentro de Bogotá,avaluo-mediano,,2026,167286000,26,UAECD
+Granjas de Santa Sofia,dentro de Bogotá,avaluo-mediano,,2026,166913500,51,UAECD
+Quiroga I,dentro de Bogotá,avaluo-mediano,,2026,166842750,40,UAECD
+Villas de Granada I,dentro de Bogotá,avaluo-mediano,,2026,166509250,76,UAECD
+Juan Jose Rondon,dentro de Bogotá,avaluo-mediano,,2026,166413250,80,UAECD
+Chico Norte II Sector,dentro de Bogotá,avaluo-mediano,,2026,166344000,54,UAECD
+Santa Librada Norte,dentro de Bogotá,avaluo-mediano,,2026,165865500,93,UAECD
+Acacias Usaquen,dentro de Bogotá,avaluo-mediano,,2026,165564000,19,UAECD
+San Pedro,dentro de Bogotá,avaluo-mediano,,2026,165245500,38,UAECD
+Bosque de Pinos,dentro de Bogotá,avaluo-mediano,,2026,165136000,63,UAECD
+Buenos Aires,dentro de Bogotá,avaluo-mediano,,2026,165128000,40,UAECD
+Cantagallo,dentro de Bogotá,avaluo-mediano,,2026,164626000,14,UAECD
+Renania Urapanes,dentro de Bogotá,avaluo-mediano,,2026,164503750,18,UAECD
+Los Almendros,dentro de Bogotá,avaluo-mediano,,2026,164494500,74,UAECD
+Bolivia Oriental,dentro de Bogotá,avaluo-mediano,,2026,164402000,11,UAECD
+El Tintal Central,dentro de Bogotá,avaluo-mediano,,2026,163997000,23,UAECD
+El Paraiso,dentro de Bogotá,avaluo-mediano,,2026,163404000,20,UAECD
+Santa Ines Sur II,dentro de Bogotá,avaluo-mediano,,2026,163169000,28,UAECD
+Villas de Alcala,dentro de Bogotá,avaluo-mediano,,2026,163101000,76,UAECD
+Carmen del Sol,dentro de Bogotá,avaluo-mediano,,2026,163028500,27,UAECD
+El Dorado,dentro de Bogotá,avaluo-mediano,,2026,163017000,31,UAECD
+El Pino,dentro de Bogotá,avaluo-mediano,,2026,162818000,35,UAECD
+Ciudad Bachue I Etapa,dentro de Bogotá,avaluo-mediano,,2026,162456500,70,UAECD
+El Cortijo,dentro de Bogotá,avaluo-mediano,,2026,162297000,19,UAECD
+El Gaco,dentro de Bogotá,avaluo-mediano,,2026,161963750,24,UAECD
+El Plan,dentro de Bogotá,avaluo-mediano,,2026,161746000,29,UAECD
+La Capuchina,dentro de Bogotá,avaluo-mediano,,2026,160118000,24,UAECD
+Santa Bibiana,dentro de Bogotá,avaluo-mediano,,2026,159981000,49,UAECD
+El Chircal Sur,dentro de Bogotá,avaluo-mediano,,2026,159341500,69,UAECD
+La Cita,dentro de Bogotá,avaluo-mediano,,2026,159038500,26,UAECD
+El Corzo,dentro de Bogotá,avaluo-mediano,,2026,158977750,68,UAECD
+El Playon,dentro de Bogotá,avaluo-mediano,,2026,158973000,59,UAECD
+Alfonso Lopez,dentro de Bogotá,avaluo-mediano,,2026,158877000,40,UAECD
+Las Nieves,dentro de Bogotá,avaluo-mediano,,2026,158132000,35,UAECD
+Sabana Grande,dentro de Bogotá,avaluo-mediano,,2026,156924000,23,UAECD
+El Satelite,dentro de Bogotá,avaluo-mediano,,2026,156908500,34,UAECD
+Chapinero Central,dentro de Bogotá,avaluo-mediano,,2026,156363000,36,UAECD
+Millan,dentro de Bogotá,avaluo-mediano,,2026,156039000,42,UAECD
+Canada O Guira,dentro de Bogotá,avaluo-mediano,,2026,155526500,54,UAECD
+Rincon de Galicia,dentro de Bogotá,avaluo-mediano,,2026,154694000,42,UAECD
+Verona,dentro de Bogotá,avaluo-mediano,,2026,154687500,83,UAECD
+La Gloria Oriental,dentro de Bogotá,avaluo-mediano,,2026,154326500,81,UAECD
+San Cristobal Sur,dentro de Bogotá,avaluo-mediano,,2026,151218000,61,UAECD
+Gibraltar Sur,dentro de Bogotá,avaluo-mediano,,2026,151119500,84,UAECD
+La Resurreccion,dentro de Bogotá,avaluo-mediano,,2026,150955000,58,UAECD
+San Diego-Bosa,dentro de Bogotá,avaluo-mediano,,2026,150338250,46,UAECD
+El Pinar,dentro de Bogotá,avaluo-mediano,,2026,150146500,51,UAECD
+Guiparma,dentro de Bogotá,avaluo-mediano,,2026,150017750,18,UAECD
+Altamira,dentro de Bogotá,avaluo-mediano,,2026,149454500,73,UAECD
+Diana Turbay Arrayanes,dentro de Bogotá,avaluo-mediano,,2026,149326000,69,UAECD
+Barranquillita,dentro de Bogotá,avaluo-mediano,,2026,149158500,72,UAECD
+San Blas II,dentro de Bogotá,avaluo-mediano,,2026,148925500,36,UAECD
+Santa Cecilia Puente Norte,dentro de Bogotá,avaluo-mediano,,2026,147316500,31,UAECD
+Santa Monica,dentro de Bogotá,avaluo-mediano,,2026,146945500,6,UAECD
+Las Mercedes,dentro de Bogotá,avaluo-mediano,,2026,146899500,58,UAECD
+Los Laureles II,dentro de Bogotá,avaluo-mediano,,2026,146636500,55,UAECD
+Suba Cerros,dentro de Bogotá,avaluo-mediano,,2026,146092000,61,UAECD
+Estrella del Sur,dentro de Bogotá,avaluo-mediano,,2026,145184000,85,UAECD
+Samper,dentro de Bogotá,avaluo-mediano,,2026,144988000,13,UAECD
+Ismael Perdomo,dentro de Bogotá,avaluo-mediano,,2026,144675000,29,UAECD
+Bellavista Sur,dentro de Bogotá,avaluo-mediano,,2026,144558000,35,UAECD
+Los Libertadores,dentro de Bogotá,avaluo-mediano,,2026,143535000,61,UAECD
+Nueva Gloria,dentro de Bogotá,avaluo-mediano,,2026,142826000,31,UAECD
+Casa de Teja,dentro de Bogotá,avaluo-mediano,,2026,142776500,40,UAECD
+Tibabuyes II,dentro de Bogotá,avaluo-mediano,,2026,141357000,12,UAECD
+Costa Azul,dentro de Bogotá,avaluo-mediano,,2026,140524500,71,UAECD
+Atlanta,dentro de Bogotá,avaluo-mediano,,2026,139681000,9,UAECD
+Nueva Tibabuyes,dentro de Bogotá,avaluo-mediano,,2026,139634250,24,UAECD
+Hospital San Carlos,dentro de Bogotá,avaluo-mediano,,2026,139002000,61,UAECD
+Garces Navas Sur,dentro de Bogotá,avaluo-mediano,,2026,138706500,26,UAECD
+Palermo Sur,dentro de Bogotá,avaluo-mediano,,2026,138486750,46,UAECD
+Rincon de la Valvanera,dentro de Bogotá,avaluo-mediano,,2026,137801500,12,UAECD
+Arborizadora Alta  II,dentro de Bogotá,avaluo-mediano,,2026,137775250,50,UAECD
+Tibabita I,dentro de Bogotá,avaluo-mediano,,2026,137722500,10,UAECD
+Quiba I,dentro de Bogotá,avaluo-mediano,,2026,137356000,41,UAECD
+Pinos de Lombardia,dentro de Bogotá,avaluo-mediano,,2026,136797250,38,UAECD
+Siberia II,dentro de Bogotá,avaluo-mediano,,2026,136757000,5,UAECD
+El Progreso Usme,dentro de Bogotá,avaluo-mediano,,2026,136427000,69,UAECD
+Puerta del Sol,dentro de Bogotá,avaluo-mediano,,2026,136035250,52,UAECD
+Chapinerito,dentro de Bogotá,avaluo-mediano,,2026,135497000,16,UAECD
+Nuevo Techo,dentro de Bogotá,avaluo-mediano,,2026,134941000,14,UAECD
+La Estrellita I,dentro de Bogotá,avaluo-mediano,,2026,134770500,46,UAECD
+La Cecilia,dentro de Bogotá,avaluo-mediano,,2026,134658500,60,UAECD
+Arboleda Sur,dentro de Bogotá,avaluo-mediano,,2026,134282000,77,UAECD
+La Resurreccion I,dentro de Bogotá,avaluo-mediano,,2026,133626000,25,UAECD
+El Nevado,dentro de Bogotá,avaluo-mediano,,2026,133215000,12,UAECD
+Charala,dentro de Bogotá,avaluo-mediano,,2026,133156500,48,UAECD
+Desarrollo Brazuelos,dentro de Bogotá,avaluo-mediano,,2026,132972000,15,UAECD
+Las Guacamayas I,dentro de Bogotá,avaluo-mediano,,2026,131620250,78,UAECD
+Buenavista,dentro de Bogotá,avaluo-mediano,,2026,131563000,71,UAECD
+Bellavista Lucero Alto,dentro de Bogotá,avaluo-mediano,,2026,131069500,60,UAECD
+Moralba,dentro de Bogotá,avaluo-mediano,,2026,130714500,29,UAECD
+San Isidro Rural,dentro de Bogotá,avaluo-mediano,,2026,130701000,5,UAECD
+Maria Cristina,dentro de Bogotá,avaluo-mediano,,2026,130550500,28,UAECD
+Los Alpes,dentro de Bogotá,avaluo-mediano,,2026,130400000,49,UAECD
+Lombardia,dentro de Bogotá,avaluo-mediano,,2026,129988000,57,UAECD
+San Isidro Rural II,dentro de Bogotá,avaluo-mediano,,2026,129565750,14,UAECD
+La Reforma,dentro de Bogotá,avaluo-mediano,,2026,129506500,35,UAECD
+Comuneros,dentro de Bogotá,avaluo-mediano,,2026,129251500,48,UAECD
+Primavera II,dentro de Bogotá,avaluo-mediano,,2026,128843500,74,UAECD
+Sabana de Tibabuyes Norte,dentro de Bogotá,avaluo-mediano,,2026,128674500,29,UAECD
+El Poa,dentro de Bogotá,avaluo-mediano,,2026,127399000,58,UAECD
+El Paraiso,dentro de Bogotá,avaluo-mediano,,2026,126627000,19,UAECD
+Tunal Oriental,dentro de Bogotá,avaluo-mediano,,2026,126604500,34,UAECD
+San Martin,dentro de Bogotá,avaluo-mediano,,2026,126059000,11,UAECD
+Gran Granada,dentro de Bogotá,avaluo-mediano,,2026,125984500,18,UAECD
+San Rafael,dentro de Bogotá,avaluo-mediano,,2026,125437500,80,UAECD
+Sabana de Tibabuyes,dentro de Bogotá,avaluo-mediano,,2026,124665500,52,UAECD
+La Fiscala Norte,dentro de Bogotá,avaluo-mediano,,2026,124660000,49,UAECD
+Las Cruces,dentro de Bogotá,avaluo-mediano,,2026,124342000,45,UAECD
+El Redil,dentro de Bogotá,avaluo-mediano,,2026,124000000,10,UAECD
+La Liberia,dentro de Bogotá,avaluo-mediano,,2026,123930000,17,UAECD
+La Picota Oriental,dentro de Bogotá,avaluo-mediano,,2026,123583500,52,UAECD
+Villa de los Alpes I,dentro de Bogotá,avaluo-mediano,,2026,122912500,40,UAECD
+Bochica II,dentro de Bogotá,avaluo-mediano,,2026,122902000,15,UAECD
+San Francisco Rural,dentro de Bogotá,avaluo-mediano,,2026,122612250,26,UAECD
+Salazar Usme,dentro de Bogotá,avaluo-mediano,,2026,122499500,8,UAECD
+Jorge Uribe Botero,dentro de Bogotá,avaluo-mediano,,2026,122484250,32,UAECD
+La Fiscala,dentro de Bogotá,avaluo-mediano,,2026,122266000,23,UAECD
+Los Laches,dentro de Bogotá,avaluo-mediano,,2026,121627000,44,UAECD
+San Juan Bautista,dentro de Bogotá,avaluo-mediano,,2026,121429500,33,UAECD
+Los Arrayanes II,dentro de Bogotá,avaluo-mediano,,2026,121335000,33,UAECD
+Rincon de Santa Ines,dentro de Bogotá,avaluo-mediano,,2026,121106000,37,UAECD
+La Catedral,dentro de Bogotá,avaluo-mediano,,2026,120532000,31,UAECD
+El Nuevo Portal,dentro de Bogotá,avaluo-mediano,,2026,119828000,77,UAECD
+Campanella,dentro de Bogotá,avaluo-mediano,,2026,119477500,11,UAECD
+Santa Rita Sur Oriental,dentro de Bogotá,avaluo-mediano,,2026,118907250,60,UAECD
+El Minuto de Maria,dentro de Bogotá,avaluo-mediano,,2026,118727000,40,UAECD
+San Rafael Usme,dentro de Bogotá,avaluo-mediano,,2026,118630500,19,UAECD
+La Belleza,dentro de Bogotá,avaluo-mediano,,2026,118588750,26,UAECD
+Lourdes,dentro de Bogotá,avaluo-mediano,,2026,118215000,28,UAECD
+Girardot,dentro de Bogotá,avaluo-mediano,,2026,117991500,33,UAECD
+La Valvanera,dentro de Bogotá,avaluo-mediano,,2026,117876500,19,UAECD
+Naciones Unidas,dentro de Bogotá,avaluo-mediano,,2026,117796000,61,UAECD
+Los Olivares,dentro de Bogotá,avaluo-mediano,,2026,117404500,17,UAECD
+Granada Sur,dentro de Bogotá,avaluo-mediano,,2026,117159000,38,UAECD
+La Coruna,dentro de Bogotá,avaluo-mediano,,2026,116822000,47,UAECD
+Club de los Lagartos,dentro de Bogotá,avaluo-mediano,,2026,116647000,27,UAECD
+Brisas del Llano,dentro de Bogotá,avaluo-mediano,,2026,116607000,9,UAECD
+San Bernardino Xix,dentro de Bogotá,avaluo-mediano,,2026,116534000,15,UAECD
+Bochica,dentro de Bogotá,avaluo-mediano,,2026,116493000,25,UAECD
+Juan Xxiii,dentro de Bogotá,avaluo-mediano,,2026,116155000,17,UAECD
+Remanso Urbano,dentro de Bogotá,avaluo-mediano,,2026,116116000,12,UAECD
+Villa de los Alpes,dentro de Bogotá,avaluo-mediano,,2026,115106500,60,UAECD
+Tintala,dentro de Bogotá,avaluo-mediano,,2026,115016500,23,UAECD
+Sierra Morena,dentro de Bogotá,avaluo-mediano,,2026,114704500,63,UAECD
+Iberia,dentro de Bogotá,avaluo-mediano,,2026,113751000,24,UAECD
+Las Margaritas,dentro de Bogotá,avaluo-mediano,,2026,113701000,83,UAECD
+Sumapaz,dentro de Bogotá,avaluo-mediano,,2026,113283250,76,UAECD
+Las Brisas,dentro de Bogotá,avaluo-mediano,,2026,113157500,9,UAECD
+La Picota,dentro de Bogotá,avaluo-mediano,,2026,112992500,65,UAECD
+El Rocio,dentro de Bogotá,avaluo-mediano,,2026,112978500,80,UAECD
+Duitama,dentro de Bogotá,avaluo-mediano,,2026,112654000,5,UAECD
+Las Guacamayas II,dentro de Bogotá,avaluo-mediano,,2026,112622000,61,UAECD
+Puente Colorado,dentro de Bogotá,avaluo-mediano,,2026,112484000,16,UAECD
+Tibabuyes,dentro de Bogotá,avaluo-mediano,,2026,112305500,58,UAECD
+Monte Carlo,dentro de Bogotá,avaluo-mediano,,2026,111882000,15,UAECD
+La Aurora,dentro de Bogotá,avaluo-mediano,,2026,111865500,82,UAECD
+El Chanco I,dentro de Bogotá,avaluo-mediano,,2026,111813000,12,UAECD
+Santa Ines Sur,dentro de Bogotá,avaluo-mediano,,2026,111683000,58,UAECD
+La Marichuela,dentro de Bogotá,avaluo-mediano,,2026,111505750,80,UAECD
+Ramirez,dentro de Bogotá,avaluo-mediano,,2026,111497750,38,UAECD
+Quiba,dentro de Bogotá,avaluo-mediano,,2026,111408500,46,UAECD
+Sierra Morena,dentro de Bogotá,avaluo-mediano,,2026,110460750,58,UAECD
+La Magdalena I,dentro de Bogotá,avaluo-mediano,,2026,109982000,13,UAECD
+Las Guacamayas III,dentro de Bogotá,avaluo-mediano,,2026,109278000,65,UAECD
+Parcela el Porvenir,dentro de Bogotá,avaluo-mediano,,2026,108805500,37,UAECD
+Diana Turbay Cultivos,dentro de Bogotá,avaluo-mediano,,2026,108607500,31,UAECD
+Arborizadora Alta I,dentro de Bogotá,avaluo-mediano,,2026,108370250,38,UAECD
+Las Margaritas,dentro de Bogotá,avaluo-mediano,,2026,108312000,15,UAECD
+Sierra Morena,dentro de Bogotá,avaluo-mediano,,2026,108161500,31,UAECD
+Espino,dentro de Bogotá,avaluo-mediano,,2026,107755000,19,UAECD
+El Penon del Cortijo,dentro de Bogotá,avaluo-mediano,,2026,107143500,53,UAECD
+Arborizadora Alta,dentro de Bogotá,avaluo-mediano,,2026,106955500,35,UAECD
+Sierra Morena II,dentro de Bogotá,avaluo-mediano,,2026,106900500,27,UAECD
+Desarrollo Brazuelos I,dentro de Bogotá,avaluo-mediano,,2026,106861250,14,UAECD
+Casablanca,dentro de Bogotá,avaluo-mediano,,2026,106112000,16,UAECD
+Antonio Jose de Sucre,dentro de Bogotá,avaluo-mediano,,2026,105740000,47,UAECD
+Vitelma,dentro de Bogotá,avaluo-mediano,,2026,105460000,53,UAECD
+Las Guacamayas IV,dentro de Bogotá,avaluo-mediano,,2026,105424000,57,UAECD
+Perdomo Alto,dentro de Bogotá,avaluo-mediano,,2026,105289000,18,UAECD
+Molinos de Oriente,dentro de Bogotá,avaluo-mediano,,2026,105054500,9,UAECD
+Porvenir,dentro de Bogotá,avaluo-mediano,,2026,105021000,39,UAECD
+Compartir,dentro de Bogotá,avaluo-mediano,,2026,104283500,64,UAECD
+Cedritos del Sur,dentro de Bogotá,avaluo-mediano,,2026,104000000,49,UAECD
+Galicia,dentro de Bogotá,avaluo-mediano,,2026,103877000,22,UAECD
+Usminia,dentro de Bogotá,avaluo-mediano,,2026,103250500,76,UAECD
+Tibabuyes Universal,dentro de Bogotá,avaluo-mediano,,2026,103248500,37,UAECD
+Danubio II,dentro de Bogotá,avaluo-mediano,,2026,102904000,21,UAECD
+Puerta Al Llano de Usme,dentro de Bogotá,avaluo-mediano,,2026,102631000,61,UAECD
+Chicala,dentro de Bogotá,avaluo-mediano,,2026,102563500,16,UAECD
+La Perseverancia,dentro de Bogotá,avaluo-mediano,,2026,102474000,39,UAECD
+Marruecos,dentro de Bogotá,avaluo-mediano,,2026,102449000,70,UAECD
+Serranias I,dentro de Bogotá,avaluo-mediano,,2026,102090500,47,UAECD
+Zona Franca,dentro de Bogotá,avaluo-mediano,,2026,101473000,5,UAECD
+Centro Usme,dentro de Bogotá,avaluo-mediano,,2026,100998000,7,UAECD
+La Orquidea de Usme,dentro de Bogotá,avaluo-mediano,,2026,100807000,20,UAECD
+Osorio III,dentro de Bogotá,avaluo-mediano,,2026,100646250,10,UAECD
+La Comuna,dentro de Bogotá,avaluo-mediano,,2026,100440250,54,UAECD
+Nueva Delhi,dentro de Bogotá,avaluo-mediano,,2026,100156250,36,UAECD
+Veracruz,dentro de Bogotá,avaluo-mediano,,2026,99703500,26,UAECD
+San Bernardino II,dentro de Bogotá,avaluo-mediano,,2026,99645500,21,UAECD
+Juan Rey (la Paz),dentro de Bogotá,avaluo-mediano,,2026,99143500,44,UAECD
+La Paz,dentro de Bogotá,avaluo-mediano,,2026,98923000,81,UAECD
+Ciudadela el Recreo II,dentro de Bogotá,avaluo-mediano,,2026,98914000,35,UAECD
+El Ensueno,dentro de Bogotá,avaluo-mediano,,2026,98665000,13,UAECD
+La Pena,dentro de Bogotá,avaluo-mediano,,2026,98227000,13,UAECD
+Ciudad Londres I,dentro de Bogotá,avaluo-mediano,,2026,97969000,13,UAECD
+Ciudadela el Recreo,dentro de Bogotá,avaluo-mediano,,2026,97865500,44,UAECD
+Lucero Alto,dentro de Bogotá,avaluo-mediano,,2026,97647750,84,UAECD
+Potosi,dentro de Bogotá,avaluo-mediano,,2026,97163500,93,UAECD
+Altos del Zuque,dentro de Bogotá,avaluo-mediano,,2026,96829000,24,UAECD
+La Huerta,dentro de Bogotá,avaluo-mediano,,2026,96609500,6,UAECD
+Los Laureles,dentro de Bogotá,avaluo-mediano,,2026,96385000,14,UAECD
+La Carolina,dentro de Bogotá,avaluo-mediano,,2026,96058000,21,UAECD
+Quintas del Sur,dentro de Bogotá,avaluo-mediano,,2026,95979000,25,UAECD
+Las Manas,dentro de Bogotá,avaluo-mediano,,2026,95904000,13,UAECD
+San Bernardino Xxv Urbano,dentro de Bogotá,avaluo-mediano,,2026,95384000,8,UAECD
+Quiba Urbano,dentro de Bogotá,avaluo-mediano,,2026,95223500,18,UAECD
+San Felipe de Usme,dentro de Bogotá,avaluo-mediano,,2026,95014750,58,UAECD
+El Tuno,dentro de Bogotá,avaluo-mediano,,2026,94725250,14,UAECD
+La Vega San Bernardino,dentro de Bogotá,avaluo-mediano,,2026,94496000,6,UAECD
+El Curubo,dentro de Bogotá,avaluo-mediano,,2026,94457500,15,UAECD
+La Cabana,dentro de Bogotá,avaluo-mediano,,2026,93500500,25,UAECD
+Villa Gloria,dentro de Bogotá,avaluo-mediano,,2026,93389000,69,UAECD
+Arrayanes I,dentro de Bogotá,avaluo-mediano,,2026,93155000,11,UAECD
+Los Tres Reyes,dentro de Bogotá,avaluo-mediano,,2026,92947000,41,UAECD
+Villa Israel,dentro de Bogotá,avaluo-mediano,,2026,92742750,60,UAECD
+Juan Pablo II,dentro de Bogotá,avaluo-mediano,,2026,92606000,79,UAECD
+Altos del Poblado,dentro de Bogotá,avaluo-mediano,,2026,92444500,19,UAECD
+Arabia,dentro de Bogotá,avaluo-mediano,,2026,91961000,63,UAECD
+Chuniza,dentro de Bogotá,avaluo-mediano,,2026,91922000,82,UAECD
+San Luis Altos del Cabo Rural II,dentro de Bogotá,avaluo-mediano,,2026,91829000,23,UAECD
+Quindio,dentro de Bogotá,avaluo-mediano,,2026,91718750,20,UAECD
+La Esperanza de Usme,dentro de Bogotá,avaluo-mediano,,2026,91141000,50,UAECD
+El Mirador de la Estancia,dentro de Bogotá,avaluo-mediano,,2026,90782250,14,UAECD
+El Uval II,dentro de Bogotá,avaluo-mediano,,2026,90590000,5,UAECD
+El Tesoro,dentro de Bogotá,avaluo-mediano,,2026,90062000,43,UAECD
+Campo Verde,dentro de Bogotá,avaluo-mediano,,2026,90043000,19,UAECD
+El Mirador,dentro de Bogotá,avaluo-mediano,,2026,89876750,60,UAECD
+Centro Usme Urbano,dentro de Bogotá,avaluo-mediano,,2026,89571000,61,UAECD
+El Bosque,dentro de Bogotá,avaluo-mediano,,2026,89086000,16,UAECD
+Lagunitas Urbano,dentro de Bogotá,avaluo-mediano,,2026,88906000,71,UAECD
+Los Tres Reyes I,dentro de Bogotá,avaluo-mediano,,2026,87964500,28,UAECD
+Arborizadora Alta,dentro de Bogotá,avaluo-mediano,,2026,87851500,46,UAECD
+Juan Rey Sur,dentro de Bogotá,avaluo-mediano,,2026,87024000,70,UAECD
+La Estrellita,dentro de Bogotá,avaluo-mediano,,2026,87005000,7,UAECD
+Arborizadora Alta,dentro de Bogotá,avaluo-mediano,,2026,86704500,48,UAECD
+Paraiso Quiba,dentro de Bogotá,avaluo-mediano,,2026,86095000,75,UAECD
+El Mochuelo,dentro de Bogotá,avaluo-mediano,,2026,85857500,50,UAECD
+Bosque Izquierdo,dentro de Bogotá,avaluo-mediano,,2026,84913000,15,UAECD
+Cerros de Oriente,dentro de Bogotá,avaluo-mediano,,2026,84468000,67,UAECD
+Serranias,dentro de Bogotá,avaluo-mediano,,2026,84152000,18,UAECD
+El Corzo I,dentro de Bogotá,avaluo-mediano,,2026,83564000,16,UAECD
+Yomasa,dentro de Bogotá,avaluo-mediano,,2026,83278000,32,UAECD
+Ingemar Oriental I,dentro de Bogotá,avaluo-mediano,,2026,83129750,8,UAECD
+Bolonia,dentro de Bogotá,avaluo-mediano,,2026,81974000,45,UAECD
+Tocaimita Oriental I,dentro de Bogotá,avaluo-mediano,,2026,81435000,13,UAECD
+Cordillera del Sur,dentro de Bogotá,avaluo-mediano,,2026,80854500,38,UAECD
+El Nuevo Portal II,dentro de Bogotá,avaluo-mediano,,2026,80085250,32,UAECD
+Villa del Cerro,dentro de Bogotá,avaluo-mediano,,2026,79275250,32,UAECD
+Brisas del Volador,dentro de Bogotá,avaluo-mediano,,2026,78730000,17,UAECD
+Villas el Diamante,dentro de Bogotá,avaluo-mediano,,2026,78623750,44,UAECD
+Caracoli,dentro de Bogotá,avaluo-mediano,,2026,78135750,84,UAECD
+La Esperanza Sur,dentro de Bogotá,avaluo-mediano,,2026,76378000,56,UAECD
+El Mochuelo Urbano,dentro de Bogotá,avaluo-mediano,,2026,76148500,15,UAECD
+El Portal del Divino,dentro de Bogotá,avaluo-mediano,,2026,75729500,36,UAECD
+Santo Domingo,dentro de Bogotá,avaluo-mediano,,2026,75587500,50,UAECD
+San Bernardino Xviii,dentro de Bogotá,avaluo-mediano,,2026,75301000,13,UAECD
+Las Violetas,dentro de Bogotá,avaluo-mediano,,2026,75047000,9,UAECD
+Tocaimita Oriental,dentro de Bogotá,avaluo-mediano,,2026,74727000,7,UAECD
+Villa Anita,dentro de Bogotá,avaluo-mediano,,2026,74100250,30,UAECD
+Aguas Claras I,dentro de Bogotá,avaluo-mediano,,2026,73660250,44,UAECD
+Santa Barbara Central,dentro de Bogotá,avaluo-mediano,,2026,73248000,68,UAECD
+Villabel,dentro de Bogotá,avaluo-mediano,,2026,71874250,6,UAECD
+El Remanso,dentro de Bogotá,avaluo-mediano,,2026,71755500,8,UAECD
+Los Alpes Sur,dentro de Bogotá,avaluo-mediano,,2026,70841000,50,UAECD
+Bosa 37,dentro de Bogotá,avaluo-mediano,,2026,69845500,6,UAECD
+Bella Flor,dentro de Bogotá,avaluo-mediano,,2026,69419000,61,UAECD
+El Bosque Central I,dentro de Bogotá,avaluo-mediano,,2026,67024750,14,UAECD
+Las Acacias,dentro de Bogotá,avaluo-mediano,,2026,64908000,15,UAECD
+Santa Viviana,dentro de Bogotá,avaluo-mediano,,2026,64653500,46,UAECD
+Espino I,dentro de Bogotá,avaluo-mediano,,2026,64370750,18,UAECD
+Brazuelos Occidental,dentro de Bogotá,avaluo-mediano,,2026,63863000,6,UAECD
+Dona Liliana,dentro de Bogotá,avaluo-mediano,,2026,63826000,37,UAECD
+Alaska,dentro de Bogotá,avaluo-mediano,,2026,62519000,15,UAECD
+Tihuaque,dentro de Bogotá,avaluo-mediano,,2026,61058750,32,UAECD
+Colmena I los Pinares,dentro de Bogotá,avaluo-mediano,,2026,60807000,38,UAECD
+Santa Helena,dentro de Bogotá,avaluo-mediano,,2026,59175250,12,UAECD
+El Refugio I,dentro de Bogotá,avaluo-mediano,,2026,59003000,31,UAECD
+Las Gaviotas,dentro de Bogotá,avaluo-mediano,,2026,57782000,17,UAECD
+Bolonia I,dentro de Bogotá,avaluo-mediano,,2026,57329000,7,UAECD
+Juan Jose Rondon I,dentro de Bogotá,avaluo-mediano,,2026,56941000,41,UAECD
+La Torre,dentro de Bogotá,avaluo-mediano,,2026,56193000,30,UAECD
+San Pedro Sur,dentro de Bogotá,avaluo-mediano,,2026,55456500,21,UAECD
+Arrayanes V,dentro de Bogotá,avaluo-mediano,,2026,55157000,53,UAECD
+Los Laureles Sur Oriental I,dentro de Bogotá,avaluo-mediano,,2026,51810000,14,UAECD
+Los Soches,dentro de Bogotá,avaluo-mediano,,2026,49621500,46,UAECD
+Villa Diana,dentro de Bogotá,avaluo-mediano,,2026,49620750,60,UAECD
+Emaus,dentro de Bogotá,avaluo-mediano,,2026,49368000,13,UAECD
+Ginebra,dentro de Bogotá,avaluo-mediano,,2026,47024000,12,UAECD
+La Esperanza,dentro de Bogotá,avaluo-mediano,,2026,46909000,13,UAECD
+Bella Flor Sur,dentro de Bogotá,avaluo-mediano,,2026,41997000,30,UAECD
+Mazuren,dentro de Bogotá,avaluo-mediano,,2026,41901500,17,UAECD
+Altos del Zipa,dentro de Bogotá,avaluo-mediano,,2026,38468000,17,UAECD
+La Perseverancia I,dentro de Bogotá,avaluo-mediano,,2025,34306000,5,UAECD
+El Bosque Sur Oriental Rural III,dentro de Bogotá,avaluo-mediano,,2026,33795000,13,UAECD
+La Esperanza Sur I,dentro de Bogotá,avaluo-mediano,,2026,30967000,9,UAECD
+El Pedregal,dentro de Bogotá,avaluo-mediano,,2024,30159000,7,UAECD
+El Dorado Industrial,dentro de Bogotá,avaluo-mediano,,2026,25194000,12,UAECD
+El Triangulo,dentro de Bogotá,avaluo-mediano,,2025,17830500,5,UAECD

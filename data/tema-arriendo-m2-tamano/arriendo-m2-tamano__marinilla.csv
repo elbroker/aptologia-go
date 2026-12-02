@@ -1,0 +1,7 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/marinilla,ciudad,marinilla,Marinilla,,0.1250,29630,390,40 a 60 m²:30000:133|60 a 80 m²:29769:152|80 a 120 m²:28283:47|Más de 120 m²:26667:47
+arriendo-m2-tamano/marinilla/apartamentos,ciudad,marinilla,Marinilla,apartamentos,0.0607,29630,330,40 a 60 m²:30000:128|60 a 80 m²:29769:152|80 a 120 m²:28283:45
+arriendo-m2-tamano/marinilla/3-habitaciones,ciudad,marinilla,Marinilla,3-habitaciones,0.0733,29091,135,40 a 60 m²:30357:45|60 a 80 m²:28333:50|80 a 120 m²:28283:40
+arriendo-m2-tamano/marinilla/estrato-3,ciudad,marinilla,Marinilla,estrato-3,0.0941,29231,136,40 a 60 m²:30000:57|60 a 80 m²:26984:34|Más de 120 m²:27419:26
+arriendo-m2-tamano/marinilla/estrato-4,ciudad,marinilla,Marinilla,estrato-4,0.0787,30000,153,40 a 60 m²:30508:47|60 a 80 m²:31081:73|80 a 120 m²:28283:28
+arriendo-m2-tamano/marinilla/la-industrial,barrio,marinilla/la-industrial,La Industrial,,0.1088,29688,81,40 a 60 m²:30909:19|60 a 80 m²:30769:30|Más de 120 m²:27876:20

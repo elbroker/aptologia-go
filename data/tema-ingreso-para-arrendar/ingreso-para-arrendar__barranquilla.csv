@@ -1,0 +1,77 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/barranquilla,ciudad,barranquilla,Barranquilla,,10166667,5.81,3050000,11454
+ingreso-para-arrendar/barranquilla/apartamentos,ciudad,barranquilla,Barranquilla,apartamentos,9666667,5.52,2900000,8908
+ingreso-para-arrendar/barranquilla/apartaestudios,ciudad,barranquilla,Barranquilla,apartaestudios,7000000,4.00,2100000,769
+ingreso-para-arrendar/barranquilla/casas,ciudad,barranquilla,Barranquilla,casas,26666667,15.23,8000000,1777
+ingreso-para-arrendar/barranquilla/1-habitacion,ciudad,barranquilla,Barranquilla,1-habitacion,7666667,4.38,2300000,941
+ingreso-para-arrendar/barranquilla/2-habitaciones,ciudad,barranquilla,Barranquilla,2-habitaciones,7666667,4.38,2300000,3341
+ingreso-para-arrendar/barranquilla/3-habitaciones,ciudad,barranquilla,Barranquilla,3-habitaciones,11666667,6.66,3500000,4345
+ingreso-para-arrendar/barranquilla/estrato-2,ciudad,barranquilla,Barranquilla,estrato-2,3666667,2.09,1100000,134
+ingreso-para-arrendar/barranquilla/estrato-3,ciudad,barranquilla,Barranquilla,estrato-3,5333333,3.05,1600000,1254
+ingreso-para-arrendar/barranquilla/estrato-4,ciudad,barranquilla,Barranquilla,estrato-4,9333333,5.33,2800000,2588
+ingreso-para-arrendar/barranquilla/estrato-5,ciudad,barranquilla,Barranquilla,estrato-5,11666667,6.66,3500000,2636
+ingreso-para-arrendar/barranquilla/estrato-6,ciudad,barranquilla,Barranquilla,estrato-6,17000000,9.71,5100000,1947
+ingreso-para-arrendar/barranquilla/el-prado,barrio,barranquilla/el-prado,El Prado,,23333333,13.33,7000000,363
+ingreso-para-arrendar/barranquilla/la-castellana,barrio,barranquilla/la-castellana,La Castellana,,19333333,11.04,5800000,71
+ingreso-para-arrendar/barranquilla/buenavista,barrio,barranquilla/buenavista,Buenavista,,18333333,10.47,5500000,120
+ingreso-para-arrendar/barranquilla/cr-la-castellana,barrio,barranquilla/cr-la-castellana,Cr.la Castellana,,18333333,10.47,5500000,59
+ingreso-para-arrendar/barranquilla/bellavista,barrio,barranquilla/bellavista,Bellavista,,16500000,9.42,4950000,72
+ingreso-para-arrendar/barranquilla/ub-altos-de-parque,barrio,barranquilla/ub-altos-de-parque,Ub. Altos de Parque,,15166667,8.66,4550000,54
+ingreso-para-arrendar/barranquilla/las-tres-avemarias,barrio,barranquilla/las-tres-avemarias,Las Tres Avemarias,,15000000,8.57,4500000,93
+ingreso-para-arrendar/barranquilla/altos-del-parque,barrio,barranquilla/altos-del-parque,Altos del Parque,,14666667,8.38,4400000,27
+ingreso-para-arrendar/barranquilla/portal-de-genoves,barrio,barranquilla/portal-de-genoves,Portal de Genovés,,14308333,8.17,4292500,34
+ingreso-para-arrendar/barranquilla/altos-de-riomar,barrio,barranquilla/altos-de-riomar,Altos de Riomar,,14000000,8.00,4200000,698
+ingreso-para-arrendar/barranquilla/san-salvador,barrio,barranquilla/san-salvador,San Salvador,,14000000,8.00,4200000,198
+ingreso-para-arrendar/barranquilla/porvenir,barrio,barranquilla/porvenir,Porvenir,,14000000,8.00,4200000,27
+ingreso-para-arrendar/barranquilla/riomar,barrio,barranquilla/riomar,Riomar,,13995000,7.99,4198500,482
+ingreso-para-arrendar/barranquilla/el-golf,barrio,barranquilla/el-golf,El Golf,,13333333,7.62,4000000,189
+ingreso-para-arrendar/barranquilla/el-oasis,barrio,barranquilla/el-oasis,El Oasis,,13333333,7.62,4000000,56
+ingreso-para-arrendar/barranquilla/altos-del-prado,barrio,barranquilla/altos-del-prado,Altos del Prado,,13333333,7.62,4000000,379
+ingreso-para-arrendar/barranquilla/via-40,barrio,barranquilla/via-40,Via 40,,13283667,7.59,3985100,29
+ingreso-para-arrendar/barranquilla/alto-prado,barrio,barranquilla/alto-prado,Alto Prado,,13000000,7.42,3900000,633
+ingreso-para-arrendar/barranquilla/villa-campestre,barrio,barranquilla/villa-campestre,Villa Campestre,,12666667,7.23,3800000,250
+ingreso-para-arrendar/barranquilla/altos-del-limon,barrio,barranquilla/altos-del-limon,Altos del Limon,,12333333,7.04,3700000,146
+ingreso-para-arrendar/barranquilla/lago-alto,barrio,barranquilla/lago-alto,Lago Alto,,12333333,7.04,3700000,39
+ingreso-para-arrendar/barranquilla/villa-santos,barrio,barranquilla/villa-santos,Villa Santos,,12000000,6.85,3600000,755
+ingreso-para-arrendar/barranquilla/villa-country,barrio,barranquilla/villa-country,Villa Country,,12000000,6.85,3600000,224
+ingreso-para-arrendar/barranquilla/rio-alto,barrio,barranquilla/rio-alto,Rio Alto,,11666667,6.66,3500000,157
+ingreso-para-arrendar/barranquilla/el-tabor,barrio,barranquilla/el-tabor,El Tabor,,11333333,6.47,3400000,203
+ingreso-para-arrendar/barranquilla/la-campina,barrio,barranquilla/la-campina,La Campiña,,11333333,6.47,3400000,141
+ingreso-para-arrendar/barranquilla/el-poblado,barrio,barranquilla/el-poblado,El Poblado,,11000000,6.28,3300000,136
+ingreso-para-arrendar/barranquilla/santa-monica,barrio,barranquilla/santa-monica,Santa Monica,,10833333,6.19,3250000,65
+ingreso-para-arrendar/barranquilla/altamira,barrio,barranquilla/altamira,Altamira,,10000000,5.71,3000000,111
+ingreso-para-arrendar/barranquilla/los-nogales,barrio,barranquilla/los-nogales,Los Nogales,,10000000,5.71,3000000,29
+ingreso-para-arrendar/barranquilla/el-limoncito,barrio,barranquilla/el-limoncito,El Limoncito,,10000000,5.71,3000000,37
+ingreso-para-arrendar/barranquilla/andalucia,barrio,barranquilla/andalucia,Andalucia,,9666667,5.52,2900000,138
+ingreso-para-arrendar/barranquilla/betania,barrio,barranquilla/betania,Betania,,9533333,5.44,2860000,30
+ingreso-para-arrendar/barranquilla/villa-del-este,barrio,barranquilla/villa-del-este,Villa del Este,,9333333,5.33,2800000,43
+ingreso-para-arrendar/barranquilla/rosario,barrio,barranquilla/rosario,Rosario,,9000000,5.14,2700000,38
+ingreso-para-arrendar/barranquilla/granadillo,barrio,barranquilla/granadillo,Granadillo,,8967353,5.12,2690206,170
+ingreso-para-arrendar/barranquilla/villa-carolina,barrio,barranquilla/villa-carolina,Villa Carolina,,8666667,4.95,2600000,257
+ingreso-para-arrendar/barranquilla/san-vicente,barrio,barranquilla/san-vicente,San Vicente,,8666667,4.95,2600000,312
+ingreso-para-arrendar/barranquilla/nuevo-horizonte,barrio,barranquilla/nuevo-horizonte,Nuevo Horizonte,,8583333,4.90,2575000,108
+ingreso-para-arrendar/barranquilla/el-porvenir,barrio,barranquilla/el-porvenir,El Porvenir,,8420000,4.81,2526000,230
+ingreso-para-arrendar/barranquilla/los-alpes,barrio,barranquilla/los-alpes,Los Alpes,,8333333,4.76,2500000,142
+ingreso-para-arrendar/barranquilla/ciudad-jardin,barrio,barranquilla/ciudad-jardin,Ciudad Jardin,,8333333,4.76,2500000,406
+ingreso-para-arrendar/barranquilla/sin-datos,barrio,barranquilla/sin-datos,Sin Datos,,8333333,4.76,2500000,258
+ingreso-para-arrendar/barranquilla/paraiso,barrio,barranquilla/paraiso,Paraiso,,8333333,4.76,2500000,251
+ingreso-para-arrendar/barranquilla/conjunto-residencial-villa-campestre,barrio,barranquilla/conjunto-residencial-villa-campestre,Conjunto Residencial Villa Campestre,,8333333,4.76,2500000,60
+ingreso-para-arrendar/barranquilla/boston,barrio,barranquilla/boston,Boston,,7666667,4.38,2300000,146
+ingreso-para-arrendar/barranquilla/miramar,barrio,barranquilla/miramar,Miramar,,7445442,4.25,2233633,280
+ingreso-para-arrendar/barranquilla/la-cumbre,barrio,barranquilla/la-cumbre,La Cumbre,,7333333,4.19,2200000,119
+ingreso-para-arrendar/barranquilla/localidad-norte-centro-historico,barrio,barranquilla/localidad-norte-centro-historico,Localidad Norte Centro Histórico,,6666667,3.81,2000000,231
+ingreso-para-arrendar/barranquilla/cevillar,barrio,barranquilla/cevillar,Cevillar,,6666667,3.81,2000000,46
+ingreso-para-arrendar/barranquilla/la-concepcion,barrio,barranquilla/la-concepcion,La Concepcion,,6465667,3.69,1939700,133
+ingreso-para-arrendar/barranquilla/barranquillita,barrio,barranquilla/barranquillita,Barranquillita,,6416667,3.66,1925000,28
+ingreso-para-arrendar/barranquilla/las-delicias,barrio,barranquilla/las-delicias,Las Delicias,,6000000,3.43,1800000,49
+ingreso-para-arrendar/barranquilla/ciudad-mallorquin,barrio,barranquilla/ciudad-mallorquin,Ciudad Mallorquin,,5666667,3.24,1700000,222
+ingreso-para-arrendar/barranquilla/delicias,barrio,barranquilla/delicias,Delicias,,5666667,3.24,1700000,24
+ingreso-para-arrendar/barranquilla/san-felipe,barrio,barranquilla/san-felipe,San Felipe,,5626667,3.21,1688000,32
+ingreso-para-arrendar/barranquilla/los-andes,barrio,barranquilla/los-andes,Los Andes,,5533333,3.16,1660000,31
+ingreso-para-arrendar/barranquilla/el-silencio,barrio,barranquilla/el-silencio,El Silencio,,5436667,3.11,1631000,33
+ingreso-para-arrendar/barranquilla/el-recreo,barrio,barranquilla/el-recreo,El Recreo,,5416667,3.09,1625000,108
+ingreso-para-arrendar/barranquilla/alameda-del-rio,barrio,barranquilla/alameda-del-rio,Alameda del Rio,,4852503,2.77,1455751,382
+ingreso-para-arrendar/barranquilla/los-angeles,barrio,barranquilla/los-angeles,Los Angeles,,4833333,2.76,1450000,27
+ingreso-para-arrendar/barranquilla/san-isidro,barrio,barranquilla/san-isidro,San Isidro,,4500000,2.57,1350000,44
+ingreso-para-arrendar/barranquilla/chiquinquira,barrio,barranquilla/chiquinquira,Chiquinquira,,4000000,2.28,1200000,26
+ingreso-para-arrendar/barranquilla/abajo,barrio,barranquilla/abajo,Abajo,,2833333,1.62,850000,50

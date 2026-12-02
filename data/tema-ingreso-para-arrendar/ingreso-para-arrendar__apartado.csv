@@ -1,0 +1,6 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/apartado,ciudad,apartado,Apartadó,,5000000,2.86,1500000,184
+ingreso-para-arrendar/apartado/apartamentos,ciudad,apartado,Apartadó,apartamentos,4333333,2.47,1300000,135
+ingreso-para-arrendar/apartado/casas,ciudad,apartado,Apartadó,casas,11000000,6.28,3300000,41
+ingreso-para-arrendar/apartado/2-habitaciones,ciudad,apartado,Apartadó,2-habitaciones,3500000,2.00,1050000,55
+ingreso-para-arrendar/apartado/3-habitaciones,ciudad,apartado,Apartadó,3-habitaciones,6000000,3.43,1800000,48

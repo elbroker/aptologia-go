@@ -1,0 +1,46 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/pereira,ciudad,pereira,Pereira,,11333333,6.47,3400000,6512
+ingreso-para-arrendar/pereira/apartamentos,ciudad,pereira,Pereira,apartamentos,9666667,5.52,2900000,4097
+ingreso-para-arrendar/pereira/apartaestudios,ciudad,pereira,Pereira,apartaestudios,7000000,4.00,2100000,385
+ingreso-para-arrendar/pereira/casas,ciudad,pereira,Pereira,casas,20000000,11.42,6000000,2030
+ingreso-para-arrendar/pereira/1-habitacion,ciudad,pereira,Pereira,1-habitacion,7000000,4.00,2100000,308
+ingreso-para-arrendar/pereira/2-habitaciones,ciudad,pereira,Pereira,2-habitaciones,9000000,5.14,2700000,1316
+ingreso-para-arrendar/pereira/3-habitaciones,ciudad,pereira,Pereira,3-habitaciones,10666667,6.09,3200000,2271
+ingreso-para-arrendar/pereira/estrato-3,ciudad,pereira,Pereira,estrato-3,6966667,3.98,2090000,123
+ingreso-para-arrendar/pereira/estrato-4,ciudad,pereira,Pereira,estrato-4,6666667,3.81,2000000,595
+ingreso-para-arrendar/pereira/estrato-5,ciudad,pereira,Pereira,estrato-5,10000000,5.71,3000000,1401
+ingreso-para-arrendar/pereira/estrato-6,ciudad,pereira,Pereira,estrato-6,13525000,7.72,4057500,2358
+ingreso-para-arrendar/pereira/el-tigre,barrio,pereira/el-tigre,El Tigre,,27233333,15.55,8170000,25
+ingreso-para-arrendar/pereira/combia,barrio,pereira/combia,Combia,,26775000,15.29,8032500,52
+ingreso-para-arrendar/pereira/morelia,barrio,pereira/morelia,Morelia,,23333333,13.33,7000000,26
+ingreso-para-arrendar/pereira/pueblito-cafetero,barrio,pereira/pueblito-cafetero,Pueblito Cafetero,,19333333,11.04,5800000,113
+ingreso-para-arrendar/pereira/cerritos,barrio,pereira/cerritos,Cerritos,,16333333,9.33,4900000,1133
+ingreso-para-arrendar/pereira/pinares-alto,barrio,pereira/pinares-alto,Pinares Alto,,14933333,8.53,4480000,159
+ingreso-para-arrendar/pereira/avenida-30-de-agosto,barrio,pereira/avenida-30-de-agosto,Avenida 30 de Agosto,,14833333,8.47,4450000,29
+ingreso-para-arrendar/pereira/pinares,barrio,pereira/pinares,Pinares,,12333333,7.04,3700000,698
+ingreso-para-arrendar/pereira/pinares-de-san-martin,barrio,pereira/pinares-de-san-martin,Pinares de San Martin,,12000000,6.85,3600000,222
+ingreso-para-arrendar/pereira/maraya,barrio,pereira/maraya,Maraya,,11866667,6.78,3560000,154
+ingreso-para-arrendar/pereira/alpes,barrio,pereira/alpes,Alpes,,11750000,6.71,3525000,24
+ingreso-para-arrendar/pereira/los-angeles,barrio,pereira/los-angeles,Los Angeles,,11666667,6.66,3500000,56
+ingreso-para-arrendar/pereira/unicentro,barrio,pereira/unicentro,Unicentro,,11483333,6.56,3445000,42
+ingreso-para-arrendar/pereira/circunvalar,barrio,pereira/circunvalar,Circunvalar,,11216667,6.41,3365000,66
+ingreso-para-arrendar/pereira/alamos,barrio,pereira/alamos,Alamos,,11000000,6.28,3300000,345
+ingreso-para-arrendar/pereira/los-alpes,barrio,pereira/los-alpes,Los Alpes,,10750000,6.14,3225000,250
+ingreso-para-arrendar/pereira/los-alamos,barrio,pereira/los-alamos,Los Alamos,,10500000,6.00,3150000,547
+ingreso-para-arrendar/pereira/belmonte,barrio,pereira/belmonte,Belmonte,,10500000,6.00,3150000,101
+ingreso-para-arrendar/pereira/el-jardin,barrio,pereira/el-jardin,El Jardin,,10438333,5.96,3131500,38
+ingreso-para-arrendar/pereira/homcenter,barrio,pereira/homcenter,Homcenter,,10333333,5.90,3100000,25
+ingreso-para-arrendar/pereira/sin-datos,barrio,pereira/sin-datos,Sin Datos,,9666667,5.52,2900000,52
+ingreso-para-arrendar/pereira/el-dorado,barrio,pereira/el-dorado,El Dorado,,9666667,5.52,2900000,25
+ingreso-para-arrendar/pereira/centro,barrio,pereira/centro,Centro,,9500000,5.43,2850000,551
+ingreso-para-arrendar/pereira/jardin-ii,barrio,pereira/jardin-ii,Jardín Ii,,9500000,5.43,2850000,63
+ingreso-para-arrendar/pereira/jardin-de-velez-y-velez,barrio,pereira/jardin-de-velez-y-velez,Jardin de Velez y Velez,,9500000,5.43,2850000,85
+ingreso-para-arrendar/pereira/san-jose-sur,barrio,pereira/san-jose-sur,San Jose Sur,,8833333,5.05,2650000,26
+ingreso-para-arrendar/pereira/galicia,barrio,pereira/galicia,Galicia,,8200000,4.68,2460000,239
+ingreso-para-arrendar/pereira/la-villa,barrio,pereira/la-villa,La Villa,,7833333,4.47,2350000,47
+ingreso-para-arrendar/pereira/cuba-cuba,barrio,pereira/cuba-cuba,Cuba Cuba,,7000000,4.00,2100000,87
+ingreso-para-arrendar/pereira/ciudad-jardin,barrio,pereira/ciudad-jardin,Ciudad Jardin,,6666667,3.81,2000000,33
+ingreso-para-arrendar/pereira/los-corales,barrio,pereira/los-corales,Los Corales,,6566667,3.75,1970000,50
+ingreso-para-arrendar/pereira/br-san-fernando,barrio,pereira/br-san-fernando,Br San Fernando,,6500000,3.71,1950000,27
+ingreso-para-arrendar/pereira/condina,barrio,pereira/condina,Condina,,6283333,3.59,1885000,140
+ingreso-para-arrendar/pereira/providencia,barrio,pereira/providencia,Providencia,,5833333,3.33,1750000,26

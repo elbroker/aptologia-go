@@ -1,0 +1,3 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-parqueadero/la-estrella,ciudad,la-estrella,La Estrella,,0.0566,0.9244,2600000,1800000,820,758,62
+prima-parqueadero/la-estrella/apartamentos,ciudad,la-estrella,La Estrella,apartamentos,0.0566,0.9271,2600000,1700000,768,712,56

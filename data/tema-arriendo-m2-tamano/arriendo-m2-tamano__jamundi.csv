@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/jamundi,ciudad,jamundi,Jamundí,,0.1874,18750,527,40 a 60 m²:20690:165|60 a 80 m²:18333:243|80 a 120 m²:18204:58|Más de 120 m²:17424:58
+arriendo-m2-tamano/jamundi/apartamentos,ciudad,jamundi,Jamundí,apartamentos,-0.0523,19643,388,40 a 60 m²:21154:152|60 a 80 m²:18769:205|80 a 120 m²:22321:25
+arriendo-m2-tamano/jamundi/casas,ciudad,jamundi,Jamundí,casas,-0.3978,13750,133,60 a 80 m²:10000:37|80 a 120 m²:13455:33|Más de 120 m²:16605:54
+arriendo-m2-tamano/jamundi/sin-datos,barrio,jamundi/sin-datos,Sin Datos,,-0.1526,16667,137,40 a 60 m²:14000:45|60 a 80 m²:17692:63|80 a 120 m²:17807:12|Más de 120 m²:16522:17

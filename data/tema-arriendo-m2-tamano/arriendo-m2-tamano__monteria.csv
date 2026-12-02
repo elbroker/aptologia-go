@@ -1,0 +1,4 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/monteria,ciudad,monteria,Montería,,0.8707,18980,260,40 a 60 m²:28000:31|60 a 80 m²:23380:32|80 a 120 m²:22831:60|Más de 120 m²:14968:136
+arriendo-m2-tamano/monteria/apartamentos,ciudad,monteria,Montería,apartamentos,0.2319,22667,119,60 a 80 m²:23690:30|80 a 120 m²:23596:43|Más de 120 m²:19231:29
+arriendo-m2-tamano/monteria/la-castellana,barrio,monteria/la-castellana,La Castellana,,0.5242,24107,77,60 a 80 m²:25833:12|80 a 120 m²:27011:27|Más de 120 m²:16949:27

@@ -1,0 +1,7 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-amoblado/manizales,ciudad,manizales,Manizales,,0.3953,0.0947,2400000,1700000,1541,146,1395
+prima-amoblado/manizales/apartamentos,ciudad,manizales,Manizales,apartamentos,0.4543,0.0890,2600000,1600000,865,77,788
+prima-amoblado/manizales/apartaestudios,ciudad,manizales,Manizales,apartaestudios,0.2414,0.1579,1685000,1100000,304,48,256
+prima-amoblado/manizales/2-habitaciones,ciudad,manizales,Manizales,2-habitaciones,0.5500,0.0856,2800000,1400000,374,32,342
+prima-amoblado/manizales/3-habitaciones,ciudad,manizales,Manizales,3-habitaciones,0.3953,0.0936,3000000,2000000,342,32,310
+prima-amoblado/manizales/estrato-6,ciudad,manizales,Manizales,estrato-6,0.3000,0.1380,2400000,4000000,297,41,256

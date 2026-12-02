@@ -1,0 +1,116 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/medellin,ciudad,medellin,Medellín,,0.0603,0.5891,5000000,4200000,57765,34027,23738
+prima-balcon/medellin/apartamentos,ciudad,medellin,Medellín,apartamentos,0.0602,0.6243,5000000,4200000,46709,29161,17548
+prima-balcon/medellin/apartaestudios,ciudad,medellin,Medellín,apartaestudios,0.0750,0.3907,3600000,1900000,4221,1649,2572
+prima-balcon/medellin/casas,ciudad,medellin,Medellín,casas,0.0345,0.4707,9500000,7500000,6835,3217,3618
+prima-balcon/medellin/1-habitacion,ciudad,medellin,Medellín,1-habitacion,0.0000,0.4572,4100000,3550000,4545,2078,2467
+prima-balcon/medellin/2-habitaciones,ciudad,medellin,Medellín,2-habitaciones,0.0840,0.5964,4600000,3500000,15175,9051,6124
+prima-balcon/medellin/3-habitaciones,ciudad,medellin,Medellín,3-habitaciones,0.0333,0.6762,5350000,4800000,23924,16177,7747
+prima-balcon/medellin/estrato-2,ciudad,medellin,Medellín,estrato-2,-0.0667,0.3739,1700000,1350000,436,163,273
+prima-balcon/medellin/estrato-3,ciudad,medellin,Medellín,estrato-3,0.0690,0.4078,2300000,1800000,3950,1611,2339
+prima-balcon/medellin/estrato-4,ciudad,medellin,Medellín,estrato-4,0.1012,0.5680,3400000,2650000,7652,4346,3306
+prima-balcon/medellin/estrato-5,ciudad,medellin,Medellín,estrato-5,0.0667,0.6940,4500000,4000000,13445,9331,4114
+prima-balcon/medellin/estrato-6,ciudad,medellin,Medellín,estrato-6,0.0000,0.7638,6500000,6300000,22407,17115,5292
+prima-balcon/medellin/la-candelaria,barrio,medellin/la-candelaria,La Candelaria,,0.6923,0.4293,4000000,1850000,184,79,105
+prima-balcon/medellin/calasanz-parte-alta,barrio,medellin/calasanz-parte-alta,Calasanz Parte Alta,,0.6136,0.8050,4200000,2600000,318,256,62
+prima-balcon/medellin/laureles-medellin,barrio,medellin/laureles-medellin,Laureles Medellin,,0.4000,0.2593,5500000,4500000,81,21,60
+prima-balcon/medellin/provenza,barrio,medellin/provenza,Provenza,,0.3934,0.5085,8500000,6100000,234,119,115
+prima-balcon/medellin/los-parra,barrio,medellin/los-parra,Los Parra,,0.3462,0.8108,7200000,4500000,185,150,35
+prima-balcon/medellin/robledo,barrio,medellin/robledo,Robledo,,0.3333,0.6159,1800000,1650000,440,271,169
+prima-balcon/medellin/la-pilarica,barrio,medellin/la-pilarica,La Pilarica,,0.2558,0.4273,3200000,2200000,110,47,63
+prima-balcon/medellin/la-tomatera,barrio,medellin/la-tomatera,La Tomatera,,0.2375,0.7500,9000000,5450000,76,57,19
+prima-balcon/medellin/santa-teresita,barrio,medellin/santa-teresita,Santa Teresita,,0.2308,0.5357,3900000,3500000,112,60,52
+prima-balcon/medellin/las-lomas,barrio,medellin/las-lomas,Las Lomas,,0.2248,0.5519,6500000,5500000,491,271,220
+prima-balcon/medellin/el-campestre,barrio,medellin/el-campestre,El Campestre,,0.2168,0.6635,8000000,7200000,211,140,71
+prima-balcon/medellin/via-las-palmas,barrio,medellin/via-las-palmas,Vía las Palmas,,0.2143,0.8524,5500000,4200000,359,306,53
+prima-balcon/medellin/barrio-cristobal,barrio,medellin/barrio-cristobal,Barrio Cristobal,,0.2105,0.1028,1950000,1900000,253,26,227
+prima-balcon/medellin/belen-la-gloria,barrio,medellin/belen-la-gloria,Belen la Gloria,,0.2045,0.3562,2700000,2200000,73,26,47
+prima-balcon/medellin/san-joaquin,barrio,medellin/san-joaquin,San Joaquín,,0.2030,0.4732,3350000,2800000,336,159,177
+prima-balcon/medellin/belen-rosales,barrio,medellin/belen-rosales,Belen Rosales,,0.2000,0.3984,3700000,2900000,123,49,74
+prima-balcon/medellin/la-frontera,barrio,medellin/la-frontera,La Frontera,,0.2000,0.7034,5150000,4500000,145,102,43
+prima-balcon/medellin/bombona-no-1,barrio,medellin/bombona-no-1,Bombona No.1,,0.1875,0.4667,2200000,1775000,60,28,32
+prima-balcon/medellin/altos-del-poblado,barrio,medellin/altos-del-poblado,Altos del Poblado,,0.1863,0.7260,6125000,5150000,1011,734,277
+prima-balcon/medellin/la-palma,barrio,medellin/la-palma,La Palma,,0.1786,0.4174,3500000,2650000,218,91,127
+prima-balcon/medellin/milla-de-oro,barrio,medellin/milla-de-oro,Milla de Oro,,0.1633,0.7056,6600000,6373544,231,163,68
+prima-balcon/medellin/el-castillo,barrio,medellin/el-castillo,El Castillo,,0.1500,0.7664,6000000,5725000,214,164,50
+prima-balcon/medellin/santa-maria-de-los-angeles,barrio,medellin/santa-maria-de-los-angeles,Santa María de los Ángeles,,0.1455,0.6280,5600000,5000000,1387,871,516
+prima-balcon/medellin/belen,barrio,medellin/belen,Belén,,0.1452,0.5642,3605000,2700000,787,444,343
+prima-balcon/medellin/cabecera-san-antonio-de-prado,barrio,medellin/cabecera-san-antonio-de-prado,Cabecera San Antonio de Prado,,0.1429,0.2323,1700000,1400000,99,23,76
+prima-balcon/medellin/la-aguacatala,barrio,medellin/la-aguacatala,La Aguacatala,,0.1400,0.7734,4500000,4800000,384,297,87
+prima-balcon/medellin/el-estadio,barrio,medellin/el-estadio,El Estadio,,0.1393,0.4328,3900000,2750000,67,29,38
+prima-balcon/medellin/lorena,barrio,medellin/lorena,Lorena,,0.1375,0.5313,4650000,3300000,367,195,172
+prima-balcon/medellin/san-antonio-de-prado,barrio,medellin/san-antonio-de-prado,San Antonio de Prado,,0.1333,0.2892,1700000,1400000,83,24,59
+prima-balcon/medellin/floresta,barrio,medellin/floresta,Floresta,,0.1270,0.2121,2900000,3000000,99,21,78
+prima-balcon/medellin/el-tesoro,barrio,medellin/el-tesoro,El Tesoro,,0.1250,0.6791,8500000,7200000,2041,1386,655
+prima-balcon/medellin/la-floresta,barrio,medellin/la-floresta,La Floresta,,0.1250,0.4217,2900000,3000000,249,105,144
+prima-balcon/medellin/laureles,barrio,medellin/laureles,Laureles,,0.1190,0.5683,4700000,4000000,3102,1763,1339
+prima-balcon/medellin/loma-del-indio,barrio,medellin/loma-del-indio,Loma del Indio,,0.1145,0.7899,3800000,3300000,376,297,79
+prima-balcon/medellin/la-mota,barrio,medellin/la-mota,La Mota,,0.1083,0.5205,3454580,3000000,146,76,70
+prima-balcon/medellin/santa-fe,barrio,medellin/santa-fe,Santa Fé,,0.1045,0.7277,3700000,3500000,191,139,52
+prima-balcon/medellin/castropol,barrio,medellin/castropol,Castropol,,0.0962,0.7249,5500000,5000000,1901,1378,523
+prima-balcon/medellin/rosales,barrio,medellin/rosales,Rosales,,0.0943,0.4151,3410000,3200000,265,110,155
+prima-balcon/medellin/belen-parque,barrio,medellin/belen-parque,Belen Parque,,0.0863,0.2059,3340000,2040000,102,21,81
+prima-balcon/medellin/los-conquistadores,barrio,medellin/los-conquistadores,Los Conquistadores,,0.0840,0.6622,4200000,3500000,222,147,75
+prima-balcon/medellin/san-diego,barrio,medellin/san-diego,San Diego,,0.0811,0.4975,3800000,3300000,394,196,198
+prima-balcon/medellin/la-calera,barrio,medellin/la-calera,La Calera,,0.0798,0.8293,12450000,11500000,287,238,49
+prima-balcon/medellin/fatima,barrio,medellin/fatima,Fátima,,0.0769,0.2955,2800000,2600000,88,26,62
+prima-balcon/medellin/guayabal,barrio,medellin/guayabal,Guayabal,,0.0714,0.3935,3000000,3500000,216,85,131
+prima-balcon/medellin/miravalle,barrio,medellin/miravalle,Miravalle,,0.0692,0.5246,3525000,2250000,61,32,29
+prima-balcon/medellin/la-florida,barrio,medellin/la-florida,La Florida,,0.0677,0.7269,7200000,6250000,725,527,198
+prima-balcon/medellin/los-colores,barrio,medellin/los-colores,Los Colores,,0.0625,0.7442,3700000,3500000,430,320,110
+prima-balcon/medellin/san-german,barrio,medellin/san-german,San German,,0.0606,0.7420,3300000,3300000,314,233,81
+prima-balcon/medellin/lalinde,barrio,medellin/lalinde,Lalinde,,0.0603,0.6657,6550000,5995000,664,442,222
+prima-balcon/medellin/el-nogal-los-almendros,barrio,medellin/el-nogal-los-almendros,El Nogal-los Almendros,,0.0602,0.4731,4300000,3900000,93,44,49
+prima-balcon/medellin/santa-lucia,barrio,medellin/santa-lucia,Santa Lucia,,0.0566,0.2907,2800000,2250000,86,25,61
+prima-balcon/medellin/velodromo,barrio,medellin/velodromo,Velodromo,,0.0556,0.4020,4150000,3430000,204,82,122
+prima-balcon/medellin/el-salvador,barrio,medellin/el-salvador,El Salvador,,0.0526,0.3333,2000000,1500000,84,28,56
+prima-balcon/medellin/ciudad-del-rio,barrio,medellin/ciudad-del-rio,Ciudad del Rio,,0.0444,0.8511,4500000,4300000,1021,869,152
+prima-balcon/medellin/los-naranjos,barrio,medellin/los-naranjos,Los Naranjos,,0.0417,0.7178,6500000,6300000,411,295,116
+prima-balcon/medellin/el-poblado,barrio,medellin/el-poblado,El Poblado,,0.0333,0.7828,5800000,5750000,7506,5876,1630
+prima-balcon/medellin/estadio,barrio,medellin/estadio,Estadio,,0.0308,0.3491,4200000,2500000,381,133,248
+prima-balcon/medellin/manila,barrio,medellin/manila,Manila,,0.0250,0.3745,8000000,5000000,243,91,152
+prima-balcon/medellin/cola-del-zorro,barrio,medellin/cola-del-zorro,Cola del Zorro,,0.0247,0.8254,7500000,8625000,126,104,22
+prima-balcon/medellin/santa-monica,barrio,medellin/santa-monica,Santa Mónica,,0.0244,0.3251,3000000,2100000,283,92,191
+prima-balcon/medellin/vizcaya,barrio,medellin/vizcaya,Vizcaya,,0.0237,0.7813,6700000,8000000,96,75,21
+prima-balcon/medellin/centro,barrio,medellin/centro,Centro,,0.0233,0.4211,2550000,1900000,76,32,44
+prima-balcon/medellin/villa-carlota,barrio,medellin/villa-carlota,Villa Carlota,,0.0222,0.8957,4600000,4500000,345,309,36
+prima-balcon/medellin/alejandria,barrio,medellin/alejandria,Alejandría,,0.0221,0.6406,6700000,5950000,882,565,317
+prima-balcon/medellin/el-diamante-no-2,barrio,medellin/el-diamante-no-2,El Diamante No. 2,,0.0214,0.6995,5700000,5650000,376,263,113
+prima-balcon/medellin/loma-de-los-gonzalez,barrio,medellin/loma-de-los-gonzalez,Loma de los Gonzalez,,0.0196,0.3845,6200000,5000000,515,198,317
+prima-balcon/medellin/loma-de-los-bernal,barrio,medellin/loma-de-los-bernal,Loma de los Bernal,,0.0149,0.7897,3350000,3300000,756,597,159
+prima-balcon/medellin/astorga,barrio,medellin/astorga,Astorga,,0.0100,0.3850,5300000,7300000,187,72,115
+prima-balcon/medellin/la-castellana,barrio,medellin/la-castellana,La Castellana,,0.0000,0.5839,4100000,3500000,632,369,263
+prima-balcon/medellin/rodeo-alto,barrio,medellin/rodeo-alto,Rodeo Alto,,0.0000,0.5090,2400000,2500000,332,169,163
+prima-balcon/medellin/belen-la-palma,barrio,medellin/belen-la-palma,Belen la Palma,,0.0000,0.4800,3500000,2900000,175,84,91
+prima-balcon/medellin/calasanz,barrio,medellin/calasanz,Calasanz,,0.0000,0.5301,3000000,2650000,1296,687,609
+prima-balcon/medellin/belen-san-bernardo,barrio,medellin/belen-san-bernardo,Belén San Bernardo,,0.0000,0.3846,2623000,2300000,182,70,112
+prima-balcon/medellin/conquistadores,barrio,medellin/conquistadores,Conquistadores,,0.0000,0.4888,4200000,3900000,538,263,275
+prima-balcon/medellin/las-palmas,barrio,medellin/las-palmas,Las Palmas,,0.0000,0.6534,4600000,4675000,1027,671,356
+prima-balcon/medellin/loma-de-san-julian,barrio,medellin/loma-de-san-julian,Loma de San Julian,,0.0000,0.7970,4050000,3500000,133,106,27
+prima-balcon/medellin/la-america,barrio,medellin/la-america,La América,,0.0000,0.3758,2700000,2600000,306,115,191
+prima-balcon/medellin/belen-las-mercedes,barrio,medellin/belen-las-mercedes,Belen las Mercedes,,0.0000,0.4667,1290000,1290000,60,28,32
+prima-balcon/medellin/el-velodromo,barrio,medellin/el-velodromo,El Velodromo,,0.0000,0.5588,4150000,3400000,136,76,60
+prima-balcon/medellin/san-lucas,barrio,medellin/san-lucas,San Lucas,,-0.0044,0.5544,8000000,7925000,1315,729,586
+prima-balcon/medellin/aguacatala,barrio,medellin/aguacatala,Aguacatala,,-0.0135,0.2406,3800000,4300000,133,32,101
+prima-balcon/medellin/las-acacias,barrio,medellin/las-acacias,Las Acacias,,-0.0147,0.5371,4600000,4000000,337,181,156
+prima-balcon/medellin/simon-bolivar,barrio,medellin/simon-bolivar,Simon Bolivar,,-0.0192,0.5386,3600000,3500000,440,237,203
+prima-balcon/medellin/los-balsos,barrio,medellin/los-balsos,Los Balsos,,-0.0286,0.6243,6500000,6800000,2531,1580,951
+prima-balcon/medellin/cristo-rey,barrio,medellin/cristo-rey,Cristo Rey,,-0.0313,0.4571,2650000,2550000,70,32,38
+prima-balcon/medellin/loma-de-los-parra,barrio,medellin/loma-de-los-parra,Loma de los Parra,,-0.0361,0.5285,7200000,6850000,123,65,58
+prima-balcon/medellin/san-bernardo,barrio,medellin/san-bernardo,San Bernardo,,-0.0370,0.3085,2650000,2470000,94,29,65
+prima-balcon/medellin/boston,barrio,medellin/boston,Boston,,-0.0447,0.2448,2350000,1850000,384,94,290
+prima-balcon/medellin/poblado,barrio,medellin/poblado,Poblado,,-0.0462,0.3743,6000000,6200000,2394,896,1498
+prima-balcon/medellin/loma-los-gonzalez,barrio,medellin/loma-los-gonzalez,Loma los Gonzalez,,-0.0576,0.8911,5000000,5850000,202,180,22
+prima-balcon/medellin/bolivariana,barrio,medellin/bolivariana,Bolivariana,,-0.0588,0.5210,3900000,3550000,167,87,80
+prima-balcon/medellin/patio-bonito,barrio,medellin/patio-bonito,Patio Bonito,,-0.0634,0.5505,4300000,4700000,683,376,307
+prima-balcon/medellin/alto-de-las-palmas,barrio,medellin/alto-de-las-palmas,Alto de las Palmas,,-0.0638,0.5000,20000000,16000000,46,23,23
+prima-balcon/medellin/los-alpes,barrio,medellin/los-alpes,Los Alpes,,-0.0667,0.2840,2850000,2800000,81,23,58
+prima-balcon/medellin/loma-del-campestre,barrio,medellin/loma-del-campestre,Loma del Campestre,,-0.0735,0.5763,7500000,9000000,59,34,25
+prima-balcon/medellin/suramericana,barrio,medellin/suramericana,Suramericana,,-0.0909,0.5115,4500000,3245000,174,89,85
+prima-balcon/medellin/la-milagrosa,barrio,medellin/la-milagrosa,La Milagrosa,,-0.0952,0.4375,1700000,1650000,80,35,45
+prima-balcon/medellin/el-rincon,barrio,medellin/el-rincon,El Rincón,,-0.1064,0.1307,2325000,2900000,153,20,133
+prima-balcon/medellin/los-balsos-no-2,barrio,medellin/los-balsos-no-2,Los Balsos No.2,,-0.1071,0.7692,7200000,7200000,78,60,18
+prima-balcon/medellin/prado,barrio,medellin/prado,Prado,,-0.2105,0.3487,2700000,2000000,152,53,99
+prima-balcon/medellin/transversal-inferior,barrio,medellin/transversal-inferior,Transversal Inferior,,-0.2154,0.7692,5500000,6625000,78,60,18
+prima-balcon/medellin/florida-nueva,barrio,medellin/florida-nueva,Florida Nueva,,-0.2762,0.3103,4000000,4700000,377,117,260
+prima-balcon/medellin/buenos-aires,barrio,medellin/buenos-aires,Buenos Aires,,-0.3043,0.1297,2000000,2600000,347,45,302

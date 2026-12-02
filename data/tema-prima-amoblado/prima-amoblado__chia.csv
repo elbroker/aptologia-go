@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-amoblado/chia,ciudad,chia,Chía,,0.0680,0.0905,3139500,4000000,1724,156,1568
+prima-amoblado/chia/apartamentos,ciudad,chia,Chía,apartamentos,0.0680,0.0961,1877000,1650000,718,69,649
+prima-amoblado/chia/casas,ciudad,chia,Chía,casas,0.0000,0.0735,9875000,8000000,898,66,832
+prima-amoblado/chia/estrato-6,ciudad,chia,Chía,estrato-6,0.0000,0.1104,13000000,11600000,308,34,274

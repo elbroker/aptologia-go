@@ -1,0 +1,11 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/manizales,ciudad,manizales,Manizales,,0.5123,28571,1295,Menos de 40 m²:37534:236|40 a 60 m²:27772:349|60 a 80 m²:28571:205|80 a 120 m²:25000:179|Más de 120 m²:24819:326
+arriendo-m2-tamano/manizales/apartamentos,ciudad,manizales,Manizales,apartamentos,0.3929,27369,720,Menos de 40 m²:37500:51|40 a 60 m²:26852:263|60 a 80 m²:28333:185|80 a 120 m²:25107:132|Más de 120 m²:26923:89
+arriendo-m2-tamano/manizales/2-habitaciones,ciudad,manizales,Manizales,2-habitaciones,0.3659,28569,320,Menos de 40 m²:35855:32|40 a 60 m²:28070:168|60 a 80 m²:26667:82|80 a 120 m²:26250:35
+arriendo-m2-tamano/manizales/3-habitaciones,ciudad,manizales,Manizales,3-habitaciones,-0.1837,26923,313,40 a 60 m²:25000:71|60 a 80 m²:31250:103|80 a 120 m²:24722:86|Más de 120 m²:30625:52
+arriendo-m2-tamano/manizales/estrato-3,ciudad,manizales,Manizales,estrato-3,0.4236,25000,152,Menos de 40 m²:32498:36|40 a 60 m²:24351:66|60 a 80 m²:22829:32
+arriendo-m2-tamano/manizales/estrato-4,ciudad,manizales,Manizales,estrato-4,0.5068,32813,205,Menos de 40 m²:37670:50|40 a 60 m²:33071:77|60 a 80 m²:32867:44|80 a 120 m²:25000:21
+arriendo-m2-tamano/manizales/estrato-5,ciudad,manizales,Manizales,estrato-5,0.9166,31915,133,Menos de 40 m²:45392:32|40 a 60 m²:32500:21|60 a 80 m²:32836:26|80 a 120 m²:23928:33|Más de 120 m²:23684:21
+arriendo-m2-tamano/manizales/estrato-6,ciudad,manizales,Manizales,estrato-6,0.9858,33333,281,Menos de 40 m²:55556:35|40 a 60 m²:41667:41|60 a 80 m²:39683:30|80 a 120 m²:38000:37|Más de 120 m²:27977:138
+arriendo-m2-tamano/manizales/palermo,barrio,manizales/palermo,Palermo,,1.3478,32901,104,Menos de 40 m²:59643:14|40 a 60 m²:35369:21|Más de 120 m²:25404:55
+arriendo-m2-tamano/manizales/la-francia,barrio,manizales/la-francia,La Francia,,0.0782,26521,68,40 a 60 m²:26058:19|60 a 80 m²:28571:12|80 a 120 m²:27273:23|Más de 120 m²:24167:13

@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-amoblado/bello,ciudad,bello,Bello,,0.0526,0.0272,2300000,2000000,2682,73,2609
+prima-amoblado/bello/apartamentos,ciudad,bello,Bello,apartamentos,0.0526,0.0295,2300000,2000000,2475,73,2402
+prima-amoblado/bello/3-habitaciones,ciudad,bello,Bello,3-habitaciones,0.0761,0.0305,2300000,2200000,1674,51,1623
+prima-amoblado/bello/estrato-3,ciudad,bello,Bello,estrato-3,0.0500,0.0410,2100000,1810000,1147,47,1100

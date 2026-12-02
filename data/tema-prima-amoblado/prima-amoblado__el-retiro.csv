@@ -1,0 +1,7 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-amoblado/el-retiro,ciudad,el-retiro,El Retiro,,0.2564,0.0861,9700000,5200000,2172,187,1985
+prima-amoblado/el-retiro/apartamentos,ciudad,el-retiro,El Retiro,apartamentos,0.2564,0.0476,4580000,4000000,1134,54,1080
+prima-amoblado/el-retiro/casas,ciudad,el-retiro,El Retiro,casas,0.4333,0.1295,14500000,11000000,965,125,840
+prima-amoblado/el-retiro/2-habitaciones,ciudad,el-retiro,El Retiro,2-habitaciones,0.2564,0.0570,4900000,4200000,702,40,662
+prima-amoblado/el-retiro/estrato-5,ciudad,el-retiro,El Retiro,estrato-5,0.2141,0.0741,11000000,5500000,998,74,924
+prima-amoblado/el-retiro/los-salados,barrio,el-retiro/los-salados,Los Salados,,0.0246,0.0681,10000000,5700000,279,19,260

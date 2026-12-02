@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/la-ceja,ciudad,la-ceja,La Ceja,,0.0175,0.0366,0.0146,1026,18
+bajas-precio-venta/la-ceja/apartamentos,ciudad,la-ceja,La Ceja,apartamentos,0.0288,0.0370,0.0192,313,9
+bajas-precio-venta/la-ceja/casas,ciudad,la-ceja,La Ceja,casas,0.0128,0.0362,0.0128,703,9
+bajas-precio-venta/la-ceja/estrato-4,ciudad,la-ceja,La Ceja,estrato-4,0.0251,0.0362,0.0195,359,9

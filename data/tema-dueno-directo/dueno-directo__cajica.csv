@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+dueno-directo/cajica,ciudad,cajica,Cajicá,,-0.0061,0.0869,2300000,5360000,1001,87,914
+dueno-directo/cajica/apartamentos,ciudad,cajica,Cajicá,apartamentos,0.0083,0.1351,1900000,2200000,422,57,365
+dueno-directo/cajica/2-habitaciones,ciudad,cajica,Cajicá,2-habitaciones,0.0781,0.1511,1800000,1800000,225,34,191
+dueno-directo/cajica/estrato-4,ciudad,cajica,Cajicá,estrato-4,-0.0363,0.1285,2100000,2800000,397,51,346

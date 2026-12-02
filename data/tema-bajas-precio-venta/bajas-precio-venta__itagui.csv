@@ -1,0 +1,9 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/itagui,ciudad,itagui,Itagüí,,0.0218,0.0333,0.0111,2247,49
+bajas-precio-venta/itagui/apartamentos,ciudad,itagui,Itagüí,apartamentos,0.0220,0.0323,0.0110,2003,44
+bajas-precio-venta/itagui/2-habitaciones,ciudad,itagui,Itagüí,2-habitaciones,0.0210,0.0286,0.0134,524,11
+bajas-precio-venta/itagui/3-habitaciones,ciudad,itagui,Itagüí,3-habitaciones,0.0217,0.0368,0.0101,1385,30
+bajas-precio-venta/itagui/estrato-3,ciudad,itagui,Itagüí,estrato-3,0.0293,0.0323,0.0152,921,27
+bajas-precio-venta/itagui/estrato-4,ciudad,itagui,Itagüí,estrato-4,0.0187,0.0417,0.0075,1072,20
+bajas-precio-venta/itagui/viviendas-del-sur,barrio,itagui/viviendas-del-sur,Viviendas del Sur,,0.0565,0.0293,0.0226,177,10
+bajas-precio-venta/itagui/suramerica,barrio,itagui/suramerica,Suramerica,,0.0203,0.0287,0.0074,543,11

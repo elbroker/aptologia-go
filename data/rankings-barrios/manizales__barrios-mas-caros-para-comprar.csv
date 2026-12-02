@@ -1,0 +1,26 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,Manizales,Cerro de Oro,8150000,3470000,40200,8150000,5.9,2280000,4000000,57,1.4,6,56,198,43
+2,Manizales,Expoferias,8130000,,,8130000,,,,,,6,3,80,
+3,Manizales,Avenida Alberto Mendoza,7830000,,,7830000,,,,,,6,5,76,
+4,Manizales,San Marcel,7530000,,,7530000,,,,,,6,5,71,
+5,Manizales,El Trébol,7470000,,,7470000,,,,,,6,7,252,
+6,Manizales,Baja Suiza,7160000,2300000,33300,7160000,5.6,1560000,2710000,55,1.3,4,64,211,50
+7,Manizales,Colseguros,7000000,,,7000000,,,,,,4,0,39,
+8,Manizales,Saenz,6970000,,,6970000,,,,,,4,1,36,
+9,Manizales,Bella Suiza,6970000,,,6970000,,,,,,4,0,25,
+10,Manizales,Sancancio,6730000,,,6730000,,,,,,6,1,20,
+11,Manizales,Milán,6670000,2730000,35300,6670000,6.4,1500000,3120000,58,3.7,6,65,457,61
+12,Manizales,Tejares,6530000,,,6530000,,,,,,6,0,30,
+13,Manizales,Santa Helena,6480000,1760000,26000,6480000,4.8,1500000,,51,0,2,52,40,44
+14,Manizales,Guayacanes,6440000,2130000,26000,6440000,4.8,1390000,3140000,56,2.4,6,52,86,58
+15,Manizales,La Enea,6400000,1880000,28700,6400000,5.4,1150000,2810000,41,0,3,49,56,33
+16,Manizales,Avenida Kevin Angel,6280000,,,6280000,,,,,,3,8,43,
+17,Manizales,La Sultana,6220000,1810000,29300,6220000,5.7,950000,2640000,49,2.3,3,71,137,62
+18,Manizales,Los Alcázares,6130000,2050000,37500,6130000,7.3,1660000,,66,3.4,4,76,82,57
+19,Manizales,Avenida Santander,6120000,2540000,35000,6120000,6.9,1490000,3970000,52,2.2,6,65,218,53
+20,Manizales,Palogrande,6090000,2850000,41600,6090000,8.2,1520000,4680000,63,0,4,50,74,27
+21,Manizales,Castilla,6000000,,,6000000,,,,,,4,5,39,
+22,Manizales,Laureles,5980000,3080000,40200,5980000,8.1,1710000,4400000,65,3.2,4,72,205,61
+23,Manizales,Niza,5980000,,,5980000,,,,,,4,10,81,
+24,Manizales,Lleras,5870000,,,5870000,,,,,,3,1,26,
+25,Manizales,Cable,5810000,,,5810000,,,,,,6,3,63,

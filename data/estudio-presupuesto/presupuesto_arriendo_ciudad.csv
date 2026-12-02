@@ -1,0 +1,18 @@
+fecha,ciudad_id,ciudad,avisos,p25,mediana,p75,avisos_1,avisos_2,avisos_3mas,mediana_1,mediana_2,mediana_3mas,fraccion_hasta_1000k_calc,tamanos_mediana_cabe_1000k_calc,fraccion_hasta_1500k_calc,tamanos_mediana_cabe_1500k_calc,fraccion_hasta_2000k_calc,tamanos_mediana_cabe_2000k_calc,fraccion_hasta_3000k_calc,tamanos_mediana_cabe_3000k_calc
+2026-10-05,medellin,Medellín,144045,2900000,4100000,6000000,17384,41235,73077,3200000.0,3850000,4550000,menos de 1/4,ninguno,menos de 1/4,ninguno,menos de 1/4,ninguno,al menos 1/4,ninguno
+2026-10-05,bogota,Bogotá,86200,1700000,2800000,6000000,25406,22002,23400,2200000.0,2500000,6600000,menos de 1/4,ninguno,menos de 1/4,ninguno,al menos 1/4,ninguno,al menos la mitad,"1, 2"
+2026-10-05,cali,Cali,17593,1150000,1600000,3000000,3361,5942,5716,1500000.0,1400000,2550000,menos de 1/4,ninguno,al menos 1/4,"1, 2",al menos la mitad,"1, 2",al menos 3/4,"1, 2, 3+"
+2026-10-05,rionegro,Rionegro,14873,1800000,2500000,3150000,1279,7368,4702,2600000.0,2500000,2700000,menos de 1/4,ninguno,menos de 1/4,ninguno,al menos 1/4,ninguno,al menos la mitad,"1, 2, 3+"
+2026-10-05,barranquilla,Barranquilla,8015,1724750,2600000,3800000,1227,2715,3866,2120000.0,2200000,3250000,menos de 1/4,ninguno,menos de 1/4,ninguno,al menos 1/4,ninguno,al menos la mitad,"1, 2"
+2026-10-05,bucaramanga,Bucaramanga,7026,1300000,1850000,2750000,740,1528,4225,1300000.0,1566150,2200000,menos de 1/4,ninguno,al menos 1/4,1,al menos la mitad,"1, 2",al menos 3/4,"1, 2, 3+"
+2026-10-05,cucuta,Cúcuta,4337,920000,1300000,1800000,342,1027,2373,900000.0,1050000,1400000,al menos 1/4,1,al menos la mitad,"1, 2, 3+",al menos 3/4,"1, 2, 3+",al menos 3/4,"1, 2, 3+"
+2026-10-05,cartagena,Cartagena,3590,2500000,3600000,5500000,530,1571,1237,3000000.0,3300000,4800000,menos de 1/4,ninguno,menos de 1/4,ninguno,menos de 1/4,ninguno,al menos 1/4,1
+2026-10-05,chia,Chía,2947,1400000,1700000,2420000,646,1238,854,1600000.0,1550000,2350000,menos de 1/4,ninguno,al menos 1/4,ninguno,al menos la mitad,"1, 2",al menos 3/4,"1, 2, 3+"
+2026-10-05,pereira,Pereira,2094,1950000,2750000,3950000,353,648,1079,2000000.0,2750000,3260000,menos de 1/4,ninguno,menos de 1/4,ninguno,al menos 1/4,1,al menos la mitad,"1, 2"
+2026-10-05,soacha,Soacha,1993,700000,800000,900000,33,737,941,600000.0,800000,800000,al menos 3/4,"1, 2, 3+",al menos 3/4,"1, 2, 3+",al menos 3/4,"1, 2, 3+",al menos 3/4,"1, 2, 3+"
+2026-10-05,manizales,Manizales,1538,1300000,1800000,3000000,282,542,486,1300000.0,1600000,2700000,menos de 1/4,ninguno,al menos 1/4,1,al menos la mitad,"1, 2",al menos 3/4,"1, 2, 3+"
+2026-10-05,ibague,Ibagué,683,900000,1200000,1500000,47,196,378,1200000.0,980000,1292000,al menos 1/4,2,al menos 3/4,"1, 2, 3+",al menos 3/4,"1, 2, 3+",al menos 3/4,"1, 2, 3+"
+2026-10-05,madrid,Madrid,595,1000000,1100000,1250000,15,102,474,1350000.0,1200000,1100000,al menos 1/4,ninguno,al menos 3/4,"2, 3+",al menos 3/4,"2, 3+",al menos 3/4,"2, 3+"
+2026-10-05,villavicencio,Villavicencio,489,1050000,1400000,1900000,40,152,202,1000000.0,1300000,1700000,menos de 1/4,1,al menos la mitad,"1, 2",al menos 3/4,"1, 2, 3+",al menos 3/4,"1, 2, 3+"
+2026-10-05,neiva,Neiva,460,950000,1500000,2600000,48,92,269,1500000.0,1200000,1590000,al menos 1/4,ninguno,al menos la mitad,"1, 2",al menos la mitad,"1, 2, 3+",al menos 3/4,"1, 2, 3+"
+2026-10-05,mosquera,Mosquera,134,1243872,1500000,1800000,2,39,91,,1250000,1600000,menos de 1/4,ninguno,al menos la mitad,2,al menos 3/4,"2, 3+",al menos 3/4,"2, 3+"

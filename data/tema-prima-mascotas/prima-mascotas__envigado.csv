@@ -1,0 +1,24 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-mascotas/envigado,ciudad,envigado,Envigado,,0.0000,0.0453,4500000,4500000,19032,863,18169
+prima-mascotas/envigado/apartamentos,ciudad,envigado,Envigado,apartamentos,0.0000,0.0506,4300000,4400000,15208,770,14438
+prima-mascotas/envigado/casas,ciudad,envigado,Envigado,casas,0.0569,0.0212,11000000,12000000,3254,69,3185
+prima-mascotas/envigado/2-habitaciones,ciudad,envigado,Envigado,2-habitaciones,0.0000,0.0550,4200000,4200000,5342,294,5048
+prima-mascotas/envigado/3-habitaciones,ciudad,envigado,Envigado,3-habitaciones,0.0000,0.0487,4500000,4500000,8903,434,8469
+prima-mascotas/envigado/estrato-3,ciudad,envigado,Envigado,estrato-3,-0.0588,0.0264,2400000,3000000,1402,37,1365
+prima-mascotas/envigado/estrato-4,ciudad,envigado,Envigado,estrato-4,0.0000,0.0627,3700000,3900000,3734,234,3500
+prima-mascotas/envigado/estrato-5,ciudad,envigado,Envigado,estrato-5,0.0000,0.0603,4600000,4800000,8813,531,8282
+prima-mascotas/envigado/estrato-6,ciudad,envigado,Envigado,estrato-6,0.0233,0.0264,6000000,8500000,1966,52,1914
+prima-mascotas/envigado/la-mina,barrio,envigado/la-mina,La Mina,,0.1429,0.0905,3000000,3000000,210,19,191
+prima-mascotas/envigado/senorial,barrio,envigado/senorial,Señorial,,0.0857,0.1374,3600000,3500000,131,18,113
+prima-mascotas/envigado/jardines,barrio,envigado/jardines,Jardines,,0.0778,0.0811,4600000,4475000,222,18,204
+prima-mascotas/envigado/el-esmeraldal,barrio,envigado/el-esmeraldal,El Esmeraldal,,0.0595,0.0510,4450000,4475000,392,20,372
+prima-mascotas/envigado/loma-del-chocho,barrio,envigado/loma-del-chocho,Loma del Chocho,,0.0227,0.0621,4700000,6000000,531,33,498
+prima-mascotas/envigado/las-antillas,barrio,envigado/las-antillas,Las Antillas,,0.0143,0.0936,3500000,3600000,235,22,213
+prima-mascotas/envigado/loma-de-las-brujas,barrio,envigado/loma-de-las-brujas,Loma de las Brujas,,0.0122,0.0786,5350000,5500000,814,64,750
+prima-mascotas/envigado/las-vegas,barrio,envigado/las-vegas,Las Vegas,,0.0000,0.0868,4500000,4300000,507,44,463
+prima-mascotas/envigado/cumbres,barrio,envigado/cumbres,Cumbres,,0.0000,0.0737,4200000,4500000,936,69,867
+prima-mascotas/envigado/la-cuenca,barrio,envigado/la-cuenca,La Cuenca,,0.0000,0.0909,3000000,3000000,231,21,210
+prima-mascotas/envigado/zuniga,barrio,envigado/zuniga,Zuñiga,,-0.0200,0.0459,5000000,5000000,479,22,457
+prima-mascotas/envigado/loma-del-esmeraldal,barrio,envigado/loma-del-esmeraldal,Loma del Esmeraldal,,-0.0233,0.0719,4400000,4500000,807,58,749
+prima-mascotas/envigado/camino-verde,barrio,envigado/camino-verde,Camino Verde,,-0.0513,0.0750,3900000,3800000,520,39,481
+prima-mascotas/envigado/loma-del-escobero,barrio,envigado/loma-del-escobero,Loma del Escobero,,-0.0600,0.0885,4550000,5000000,881,78,803

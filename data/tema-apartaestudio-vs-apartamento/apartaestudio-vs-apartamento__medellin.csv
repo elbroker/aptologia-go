@@ -1,0 +1,64 @@
+estudio,nivel,lugar,nombre,segmento,ahorro_apartaestudio,mediana_apartaestudio,mediana_apartamento_1_2,m2_apartaestudio,m2_apartamento,avisos_apartaestudio,avisos_apartamento
+apartaestudio-vs-apartamento/medellin,ciudad,medellin,Medellín,,0.3902,2500000,4100000,60000,55978,4221,19720
+apartaestudio-vs-apartamento/medellin/san-javier,barrio,medellin/san-javier,San Javier,,0.5360,1450000,3125000,51667,51161,23,40
+apartaestudio-vs-apartamento/medellin/bolivariana,barrio,medellin/bolivariana,Bolivariana,,0.4375,1800000,3200000,56250,50000,17,55
+apartaestudio-vs-apartamento/medellin/los-colores,barrio,medellin/los-colores,Los Colores,,0.4286,2000000,3500000,66667,54286,19,75
+apartaestudio-vs-apartamento/medellin/buenos-aires,barrio,medellin/buenos-aires,Buenos Aires,,0.4082,1450000,2450000,48077,42683,38,164
+apartaestudio-vs-apartamento/medellin/la-aguacatala,barrio,medellin/la-aguacatala,La Aguacatala,,0.4048,2500000,4200000,55556,64103,74,173
+apartaestudio-vs-apartamento/medellin/belen-san-bernardo,barrio,medellin/belen-san-bernardo,Belén San Bernardo,,0.4000,1200000,2000000,48529,35145,28,49
+apartaestudio-vs-apartamento/medellin/la-candelaria,barrio,medellin/la-candelaria,La Candelaria,,0.3729,1850000,2950000,74000,47525,61,48
+apartaestudio-vs-apartamento/medellin/robledo,barrio,medellin/robledo,Robledo,,0.3714,1100000,1750000,35714,36364,31,161
+apartaestudio-vs-apartamento/medellin/floresta,barrio,medellin/floresta,Floresta,,0.3571,1800000,2800000,53488,40000,15,35
+apartaestudio-vs-apartamento/medellin/la-palma,barrio,medellin/la-palma,La Palma,,0.3571,1800000,2800000,52286,41944,29,94
+apartaestudio-vs-apartamento/medellin/belen-la-palma,barrio,medellin/belen-la-palma,Belen la Palma,,0.3448,1900000,2900000,50000,44615,31,72
+apartaestudio-vs-apartamento/medellin/lalinde,barrio,medellin/lalinde,Lalinde,,0.3448,3800000,5800000,72727,65263,37,388
+apartaestudio-vs-apartamento/medellin/belen,barrio,medellin/belen,Belén,,0.3214,1900000,2800000,53333,44681,105,224
+apartaestudio-vs-apartamento/medellin/florida-nueva,barrio,medellin/florida-nueva,Florida Nueva,,0.3000,2100000,3000000,66429,50000,18,95
+apartaestudio-vs-apartamento/medellin/suramericana,barrio,medellin/suramericana,Suramericana,,0.2857,2000000,2800000,60000,43982,19,32
+apartaestudio-vs-apartamento/medellin/san-joaquin,barrio,medellin/san-joaquin,San Joaquín,,0.2793,2000000,2775000,60000,42857,44,126
+apartaestudio-vs-apartamento/medellin/el-tesoro,barrio,medellin/el-tesoro,El Tesoro,,0.2696,4200000,5750000,68703,63218,130,561
+apartaestudio-vs-apartamento/medellin/lorena,barrio,medellin/lorena,Lorena,,0.2593,2000000,2700000,47619,50000,44,63
+apartaestudio-vs-apartamento/medellin/simon-bolivar,barrio,medellin/simon-bolivar,Simon Bolivar,,0.2549,1900000,2550000,50000,43333,57,91
+apartaestudio-vs-apartamento/medellin/boston,barrio,medellin/boston,Boston,,0.2432,1400000,1850000,40000,39167,79,147
+apartaestudio-vs-apartamento/medellin/rosales,barrio,medellin/rosales,Rosales,,0.2400,1900000,2500000,45000,45049,18,90
+apartaestudio-vs-apartamento/medellin/poblado,barrio,medellin/poblado,Poblado,,0.2364,4200000,5500000,71111,65278,100,904
+apartaestudio-vs-apartamento/medellin/las-acacias,barrio,medellin/las-acacias,Las Acacias,,0.2353,2600000,3400000,56000,49993,35,75
+apartaestudio-vs-apartamento/medellin/prado,barrio,medellin/prado,Prado,,0.2353,1300000,1700000,39063,30769,30,37
+apartaestudio-vs-apartamento/medellin/santa-maria-de-los-angeles,barrio,medellin/santa-maria-de-los-angeles,Santa María de los Ángeles,,0.2222,3500000,4500000,53846,53403,33,578
+apartaestudio-vs-apartamento/medellin/calasanz,barrio,medellin/calasanz,Calasanz,,0.2174,1800000,2300000,47273,40909,81,410
+apartaestudio-vs-apartamento/medellin/la-america,barrio,medellin/la-america,La América,,0.2174,1800000,2300000,53125,43714,41,117
+apartaestudio-vs-apartamento/medellin/laureles,barrio,medellin/laureles,Laureles,,0.2145,2592000,3300000,60000,48550,273,734
+apartaestudio-vs-apartamento/medellin/villa-carlota,barrio,medellin/villa-carlota,Villa Carlota,,0.2114,3450000,4375000,70000,63348,22,172
+apartaestudio-vs-apartamento/medellin/belen-rosales,barrio,medellin/belen-rosales,Belen Rosales,,0.2000,2000000,2500000,53333,44008,15,36
+apartaestudio-vs-apartamento/medellin/la-floresta,barrio,medellin/la-floresta,La Floresta,,0.2000,2000000,2500000,55705,37010,36,67
+apartaestudio-vs-apartamento/medellin/los-balsos,barrio,medellin/los-balsos,Los Balsos,,0.1923,4200000,5200000,62162,64615,97,889
+apartaestudio-vs-apartamento/medellin/milla-de-oro,barrio,medellin/milla-de-oro,Milla de Oro,,0.1818,4500000,5500000,71282,60440,22,85
+apartaestudio-vs-apartamento/medellin/alejandria,barrio,medellin/alejandria,Alejandría,,0.1743,4500000,5450000,68031,66055,32,356
+apartaestudio-vs-apartamento/medellin/loma-del-indio,barrio,medellin/loma-del-indio,Loma del Indio,,0.1736,2975000,3600000,53226,54286,28,159
+apartaestudio-vs-apartamento/medellin/ciudad-del-rio,barrio,medellin/ciudad-del-rio,Ciudad del Rio,,0.1705,3600000,4340000,72917,64615,125,401
+apartaestudio-vs-apartamento/medellin/el-poblado,barrio,medellin/el-poblado,El Poblado,,0.1667,4000000,4800000,70551,62500,284,2946
+apartaestudio-vs-apartamento/medellin/santa-monica,barrio,medellin/santa-monica,Santa Mónica,,0.1625,1675000,2000000,48485,38462,38,111
+apartaestudio-vs-apartamento/medellin/altos-del-poblado,barrio,medellin/altos-del-poblado,Altos del Poblado,,0.1600,4200000,5000000,69729,63208,27,421
+apartaestudio-vs-apartamento/medellin/los-naranjos,barrio,medellin/los-naranjos,Los Naranjos,,0.1538,4400000,5200000,70513,63145,29,154
+apartaestudio-vs-apartamento/medellin/san-lucas,barrio,medellin/san-lucas,San Lucas,,0.1388,5770000,6700000,97321,68235,40,460
+apartaestudio-vs-apartamento/medellin/la-castellana,barrio,medellin/la-castellana,La Castellana,,0.1339,2425000,2800000,62222,43056,54,125
+apartaestudio-vs-apartamento/medellin/conquistadores,barrio,medellin/conquistadores,Conquistadores,,0.1212,2900000,3300000,70000,43614,58,130
+apartaestudio-vs-apartamento/medellin/estadio,barrio,medellin/estadio,Estadio,,0.1200,2200000,2500000,64286,43333,95,91
+apartaestudio-vs-apartamento/medellin/las-lomas,barrio,medellin/las-lomas,Las Lomas,,0.1111,4000000,4500000,80000,62500,15,133
+apartaestudio-vs-apartamento/medellin/guayabal,barrio,medellin/guayabal,Guayabal,,0.1034,2600000,2900000,65766,44277,24,66
+apartaestudio-vs-apartamento/medellin/la-milagrosa,barrio,medellin/la-milagrosa,La Milagrosa,,0.1000,1350000,1500000,35135,30909,18,27
+apartaestudio-vs-apartamento/medellin/loma-de-los-bernal,barrio,medellin/loma-de-los-bernal,Loma de los Bernal,,0.0982,2525000,2800000,50500,44355,16,170
+apartaestudio-vs-apartamento/medellin/santa-fe,barrio,medellin/santa-fe,Santa Fé,,0.0909,3000000,3300000,70821,56452,27,64
+apartaestudio-vs-apartamento/medellin/los-alpes,barrio,medellin/los-alpes,Los Alpes,,0.0870,2100000,2300000,54286,39872,15,26
+apartaestudio-vs-apartamento/medellin/barrio-cristobal,barrio,medellin/barrio-cristobal,Barrio Cristobal,,0.0789,1750000,1900000,46410,45180,68,154
+apartaestudio-vs-apartamento/medellin/san-german,barrio,medellin/san-german,San German,,0.0635,2800000,2990000,56846,51429,26,118
+apartaestudio-vs-apartamento/medellin/centro,barrio,medellin/centro,Centro,,0.0588,1600000,1700000,47170,33722,19,26
+apartaestudio-vs-apartamento/medellin/belen-parque,barrio,medellin/belen-parque,Belen Parque,,0.0476,2000000,2100000,53500,45000,39,36
+apartaestudio-vs-apartamento/medellin/patio-bonito,barrio,medellin/patio-bonito,Patio Bonito,,0.0380,3800000,3950000,65109,53846,24,296
+apartaestudio-vs-apartamento/medellin/loma-de-los-gonzalez,barrio,medellin/loma-de-los-gonzalez,Loma de los Gonzalez,,0.0323,4500000,4650000,68657,60801,39,220
+apartaestudio-vs-apartamento/medellin/loma-los-gonzalez,barrio,medellin/loma-los-gonzalez,Loma los Gonzalez,,0.0316,4600000,4750000,68657,67143,18,105
+apartaestudio-vs-apartamento/medellin/las-palmas,barrio,medellin/las-palmas,Las Palmas,,0.0289,4200000,4325000,66970,59155,36,460
+apartaestudio-vs-apartamento/medellin/la-pilarica,barrio,medellin/la-pilarica,La Pilarica,,-0.0233,2200000,2150000,52381,39237,23,41
+apartaestudio-vs-apartamento/medellin/astorga,barrio,medellin/astorga,Astorga,,-0.0256,5000000,4875000,72414,64500,26,88
+apartaestudio-vs-apartamento/medellin/velodromo,barrio,medellin/velodromo,Velodromo,,-0.1183,2600000,2325000,65000,53750,30,48
+apartaestudio-vs-apartamento/medellin/san-diego,barrio,medellin/san-diego,San Diego,,-0.2879,4250000,3300000,59779,50000,20,161

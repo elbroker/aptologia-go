@@ -1,0 +1,7 @@
+estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos
+administracion/armenia,ciudad,armenia,Armenia,,310000,0.1364,2350000,191
+administracion/armenia/apartamentos,ciudad,armenia,Armenia,apartamentos,350000,0.1407,2350000,113
+administracion/armenia/apartaestudios,ciudad,armenia,Armenia,apartaestudios,190000,0.1364,1500000,43
+administracion/armenia/2-habitaciones,ciudad,armenia,Armenia,2-habitaciones,365500,0.1592,2095243,48
+administracion/armenia/3-habitaciones,ciudad,armenia,Armenia,3-habitaciones,315000,0.1329,2617550,58
+administracion/armenia/estrato-5,ciudad,armenia,Armenia,estrato-5,442500,0.1420,2510571,106

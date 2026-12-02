@@ -1,0 +1,4 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/monteria,ciudad,monteria,Montería,,0.4167,0.2150,3000000,2800000,479,103,376
+prima-balcon/monteria/apartamentos,ciudad,monteria,Montería,apartamentos,0.5952,0.2715,2700000,1500000,221,60,161
+prima-balcon/monteria/la-castellana,barrio,monteria/la-castellana,La Castellana,,0.5952,0.1571,3000000,2700000,210,33,177

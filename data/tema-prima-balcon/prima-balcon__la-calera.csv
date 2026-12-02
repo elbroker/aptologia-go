@@ -1,0 +1,4 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/la-calera,ciudad,la-calera,La Calera,,0.0435,0.3112,11000000,11000000,498,155,343
+prima-balcon/la-calera/casas,ciudad,la-calera,La Calera,casas,0.0200,0.3066,12250000,12000000,411,126,285
+prima-balcon/la-calera/estrato-6,ciudad,la-calera,La Calera,estrato-6,0.0435,0.4244,13500000,13000000,205,87,118

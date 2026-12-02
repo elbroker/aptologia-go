@@ -1,0 +1,8 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-mascotas/cajica,ciudad,cajica,Cajicá,,-0.0386,0.1696,5300000,4800000,1309,222,1087
+prima-mascotas/cajica/apartamentos,ciudad,cajica,Cajicá,apartamentos,0.0375,0.1541,2200000,2000000,558,86,472
+prima-mascotas/cajica/casas,ciudad,cajica,Cajicá,casas,-0.0386,0.1803,6950000,7000000,721,130,591
+prima-mascotas/cajica/2-habitaciones,ciudad,cajica,Cajicá,2-habitaciones,-0.0740,0.1528,1800000,1800000,301,46,255
+prima-mascotas/cajica/3-habitaciones,ciudad,cajica,Cajicá,3-habitaciones,0.3485,0.1531,3145000,2590000,209,32,177
+prima-mascotas/cajica/estrato-4,ciudad,cajica,Cajicá,estrato-4,0.0169,0.1947,3200000,2500000,457,89,368
+prima-mascotas/cajica/estrato-5,ciudad,cajica,Cajicá,estrato-5,-0.0769,0.2186,6400000,6499999,398,87,311

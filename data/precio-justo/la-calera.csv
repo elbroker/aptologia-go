@@ -1,0 +1,78 @@
+﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos
+La Calera,Agrupación Macadamia,casa,,,6628000,7250000,7263000,9
+La Calera,,casa,,,4978000,6271000,7467000,1155
+La Calera,,casa,,6,6053000,6866000,7778000,521
+La Calera,,casa,,5,4755000,5943000,7223000,110
+La Calera,,apartamento,,3,4551000,5139000,6034000,47
+La Calera,,apartamento,,,5018000,5882000,7021000,173
+La Calera,,apartaestudio,,,5978000,6216000,7237000,9
+La Calera,Alto de la Virgen,apartamento,,,4686000,5314000,5913000,10
+La Calera,,apartamento,,4,5528000,6210000,7054000,64
+La Calera,,casa,,4,4444000,5333000,6578000,133
+La Calera,,casa,,3,3571000,4706000,5714000,133
+La Calera,,casa,,2,4200000,5205000,6881000,88
+La Calera,,apartamento,,6,8003000,9594000,11176000,14
+La Calera,Arboretto,casa,,,6604000,7237000,7871000,60
+La Calera,Arboretto,casa,3,,6776000,7317000,7920000,39
+La Calera,Arboretto,casa,4 o más,,6414000,6754000,7786000,20
+La Calera,Arboretto Bosque Residencial,casa,,,7084000,7588000,8007000,18
+La Calera,Arboretto Bosque Residencial,casa,3,,7071000,7584000,8051000,13
+La Calera,,apartamento,,2,4750000,4980000,5385000,14
+La Calera,Calera,casa,,,5725000,5833000,6239000,9
+La Calera,Camino Al Meta,casa,,,6286000,6405000,6911000,13
+La Calera,Camino Al Meta,casa,4 o más,,6125000,6305000,6438000,8
+La Calera,Centro,casa,,,5188000,6116000,7545000,76
+La Calera,Centro,casa,3,,5461000,6418000,7587000,32
+La Calera,Centro,casa,4 o más,,4527000,6013000,7218000,42
+La Calera,,casa,,1,5386000,6671000,7732000,18
+La Calera,Condominio Sikasue,casa,,,5132000,5512000,6595000,10
+La Calera,Conjunto Casa de Campo,casa,,,5611000,6684000,7232000,26
+La Calera,Conjunto Casa de Campo,casa,3,,5929000,6461000,7086000,8
+La Calera,Conjunto Casa de Campo,casa,4 o más,,5611000,6914000,7245000,18
+La Calera,Conjunto Residencial Macadamia,casa,,,6912000,7350000,7792000,8
+La Calera,El Hato,casa,,,4141000,5390000,6497000,28
+La Calera,El Hato,casa,3,,4250000,5406000,7156000,8
+La Calera,El Hato,casa,4 o más,,4063000,5390000,5825000,18
+La Calera,El Libano,casa,,,4676000,5236000,6288000,34
+La Calera,El Libano,casa,3,,4766000,5107000,6433000,12
+La Calera,El Libano,casa,4 o más,,4686000,5474000,6303000,19
+La Calera,El Rodeo,casa,,,5360000,6295000,7632000,8
+La Calera,El Salitre,casa,,,3949000,5500000,6178000,27
+La Calera,El Salitre,casa,3,,3778000,4975000,5889000,8
+La Calera,El Salitre,casa,4 o más,,4700000,5669000,6241000,18
+La Calera,El Volcan,casa,,,5331000,5833000,7512000,11
+La Calera,Flandes,apartamento,,,5765000,5962000,6524000,10
+La Calera,La Calera,apartamento,,,5468000,6389000,7652000,39
+La Calera,La Calera,apartamento,2,,5373000,6824000,7768000,8
+La Calera,La Calera,apartamento,3,,5618000,6332000,7782000,24
+La Calera,La Calera,casa,,,5057000,6355000,7478000,220
+La Calera,La Calera,casa,3,,5343000,6652000,7689000,101
+La Calera,La Calera,casa,4 o más,,4960000,6250000,7143000,113
+La Calera,La Plazuela,apartamento,,,4970000,5100000,5732000,10
+La Calera,La Plazuela,casa,,,3951000,5570000,7823000,24
+La Calera,La Plazuela,casa,3,,3706000,4331000,6667000,13
+La Calera,La Plazuela,casa,4 o más,,5213000,7143000,8290000,11
+La Calera,Los Sauces,casa,,,3754000,4773000,6263000,10
+La Calera,Paso Real,casa,,,4359000,5357000,6095000,41
+La Calera,Paso Real,casa,3,,4215000,4729000,5681000,14
+La Calera,Paso Real,casa,4 o más,,4625000,5637000,6475000,26
+La Calera,Pradera de Potosi,casa,,,6783000,7813000,9486000,9
+La Calera,San Cayetano,casa,,,4651000,5452000,7873000,8
+La Calera,San Jose de la Concepcion,casa,,,5533000,6366000,7300000,50
+La Calera,San Jose de la Concepcion,casa,3,,6272000,6905000,7504000,23
+La Calera,San Jose de la Concepcion,casa,4 o más,,5312000,5788000,6772000,26
+La Calera,San Rafael,apartamento,,,5091000,5200000,5800000,9
+La Calera,San Rafael,casa,,,4727000,5912000,7548000,16
+La Calera,San Rafael,casa,3,,4596000,5880000,6931000,8
+La Calera,Santa Isabel,casa,,,6074000,6330000,7561000,14
+La Calera,Vereda el Hato,casa,,,4245000,5291000,6644000,38
+La Calera,Vereda el Hato,casa,4 o más,,4245000,5291000,6821000,26
+La Calera,Vereda el Hato,casa,3,,4178000,4717000,6061000,8
+La Calera,Vereda el Libano,casa,,,5345000,5743000,7177000,10
+La Calera,Vereda el Salitre,casa,,,4286000,5882000,6587000,41
+La Calera,Vereda el Salitre,casa,4 o más,,3997000,6000000,6578000,27
+La Calera,Vereda el Salitre,casa,3,,4307000,5300000,6346000,13
+La Calera,Vereda San Jose,casa,,,5633000,6224000,7099000,12
+La Calera,Vereda San Jose,casa,3,,5633000,6111000,6336000,8
+La Calera,Vía Bogotá-Calera,apartamento,,,6021000,6652000,7229000,12
+La Calera,Vía Bogotá-Calera,apartamento,3,,6038000,6627000,7188000,9

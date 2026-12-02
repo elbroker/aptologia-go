@@ -1,0 +1,9 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/armenia,ciudad,armenia,Armenia,,0.0149,0.0588,0.0147,4024,60
+bajas-precio-venta/armenia/apartamentos,ciudad,armenia,Armenia,apartamentos,0.0111,0.0479,0.0167,2337,26
+bajas-precio-venta/armenia/casas,ciudad,armenia,Armenia,casas,0.0192,0.0909,0.0106,1409,27
+bajas-precio-venta/armenia/2-habitaciones,ciudad,armenia,Armenia,2-habitaciones,0.0116,0.0500,0.0180,776,9
+bajas-precio-venta/armenia/3-habitaciones,ciudad,armenia,Armenia,3-habitaciones,0.0104,0.0479,0.0172,1340,14
+bajas-precio-venta/armenia/estrato-3,ciudad,armenia,Armenia,estrato-3,0.0095,0.0358,0.0143,839,8
+bajas-precio-venta/armenia/estrato-4,ciudad,armenia,Armenia,estrato-4,0.0112,0.0475,0.0084,716,8
+bajas-precio-venta/armenia/estrato-5,ciudad,armenia,Armenia,estrato-5,0.0191,0.0593,0.0152,1778,34

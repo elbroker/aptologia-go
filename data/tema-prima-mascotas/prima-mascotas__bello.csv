@@ -1,0 +1,8 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-mascotas/bello,ciudad,bello,Bello,,0.0000,0.0634,2150000,2000000,2682,170,2512
+prima-mascotas/bello/apartamentos,ciudad,bello,Bello,apartamentos,0.0000,0.0659,2100000,2000000,2475,163,2312
+prima-mascotas/bello/2-habitaciones,ciudad,bello,Bello,2-habitaciones,0.0000,0.0622,1800000,1800000,691,43,648
+prima-mascotas/bello/3-habitaciones,ciudad,bello,Bello,3-habitaciones,0.0109,0.0711,2300000,2200000,1674,119,1555
+prima-mascotas/bello/estrato-3,ciudad,bello,Bello,estrato-3,0.0441,0.0724,1800000,1850000,1147,83,1064
+prima-mascotas/bello/estrato-4,ciudad,bello,Bello,estrato-4,0.0100,0.1031,2500000,2400000,786,81,705
+prima-mascotas/bello/niquia,barrio,bello/niquia,Niquia,,0.0109,0.1212,2300000,2300000,231,28,203

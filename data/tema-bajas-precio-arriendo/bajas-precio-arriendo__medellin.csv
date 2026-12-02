@@ -1,0 +1,46 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-arriendo/medellin,ciudad,medellin,Medellín,,0.0378,0.0667,0.0074,29521,1117
+bajas-precio-arriendo/medellin/apartamentos,ciudad,medellin,Medellín,apartamentos,0.0391,0.0627,0.0072,23785,931
+bajas-precio-arriendo/medellin/apartaestudios,ciudad,medellin,Medellín,apartaestudios,0.0398,0.0833,0.0069,2036,81
+bajas-precio-arriendo/medellin/casas,ciudad,medellin,Medellín,casas,0.0284,0.0938,0.0086,3700,105
+bajas-precio-arriendo/medellin/1-habitacion,ciudad,medellin,Medellín,1-habitacion,0.0286,0.0690,0.0132,2270,65
+bajas-precio-arriendo/medellin/2-habitaciones,ciudad,medellin,Medellín,2-habitaciones,0.0491,0.0604,0.0057,7520,369
+bajas-precio-arriendo/medellin/3-habitaciones,ciudad,medellin,Medellín,3-habitaciones,0.0370,0.0645,0.0073,12317,456
+bajas-precio-arriendo/medellin/estrato-2,ciudad,medellin,Medellín,estrato-2,0.0745,0.1012,0.0311,161,12
+bajas-precio-arriendo/medellin/estrato-3,ciudad,medellin,Medellín,estrato-3,0.0741,0.0741,0.0085,1646,122
+bajas-precio-arriendo/medellin/estrato-4,ciudad,medellin,Medellín,estrato-4,0.0469,0.0625,0.0080,3857,181
+bajas-precio-arriendo/medellin/estrato-5,ciudad,medellin,Medellín,estrato-5,0.0411,0.0698,0.0057,7756,319
+bajas-precio-arriendo/medellin/estrato-6,ciudad,medellin,Medellín,estrato-6,0.0296,0.0638,0.0075,15926,472
+bajas-precio-arriendo/medellin/suramericana,barrio,medellin/suramericana,Suramericana,,0.0941,0.0667,0.0118,85,8
+bajas-precio-arriendo/medellin/la-america,barrio,medellin/la-america,La América,,0.0909,0.0705,0.0273,110,10
+bajas-precio-arriendo/medellin/san-joaquin,barrio,medellin/san-joaquin,San Joaquín,,0.0886,0.0520,0.0127,158,14
+bajas-precio-arriendo/medellin/lorena,barrio,medellin/lorena,Lorena,,0.0841,0.0625,0.0047,214,18
+bajas-precio-arriendo/medellin/estadio,barrio,medellin/estadio,Estadio,,0.0794,0.0909,0.0000,189,15
+bajas-precio-arriendo/medellin/lalinde,barrio,medellin/lalinde,Lalinde,,0.0773,0.0930,0.0083,362,28
+bajas-precio-arriendo/medellin/san-german,barrio,medellin/san-german,San German,,0.0684,0.0588,0.0085,117,8
+bajas-precio-arriendo/medellin/boston,barrio,medellin/boston,Boston,,0.0662,0.0588,0.0000,151,10
+bajas-precio-arriendo/medellin/conquistadores,barrio,medellin/conquistadores,Conquistadores,,0.0657,0.0833,0.0069,289,19
+bajas-precio-arriendo/medellin/florida-nueva,barrio,medellin/florida-nueva,Florida Nueva,,0.0625,0.0909,0.0391,128,8
+bajas-precio-arriendo/medellin/ciudad-del-rio,barrio,medellin/ciudad-del-rio,Ciudad del Rio,,0.0587,0.0816,0.0081,494,29
+bajas-precio-arriendo/medellin/robledo,barrio,medellin/robledo,Robledo,,0.0533,0.0778,0.0267,150,8
+bajas-precio-arriendo/medellin/la-castellana,barrio,medellin/la-castellana,La Castellana,,0.0483,0.0822,0.0151,331,16
+bajas-precio-arriendo/medellin/las-acacias,barrio,medellin/las-acacias,Las Acacias,,0.0435,0.1250,0.0193,207,9
+bajas-precio-arriendo/medellin/santa-maria-de-los-angeles,barrio,medellin/santa-maria-de-los-angeles,Santa María de los Ángeles,,0.0419,0.0667,0.0054,739,31
+bajas-precio-arriendo/medellin/loma-de-los-bernal,barrio,medellin/loma-de-los-bernal,Loma de los Bernal,,0.0417,0.0402,0.0083,240,10
+bajas-precio-arriendo/medellin/calasanz,barrio,medellin/calasanz,Calasanz,,0.0399,0.0789,0.0063,476,19
+bajas-precio-arriendo/medellin/belen,barrio,medellin/belen,Belén,,0.0392,0.0532,0.0039,510,20
+bajas-precio-arriendo/medellin/los-colores,barrio,medellin/los-colores,Los Colores,,0.0391,0.0366,0.0000,230,9
+bajas-precio-arriendo/medellin/la-florida,barrio,medellin/la-florida,La Florida,,0.0388,0.0588,0.0111,541,21
+bajas-precio-arriendo/medellin/laureles,barrio,medellin/laureles,Laureles,,0.0373,0.0760,0.0081,1609,60
+bajas-precio-arriendo/medellin/patio-bonito,barrio,medellin/patio-bonito,Patio Bonito,,0.0369,0.0460,0.0074,406,15
+bajas-precio-arriendo/medellin/poblado,barrio,medellin/poblado,Poblado,,0.0367,0.0500,0.0102,491,18
+bajas-precio-arriendo/medellin/la-aguacatala,barrio,medellin/la-aguacatala,La Aguacatala,,0.0351,0.1209,0.0044,228,8
+bajas-precio-arriendo/medellin/los-balsos,barrio,medellin/los-balsos,Los Balsos,,0.0329,0.0517,0.0055,1643,54
+bajas-precio-arriendo/medellin/castropol,barrio,medellin/castropol,Castropol,,0.0319,0.0667,0.0077,1036,33
+bajas-precio-arriendo/medellin/las-lomas,barrio,medellin/las-lomas,Las Lomas,,0.0311,0.0462,0.0031,322,10
+bajas-precio-arriendo/medellin/el-tesoro,barrio,medellin/el-tesoro,El Tesoro,,0.0310,0.0774,0.0054,1292,40
+bajas-precio-arriendo/medellin/san-lucas,barrio,medellin/san-lucas,San Lucas,,0.0277,0.0571,0.0108,830,23
+bajas-precio-arriendo/medellin/alejandria,barrio,medellin/alejandria,Alejandría,,0.0277,0.0678,0.0098,614,17
+bajas-precio-arriendo/medellin/el-poblado,barrio,medellin/el-poblado,El Poblado,,0.0218,0.0625,0.0072,5729,125
+bajas-precio-arriendo/medellin/las-palmas,barrio,medellin/las-palmas,Las Palmas,,0.0213,0.1071,0.0071,564,12
+bajas-precio-arriendo/medellin/altos-del-poblado,barrio,medellin/altos-del-poblado,Altos del Poblado,,0.0178,0.0388,0.0036,561,10

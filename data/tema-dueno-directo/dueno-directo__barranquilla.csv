@@ -1,0 +1,6 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+dueno-directo/barranquilla,ciudad,barranquilla,Barranquilla,,-0.0017,0.0194,2300000,3000000,6791,132,6659
+dueno-directo/barranquilla/apartamentos,ciudad,barranquilla,Barranquilla,apartamentos,-0.0017,0.0221,2400000,2794000,5121,113,5008
+dueno-directo/barranquilla/2-habitaciones,ciudad,barranquilla,Barranquilla,2-habitaciones,0.0000,0.0270,2200000,2100000,2003,54,1949
+dueno-directo/barranquilla/3-habitaciones,ciudad,barranquilla,Barranquilla,3-habitaciones,-0.0017,0.0152,2725000,3300000,2494,38,2456
+dueno-directo/barranquilla/estrato-4,ciudad,barranquilla,Barranquilla,estrato-4,0.0217,0.0262,2200000,2600000,2020,53,1967

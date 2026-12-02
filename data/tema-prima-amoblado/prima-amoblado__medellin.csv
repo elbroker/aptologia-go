@@ -1,0 +1,67 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-amoblado/medellin,ciudad,medellin,Medellín,,0.4259,0.1266,6800000,4500000,57765,7315,50450
+prima-amoblado/medellin/apartamentos,ciudad,medellin,Medellín,apartamentos,0.4375,0.1335,6900000,4500000,46709,6235,40474
+prima-amoblado/medellin/apartaestudios,ciudad,medellin,Medellín,apartaestudios,0.2698,0.1381,3600000,2300000,4221,583,3638
+prima-amoblado/medellin/casas,ciudad,medellin,Medellín,casas,0.4000,0.0727,16000000,8000000,6835,497,6338
+prima-amoblado/medellin/1-habitacion,ciudad,medellin,Medellín,1-habitacion,0.2500,0.2612,4700000,3650000,4545,1187,3358
+prima-amoblado/medellin/2-habitaciones,ciudad,medellin,Medellín,2-habitaciones,0.4452,0.1430,6650000,4000000,15175,2170,13005
+prima-amoblado/medellin/3-habitaciones,ciudad,medellin,Medellín,3-habitaciones,0.4895,0.1036,8200000,4900000,23924,2479,21445
+prima-amoblado/medellin/estrato-3,ciudad,medellin,Medellín,estrato-3,0.3913,0.0390,3000000,1950000,3950,154,3796
+prima-amoblado/medellin/estrato-4,ciudad,medellin,Medellín,estrato-4,0.3514,0.0725,3800000,3000000,7652,555,7097
+prima-amoblado/medellin/estrato-5,ciudad,medellin,Medellín,estrato-5,0.3182,0.0970,5500000,4400000,13445,1304,12141
+prima-amoblado/medellin/estrato-6,ciudad,medellin,Medellín,estrato-6,0.4155,0.1801,8000000,6100000,22407,4036,18371
+prima-amoblado/medellin/florida-nueva,barrio,medellin/florida-nueva,Florida Nueva,,0.9302,0.1512,5500000,4500000,377,57,320
+prima-amoblado/medellin/bolivariana,barrio,medellin/bolivariana,Bolivariana,,0.6899,0.1317,4950000,3800000,167,22,145
+prima-amoblado/medellin/santa-fe,barrio,medellin/santa-fe,Santa Fé,,0.6667,0.1728,5500000,3600000,191,33,158
+prima-amoblado/medellin/la-candelaria,barrio,medellin/la-candelaria,La Candelaria,,0.6571,0.1087,6150000,2500000,184,20,164
+prima-amoblado/medellin/loma-de-los-bernal,barrio,medellin/loma-de-los-bernal,Loma de los Bernal,,0.6071,0.0397,4800000,3300000,756,30,726
+prima-amoblado/medellin/el-castillo,barrio,medellin/el-castillo,El Castillo,,0.5819,0.1682,8100000,5650000,214,36,178
+prima-amoblado/medellin/el-diamante-no-2,barrio,medellin/el-diamante-no-2,El Diamante No. 2,,0.5714,0.1729,7100000,5150000,376,65,311
+prima-amoblado/medellin/la-florida,barrio,medellin/la-florida,La Florida,,0.5692,0.2386,9000000,6500000,725,173,552
+prima-amoblado/medellin/altos-del-poblado,barrio,medellin/altos-del-poblado,Altos del Poblado,,0.5625,0.1316,8000000,5500000,1011,133,878
+prima-amoblado/medellin/santa-maria-de-los-angeles,barrio,medellin/santa-maria-de-los-angeles,Santa María de los Ángeles,,0.5395,0.1118,8000000,5500000,1387,155,1232
+prima-amoblado/medellin/el-poblado,barrio,medellin/el-poblado,El Poblado,,0.5214,0.1737,7700000,5500000,7506,1304,6202
+prima-amoblado/medellin/belen,barrio,medellin/belen,Belén,,0.5185,0.0788,4300000,3200000,787,62,725
+prima-amoblado/medellin/via-las-palmas,barrio,medellin/via-las-palmas,Vía las Palmas,,0.5163,0.1894,7250000,4800000,359,68,291
+prima-amoblado/medellin/el-campestre,barrio,medellin/el-campestre,El Campestre,,0.5000,0.2370,8700000,7300000,211,50,161
+prima-amoblado/medellin/san-lucas,barrio,medellin/san-lucas,San Lucas,,0.4895,0.2023,9750000,7500000,1315,266,1049
+prima-amoblado/medellin/castropol,barrio,medellin/castropol,Castropol,,0.4815,0.1220,8000000,5200000,1901,232,1669
+prima-amoblado/medellin/milla-de-oro,barrio,medellin/milla-de-oro,Milla de Oro,,0.4706,0.2208,8000000,6300000,231,51,180
+prima-amoblado/medellin/buenos-aires,barrio,medellin/buenos-aires,Buenos Aires,,0.4583,0.0893,3600000,2500000,347,31,316
+prima-amoblado/medellin/provenza,barrio,medellin/provenza,Provenza,,0.4483,0.2650,9500000,6500000,234,62,172
+prima-amoblado/medellin/patio-bonito,barrio,medellin/patio-bonito,Patio Bonito,,0.4452,0.1259,5175000,4500000,683,86,597
+prima-amoblado/medellin/poblado,barrio,medellin/poblado,Poblado,,0.4259,0.2268,8000000,5700000,2394,543,1851
+prima-amoblado/medellin/san-diego,barrio,medellin/san-diego,San Diego,,0.4211,0.1041,4700000,3600000,394,41,353
+prima-amoblado/medellin/cola-del-zorro,barrio,medellin/cola-del-zorro,Cola del Zorro,,0.4063,0.1508,13500000,7500000,126,19,107
+prima-amoblado/medellin/lalinde,barrio,medellin/lalinde,Lalinde,,0.3966,0.2696,8000000,6000000,664,179,485
+prima-amoblado/medellin/los-parra,barrio,medellin/los-parra,Los Parra,,0.3952,0.2162,9850000,6500000,185,40,145
+prima-amoblado/medellin/san-joaquin,barrio,medellin/san-joaquin,San Joaquín,,0.3571,0.0863,3600000,3100000,336,29,307
+prima-amoblado/medellin/lorena,barrio,medellin/lorena,Lorena,,0.3571,0.0817,3800000,4500000,367,30,337
+prima-amoblado/medellin/estadio,barrio,medellin/estadio,Estadio,,0.3182,0.0499,3500000,3000000,381,19,362
+prima-amoblado/medellin/ciudad-del-rio,barrio,medellin/ciudad-del-rio,Ciudad del Rio,,0.3182,0.0950,5300000,4400000,1021,97,924
+prima-amoblado/medellin/la-aguacatala,barrio,medellin/la-aguacatala,La Aguacatala,,0.3175,0.2474,5650000,4200000,384,95,289
+prima-amoblado/medellin/belen-la-palma,barrio,medellin/belen-la-palma,Belen la Palma,,0.3103,0.1429,3700000,3100000,175,25,150
+prima-amoblado/medellin/loma-de-los-gonzalez,barrio,medellin/loma-de-los-gonzalez,Loma de los Gonzalez,,0.3077,0.2039,7000000,5000000,515,105,410
+prima-amoblado/medellin/los-balsos,barrio,medellin/los-balsos,Los Balsos,,0.2985,0.1584,8000000,6325000,2531,401,2130
+prima-amoblado/medellin/loma-de-san-julian,barrio,medellin/loma-de-san-julian,Loma de San Julian,,0.2877,0.1579,5000000,3625000,133,21,112
+prima-amoblado/medellin/calasanz,barrio,medellin/calasanz,Calasanz,,0.2766,0.0270,3000000,2800000,1296,35,1261
+prima-amoblado/medellin/villa-carlota,barrio,medellin/villa-carlota,Villa Carlota,,0.2759,0.1884,4950000,4500000,345,65,280
+prima-amoblado/medellin/la-calera,barrio,medellin/la-calera,La Calera,,0.2727,0.1115,14000000,12000000,287,32,255
+prima-amoblado/medellin/las-palmas,barrio,medellin/las-palmas,Las Palmas,,0.2545,0.0730,6200000,4500000,1027,75,952
+prima-amoblado/medellin/manila,barrio,medellin/manila,Manila,,0.2533,0.1605,4700000,6100000,243,39,204
+prima-amoblado/medellin/el-tesoro,barrio,medellin/el-tesoro,El Tesoro,,0.2500,0.2009,10000000,8000000,2041,410,1631
+prima-amoblado/medellin/los-naranjos,barrio,medellin/los-naranjos,Los Naranjos,,0.2500,0.2141,8000000,6000000,411,88,323
+prima-amoblado/medellin/las-acacias,barrio,medellin/las-acacias,Las Acacias,,0.2473,0.0979,3900000,4500000,337,33,304
+prima-amoblado/medellin/laureles,barrio,medellin/laureles,Laureles,,0.2452,0.0893,4650000,4500000,3102,277,2825
+prima-amoblado/medellin/los-colores,barrio,medellin/los-colores,Los Colores,,0.2286,0.0977,3900000,3600000,430,42,388
+prima-amoblado/medellin/loma-los-gonzalez,barrio,medellin/loma-los-gonzalez,Loma los Gonzalez,,0.2258,0.1485,6875000,4900000,202,30,172
+prima-amoblado/medellin/conquistadores,barrio,medellin/conquistadores,Conquistadores,,0.2037,0.1134,3810000,4200000,538,61,477
+prima-amoblado/medellin/loma-del-indio,barrio,medellin/loma-del-indio,Loma del Indio,,0.2000,0.1489,4150000,3650000,376,56,320
+prima-amoblado/medellin/alejandria,barrio,medellin/alejandria,Alejandría,,0.1905,0.2698,6800000,6350000,882,238,644
+prima-amoblado/medellin/las-lomas,barrio,medellin/las-lomas,Las Lomas,,0.1667,0.1690,6900000,6000000,491,83,408
+prima-amoblado/medellin/la-castellana,barrio,medellin/la-castellana,La Castellana,,0.1304,0.0491,2800000,4000000,632,31,601
+prima-amoblado/medellin/astorga,barrio,medellin/astorga,Astorga,,0.1267,0.2246,5450000,6800000,187,42,145
+prima-amoblado/medellin/los-conquistadores,barrio,medellin/los-conquistadores,Los Conquistadores,,0.0909,0.0991,3200000,4000000,222,22,200
+prima-amoblado/medellin/la-palma,barrio,medellin/la-palma,La Palma,,0.0732,0.0917,3050000,2950000,218,20,198
+prima-amoblado/medellin/la-linde,barrio,medellin/la-linde,La Linde,,0.0588,0.2558,8150000,6100000,86,22,64
+prima-amoblado/medellin/los-balsos-no-2,barrio,medellin/los-balsos-no-2,Los Balsos No.2,,-0.0972,0.2949,7200000,7400000,78,23,55

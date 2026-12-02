@@ -1,0 +1,9 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/itagui,ciudad,itagui,Itagüí,,0.5024,38889,1984,Menos de 40 m²:42262:36|40 a 60 m²:40000:226|60 a 80 m²:39726:1262|80 a 120 m²:37712:322|Más de 120 m²:28130:138
+arriendo-m2-tamano/itagui/apartamentos,ciudad,itagui,Itagüí,apartamentos,0.3714,39726,1789,40 a 60 m²:40000:205|60 a 80 m²:40000:1241|80 a 120 m²:39024:275|Más de 120 m²:29167:59
+arriendo-m2-tamano/itagui/casas,ciudad,itagui,Itagüí,casas,0.0813,29412,146,60 a 80 m²:30278:20|80 a 120 m²:29412:47|Más de 120 m²:28000:77
+arriendo-m2-tamano/itagui/2-habitaciones,ciudad,itagui,Itagüí,2-habitaciones,0.0170,40260,557,40 a 60 m²:43860:135|60 a 80 m²:40000:357|80 a 120 m²:43125:59
+arriendo-m2-tamano/itagui/3-habitaciones,ciudad,itagui,Itagüí,3-habitaciones,0.1556,39474,1137,40 a 60 m²:40000:54|60 a 80 m²:39735:856|80 a 120 m²:38097:196|Más de 120 m²:34615:31
+arriendo-m2-tamano/itagui/estrato-3,ciudad,itagui,Itagüí,estrato-3,1.1224,36923,658,Menos de 40 m²:43333:21|40 a 60 m²:39828:116|60 a 80 m²:37857:399|80 a 120 m²:27889:88|Más de 120 m²:20417:34
+arriendo-m2-tamano/itagui/estrato-4,ciudad,itagui,Itagüí,estrato-4,0.4896,40426,739,40 a 60 m²:45221:36|60 a 80 m²:40625:539|80 a 120 m²:40782:132|Más de 120 m²:30357:32
+arriendo-m2-tamano/itagui/suramerica,barrio,itagui/suramerica,Suramerica,,0.3077,38516,282,60 a 80 m²:38462:179|80 a 120 m²:41765:67|Más de 120 m²:29412:25

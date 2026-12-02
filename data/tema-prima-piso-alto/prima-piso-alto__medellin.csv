@@ -1,0 +1,37 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-piso-alto/medellin,ciudad,medellin,Medellín,,0.0648,0.6513,5000000,3500000,8606,5605,3001
+prima-piso-alto/medellin/apartamentos,ciudad,medellin,Medellín,apartamentos,0.0648,0.6513,5000000,3500000,8606,5605,3001
+prima-piso-alto/medellin/1-habitacion,ciudad,medellin,Medellín,1-habitacion,0.0952,0.5503,4000000,3000000,736,405,331
+prima-piso-alto/medellin/2-habitaciones,ciudad,medellin,Medellín,2-habitaciones,0.0893,0.6241,4500000,2600000,3067,1914,1153
+prima-piso-alto/medellin/3-habitaciones,ciudad,medellin,Medellín,3-habitaciones,0.0395,0.7105,5400000,4200000,4180,2970,1210
+prima-piso-alto/medellin/estrato-3,ciudad,medellin,Medellín,estrato-3,0.1333,0.3742,2000000,1850000,783,293,490
+prima-piso-alto/medellin/estrato-4,ciudad,medellin,Medellín,estrato-4,0.1711,0.5273,3300000,2600000,1390,733,657
+prima-piso-alto/medellin/estrato-5,ciudad,medellin,Medellín,estrato-5,0.1556,0.6619,4500000,3700000,2591,1715,876
+prima-piso-alto/medellin/estrato-6,ciudad,medellin,Medellín,estrato-6,0.0109,0.7629,6500000,6500000,3674,2803,871
+prima-piso-alto/medellin/los-naranjos,barrio,medellin/los-naranjos,Los Naranjos,,0.6216,0.5926,6500000,5550000,54,32,22
+prima-piso-alto/medellin/belen,barrio,medellin/belen,Belén,,0.5730,0.6291,3300000,2600000,151,95,56
+prima-piso-alto/medellin/las-acacias,barrio,medellin/las-acacias,Las Acacias,,0.4722,0.4894,5300000,3050000,47,23,24
+prima-piso-alto/medellin/robledo,barrio,medellin/robledo,Robledo,,0.2500,0.6818,1900000,1600000,110,75,35
+prima-piso-alto/medellin/boston,barrio,medellin/boston,Boston,,0.2250,0.4462,2500000,1950000,65,29,36
+prima-piso-alto/medellin/san-diego,barrio,medellin/san-diego,San Diego,,0.2105,0.5735,4000000,3200000,68,39,29
+prima-piso-alto/medellin/conquistadores,barrio,medellin/conquistadores,Conquistadores,,0.1899,0.4559,4300000,3300000,68,31,37
+prima-piso-alto/medellin/santa-maria-de-los-angeles,barrio,medellin/santa-maria-de-los-angeles,Santa María de los Ángeles,,0.1750,0.7790,5500000,5350000,181,141,40
+prima-piso-alto/medellin/las-lomas,barrio,medellin/las-lomas,Las Lomas,,0.1724,0.6533,6500000,7400000,75,49,26
+prima-piso-alto/medellin/laureles,barrio,medellin/laureles,Laureles,,0.1556,0.5381,5200000,3900000,420,226,194
+prima-piso-alto/medellin/loma-de-los-bernal,barrio,medellin/loma-de-los-bernal,Loma de los Bernal,,0.1125,0.6496,3500000,2900000,117,76,41
+prima-piso-alto/medellin/calasanz,barrio,medellin/calasanz,Calasanz,,0.1034,0.6667,2700000,2700000,150,100,50
+prima-piso-alto/medellin/los-balsos,barrio,medellin/los-balsos,Los Balsos,,0.1017,0.8507,6700000,6700000,268,228,40
+prima-piso-alto/medellin/patio-bonito,barrio,medellin/patio-bonito,Patio Bonito,,0.0938,0.6883,4000000,4150000,77,53,24
+prima-piso-alto/medellin/castropol,barrio,medellin/castropol,Castropol,,0.0566,0.8716,5500000,5250000,296,258,38
+prima-piso-alto/medellin/el-diamante-no-2,barrio,medellin/el-diamante-no-2,El Diamante No. 2,,0.0435,0.5849,5800000,5800000,53,31,22
+prima-piso-alto/medellin/san-lucas,barrio,medellin/san-lucas,San Lucas,,0.0395,0.6061,7800000,7600000,132,80,52
+prima-piso-alto/medellin/san-joaquin,barrio,medellin/san-joaquin,San Joaquín,,0.0208,0.2951,3300000,3200000,61,18,43
+prima-piso-alto/medellin/rodeo-alto,barrio,medellin/rodeo-alto,Rodeo Alto,,0.0000,0.5424,2400000,2400000,59,32,27
+prima-piso-alto/medellin/el-tesoro,barrio,medellin/el-tesoro,El Tesoro,,0.0000,0.7723,8200000,7700000,224,173,51
+prima-piso-alto/medellin/lorena,barrio,medellin/lorena,Lorena,,-0.0319,0.5238,5000000,3300000,63,33,30
+prima-piso-alto/medellin/la-castellana,barrio,medellin/la-castellana,La Castellana,,-0.0366,0.2741,3950000,3300000,135,37,98
+prima-piso-alto/medellin/el-poblado,barrio,medellin/el-poblado,El Poblado,,-0.0769,0.7131,6000000,5900000,1537,1096,441
+prima-piso-alto/medellin/alejandria,barrio,medellin/alejandria,Alejandría,,-0.0980,0.8205,6550000,6000000,117,96,21
+prima-piso-alto/medellin/poblado,barrio,medellin/poblado,Poblado,,-0.1852,0.8349,6000000,7500000,315,263,52
+prima-piso-alto/medellin/las-palmas,barrio,medellin/las-palmas,Las Palmas,,-0.3385,0.8466,4300000,3700000,189,160,29
+prima-piso-alto/medellin/altos-del-poblado,barrio,medellin/altos-del-poblado,Altos del Poblado,,-0.4900,0.8435,5100000,7000000,115,97,18

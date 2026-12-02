@@ -1,0 +1,19 @@
+estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos
+administracion/medellin,ciudad,medellin,Medellín,,801456,0.0938,8000000,1000
+administracion/medellin/apartamentos,ciudad,medellin,Medellín,apartamentos,737539,0.1022,7000000,775
+administracion/medellin/casas,ciudad,medellin,Medellín,casas,1100000,0.0602,18650000,200
+administracion/medellin/1-habitacion,ciudad,medellin,Medellín,1-habitacion,520000,0.1167,4000000,75
+administracion/medellin/2-habitaciones,ciudad,medellin,Medellín,2-habitaciones,600000,0.0995,6000000,195
+administracion/medellin/3-habitaciones,ciudad,medellin,Medellín,3-habitaciones,800000,0.1023,7500000,403
+administracion/medellin/estrato-4,ciudad,medellin,Medellín,estrato-4,400000,0.1143,3500000,59
+administracion/medellin/estrato-5,ciudad,medellin,Medellín,estrato-5,542167,0.0879,5749193,222
+administracion/medellin/estrato-6,ciudad,medellin,Medellín,estrato-6,950000,0.0920,9750000,690
+administracion/medellin/alejandria,barrio,medellin/alejandria,Alejandría,,1218000,0.1276,8350000,24
+administracion/medellin/san-lucas,barrio,medellin/san-lucas,San Lucas,,1200000,0.1000,12500000,43
+administracion/medellin/el-tesoro,barrio,medellin/el-tesoro,El Tesoro,,1000000,0.1044,11950000,44
+administracion/medellin/poblado,barrio,medellin/poblado,Poblado,,935500,0.0809,12250000,44
+administracion/medellin/los-balsos,barrio,medellin/los-balsos,Los Balsos,,917000,0.0928,10900000,56
+administracion/medellin/el-poblado,barrio,medellin/el-poblado,El Poblado,,900000,0.0917,8500000,199
+administracion/medellin/castropol,barrio,medellin/castropol,Castropol,,794500,0.1016,7650000,36
+administracion/medellin/las-palmas,barrio,medellin/las-palmas,Las Palmas,,504000,0.0680,6500000,31
+administracion/medellin/laureles,barrio,medellin/laureles,Laureles,,423000,0.1167,4000000,43

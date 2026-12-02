@@ -1,0 +1,8 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,Bello,Villas del Sol,1650000,1650000,28600,4220000,8.1,1280000,2510000,33,1.5,2,54,43,54
+2,Bello,Guasimalito,1700000,1700000,26700,,,1240000,2480000,36,0,2,44,6,39
+3,Bello,El Mirador,1810000,1810000,27300,4440000,7.4,1190000,2250000,35,2.7,2,62,21,59
+4,Bello,Bellavista,2000000,2000000,30300,5050000,7.2,1250000,3000000,48,7.4,2,74,50,56
+5,Bello,Obrero,2300000,2300000,29500,5430000,6.5,,2800000,42,0,2,55,41,43
+6,Bello,Hospital Mental,2300000,2300000,28500,,,1160000,2510000,51,0,2,46,3,50
+7,Bello,Potrerito,2320000,2320000,28800,,,1230000,2600000,52,10.9,2,52,18,62

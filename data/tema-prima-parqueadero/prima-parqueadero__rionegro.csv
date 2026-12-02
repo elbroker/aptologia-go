@@ -1,0 +1,18 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-parqueadero/rionegro,ciudad,rionegro,Rionegro,,0.1221,0.9241,3000000,1800000,7723,7137,586
+prima-parqueadero/rionegro/apartamentos,ciudad,rionegro,Rionegro,apartamentos,0.1221,0.9104,2700000,1750000,5391,4908,483
+prima-parqueadero/rionegro/casas,ciudad,rionegro,Rionegro,casas,0.4455,0.9600,10550000,6550000,2100,2016,84
+prima-parqueadero/rionegro/1-habitacion,ciudad,rionegro,Rionegro,1-habitacion,-0.0435,0.9088,3000000,2250000,351,319,32
+prima-parqueadero/rionegro/2-habitaciones,ciudad,rionegro,Rionegro,2-habitaciones,0.1221,0.9029,2600000,1700000,3151,2845,306
+prima-parqueadero/rionegro/3-habitaciones,ciudad,rionegro,Rionegro,3-habitaciones,0.0714,0.9251,2800000,1800000,1856,1717,139
+prima-parqueadero/rionegro/estrato-3,ciudad,rionegro,Rionegro,estrato-3,0.0893,0.7440,2300000,1650000,539,401,138
+prima-parqueadero/rionegro/estrato-4,ciudad,rionegro,Rionegro,estrato-4,0.0323,0.8908,2550000,1700000,2472,2202,270
+prima-parqueadero/rionegro/estrato-5,ciudad,rionegro,Rionegro,estrato-5,0.0000,0.9653,3100000,3000000,3830,3697,133
+prima-parqueadero/rionegro/el-porvenir,barrio,rionegro/el-porvenir,El Porvenir,,0.5072,0.9117,2700000,1750000,1008,919,89
+prima-parqueadero/rionegro/llanogrande,barrio,rionegro/llanogrande,Llanogrande,,0.5000,0.9487,12000000,7750000,429,407,22
+prima-parqueadero/rionegro/fontibon,barrio,rionegro/fontibon,Fontibon,,0.1221,0.8590,1700000,1550000,234,201,33
+prima-parqueadero/rionegro/san-antonio,barrio,rionegro/san-antonio,San Antonio,,0.0612,0.9484,2700000,2400000,368,349,19
+prima-parqueadero/rionegro/los-colegios,barrio,rionegro/los-colegios,Los Colegios,,0.0377,0.9363,2700000,2650000,361,338,23
+prima-parqueadero/rionegro/san-antonio-de-pereira,barrio,rionegro/san-antonio-de-pereira,San Antonio de Pereira,,0.0000,0.9089,2700000,2900000,428,389,39
+prima-parqueadero/rionegro/barro-blanco,barrio,rionegro/barro-blanco,Barro Blanco,,0.0000,0.9542,2900000,2925000,524,500,24
+prima-parqueadero/rionegro/cimarronas,barrio,rionegro/cimarronas,Cimarronas,,0.0000,0.7086,1600000,1600000,151,107,44

@@ -1,0 +1,41 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/rionegro,ciudad,rionegro,Rionegro,,9666667,5.52,2900000,10343
+ingreso-para-arrendar/rionegro/apartamentos,ciudad,rionegro,Rionegro,apartamentos,8666667,4.95,2600000,7427
+ingreso-para-arrendar/rionegro/apartaestudios,ciudad,rionegro,Rionegro,apartaestudios,7333333,4.19,2200000,299
+ingreso-para-arrendar/rionegro/casas,ciudad,rionegro,Rionegro,casas,33333333,19.04,10000000,2617
+ingreso-para-arrendar/rionegro/1-habitacion,ciudad,rionegro,Rionegro,1-habitacion,9166667,5.24,2750000,461
+ingreso-para-arrendar/rionegro/2-habitaciones,ciudad,rionegro,Rionegro,2-habitaciones,8500000,4.85,2550000,4330
+ingreso-para-arrendar/rionegro/3-habitaciones,ciudad,rionegro,Rionegro,3-habitaciones,9000000,5.14,2700000,2579
+ingreso-para-arrendar/rionegro/estrato-2,ciudad,rionegro,Rionegro,estrato-2,8333333,4.76,2500000,50
+ingreso-para-arrendar/rionegro/estrato-3,ciudad,rionegro,Rionegro,estrato-3,6000000,3.43,1800000,728
+ingreso-para-arrendar/rionegro/estrato-4,ciudad,rionegro,Rionegro,estrato-4,8000000,4.57,2400000,2823
+ingreso-para-arrendar/rionegro/estrato-5,ciudad,rionegro,Rionegro,estrato-5,10333333,5.90,3100000,3957
+ingreso-para-arrendar/rionegro/estrato-6,ciudad,rionegro,Rionegro,estrato-6,39333333,22.46,11800000,759
+ingreso-para-arrendar/rionegro/el-tablazo,barrio,rionegro/el-tablazo,El Tablazo,,45833333,26.18,13750000,82
+ingreso-para-arrendar/rionegro/llanogrande,barrio,rionegro/llanogrande,Llanogrande,,40000000,22.85,12000000,437
+ingreso-para-arrendar/rionegro/cabeceras-de-llanogrande,barrio,rionegro/cabeceras-de-llanogrande,Cabeceras de Llanogrande,,33333333,19.04,10000000,29
+ingreso-para-arrendar/rionegro/llano-grande,barrio,rionegro/llano-grande,Llano Grande,,32666667,18.66,9800000,604
+ingreso-para-arrendar/rionegro/guayabito,barrio,rionegro/guayabito,Guayabito,,31500000,17.99,9450000,42
+ingreso-para-arrendar/rionegro/pontezuela,barrio,rionegro/pontezuela,Pontezuela,,23333333,13.33,7000000,43
+ingreso-para-arrendar/rionegro/gualanday,barrio,rionegro/gualanday,Gualanday,,22000000,12.56,6600000,114
+ingreso-para-arrendar/rionegro/aeropuerto,barrio,rionegro/aeropuerto,Aeropuerto,,21666667,12.37,6500000,53
+ingreso-para-arrendar/rionegro/sajonia,barrio,rionegro/sajonia,Sajonia,,21666667,12.37,6500000,195
+ingreso-para-arrendar/rionegro/chipre,barrio,rionegro/chipre,Chipre,,11000000,6.28,3300000,37
+ingreso-para-arrendar/rionegro/ojo-de-agua,barrio,rionegro/ojo-de-agua,Ojo de Agua,,9666667,5.52,2900000,111
+ingreso-para-arrendar/rionegro/san-nicolas,barrio,rionegro/san-nicolas,San Nicolas,,9333333,5.33,2800000,101
+ingreso-para-arrendar/rionegro/barro-blanco,barrio,rionegro/barro-blanco,Barro Blanco,,9333333,5.33,2800000,544
+ingreso-para-arrendar/rionegro/los-colegios,barrio,rionegro/los-colegios,Los Colegios,,9000000,5.14,2700000,387
+ingreso-para-arrendar/rionegro/san-antonio-de-pereira,barrio,rionegro/san-antonio-de-pereira,San Antonio de Pereira,,9000000,5.14,2700000,450
+ingreso-para-arrendar/rionegro/san-antonio,barrio,rionegro/san-antonio,San Antonio,,8833333,5.05,2650000,411
+ingreso-para-arrendar/rionegro/centro,barrio,rionegro/centro,Centro,,8666667,4.95,2600000,297
+ingreso-para-arrendar/rionegro/santa-ana,barrio,rionegro/santa-ana,Santa Ana,,8666667,4.95,2600000,251
+ingreso-para-arrendar/rionegro/el-porvenir,barrio,rionegro/el-porvenir,El Porvenir,,8333333,4.76,2500000,1253
+ingreso-para-arrendar/rionegro/el-faro,barrio,rionegro/el-faro,El Faro,,8333333,4.76,2500000,71
+ingreso-para-arrendar/rionegro/cuchillas-de-san-jose,barrio,rionegro/cuchillas-de-san-jose,Cuchillas de San Jose,,8333333,4.76,2500000,30
+ingreso-para-arrendar/rionegro/porvenir,barrio,rionegro/porvenir,Porvenir,,7333333,4.19,2200000,57
+ingreso-para-arrendar/rionegro/alto-del-medio,barrio,rionegro/alto-del-medio,Alto del Medio,,6666667,3.81,2000000,25
+ingreso-para-arrendar/rionegro/fontibon,barrio,rionegro/fontibon,Fontibon,,5666667,3.24,1700000,267
+ingreso-para-arrendar/rionegro/cuatro-esquinas,barrio,rionegro/cuatro-esquinas,Cuatro Esquinas,,5666667,3.24,1700000,105
+ingreso-para-arrendar/rionegro/la-macarena,barrio,rionegro/la-macarena,La Macarena,,5500000,3.14,1650000,31
+ingreso-para-arrendar/rionegro/cimarronas,barrio,rionegro/cimarronas,Cimarronas,,5333333,3.05,1600000,240
+ingreso-para-arrendar/rionegro/cimarrona,barrio,rionegro/cimarrona,Cimarrona,,5333333,3.05,1600000,30

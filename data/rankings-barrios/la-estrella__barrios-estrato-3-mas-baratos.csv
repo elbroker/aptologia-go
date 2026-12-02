@@ -1,0 +1,8 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,La Estrella,Zona Norte,1610000,1610000,25300,,,1130000,2610000,63,0,3,72,0,43
+2,La Estrella,Pueblo Viejo,2070000,2070000,34400,5430000,7.6,1480000,3710000,53,3.1,3,79,64,50
+3,La Estrella,Zona Sur,2080000,2080000,26200,,,1070000,3020000,64,0,3,91,0,66
+4,La Estrella,La Tablaza,2110000,2110000,37100,5320000,8.4,1970000,3150000,57,4,3,111,203,56
+5,La Estrella,La Inmaculada,2180000,2180000,37000,5200000,8.5,1660000,3760000,57,1.1,3,68,60,35
+6,La Estrella,La Inmaculada 1,2240000,2240000,34400,,,1520000,3610000,47,0,3,77,2,37
+7,La Estrella,Las Brisas,2500000,2500000,37100,,,1590000,3360000,53,6.7,3,69,14,36

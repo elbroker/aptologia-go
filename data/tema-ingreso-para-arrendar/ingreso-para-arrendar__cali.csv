@@ -1,0 +1,70 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/cali,ciudad,cali,Cali,,6676087,3.81,2002826,6044
+ingreso-para-arrendar/cali/apartamentos,ciudad,cali,Cali,apartamentos,6166667,3.52,1850000,3934
+ingreso-para-arrendar/cali/apartaestudios,ciudad,cali,Cali,apartaestudios,4333333,2.47,1300000,1016
+ingreso-para-arrendar/cali/casas,ciudad,cali,Cali,casas,30000000,17.13,9000000,1094
+ingreso-para-arrendar/cali/1-habitacion,ciudad,cali,Cali,1-habitacion,6666667,3.81,2000000,554
+ingreso-para-arrendar/cali/2-habitaciones,ciudad,cali,Cali,2-habitaciones,5000000,2.86,1500000,1478
+ingreso-para-arrendar/cali/3-habitaciones,ciudad,cali,Cali,3-habitaciones,8666667,4.95,2600000,1635
+ingreso-para-arrendar/cali/estrato-2,ciudad,cali,Cali,estrato-2,2666667,1.52,800000,100
+ingreso-para-arrendar/cali/estrato-3,ciudad,cali,Cali,estrato-3,3333333,1.90,1000000,739
+ingreso-para-arrendar/cali/estrato-4,ciudad,cali,Cali,estrato-4,5333333,3.05,1600000,1246
+ingreso-para-arrendar/cali/estrato-5,ciudad,cali,Cali,estrato-5,10000000,5.71,3000000,1011
+ingreso-para-arrendar/cali/estrato-6,ciudad,cali,Cali,estrato-6,23333333,13.33,7000000,1169
+ingreso-para-arrendar/cali/arboledas,barrio,cali/arboledas,Arboledas,,36666667,20.94,11000000,42
+ingreso-para-arrendar/cali/arboleda,barrio,cali/arboleda,Arboleda,,25666667,14.66,7700000,27
+ingreso-para-arrendar/cali/santa-rita,barrio,cali/santa-rita,Santa Rita,,25000000,14.28,7500000,64
+ingreso-para-arrendar/cali/normandia,barrio,cali/normandia,Normandia,,25000000,14.28,7500000,129
+ingreso-para-arrendar/cali/aguacatal,barrio,cali/aguacatal,Aguacatal,,23710000,13.54,7113000,38
+ingreso-para-arrendar/cali/santa-monica-residencial,barrio,cali/santa-monica-residencial,Santa Monica Residencial,,23333333,13.33,7000000,34
+ingreso-para-arrendar/cali/tequendama,barrio,cali/tequendama,Tequendama,,23333333,13.33,7000000,39
+ingreso-para-arrendar/cali/ciudad-jardin,barrio,cali/ciudad-jardin,Ciudad Jardin,,22333333,12.76,6700000,276
+ingreso-para-arrendar/cali/santa-monica,barrio,cali/santa-monica,Santa Monica,,22333333,12.76,6700000,91
+ingreso-para-arrendar/cali/santa-teresita,barrio,cali/santa-teresita,Santa Teresita,,22000000,12.56,6600000,147
+ingreso-para-arrendar/cali/juanambu,barrio,cali/juanambu,Juanambu,,21666667,12.37,6500000,67
+ingreso-para-arrendar/cali/la-arboleda,barrio,cali/la-arboleda,La Arboleda,,21083333,12.04,6325000,24
+ingreso-para-arrendar/cali/san-antonio,barrio,cali/san-antonio,San Antonio,,20000000,11.42,6000000,32
+ingreso-para-arrendar/cali/nueva-tequendama,barrio,cali/nueva-tequendama,Nueva Tequendama,,18333333,10.47,5500000,29
+ingreso-para-arrendar/cali/cristales,barrio,cali/cristales,Cristales,,17000000,9.71,5100000,77
+ingreso-para-arrendar/cali/pance,barrio,cali/pance,Pance,,16666667,9.52,5000000,451
+ingreso-para-arrendar/cali/bellavista,barrio,cali/bellavista,Bellavista,,16666667,9.52,5000000,120
+ingreso-para-arrendar/cali/oeste,barrio,cali/oeste,Oeste,,16666667,9.52,5000000,29
+ingreso-para-arrendar/cali/san-vicente,barrio,cali/san-vicente,San Vicente,,15000000,8.57,4500000,69
+ingreso-para-arrendar/cali/san-fernando-viejo,barrio,cali/san-fernando-viejo,San Fernando Viejo,,13333333,7.62,4000000,55
+ingreso-para-arrendar/cali/granada,barrio,cali/granada,Granada,,12500000,7.14,3750000,56
+ingreso-para-arrendar/cali/versalles,barrio,cali/versalles,Versalles,,12333333,7.04,3700000,66
+ingreso-para-arrendar/cali/santa-isabel,barrio,cali/santa-isabel,Santa Isabel,,11166667,6.38,3350000,27
+ingreso-para-arrendar/cali/el-penon,barrio,cali/el-penon,El Peñon,,9916667,5.66,2975000,38
+ingreso-para-arrendar/cali/centenario,barrio,cali/centenario,Centenario,,9250000,5.28,2775000,28
+ingreso-para-arrendar/cali/san-fernando,barrio,cali/san-fernando,San Fernando,,8666667,4.95,2600000,59
+ingreso-para-arrendar/cali/miraflores,barrio,cali/miraflores,Miraflores,,8366667,4.78,2510000,76
+ingreso-para-arrendar/cali/el-ingenio,barrio,cali/el-ingenio,El Ingenio,,8333333,4.76,2500000,68
+ingreso-para-arrendar/cali/parcelaciones-pance,barrio,cali/parcelaciones-pance,Parcelaciones Pance,,8333333,4.76,2500000,230
+ingreso-para-arrendar/cali/san-fernando-nuevo,barrio,cali/san-fernando-nuevo,San Fernando Nuevo,,7666667,4.38,2300000,35
+ingreso-para-arrendar/cali/chipichape,barrio,cali/chipichape,Chipichape,,7333333,4.19,2200000,71
+ingreso-para-arrendar/cali/el-limonar,barrio,cali/el-limonar,El Limonar,,7333333,4.19,2200000,30
+ingreso-para-arrendar/cali/prados-del-norte,barrio,cali/prados-del-norte,Prados del Norte,,7000000,4.00,2100000,53
+ingreso-para-arrendar/cali/la-flora,barrio,cali/la-flora,La Flora,,6823333,3.90,2047000,107
+ingreso-para-arrendar/cali/la-selva,barrio,cali/la-selva,La Selva,,6250000,3.57,1875000,36
+ingreso-para-arrendar/cali/el-refugio,barrio,cali/el-refugio,El Refugio,,6000000,3.43,1800000,34
+ingreso-para-arrendar/cali/urbanizacion-la-flora,barrio,cali/urbanizacion-la-flora,Urbanizacion la Flora,,6000000,3.43,1800000,58
+ingreso-para-arrendar/cali/brisas-del-limonar,barrio,cali/brisas-del-limonar,Brisas del Limonar,,6000000,3.43,1800000,33
+ingreso-para-arrendar/cali/valle-del-lili,barrio,cali/valle-del-lili,Valle del Lili,,5666667,3.24,1700000,405
+ingreso-para-arrendar/cali/bochalema,barrio,cali/bochalema,Bochalema,,5366667,3.07,1610000,124
+ingreso-para-arrendar/cali/ciudad-melendez,barrio,cali/ciudad-melendez,Ciudad Melendez,,5333333,3.05,1600000,103
+ingreso-para-arrendar/cali/kachipay,barrio,cali/kachipay,Kachipay,,5166667,2.95,1550000,31
+ingreso-para-arrendar/cali/cachipay,barrio,cali/cachipay,Cachipay,,5000000,2.86,1500000,24
+ingreso-para-arrendar/cali/el-caney,barrio,cali/el-caney,El Caney,,5000000,2.86,1500000,27
+ingreso-para-arrendar/cali/hacienda-kachipay,barrio,cali/hacienda-kachipay,Hacienda Kachipay,,4700000,2.68,1410000,27
+ingreso-para-arrendar/cali/ciudad-bochalema,barrio,cali/ciudad-bochalema,Ciudad Bochalema,,4666667,2.67,1400000,45
+ingreso-para-arrendar/cali/ciudad-pacifica,barrio,cali/ciudad-pacifica,Ciudad Pacifica,,4666667,2.67,1400000,70
+ingreso-para-arrendar/cali/melendez,barrio,cali/melendez,Melendez,,4666667,2.67,1400000,55
+ingreso-para-arrendar/cali/caney,barrio,cali/caney,Caney,,4500000,2.57,1350000,56
+ingreso-para-arrendar/cali/brisas-de-los-alamos,barrio,cali/brisas-de-los-alamos,Brisas de los Alamos,,4333333,2.47,1300000,33
+ingreso-para-arrendar/cali/vipasa,barrio,cali/vipasa,Vipasa,,4250000,2.43,1275000,32
+ingreso-para-arrendar/cali/ciudad-2000,barrio,cali/ciudad-2000,Ciudad 2000,,4216667,2.41,1265000,34
+ingreso-para-arrendar/cali/departamental,barrio,cali/departamental,Departamental,,4000000,2.28,1200000,29
+ingreso-para-arrendar/cali/alameda,barrio,cali/alameda,Alameda,,3966667,2.27,1190000,36
+ingreso-para-arrendar/cali/santa-anita,barrio,cali/santa-anita,Santa Anita,,3833333,2.19,1150000,42
+ingreso-para-arrendar/cali/salomia,barrio,cali/salomia,Salomia,,3166667,1.81,950000,25
+ingreso-para-arrendar/cali/el-jardin,barrio,cali/el-jardin,El Jardin,,3000000,1.71,900000,57

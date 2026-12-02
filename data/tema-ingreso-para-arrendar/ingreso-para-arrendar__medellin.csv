@@ -1,0 +1,192 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/medellin,ciudad,medellin,Medellín,,15666667,8.95,4700000,57765
+ingreso-para-arrendar/medellin/apartamentos,ciudad,medellin,Medellín,apartamentos,15666667,8.95,4700000,46709
+ingreso-para-arrendar/medellin/apartaestudios,ciudad,medellin,Medellín,apartaestudios,8333333,4.76,2500000,4221
+ingreso-para-arrendar/medellin/casas,ciudad,medellin,Medellín,casas,28000000,15.99,8400000,6835
+ingreso-para-arrendar/medellin/1-habitacion,ciudad,medellin,Medellín,1-habitacion,13000000,7.42,3900000,4545
+ingreso-para-arrendar/medellin/2-habitaciones,ciudad,medellin,Medellín,2-habitaciones,14000000,8.00,4200000,15175
+ingreso-para-arrendar/medellin/3-habitaciones,ciudad,medellin,Medellín,3-habitaciones,17166667,9.80,5150000,23924
+ingreso-para-arrendar/medellin/estrato-2,ciudad,medellin,Medellín,estrato-2,5000000,2.86,1500000,436
+ingreso-para-arrendar/medellin/estrato-3,ciudad,medellin,Medellín,estrato-3,6666667,3.81,2000000,3950
+ingreso-para-arrendar/medellin/estrato-4,ciudad,medellin,Medellín,estrato-4,10333333,5.90,3100000,7652
+ingreso-para-arrendar/medellin/estrato-5,ciudad,medellin,Medellín,estrato-5,15000000,8.57,4500000,13445
+ingreso-para-arrendar/medellin/estrato-6,ciudad,medellin,Medellín,estrato-6,21666667,12.37,6500000,22407
+ingreso-para-arrendar/medellin/alto-de-las-palmas,barrio,medellin/alto-de-las-palmas,Alto de las Palmas,,54413333,31.08,16324000,46
+ingreso-para-arrendar/medellin/poblado-san-lucas,barrio,medellin/poblado-san-lucas,Poblado San Lucas,,43333333,24.75,13000000,25
+ingreso-para-arrendar/medellin/la-calera,barrio,medellin/la-calera,La Calera,,41000000,23.42,12300000,287
+ingreso-para-arrendar/medellin/el-tesoro,barrio,medellin/el-tesoro,El Tesoro,,27333333,15.61,8200000,2041
+ingreso-para-arrendar/medellin/san-lucas,barrio,medellin/san-lucas,San Lucas,,26666667,15.23,8000000,1315
+ingreso-para-arrendar/medellin/la-tomatera,barrio,medellin/la-tomatera,La Tomatera,,26666667,15.23,8000000,76
+ingreso-para-arrendar/medellin/loma-del-campestre,barrio,medellin/loma-del-campestre,Loma del Campestre,,26666667,15.23,8000000,59
+ingreso-para-arrendar/medellin/el-campestre,barrio,medellin/el-campestre,El Campestre,,26000000,14.85,7800000,211
+ingreso-para-arrendar/medellin/palmas,barrio,medellin/palmas,Palmas,,25250000,14.42,7575000,40
+ingreso-para-arrendar/medellin/cola-del-zorro,barrio,medellin/cola-del-zorro,Cola del Zorro,,25000000,14.28,7500000,126
+ingreso-para-arrendar/medellin/loma-benedictinos,barrio,medellin/loma-benedictinos,Loma Benedictinos,,24333333,13.90,7300000,24
+ingreso-para-arrendar/medellin/los-balsos-2,barrio,medellin/los-balsos-2,Los Balsos 2,,24000000,13.71,7200000,27
+ingreso-para-arrendar/medellin/los-balsos-no-2,barrio,medellin/los-balsos-no-2,Los Balsos No.2,,24000000,13.71,7200000,78
+ingreso-para-arrendar/medellin/las-lomas-no-2,barrio,medellin/las-lomas-no-2,Las Lomas No.2,,23666667,13.52,7100000,33
+ingreso-para-arrendar/medellin/provenza,barrio,medellin/provenza,Provenza,,23500000,13.42,7050000,234
+ingreso-para-arrendar/medellin/la-florida,barrio,medellin/la-florida,La Florida,,23333333,13.33,7000000,725
+ingreso-para-arrendar/medellin/los-parra,barrio,medellin/los-parra,Los Parra,,23333333,13.33,7000000,185
+ingreso-para-arrendar/medellin/loma-de-los-parra,barrio,medellin/loma-de-los-parra,Loma de los Parra,,23333333,13.33,7000000,123
+ingreso-para-arrendar/medellin/la-concha,barrio,medellin/la-concha,La Concha,,22833333,13.04,6850000,44
+ingreso-para-arrendar/medellin/vizcaya,barrio,medellin/vizcaya,Vizcaya,,22666667,12.95,6800000,96
+ingreso-para-arrendar/medellin/envigado,barrio,medellin/envigado,Envigado,,22583333,12.90,6775000,66
+ingreso-para-arrendar/medellin/milla-de-oro,barrio,medellin/milla-de-oro,Milla de Oro,,22000000,12.56,6600000,231
+ingreso-para-arrendar/medellin/los-balsos,barrio,medellin/los-balsos,Los Balsos,,21833333,12.47,6550000,2531
+ingreso-para-arrendar/medellin/astorga,barrio,medellin/astorga,Astorga,,21666667,12.37,6500000,187
+ingreso-para-arrendar/medellin/las-lomas-no-1,barrio,medellin/las-lomas-no-1,Las Lomas No.1,,21666667,12.37,6500000,57
+ingreso-para-arrendar/medellin/alejandria,barrio,medellin/alejandria,Alejandría,,21625000,12.35,6487500,882
+ingreso-para-arrendar/medellin/los-naranjos,barrio,medellin/los-naranjos,Los Naranjos,,21333333,12.18,6400000,411
+ingreso-para-arrendar/medellin/altos-del-poblado-cola-del-zorro,barrio,medellin/altos-del-poblado-cola-del-zorro,Altos del Poblado Cola del Zorro,,20833333,11.90,6250000,26
+ingreso-para-arrendar/medellin/las-lomas,barrio,medellin/las-lomas,Las Lomas,,20666667,11.80,6200000,491
+ingreso-para-arrendar/medellin/lalinde,barrio,medellin/lalinde,Lalinde,,20666667,11.80,6200000,664
+ingreso-para-arrendar/medellin/los-balsos-1,barrio,medellin/los-balsos-1,Los Balsos 1,,20666667,11.80,6200000,54
+ingreso-para-arrendar/medellin/la-linde,barrio,medellin/la-linde,La Linde,,20666667,11.80,6200000,86
+ingreso-para-arrendar/medellin/poblado,barrio,medellin/poblado,Poblado,,20333333,11.61,6100000,2394
+ingreso-para-arrendar/medellin/el-diamante-2,barrio,medellin/el-diamante-2,El Diamante 2,,20333333,11.61,6100000,54
+ingreso-para-arrendar/medellin/el-castillo,barrio,medellin/el-castillo,El Castillo,,20000000,11.42,6000000,214
+ingreso-para-arrendar/medellin/transversal-inferior,barrio,medellin/transversal-inferior,Transversal Inferior,,19750000,11.28,5925000,78
+ingreso-para-arrendar/medellin/altos-del-poblado,barrio,medellin/altos-del-poblado,Altos del Poblado,,19666667,11.23,5900000,1011
+ingreso-para-arrendar/medellin/el-poblado,barrio,medellin/el-poblado,El Poblado,,19333333,11.04,5800000,7506
+ingreso-para-arrendar/medellin/el-diamante-no-2,barrio,medellin/el-diamante-no-2,El Diamante No. 2,,18916667,10.80,5675000,376
+ingreso-para-arrendar/medellin/loma-de-los-gonzalez,barrio,medellin/loma-de-los-gonzalez,Loma de los Gonzalez,,18666667,10.66,5600000,515
+ingreso-para-arrendar/medellin/los-balsos-no-1,barrio,medellin/los-balsos-no-1,Los Balsos No.1,,18666667,10.66,5600000,76
+ingreso-para-arrendar/medellin/santa-maria-de-los-angeles,barrio,medellin/santa-maria-de-los-angeles,Santa María de los Ángeles,,18333333,10.47,5500000,1387
+ingreso-para-arrendar/medellin/candelaria-centro,barrio,medellin/candelaria-centro,Candelaria Centro,,18333333,10.47,5500000,89
+ingreso-para-arrendar/medellin/manila,barrio,medellin/manila,Manila,,18333333,10.47,5500000,243
+ingreso-para-arrendar/medellin/zuniga,barrio,medellin/zuniga,Zuñiga,,18333333,10.47,5500000,27
+ingreso-para-arrendar/medellin/castropol,barrio,medellin/castropol,Castropol,,18000000,10.28,5400000,1901
+ingreso-para-arrendar/medellin/via-las-palmas,barrio,medellin/via-las-palmas,Vía las Palmas,,17333333,9.90,5200000,359
+ingreso-para-arrendar/medellin/loma-los-gonzalez,barrio,medellin/loma-los-gonzalez,Loma los Gonzalez,,17166667,9.80,5150000,202
+ingreso-para-arrendar/medellin/oviedo,barrio,medellin/oviedo,Oviedo,,17000000,9.71,5100000,73
+ingreso-para-arrendar/medellin/la-frontera,barrio,medellin/la-frontera,La Frontera,,16666667,9.52,5000000,145
+ingreso-para-arrendar/medellin/belen-alameda,barrio,medellin/belen-alameda,Belen Alameda,,16666667,9.52,5000000,36
+ingreso-para-arrendar/medellin/belen-malibu,barrio,medellin/belen-malibu,Belen Malibu,,16666667,9.52,5000000,33
+ingreso-para-arrendar/medellin/la-visitacion,barrio,medellin/la-visitacion,La Visitación,,16666667,9.52,5000000,41
+ingreso-para-arrendar/medellin/transversal-superior,barrio,medellin/transversal-superior,Transversal Superior,,16333333,9.33,4900000,48
+ingreso-para-arrendar/medellin/laureles-medellin,barrio,medellin/laureles-medellin,Laureles Medellin,,16000000,9.14,4800000,81
+ingreso-para-arrendar/medellin/las-palmas,barrio,medellin/las-palmas,Las Palmas,,15666667,8.95,4700000,1027
+ingreso-para-arrendar/medellin/la-aguacatala,barrio,medellin/la-aguacatala,La Aguacatala,,15500000,8.85,4650000,384
+ingreso-para-arrendar/medellin/villa-carlota,barrio,medellin/villa-carlota,Villa Carlota,,15333333,8.76,4600000,345
+ingreso-para-arrendar/medellin/malibu,barrio,medellin/malibu,Malibu,,15233333,8.70,4570000,39
+ingreso-para-arrendar/medellin/barrio-colombia,barrio,medellin/barrio-colombia,Barrio Colombia,,15166667,8.66,4550000,34
+ingreso-para-arrendar/medellin/ciudad-del-rio,barrio,medellin/ciudad-del-rio,Ciudad del Rio,,15000000,8.57,4500000,1021
+ingreso-para-arrendar/medellin/laureles,barrio,medellin/laureles,Laureles,,15000000,8.57,4500000,3102
+ingreso-para-arrendar/medellin/las-acacias,barrio,medellin/las-acacias,Las Acacias,,15000000,8.57,4500000,337
+ingreso-para-arrendar/medellin/av-las-palmas,barrio,medellin/av-las-palmas,Av las Palmas,,15000000,8.57,4500000,30
+ingreso-para-arrendar/medellin/patio-bonito,barrio,medellin/patio-bonito,Patio Bonito,,15000000,8.57,4500000,683
+ingreso-para-arrendar/medellin/florida-nueva,barrio,medellin/florida-nueva,Florida Nueva,,15000000,8.57,4500000,377
+ingreso-para-arrendar/medellin/lorena,barrio,medellin/lorena,Lorena,,15000000,8.57,4500000,367
+ingreso-para-arrendar/medellin/laureles-1er-parque,barrio,medellin/laureles-1er-parque,Laureles 1er Parque,,15000000,8.57,4500000,27
+ingreso-para-arrendar/medellin/laureles-2do-parque,barrio,medellin/laureles-2do-parque,Laureles 2do Parque,,15000000,8.57,4500000,25
+ingreso-para-arrendar/medellin/las-palmas-m,barrio,medellin/las-palmas-m,Las Palmas M,,14666667,8.38,4400000,41
+ingreso-para-arrendar/medellin/suramericana,barrio,medellin/suramericana,Suramericana,,14416667,8.23,4325000,174
+ingreso-para-arrendar/medellin/conquistadores,barrio,medellin/conquistadores,Conquistadores,,14000000,8.00,4200000,538
+ingreso-para-arrendar/medellin/asomadera-no-2,barrio,medellin/asomadera-no-2,Asomadera No.2,,14000000,8.00,4200000,74
+ingreso-para-arrendar/medellin/simesa,barrio,medellin/simesa,Simesa,,14000000,8.00,4200000,63
+ingreso-para-arrendar/medellin/el-nogal-los-almendros,barrio,medellin/el-nogal-los-almendros,El Nogal-los Almendros,,13833333,7.90,4150000,93
+ingreso-para-arrendar/medellin/la-castellana,barrio,medellin/la-castellana,La Castellana,,13333333,7.62,4000000,632
+ingreso-para-arrendar/medellin/aguacatala,barrio,medellin/aguacatala,Aguacatala,,13333333,7.62,4000000,133
+ingreso-para-arrendar/medellin/alameda,barrio,medellin/alameda,Alameda,,13333333,7.62,4000000,29
+ingreso-para-arrendar/medellin/los-conquistadores,barrio,medellin/los-conquistadores,Los Conquistadores,,13166667,7.52,3950000,222
+ingreso-para-arrendar/medellin/el-nogal,barrio,medellin/el-nogal,El Nogal,,13166667,7.52,3950000,28
+ingreso-para-arrendar/medellin/calasanz-parte-alta,barrio,medellin/calasanz-parte-alta,Calasanz Parte Alta,,13000000,7.42,3900000,318
+ingreso-para-arrendar/medellin/cuarta-brigada,barrio,medellin/cuarta-brigada,Cuarta Brigada,,13000000,7.42,3900000,32
+ingreso-para-arrendar/medellin/loma-de-san-julian,barrio,medellin/loma-de-san-julian,Loma de San Julian,,13000000,7.42,3900000,133
+ingreso-para-arrendar/medellin/velodromo,barrio,medellin/velodromo,Velodromo,,12666667,7.23,3800000,204
+ingreso-para-arrendar/medellin/bolivariana,barrio,medellin/bolivariana,Bolivariana,,12666667,7.23,3800000,167
+ingreso-para-arrendar/medellin/el-velodromo,barrio,medellin/el-velodromo,El Velodromo,,12666667,7.23,3800000,136
+ingreso-para-arrendar/medellin/santa-fe,barrio,medellin/santa-fe,Santa Fé,,12333333,7.04,3700000,191
+ingreso-para-arrendar/medellin/loma-del-indio,barrio,medellin/loma-del-indio,Loma del Indio,,12333333,7.04,3700000,376
+ingreso-para-arrendar/medellin/oriente,barrio,medellin/oriente,Oriente,,12333333,7.04,3700000,97
+ingreso-para-arrendar/medellin/san-diego,barrio,medellin/san-diego,San Diego,,12083333,6.90,3625000,394
+ingreso-para-arrendar/medellin/los-colores,barrio,medellin/los-colores,Los Colores,,12000000,6.85,3600000,430
+ingreso-para-arrendar/medellin/simon-bolivar,barrio,medellin/simon-bolivar,Simon Bolivar,,12000000,6.85,3600000,440
+ingreso-para-arrendar/medellin/santa-teresita,barrio,medellin/santa-teresita,Santa Teresita,,12000000,6.85,3600000,112
+ingreso-para-arrendar/medellin/santa-elena,barrio,medellin/santa-elena,Santa Elena,,12000000,6.85,3600000,29
+ingreso-para-arrendar/medellin/belen-rosales,barrio,medellin/belen-rosales,Belen Rosales,,11666667,6.66,3500000,123
+ingreso-para-arrendar/medellin/el-estadio,barrio,medellin/el-estadio,El Estadio,,11666667,6.66,3500000,67
+ingreso-para-arrendar/medellin/belen-loma-de-los-bernal,barrio,medellin/belen-loma-de-los-bernal,Belen Loma de los Bernal,,11666667,6.66,3500000,47
+ingreso-para-arrendar/medellin/la-loma-del-indio,barrio,medellin/la-loma-del-indio,La Loma del Indio,,11500000,6.57,3450000,56
+ingreso-para-arrendar/medellin/rosales,barrio,medellin/rosales,Rosales,,11333333,6.47,3400000,265
+ingreso-para-arrendar/medellin/laureles-nogal,barrio,medellin/laureles-nogal,Laureles Nogal,,11333333,6.47,3400000,33
+ingreso-para-arrendar/medellin/loma-san-julian,barrio,medellin/loma-san-julian,Loma San Julian,,11333333,6.47,3400000,36
+ingreso-para-arrendar/medellin/san-german,barrio,medellin/san-german,San German,,11000000,6.28,3300000,314
+ingreso-para-arrendar/medellin/belen,barrio,medellin/belen,Belén,,11000000,6.28,3300000,787
+ingreso-para-arrendar/medellin/loma-de-los-bernal,barrio,medellin/loma-de-los-bernal,Loma de los Bernal,,11000000,6.28,3300000,756
+ingreso-para-arrendar/medellin/guayabal,barrio,medellin/guayabal,Guayabal,,11000000,6.28,3300000,216
+ingreso-para-arrendar/medellin/sabaneta,barrio,medellin/sabaneta,Sabaneta,,11000000,6.28,3300000,31
+ingreso-para-arrendar/medellin/la-mota,barrio,medellin/la-mota,La Mota,,11000000,6.28,3300000,146
+ingreso-para-arrendar/medellin/miravalle,barrio,medellin/miravalle,Miravalle,,10666667,6.09,3200000,61
+ingreso-para-arrendar/medellin/la-almeria,barrio,medellin/la-almeria,La Almeria,,10666667,6.09,3200000,35
+ingreso-para-arrendar/medellin/almeria,barrio,medellin/almeria,Almeria,,10500000,6.00,3150000,50
+ingreso-para-arrendar/medellin/belen-la-palma,barrio,medellin/belen-la-palma,Belen la Palma,,10333333,5.90,3100000,175
+ingreso-para-arrendar/medellin/san-joaquin,barrio,medellin/san-joaquin,San Joaquín,,10333333,5.90,3100000,336
+ingreso-para-arrendar/medellin/estadio,barrio,medellin/estadio,Estadio,,10000000,5.71,3000000,381
+ingreso-para-arrendar/medellin/floresta,barrio,medellin/floresta,Floresta,,10000000,5.71,3000000,99
+ingreso-para-arrendar/medellin/la-floresta,barrio,medellin/la-floresta,La Floresta,,10000000,5.71,3000000,249
+ingreso-para-arrendar/medellin/belen-fatima,barrio,medellin/belen-fatima,Belen Fatima,,10000000,5.71,3000000,43
+ingreso-para-arrendar/medellin/la-palma,barrio,medellin/la-palma,La Palma,,9833333,5.62,2950000,218
+ingreso-para-arrendar/medellin/belen-la-nubia,barrio,medellin/belen-la-nubia,Belen la Nubia,,9666667,5.52,2900000,35
+ingreso-para-arrendar/medellin/pilarica,barrio,medellin/pilarica,Pilarica,,9333333,5.33,2800000,58
+ingreso-para-arrendar/medellin/calasanz,barrio,medellin/calasanz,Calasanz,,9333333,5.33,2800000,1296
+ingreso-para-arrendar/medellin/belen-granada,barrio,medellin/belen-granada,Belen Granada,,9333333,5.33,2800000,36
+ingreso-para-arrendar/medellin/el-rincon,barrio,medellin/el-rincon,El Rincón,,9333333,5.33,2800000,153
+ingreso-para-arrendar/medellin/los-alpes,barrio,medellin/los-alpes,Los Alpes,,9333333,5.33,2800000,81
+ingreso-para-arrendar/medellin/fatima,barrio,medellin/fatima,Fátima,,9333333,5.33,2800000,88
+ingreso-para-arrendar/medellin/granada,barrio,medellin/granada,Granada,,9333333,5.33,2800000,25
+ingreso-para-arrendar/medellin/la-candelaria,barrio,medellin/la-candelaria,La Candelaria,,9166667,5.24,2750000,184
+ingreso-para-arrendar/medellin/la-pilarica,barrio,medellin/la-pilarica,La Pilarica,,8833333,5.05,2650000,110
+ingreso-para-arrendar/medellin/la-america,barrio,medellin/la-america,La América,,8833333,5.05,2650000,306
+ingreso-para-arrendar/medellin/san-bernardo,barrio,medellin/san-bernardo,San Bernardo,,8666667,4.95,2600000,94
+ingreso-para-arrendar/medellin/cristo-rey,barrio,medellin/cristo-rey,Cristo Rey,,8666667,4.95,2600000,70
+ingreso-para-arrendar/medellin/los-pinos,barrio,medellin/los-pinos,Los Pinos,,8666667,4.95,2600000,49
+ingreso-para-arrendar/medellin/villa-nueva,barrio,medellin/villa-nueva,Villa Nueva,,8666667,4.95,2600000,28
+ingreso-para-arrendar/medellin/la-gloria,barrio,medellin/la-gloria,La Gloria,,8666667,4.95,2600000,61
+ingreso-para-arrendar/medellin/campo-amor,barrio,medellin/campo-amor,Campo Amor,,8623333,4.93,2587000,47
+ingreso-para-arrendar/medellin/la-hondonada,barrio,medellin/la-hondonada,La Hondonada,,8500000,4.85,2550000,33
+ingreso-para-arrendar/medellin/el-danubio,barrio,medellin/el-danubio,El Danubio,,8333333,4.76,2500000,48
+ingreso-para-arrendar/medellin/belen-san-bernardo,barrio,medellin/belen-san-bernardo,Belén San Bernardo,,8333333,4.76,2500000,182
+ingreso-para-arrendar/medellin/buenos-aires,barrio,medellin/buenos-aires,Buenos Aires,,8333333,4.76,2500000,347
+ingreso-para-arrendar/medellin/belen-la-gloria,barrio,medellin/belen-la-gloria,Belen la Gloria,,8333333,4.76,2500000,73
+ingreso-para-arrendar/medellin/las-playas,barrio,medellin/las-playas,Las Playas,,8333333,4.76,2500000,33
+ingreso-para-arrendar/medellin/prado-centro,barrio,medellin/prado-centro,Prado Centro,,8333333,4.76,2500000,27
+ingreso-para-arrendar/medellin/belen-los-alpes,barrio,medellin/belen-los-alpes,Belén los Alpes,,8250000,4.71,2475000,50
+ingreso-para-arrendar/medellin/rodeo-alto,barrio,medellin/rodeo-alto,Rodeo Alto,,8166667,4.66,2450000,332
+ingreso-para-arrendar/medellin/la-colina,barrio,medellin/la-colina,La Colina,,7750000,4.43,2325000,34
+ingreso-para-arrendar/medellin/santa-monica,barrio,medellin/santa-monica,Santa Mónica,,7666667,4.38,2300000,283
+ingreso-para-arrendar/medellin/bombona,barrio,medellin/bombona,Bombona,,7666667,4.38,2300000,26
+ingreso-para-arrendar/medellin/el-diamante,barrio,medellin/el-diamante,El Diamante,,7666667,4.38,2300000,24
+ingreso-para-arrendar/medellin/santa-lucia,barrio,medellin/santa-lucia,Santa Lucia,,7650000,4.37,2295000,86
+ingreso-para-arrendar/medellin/los-angeles,barrio,medellin/los-angeles,Los Angeles,,7300000,4.17,2190000,24
+ingreso-para-arrendar/medellin/san-javier,barrio,medellin/san-javier,San Javier,,7000000,4.00,2100000,96
+ingreso-para-arrendar/medellin/belen-parque,barrio,medellin/belen-parque,Belen Parque,,7000000,4.00,2100000,102
+ingreso-para-arrendar/medellin/prado,barrio,medellin/prado,Prado,,7000000,4.00,2100000,152
+ingreso-para-arrendar/medellin/belen-las-playas,barrio,medellin/belen-las-playas,Belen las Playas,,7000000,4.00,2100000,58
+ingreso-para-arrendar/medellin/centro,barrio,medellin/centro,Centro,,6916667,3.95,2075000,76
+ingreso-para-arrendar/medellin/san-miguel,barrio,medellin/san-miguel,San Miguel,,6666667,3.81,2000000,33
+ingreso-para-arrendar/medellin/boston,barrio,medellin/boston,Boston,,6416668,3.66,1925001,384
+ingreso-para-arrendar/medellin/barrio-cristobal,barrio,medellin/barrio-cristobal,Barrio Cristobal,,6333333,3.62,1900000,253
+ingreso-para-arrendar/medellin/enciso,barrio,medellin/enciso,Enciso,,6333333,3.62,1900000,31
+ingreso-para-arrendar/medellin/bombona-no-1,barrio,medellin/bombona-no-1,Bombona No.1,,6250000,3.57,1875000,60
+ingreso-para-arrendar/medellin/pajarito,barrio,medellin/pajarito,Pajarito,,6000000,3.43,1800000,86
+ingreso-para-arrendar/medellin/robledo,barrio,medellin/robledo,Robledo,,6000000,3.43,1800000,440
+ingreso-para-arrendar/medellin/noroccidente,barrio,medellin/noroccidente,Noroccidente,,6000000,3.43,1800000,135
+ingreso-para-arrendar/medellin/aranjuez,barrio,medellin/aranjuez,Aranjuez,,6000000,3.43,1800000,49
+ingreso-para-arrendar/medellin/loreto,barrio,medellin/loreto,Loreto,,6000000,3.43,1800000,33
+ingreso-para-arrendar/medellin/el-chagualo,barrio,medellin/el-chagualo,El Chagualo,,6000000,3.43,1800000,32
+ingreso-para-arrendar/medellin/miraflores,barrio,medellin/miraflores,Miraflores,,6000000,3.43,1800000,31
+ingreso-para-arrendar/medellin/san-cristobal,barrio,medellin/san-cristobal,San Cristobal,,5833333,3.33,1750000,28
+ingreso-para-arrendar/medellin/el-salvador,barrio,medellin/el-salvador,El Salvador,,5666667,3.24,1700000,84
+ingreso-para-arrendar/medellin/belen-rincon,barrio,medellin/belen-rincon,Belén Rincón,,5666667,3.24,1700000,49
+ingreso-para-arrendar/medellin/villa-hermosa,barrio,medellin/villa-hermosa,Villa Hermosa,,5666667,3.24,1700000,65
+ingreso-para-arrendar/medellin/colon,barrio,medellin/colon,Colon,,5666667,3.24,1700000,33
+ingreso-para-arrendar/medellin/la-milagrosa,barrio,medellin/la-milagrosa,La Milagrosa,,5583333,3.19,1675000,80
+ingreso-para-arrendar/medellin/cucaracho,barrio,medellin/cucaracho,Cucaracho,,5333333,3.05,1600000,35
+ingreso-para-arrendar/medellin/caicedo,barrio,medellin/caicedo,Caicedo,,5333333,3.05,1600000,41
+ingreso-para-arrendar/medellin/cabecera-san-antonio-de-prado,barrio,medellin/cabecera-san-antonio-de-prado,Cabecera San Antonio de Prado,,5000000,2.86,1500000,99
+ingreso-para-arrendar/medellin/san-antonio-de-prado,barrio,medellin/san-antonio-de-prado,San Antonio de Prado,,5000000,2.86,1500000,83
+ingreso-para-arrendar/medellin/castilla,barrio,medellin/castilla,Castilla,,4666667,2.67,1400000,28
+ingreso-para-arrendar/medellin/campo-valdes,barrio,medellin/campo-valdes,Campo Valdes,,4666667,2.67,1400000,29
+ingreso-para-arrendar/medellin/belen-las-mercedes,barrio,medellin/belen-las-mercedes,Belen las Mercedes,,4300000,2.46,1290000,60

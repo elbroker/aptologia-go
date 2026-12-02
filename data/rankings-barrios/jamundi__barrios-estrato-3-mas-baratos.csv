@@ -1,0 +1,6 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,Jamundí,La Pradera,1850000,1850000,29800,4030000,8.9,1290000,2990000,58,0.6,3,121,119,57
+2,Jamundí,Ciudad Pangola,1850000,1850000,31900,3400000,11.3,1550000,3640000,58,0,3,82,23,28
+3,Jamundí,Paso de la Bolsa,2230000,2230000,33100,,,1400000,3510000,58,0,3,83,12,32
+4,Jamundí,San Isidro,2310000,2310000,33700,,,1350000,3550000,57,1.6,3,92,18,33
+5,Jamundí,Cr los Naranjos,2620000,2620000,34200,3230000,12.7,1530000,3900000,62,0,3,70,43,32

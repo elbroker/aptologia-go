@@ -1,0 +1,381 @@
+estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos
+administracion/armenia,ciudad,armenia,Armenia,,310000,0.1364,2350000,191
+administracion/armenia/2-habitaciones,ciudad,armenia,Armenia,2-habitaciones,365500,0.1592,2095243,48
+administracion/armenia/3-habitaciones,ciudad,armenia,Armenia,3-habitaciones,315000,0.1329,2617550,58
+administracion/armenia/apartaestudios,ciudad,armenia,Armenia,apartaestudios,190000,0.1364,1500000,43
+administracion/armenia/apartamentos,ciudad,armenia,Armenia,apartamentos,350000,0.1407,2350000,113
+administracion/armenia/estrato-5,ciudad,armenia,Armenia,estrato-5,442500,0.1420,2510571,106
+administracion/atlantico,ciudad,atlantico,Atlantico,,189000,0.1126,1700000,83
+administracion/atlantico/2-habitaciones,ciudad,atlantico,Atlantico,2-habitaciones,181000,0.1115,1579416,57
+administracion/atlantico/apartamentos,ciudad,atlantico,Atlantico,apartamentos,186000,0.1200,1633000,71
+administracion/atlantico/estrato-3,ciudad,atlantico,Atlantico,estrato-3,181000,0.1106,1576208,56
+administracion/barranquilla,ciudad,barranquilla,Barranquilla,,450000,0.1659,2520000,2860
+administracion/barranquilla/1-habitacion,ciudad,barranquilla,Barranquilla,1-habitacion,353500,0.1739,2200000,218
+administracion/barranquilla/2-habitaciones,ciudad,barranquilla,Barranquilla,2-habitaciones,379762,0.1608,2046000,1004
+administracion/barranquilla/3-habitaciones,ciudad,barranquilla,Barranquilla,3-habitaciones,531000,0.1679,3042000,1207
+administracion/barranquilla/alameda-del-rio,barrio,barranquilla/alameda-del-rio,"Alameda del Rio, Barranquilla",,188300,0.1562,1200000,172
+administracion/barranquilla/altamira,barrio,barranquilla/altamira,"Altamira, Barranquilla",,365300,0.1456,2700000,36
+administracion/barranquilla/alto-prado,barrio,barranquilla/alto-prado,"Alto Prado, Barranquilla",,638262,0.1816,3330000,128
+administracion/barranquilla/altos-de-riomar,barrio,barranquilla/altos-de-riomar,"Altos de Riomar, Barranquilla",,628500,0.2185,3500000,172
+administracion/barranquilla/altos-del-limon,barrio,barranquilla/altos-del-limon,"Altos del Limon, Barranquilla",,568000,0.1768,3232000,70
+administracion/barranquilla/altos-del-prado,barrio,barranquilla/altos-del-prado,"Altos del Prado, Barranquilla",,635523,0.1820,3300000,110
+administracion/barranquilla/andalucia,barrio,barranquilla/andalucia,"Andalucia, Barranquilla",,440675,0.2088,2250000,38
+administracion/barranquilla/apartaestudios,ciudad,barranquilla,Barranquilla,apartaestudios,317000,0.1666,1967000,262
+administracion/barranquilla/apartamentos,ciudad,barranquilla,Barranquilla,apartamentos,457000,0.1667,2595545,2503
+administracion/barranquilla/boston,barrio,barranquilla/boston,"Boston, Barranquilla",,235000,0.1514,1910000,29
+administracion/barranquilla/buenavista,barrio,barranquilla/buenavista,"Buenavista, Barranquilla",,680000,0.1339,5316500,36
+administracion/barranquilla/casas,ciudad,barranquilla,Barranquilla,casas,650000,0.1321,5500000,95
+administracion/barranquilla/ciudad-jardin,barrio,barranquilla/ciudad-jardin,"Ciudad Jardin, Barranquilla",,307585,0.1507,1900000,87
+administracion/barranquilla/ciudad-mallorquin,barrio,barranquilla/ciudad-mallorquin,"Ciudad Mallorquin, Barranquilla",,211500,0.1226,1521300,60
+administracion/barranquilla/cr-la-castellana,barrio,barranquilla/cr-la-castellana,"Cr.la Castellana, Barranquilla",,800000,0.1333,4719000,39
+administracion/barranquilla/el-golf,barrio,barranquilla/el-golf,"El Golf, Barranquilla",,707000,0.1741,4185000,52
+administracion/barranquilla/el-oasis,barrio,barranquilla/el-oasis,"El Oasis, Barranquilla",,485100,0.1240,4000000,29
+administracion/barranquilla/el-poblado,barrio,barranquilla/el-poblado,"El Poblado, Barranquilla",,487226,0.1771,2529765,40
+administracion/barranquilla/el-porvenir,barrio,barranquilla/el-porvenir,"El Porvenir, Barranquilla",,360000,0.1933,2000000,33
+administracion/barranquilla/el-prado,barrio,barranquilla/el-prado,"El Prado, Barranquilla",,500000,0.2857,2300000,65
+administracion/barranquilla/el-tabor,barrio,barranquilla/el-tabor,"El Tabor, Barranquilla",,500000,0.1710,2853000,52
+administracion/barranquilla/estrato-2,ciudad,barranquilla,Barranquilla,estrato-2,153500,0.1631,1000000,46
+administracion/barranquilla/estrato-3,ciudad,barranquilla,Barranquilla,estrato-3,203200,0.1455,1430000,395
+administracion/barranquilla/estrato-4,ciudad,barranquilla,Barranquilla,estrato-4,375850,0.1613,2300000,726
+administracion/barranquilla/estrato-5,ciudad,barranquilla,Barranquilla,estrato-5,490000,0.1782,2800000,934
+administracion/barranquilla/estrato-6,ciudad,barranquilla,Barranquilla,estrato-6,697000,0.1714,4000000,730
+administracion/barranquilla/granadillo,barrio,barranquilla/granadillo,"Granadillo, Barranquilla",,385000,0.1542,2200000,30
+administracion/barranquilla/la-campina,barrio,barranquilla/la-campina,"La Campiña, Barranquilla",,580000,0.1959,2595545,49
+administracion/barranquilla/la-castellana,barrio,barranquilla/la-castellana,"La Castellana, Barranquilla",,790500,0.1351,4859500,46
+administracion/barranquilla/los-alpes,barrio,barranquilla/los-alpes,"Los Alpes, Barranquilla",,450000,0.1802,2000000,24
+administracion/barranquilla/miramar,barrio,barranquilla/miramar,"Miramar, Barranquilla",,280515,0.1475,2000000,107
+administracion/barranquilla/paraiso,barrio,barranquilla/paraiso,"Paraiso, Barranquilla",,281312,0.1431,2275000,42
+administracion/barranquilla/rio-alto,barrio,barranquilla/rio-alto,"Rio Alto, Barranquilla",,350000,0.1111,3000000,53
+administracion/barranquilla/riomar,barrio,barranquilla/riomar,"Riomar, Barranquilla",,530000,0.1556,3800000,125
+administracion/barranquilla/san-vicente,barrio,barranquilla/san-vicente,"San Vicente, Barranquilla",,389046,0.2006,2146600,92
+administracion/barranquilla/villa-campestre,barrio,barranquilla/villa-campestre,"Villa Campestre, Barranquilla",,480000,0.1644,3000000,72
+administracion/barranquilla/villa-carolina,barrio,barranquilla/villa-carolina,"Villa Carolina, Barranquilla",,350000,0.1603,2300000,44
+administracion/barranquilla/villa-country,barrio,barranquilla/villa-country,"Villa Country, Barranquilla",,809000,0.2460,3100000,45
+administracion/barranquilla/villa-santos,barrio,barranquilla/villa-santos,"Villa Santos, Barranquilla",,550000,0.1950,2600000,193
+administracion/bogota,ciudad,bogota,Bogotá,,617000,0.1545,3800000,11869
+administracion/bogota/1-habitacion,ciudad,bogota,Bogotá,1-habitacion,400000,0.1572,2400000,2432
+administracion/bogota/2-habitaciones,ciudad,bogota,Bogotá,2-habitaciones,551000,0.1566,3000000,2864
+administracion/bogota/3-habitaciones,ciudad,bogota,Bogotá,3-habitaciones,1500000,0.1608,9000000,3416
+administracion/bogota/alameda,barrio,bogota/alameda,"Alameda, Bogotá",,236000,0.1094,2550000,31
+administracion/bogota/antiguo-country,barrio,bogota/antiguo-country,"Antiguo Country, Bogotá",,884650,0.1684,4750000,84
+administracion/bogota/apartaestudios,ciudad,bogota,Bogotá,apartaestudios,300000,0.1466,1900000,1418
+administracion/bogota/apartamentos,ciudad,bogota,Bogotá,apartamentos,700000,0.1597,4100000,9563
+administracion/bogota/barrios-unidos,barrio,bogota/barrios-unidos,"Barrios Unidos, Bogotá",,400000,0.2000,2000000,54
+administracion/bogota/bella-suiza,barrio,bogota/bella-suiza,"Bella Suiza, Bogotá",,857000,0.1778,4357700,95
+administracion/bogota/belmira,barrio,bogota/belmira,"Belmira, Bogotá",,520000,0.1522,3500000,27
+administracion/bogota/bosque-de-pinos,barrio,bogota/bosque-de-pinos,"Bosque de Pinos, Bogotá",,1006750,0.1192,11500000,44
+administracion/bogota/bosque-medina,barrio,bogota/bosque-medina,"Bosque Medina, Bogotá",,2186000,0.1652,15000000,52
+administracion/bogota/bosques-del-marques,barrio,bogota/bosques-del-marques,"Bosques del Marques, Bogotá",,2855950,0.1730,18000000,26
+administracion/bogota/cabrera,barrio,bogota/cabrera,"Cabrera, Bogotá",,2105700,0.1402,16000000,103
+administracion/bogota/casas,ciudad,bogota,Bogotá,casas,1000000,0.1129,12000000,888
+administracion/bogota/cedritos,barrio,bogota/cedritos,"Cedritos, Bogotá",,437600,0.1707,2500000,369
+administracion/bogota/centro-internacional,barrio,bogota/centro-internacional,"Centro Internacional, Bogotá",,350000,0.1252,2500000,104
+administracion/bogota/cerros-de-suba,barrio,bogota/cerros-de-suba,"Cerros de Suba, Bogotá",,1688000,0.1774,9500000,27
+administracion/bogota/chapinero,barrio,bogota/chapinero,"Chapinero, Bogotá",,444500,0.1677,2333000,306
+administracion/bogota/chapinero-alto,barrio,bogota/chapinero-alto,"Chapinero Alto, Bogotá",,500000,0.1747,2704600,179
+administracion/bogota/chapinero-central,barrio,bogota/chapinero-central,"Chapinero Central, Bogotá",,296000,0.1905,1600000,108
+administracion/bogota/chico,barrio,bogota/chico,"Chico, Bogotá",,1200000,0.1522,7130000,347
+administracion/bogota/chico-alto,barrio,bogota/chico-alto,"Chicó Alto, Bogotá",,2600000,0.1654,15100000,77
+administracion/bogota/chico-navarra,barrio,bogota/chico-navarra,"Chicó Navarra, Bogotá",,886000,0.1714,5200000,119
+administracion/bogota/chico-norte,barrio,bogota/chico-norte,"Chico Norte, Bogotá",,900000,0.1512,5300000,625
+administracion/bogota/chico-norte-iii,barrio,bogota/chico-norte-iii,"Chico Norte Iii, Bogotá",,700000,0.1571,3936000,49
+administracion/bogota/chico-reservado,barrio,bogota/chico-reservado,"Chicó Reservado, Bogotá",,2000000,0.1563,12000000,267
+administracion/bogota/chico-virrey,barrio,bogota/chico-virrey,"Chico Virrey, Bogotá",,1350000,0.1558,8500000,28
+administracion/bogota/ciudad-salitre,barrio,bogota/ciudad-salitre,"Ciudad Salitre, Bogotá",,364800,0.1266,2870000,57
+administracion/bogota/colina-campestre,barrio,bogota/colina-campestre,"Colina Campestre, Bogotá",,350000,0.1429,2226000,158
+administracion/bogota/el-chico,barrio,bogota/el-chico,"El Chico, Bogotá",,1300000,0.1593,7500000,149
+administracion/bogota/el-contador,barrio,bogota/el-contador,"El Contador, Bogotá",,497000,0.1796,2550000,26
+administracion/bogota/el-nogal,barrio,bogota/el-nogal,"El Nogal, Bogotá",,1523000,0.1650,9000000,180
+administracion/bogota/el-redil,barrio,bogota/el-redil,"El Redil, Bogotá",,250000,0.2074,1100000,131
+administracion/bogota/el-refugio,barrio,bogota/el-refugio,"El Refugio, Bogotá",,2450000,0.1625,14990000,91
+administracion/bogota/el-virrey,barrio,bogota/el-virrey,"El Virrey, Bogotá",,1512000,0.1549,8630000,68
+administracion/bogota/engativa,barrio,bogota/engativa,"Engativá, Bogotá",,230000,0.1294,1831500,34
+administracion/bogota/estrato-2,ciudad,bogota,Bogotá,estrato-2,174000,0.1500,1100000,173
+administracion/bogota/estrato-3,ciudad,bogota,Bogotá,estrato-3,210570,0.1399,1542000,1716
+administracion/bogota/estrato-4,ciudad,bogota,Bogotá,estrato-4,350000,0.1548,2200000,2443
+administracion/bogota/estrato-5,ciudad,bogota,Bogotá,estrato-5,700000,0.1545,4300000,1607
+administracion/bogota/estrato-6,ciudad,bogota,Bogotá,estrato-6,1551000,0.1600,10000000,5247
+administracion/bogota/fontibon,barrio,bogota/fontibon,"Fontibon, Bogotá",,199100,0.1367,1370000,105
+administracion/bogota/galerias,barrio,bogota/galerias,"Galerias, Bogotá",,280000,0.1662,1723000,33
+administracion/bogota/gran-america,barrio,bogota/gran-america,"Gran America, Bogotá",,300000,0.1437,1908000,27
+administracion/bogota/guaymaral,barrio,bogota/guaymaral,"Guaymaral, Bogotá",,1775000,0.1491,12000000,91
+administracion/bogota/hacienda-san-simon,barrio,bogota/hacienda-san-simon,"Hacienda San Simon, Bogotá",,2130000,0.1515,13500000,61
+administracion/bogota/hayuelos,barrio,bogota/hayuelos,"Hayuelos, Bogotá",,250000,0.1399,1780600,25
+administracion/bogota/la-cabrera,barrio,bogota/la-cabrera,"La Cabrera, Bogotá",,2250000,0.1429,16000000,329
+administracion/bogota/la-calleja,barrio,bogota/la-calleja,"La Calleja, Bogotá",,700000,0.1578,4804250,70
+administracion/bogota/la-candelaria,barrio,bogota/la-candelaria,"La Candelaria, Bogotá",,275000,0.1523,1945000,30
+administracion/bogota/la-carolina,barrio,bogota/la-carolina,"La Carolina, Bogotá",,1536000,0.1388,10500000,94
+administracion/bogota/la-castellana,barrio,bogota/la-castellana,"La Castellana, Bogotá",,485800,0.1865,2200000,38
+administracion/bogota/la-felicidad,barrio,bogota/la-felicidad,"La Felicidad, Bogotá",,257000,0.1299,2033100,39
+administracion/bogota/la-macarena,barrio,bogota/la-macarena,"La Macarena, Bogotá",,350000,0.1241,3000000,46
+administracion/bogota/lagos-de-torca,barrio,bogota/lagos-de-torca,"Lagos de Torca, Bogotá",,206450,0.1325,1600000,100
+administracion/bogota/las-aguas,barrio,bogota/las-aguas,"Las Aguas, Bogotá",,180000,0.1221,1420000,33
+administracion/bogota/las-nieves,barrio,bogota/las-nieves,"Las Nieves, Bogotá",,278900,0.1575,1748100,88
+administracion/bogota/las-rosales,barrio,bogota/las-rosales,"Las Rosales, Bogotá",,2074500,0.1735,13000000,42
+administracion/bogota/lisboa,barrio,bogota/lisboa,"Lisboa, Bogotá",,580600,0.1792,3000000,24
+administracion/bogota/los-rosales,barrio,bogota/los-rosales,"Los Rosales, Bogotá",,2000000,0.1800,11000000,445
+administracion/bogota/marly,barrio,bogota/marly,"Marly, Bogotá",,354489,0.2246,1850000,30
+administracion/bogota/mazuren,barrio,bogota/mazuren,"Mazuren, Bogotá",,389550,0.1658,2610000,32
+administracion/bogota/mirandela,barrio,bogota/mirandela,"Mirandela, Bogotá",,250000,0.2000,1230000,46
+administracion/bogota/mirandela-1,barrio,bogota/mirandela-1,"Mirandela 1, Bogotá",,250000,0.2290,1200000,24
+administracion/bogota/modelia,barrio,bogota/modelia,"Modelia, Bogotá",,225509,0.1372,1825000,36
+administracion/bogota/nicolas-de-federman,barrio,bogota/nicolas-de-federman,"Nicolas de Federman, Bogotá",,572500,0.1212,3750417,28
+administracion/bogota/niza,barrio,bogota/niza,"Niza, Bogotá",,640000,0.1240,8000000,27
+administracion/bogota/nogal,barrio,bogota/nogal,"Nogal, Bogotá",,1977000,0.1529,12500000,47
+administracion/bogota/parque-del-virrey,barrio,bogota/parque-del-virrey,"Parque del Virrey, Bogotá",,1500000,0.1449,8500000,31
+administracion/bogota/pasadena,barrio,bogota/pasadena,"Pasadena, Bogotá",,448650,0.1566,2765706,70
+administracion/bogota/puente-largo,barrio,bogota/puente-largo,"Puente Largo, Bogotá",,450630,0.1448,2543370,26
+administracion/bogota/quinta-paredes,barrio,bogota/quinta-paredes,"Quinta Paredes, Bogotá",,365413,0.1724,2160000,38
+administracion/bogota/refugio,barrio,bogota/refugio,"Refugio, Bogotá",,1700000,0.1500,11000000,29
+administracion/bogota/rincon-del-chico,barrio,bogota/rincon-del-chico,"Rincon del Chico, Bogotá",,1074000,0.1930,5000000,67
+administracion/bogota/rosales,barrio,bogota/rosales,"Rosales, Bogotá",,1871500,0.1705,10900000,126
+administracion/bogota/san-felipe,barrio,bogota/san-felipe,"San Felipe, Bogotá",,400000,0.2000,2000000,24
+administracion/bogota/san-jose-de-bavaria,barrio,bogota/san-jose-de-bavaria,"San Jose de Bavaria, Bogotá",,850000,0.1025,9000000,163
+administracion/bogota/san-patricio,barrio,bogota/san-patricio,"San Patricio, Bogotá",,916595,0.1813,5317000,145
+administracion/bogota/santa-ana,barrio,bogota/santa-ana,"Santa Ana, Bogotá",,1350000,0.1364,12000000,65
+administracion/bogota/santa-ana-oriental,barrio,bogota/santa-ana-oriental,"Santa Ana Oriental, Bogotá",,1475000,0.1462,14000000,101
+administracion/bogota/santa-barbara,barrio,bogota/santa-barbara,"Santa Barbara, Bogotá",,751250,0.1776,3975000,308
+administracion/bogota/santa-barbara-alta,barrio,bogota/santa-barbara-alta,"Santa Barbara Alta, Bogotá",,2800000,0.1479,18000000,109
+administracion/bogota/santa-barbara-central,barrio,bogota/santa-barbara-central,"Santa Barbara Central, Bogotá",,710000,0.1737,4300000,116
+administracion/bogota/santa-barbara-occidental,barrio,bogota/santa-barbara-occidental,"Santa Barbara Occidental, Bogotá",,870000,0.1713,4000000,80
+administracion/bogota/santa-barbara-oriental,barrio,bogota/santa-barbara-oriental,"Santa Barbara Oriental, Bogotá",,771000,0.1487,4000300,46
+administracion/bogota/santa-bibiana,barrio,bogota/santa-bibiana,"Santa Bibiana, Bogotá",,700000,0.1525,4800000,47
+administracion/bogota/santa-paula,barrio,bogota/santa-paula,"Santa Paula, Bogotá",,745000,0.1731,4255000,131
+administracion/bogota/suba,barrio,bogota/suba,"Suba, Bogotá",,281700,0.1333,1870000,49
+administracion/bogota/teusaquillo,barrio,bogota/teusaquillo,"Teusaquillo, Bogotá",,300000,0.1497,1916500,52
+administracion/bogota/torca,barrio,bogota/torca,"Torca, Bogotá",,300000,0.1290,2370000,31
+administracion/bogota/usaquen,barrio,bogota/usaquen,"Usaquen, Bogotá",,602000,0.1531,5550000,110
+administracion/bogota/virrey,barrio,bogota/virrey,"Virrey, Bogotá",,1250000,0.1392,7100000,32
+administracion/bucaramanga,ciudad,bucaramanga,Bucaramanga,,405000,0.1750,2350000,415
+administracion/bucaramanga/2-habitaciones,ciudad,bucaramanga,Bucaramanga,2-habitaciones,310000,0.1712,1930000,91
+administracion/bucaramanga/3-habitaciones,ciudad,bucaramanga,Bucaramanga,3-habitaciones,507500,0.1750,2825000,212
+administracion/bucaramanga/apartaestudios,ciudad,bucaramanga,Bucaramanga,apartaestudios,195000,0.1594,1229300,57
+administracion/bucaramanga/apartamentos,ciudad,bucaramanga,Bucaramanga,apartamentos,433125,0.1785,2500000,346
+administracion/bucaramanga/cabecera-del-llano,barrio,bucaramanga/cabecera-del-llano,"Cabecera del Llano, Bucaramanga",,854000,0.2264,3900000,69
+administracion/bucaramanga/estrato-3,ciudad,bucaramanga,Bucaramanga,estrato-3,220900,0.1652,1400000,64
+administracion/bucaramanga/estrato-4,ciudad,bucaramanga,Bucaramanga,estrato-4,352000,0.1750,1959000,163
+administracion/bucaramanga/estrato-5,ciudad,bucaramanga,Bucaramanga,estrato-5,535000,0.1575,3170000,69
+administracion/bucaramanga/estrato-6,ciudad,bucaramanga,Bucaramanga,estrato-6,711000,0.2031,3800000,91
+administracion/bucaramanga/mejoras-publicas,barrio,bucaramanga/mejoras-publicas,"Mejoras Publicas, Bucaramanga",,407000,0.1526,3000000,26
+administracion/bucaramanga/sotomayor,barrio,bucaramanga/sotomayor,"Sotomayor, Bucaramanga",,498700,0.1531,3000000,24
+administracion/cajica,ciudad,cajica,Cajicá,,900000,0.1458,6000000,511
+administracion/cajica/2-habitaciones,ciudad,cajica,Cajicá,2-habitaciones,262100,0.1429,1800000,95
+administracion/cajica/3-habitaciones,ciudad,cajica,Cajicá,3-habitaciones,350000,0.1429,2500000,61
+administracion/cajica/apartamentos,ciudad,cajica,Cajicá,apartamentos,300000,0.1429,1900000,171
+administracion/cajica/calahorra,barrio,cajica/calahorra,"Calahorra, Cajicá",,450000,0.1341,5300000,43
+administracion/cajica/canelon,barrio,cajica/canelon,"Canelon, Cajicá",,1000000,0.1594,6900000,27
+administracion/cajica/casas,ciudad,cajica,Cajicá,casas,1100000,0.1512,7100000,326
+administracion/cajica/chuntame,barrio,cajica/chuntame,"Chuntame, Cajicá",,750000,0.1512,5500000,43
+administracion/cajica/estrato-3,ciudad,cajica,Cajicá,estrato-3,200000,0.1429,1500000,47
+administracion/cajica/estrato-4,ciudad,cajica,Cajicá,estrato-4,350000,0.1455,2700000,169
+administracion/cajica/estrato-5,ciudad,cajica,Cajicá,estrato-5,1000000,0.1512,6500000,186
+administracion/cajica/estrato-6,ciudad,cajica,Cajicá,estrato-6,1500000,0.1456,11100000,91
+administracion/cali,ciudad,cali,Cali,,600000,0.1607,3900000,291
+administracion/cali/2-habitaciones,ciudad,cali,Cali,2-habitaciones,250000,0.1625,1500000,41
+administracion/cali/3-habitaciones,ciudad,cali,Cali,3-habitaciones,852000,0.1806,5000000,119
+administracion/cali/apartamentos,ciudad,cali,Cali,apartamentos,600000,0.1731,3800000,219
+administracion/cali/estrato-4,ciudad,cali,Cali,estrato-4,267000,0.1775,1500000,64
+administracion/cali/estrato-5,ciudad,cali,Cali,estrato-5,450000,0.1587,2900000,71
+administracion/cali/estrato-6,ciudad,cali,Cali,estrato-6,1293500,0.1468,8525000,138
+administracion/cali/pance,barrio,cali/pance,"Pance, Cali",,993000,0.1154,9000000,46
+administracion/cartagena,ciudad,cartagena,Cartagena,,608107,0.1620,3500000,1755
+administracion/cartagena/1-habitacion,ciudad,cartagena,Cartagena,1-habitacion,489000,0.1538,3000000,257
+administracion/cartagena/2-habitaciones,ciudad,cartagena,Cartagena,2-habitaciones,510000,0.1570,3000000,763
+administracion/cartagena/3-habitaciones,ciudad,cartagena,Cartagena,3-habitaciones,850000,0.1719,4451500,592
+administracion/cartagena/apartaestudios,ciudad,cartagena,Cartagena,apartaestudios,333200,0.1374,2500000,43
+administracion/cartagena/apartamentos,ciudad,cartagena,Cartagena,apartamentos,620000,0.1634,3500000,1672
+administracion/cartagena/boca-grande,barrio,cartagena/boca-grande,"Boca Grande, Cartagena",,774000,0.1588,4475000,38
+administracion/cartagena/bocagrande,barrio,cartagena/bocagrande,"Bocagrande, Cartagena",,890000,0.1596,4500000,177
+administracion/cartagena/cabrero,barrio,cartagena/cabrero,"Cabrero, Cartagena",,750000,0.1500,4000000,29
+administracion/cartagena/cartagena-de-indias,barrio,cartagena/cartagena-de-indias,"Cartagena de Indias, Cartagena",,685000,0.1357,3850000,26
+administracion/cartagena/casas,ciudad,cartagena,Cartagena,casas,717000,0.1394,4633000,40
+administracion/cartagena/castillogrande,barrio,cartagena/castillogrande,"Castillogrande, Cartagena",,1500000,0.1782,7500000,47
+administracion/cartagena/cielo-mar,barrio,cartagena/cielo-mar,"Cielo Mar, Cartagena",,715000,0.1824,4000000,39
+administracion/cartagena/crespo,barrio,cartagena/crespo,"Crespo, Cartagena",,575000,0.1508,3700000,68
+administracion/cartagena/el-cabrero,barrio,cartagena/el-cabrero,"El Cabrero, Cartagena",,862000,0.1903,3750000,74
+administracion/cartagena/el-laguito,barrio,cartagena/el-laguito,"El Laguito, Cartagena",,615000,0.1843,3960000,38
+administracion/cartagena/estrato-3,ciudad,cartagena,Cartagena,estrato-3,258000,0.1261,2066800,179
+administracion/cartagena/estrato-4,ciudad,cartagena,Cartagena,estrato-4,368200,0.1481,2505000,281
+administracion/cartagena/estrato-5,ciudad,cartagena,Cartagena,estrato-5,712000,0.1688,3900000,585
+administracion/cartagena/estrato-6,ciudad,cartagena,Cartagena,estrato-6,876000,0.1737,4500000,605
+administracion/cartagena/la-boquilla,barrio,cartagena/la-boquilla,"La Boquilla, Cartagena",,1023000,0.2075,4500000,106
+administracion/cartagena/manga,barrio,cartagena/manga,"Manga, Cartagena",,921500,0.1667,4500000,140
+administracion/cartagena/manzanillo,barrio,cartagena/manzanillo,"Manzanillo, Cartagena",,368200,0.1429,2540000,49
+administracion/cartagena/marbella,barrio,cartagena/marbella,"Marbella, Cartagena",,598000,0.1618,3955000,95
+administracion/cartagena/serena-del-mar,barrio,cartagena/serena-del-mar,"Serena del Mar, Cartagena",,400000,0.1576,2788000,235
+administracion/cartagena/torices,barrio,cartagena/torices,"Torices, Cartagena",,300000,0.1102,2500000,59
+administracion/cartagena/zona-norte,barrio,cartagena/zona-norte,"Zona Norte, Cartagena",,702000,0.1951,3362500,52
+administracion/chia,ciudad,chia,Chía,,833000,0.1545,6100000,646
+administracion/chia/1-habitacion,ciudad,chia,Chía,1-habitacion,270000,0.1957,1850000,51
+administracion/chia/2-habitaciones,ciudad,chia,Chía,2-habitaciones,220000,0.1538,1411900,103
+administracion/chia/3-habitaciones,ciudad,chia,Chía,3-habitaciones,350000,0.1379,2500000,57
+administracion/chia/apartamentos,ciudad,chia,Chía,apartamentos,264000,0.1570,1650000,222
+administracion/chia/casas,ciudad,chia,Chía,casas,1400000,0.1553,10000000,385
+administracion/chia/estrato-3,ciudad,chia,Chía,estrato-3,200000,0.1419,1400000,136
+administracion/chia/estrato-4,ciudad,chia,Chía,estrato-4,545000,0.1525,3200000,137
+administracion/chia/estrato-5,ciudad,chia,Chía,estrato-5,900000,0.1636,6050000,115
+administracion/chia/estrato-6,ciudad,chia,Chía,estrato-6,1900000,0.1667,12000000,217
+administracion/chia/hacienda-fontanar,barrio,chia/hacienda-fontanar,"Hacienda Fontanar, Chía",,1350000,0.1846,8700000,35
+administracion/chia/vereda-la-balsa,barrio,chia/vereda-la-balsa,"Vereda la Balsa, Chía",,778000,0.1948,3030000,24
+administracion/colombia,pais,colombia,Colombia,,500000,0.1524,3299000,25271
+administracion/colombia/1-habitacion,pais,colombia,Colombia,1-habitacion,400000,0.1566,2415000,3320
+administracion/colombia/2-habitaciones,pais,colombia,Colombia,2-habitaciones,400000,0.1538,2500000,6502
+administracion/colombia/3-habitaciones,pais,colombia,Colombia,3-habitaciones,620000,0.1609,3800000,8490
+administracion/colombia/apartaestudios,pais,colombia,Colombia,apartaestudios,294000,0.1487,1900000,2202
+administracion/colombia/apartamentos,pais,colombia,Colombia,apartamentos,500000,0.1579,3060000,19580
+administracion/colombia/casas,pais,colombia,Colombia,casas,900000,0.1125,9500000,3489
+administracion/colombia/estrato-3,pais,colombia,Colombia,estrato-3,200000,0.1454,1450000,3715
+administracion/colombia/estrato-4,pais,colombia,Colombia,estrato-4,350000,0.1552,2226000,5185
+administracion/colombia/estrato-5,pais,colombia,Colombia,estrato-5,561000,0.1500,3700000,5123
+administracion/colombia/estrato-6,pais,colombia,Colombia,estrato-6,1100000,0.1538,7886000,9600
+administracion/cota,ciudad,cota,Cota,,1300000,0.1633,9000000,59
+administracion/cota/casas,ciudad,cota,Cota,casas,1300000,0.1633,9000000,59
+administracion/cucuta,ciudad,cucuta,Cúcuta,,286000,0.2117,1400000,201
+administracion/cucuta/3-habitaciones,ciudad,cucuta,Cúcuta,3-habitaciones,283800,0.2187,1362000,130
+administracion/cucuta/apartamentos,ciudad,cucuta,Cúcuta,apartamentos,280750,0.2155,1350000,174
+administracion/cucuta/estrato-3,ciudad,cucuta,Cúcuta,estrato-3,200000,0.1892,1180000,81
+administracion/cucuta/estrato-4,ciudad,cucuta,Cúcuta,estrato-4,330000,0.2293,1500000,64
+administracion/cucuta/estrato-5,ciudad,cucuta,Cúcuta,estrato-5,435600,0.2344,1885000,46
+administracion/cucuta/prados-del-este,barrio,cucuta/prados-del-este,"Prados del Este, Cúcuta",,200000,0.1918,1155000,32
+administracion/cundinamarca,ciudad,cundinamarca,Cundinamarca,,200000,0.1836,1050000,94
+administracion/cundinamarca/3-habitaciones,ciudad,cundinamarca,Cundinamarca,3-habitaciones,198500,0.1893,1025000,56
+administracion/cundinamarca/apartamentos,ciudad,cundinamarca,Cundinamarca,apartamentos,195988,0.1861,1030000,84
+administracion/el-retiro,ciudad,el-retiro,El Retiro,,531583,0.0520,12400000,60
+administracion/el-retiro/casas,ciudad,el-retiro,El Retiro,casas,550000,0.0352,15000000,43
+administracion/el-retiro/estrato-5,ciudad,el-retiro,El Retiro,estrato-5,533165,0.0536,13000000,49
+administracion/envigado,ciudad,envigado,Envigado,,690000,0.0783,8400000,267
+administracion/envigado/2-habitaciones,ciudad,envigado,Envigado,2-habitaciones,560000,0.1080,5900000,44
+administracion/envigado/3-habitaciones,ciudad,envigado,Envigado,3-habitaciones,590000,0.0929,5700000,81
+administracion/envigado/apartamentos,ciudad,envigado,Envigado,apartamentos,583500,0.0962,5700000,134
+administracion/envigado/casas,ciudad,envigado,Envigado,casas,761000,0.0455,15500000,127
+administracion/envigado/estrato-5,ciudad,envigado,Envigado,estrato-5,669000,0.0861,7500000,150
+administracion/envigado/estrato-6,ciudad,envigado,Envigado,estrato-6,786700,0.0577,15000000,67
+administracion/floridablanca,ciudad,floridablanca,Floridablanca,,423000,0.1736,2500000,317
+administracion/floridablanca/2-habitaciones,ciudad,floridablanca,Floridablanca,2-habitaciones,380500,0.1806,2175000,48
+administracion/floridablanca/3-habitaciones,ciudad,floridablanca,Floridablanca,3-habitaciones,420000,0.1788,2489000,219
+administracion/floridablanca/anillo-vial,barrio,floridablanca/anillo-vial,"Anillo Vial, Floridablanca",,445000,0.1867,2700000,25
+administracion/floridablanca/apartamentos,ciudad,floridablanca,Floridablanca,apartamentos,418000,0.1800,2400000,271
+administracion/floridablanca/canaveral,barrio,floridablanca/canaveral,"Cañaveral, Floridablanca",,483000,0.1703,2700000,117
+administracion/floridablanca/estrato-4,ciudad,floridablanca,Floridablanca,estrato-4,381600,0.1736,2200000,91
+administracion/floridablanca/estrato-5,ciudad,floridablanca,Floridablanca,estrato-5,467000,0.1702,2675000,134
+administracion/ibague,ciudad,ibague,Ibagué,,211000,0.2066,1128000,259
+administracion/ibague/2-habitaciones,ciudad,ibague,Ibagué,2-habitaciones,175000,0.2067,959300,75
+administracion/ibague/3-habitaciones,ciudad,ibague,Ibagué,3-habitaciones,241000,0.2065,1220000,155
+administracion/ibague/apartamentos,ciudad,ibague,Ibagué,apartamentos,206500,0.2066,1093589,239
+administracion/ibague/estrato-3,ciudad,ibague,Ibagué,estrato-3,204000,0.2079,993589,120
+administracion/ibague/estrato-4,ciudad,ibague,Ibagué,estrato-4,331275,0.1924,1643386,76
+administracion/ibague/la-samaria,barrio,ibague/la-samaria,"La Samaria, Ibagué",,215950,0.1897,1246547,32
+administracion/la-calera,ciudad,la-calera,La Calera,,1711850,0.1443,12000000,194
+administracion/la-calera/arboretto,barrio,la-calera/arboretto,"Arboretto, La Calera",,2206900,0.1609,12900000,33
+administracion/la-calera/casas,ciudad,la-calera,La Calera,casas,1850000,0.1379,12950000,160
+administracion/la-calera/estrato-6,ciudad,la-calera,La Calera,estrato-6,2000000,0.1400,13000000,138
+administracion/madrid,ciudad,madrid,Madrid,,186495,0.1892,1000000,135
+administracion/madrid/3-habitaciones,ciudad,madrid,Madrid,3-habitaciones,195327,0.1943,1000000,104
+administracion/madrid/apartamentos,ciudad,madrid,Madrid,apartamentos,186495,0.1892,1000000,135
+administracion/madrid/estrato-3,ciudad,madrid,Madrid,estrato-3,185748,0.1861,1000000,52
+administracion/madrid/estrato-4,ciudad,madrid,Madrid,estrato-4,197750,0.1957,1000836,69
+administracion/madrid/la-prosperidad,barrio,madrid/la-prosperidad,"La Prosperidad, Madrid",,200000,0.2000,994850,76
+administracion/manizales,ciudad,manizales,Manizales,,210000,0.1331,1571500,200
+administracion/manizales/2-habitaciones,ciudad,manizales,Manizales,2-habitaciones,200000,0.1396,1439085,62
+administracion/manizales/3-habitaciones,ciudad,manizales,Manizales,3-habitaciones,200000,0.1442,1556000,68
+administracion/manizales/apartamentos,ciudad,manizales,Manizales,apartamentos,210000,0.1486,1500000,143
+administracion/manizales/estrato-6,ciudad,manizales,Manizales,estrato-6,663000,0.1675,4000000,56
+administracion/manizales/palermo,barrio,manizales/palermo,"Palermo, Manizales",,617000,0.2000,3100000,25
+administracion/medellin,ciudad,medellin,Medellín,,801456,0.0938,8000000,1000
+administracion/medellin/1-habitacion,ciudad,medellin,Medellín,1-habitacion,520000,0.1167,4000000,75
+administracion/medellin/2-habitaciones,ciudad,medellin,Medellín,2-habitaciones,600000,0.0995,6000000,195
+administracion/medellin/3-habitaciones,ciudad,medellin,Medellín,3-habitaciones,800000,0.1023,7500000,403
+administracion/medellin/alejandria,barrio,medellin/alejandria,"Alejandría, Medellín",,1218000,0.1276,8350000,24
+administracion/medellin/apartamentos,ciudad,medellin,Medellín,apartamentos,737539,0.1022,7000000,775
+administracion/medellin/casas,ciudad,medellin,Medellín,casas,1100000,0.0602,18650000,200
+administracion/medellin/castropol,barrio,medellin/castropol,"Castropol, Medellín",,794500,0.1016,7650000,36
+administracion/medellin/el-poblado,barrio,medellin/el-poblado,"El Poblado, Medellín",,900000,0.0917,8500000,199
+administracion/medellin/el-tesoro,barrio,medellin/el-tesoro,"El Tesoro, Medellín",,1000000,0.1044,11950000,44
+administracion/medellin/estrato-4,ciudad,medellin,Medellín,estrato-4,400000,0.1143,3500000,59
+administracion/medellin/estrato-5,ciudad,medellin,Medellín,estrato-5,542167,0.0879,5749193,222
+administracion/medellin/estrato-6,ciudad,medellin,Medellín,estrato-6,950000,0.0920,9750000,690
+administracion/medellin/las-palmas,barrio,medellin/las-palmas,"Las Palmas, Medellín",,504000,0.0680,6500000,31
+administracion/medellin/laureles,barrio,medellin/laureles,"Laureles, Medellín",,423000,0.1167,4000000,43
+administracion/medellin/los-balsos,barrio,medellin/los-balsos,"Los Balsos, Medellín",,917000,0.0928,10900000,56
+administracion/medellin/poblado,barrio,medellin/poblado,"Poblado, Medellín",,935500,0.0809,12250000,44
+administracion/medellin/san-lucas,barrio,medellin/san-lucas,"San Lucas, Medellín",,1200000,0.1000,12500000,43
+administracion/mosquera,ciudad,mosquera,Mosquera,,266900,0.1866,1343000,63
+administracion/mosquera/3-habitaciones,ciudad,mosquera,Mosquera,3-habitaciones,260000,0.1724,1483500,42
+administracion/mosquera/apartamentos,ciudad,mosquera,Mosquera,apartamentos,260000,0.1867,1250000,57
+administracion/pereira,ciudad,pereira,Pereira,,420000,0.1400,3000000,1775
+administracion/pereira/1-habitacion,ciudad,pereira,Pereira,1-habitacion,300000,0.1518,1940000,57
+administracion/pereira/2-habitaciones,ciudad,pereira,Pereira,2-habitaciones,350000,0.1429,2500000,376
+administracion/pereira/3-habitaciones,ciudad,pereira,Pereira,3-habitaciones,460000,0.1563,2980000,678
+administracion/pereira/alamos,barrio,pereira/alamos,"Alamos, Pereira",,450000,0.1576,2850000,239
+administracion/pereira/apartaestudios,ciudad,pereira,Pereira,apartaestudios,300000,0.1541,2035000,124
+administracion/pereira/apartamentos,ciudad,pereira,Pereira,apartamentos,412000,0.1506,2750000,1152
+administracion/pereira/belmonte,barrio,pereira/belmonte,"Belmonte, Pereira",,300000,0.1280,2400000,44
+administracion/pereira/casas,ciudad,pereira,Pereira,casas,500000,0.1075,5100000,499
+administracion/pereira/cerritos,barrio,pereira/cerritos,"Cerritos, Pereira",,587500,0.1193,5100000,188
+administracion/pereira/circunvalar,barrio,pereira/circunvalar,"Circunvalar, Pereira",,460000,0.1629,2700000,35
+administracion/pereira/condina,barrio,pereira/condina,"Condina, Pereira",,240000,0.1228,1650000,69
+administracion/pereira/el-jardin,barrio,pereira/el-jardin,"El Jardin, Pereira",,350000,0.1317,2800000,30
+administracion/pereira/estrato-3,ciudad,pereira,Pereira,estrato-3,338500,0.1272,2700000,40
+administracion/pereira/estrato-4,ciudad,pereira,Pereira,estrato-4,290000,0.1379,1950000,177
+administracion/pereira/estrato-5,ciudad,pereira,Pereira,estrato-5,350000,0.1333,2600000,475
+administracion/pereira/estrato-6,ciudad,pereira,Pereira,estrato-6,500000,0.1463,3500000,1066
+administracion/pereira/galicia,barrio,pereira/galicia,"Galicia, Pereira",,295000,0.1400,2000000,125
+administracion/pereira/homcenter,barrio,pereira/homcenter,"Homcenter, Pereira",,350000,0.1356,2800000,25
+administracion/pereira/la-villa,barrio,pereira/la-villa,"La Villa, Pereira",,300000,0.1294,2150000,26
+administracion/pereira/los-alamos,barrio,pereira/los-alamos,"Los Alamos, Pereira",,620000,0.1695,3500000,29
+administracion/pereira/los-alpes,barrio,pereira/los-alpes,"Los Alpes, Pereira",,500000,0.1600,2990000,103
+administracion/pereira/los-corales,barrio,pereira/los-corales,"Los Corales, Pereira",,245000,0.1461,1700000,26
+administracion/pereira/maraya,barrio,pereira/maraya,"Maraya, Pereira",,371600,0.1535,2375000,30
+administracion/pereira/pinares,barrio,pereira/pinares,"Pinares, Pereira",,495000,0.1611,3150000,371
+administracion/pereira/pinares-alto,barrio,pereira/pinares-alto,"Pinares Alto, Pereira",,650000,0.1459,4500000,61
+administracion/pereira/pueblito-cafetero,barrio,pereira/pueblito-cafetero,"Pueblito Cafetero, Pereira",,450000,0.0704,6400000,68
+administracion/pereira/unicentro,barrio,pereira/unicentro,"Unicentro, Pereira",,380000,0.1145,3200000,33
+administracion/piedecuesta,ciudad,piedecuesta,Piedecuesta,,259500,0.1912,1275000,54
+administracion/piedecuesta/apartamentos,ciudad,piedecuesta,Piedecuesta,apartamentos,233000,0.1943,1074000,44
+administracion/puerto-colombia,ciudad,puerto-colombia,Puerto Colombia,,396950,0.1428,2750000,54
+administracion/puerto-colombia/apartamentos,ciudad,puerto-colombia,Puerto Colombia,apartamentos,380000,0.1457,2500000,47
+administracion/rionegro,ciudad,rionegro,Rionegro,,450000,0.0625,10000000,355
+administracion/rionegro/2-habitaciones,ciudad,rionegro,Rionegro,2-habitaciones,280000,0.1212,2400000,67
+administracion/rionegro/3-habitaciones,ciudad,rionegro,Rionegro,3-habitaciones,335000,0.1200,2700000,49
+administracion/rionegro/apartamentos,ciudad,rionegro,Rionegro,apartamentos,300000,0.1200,2500000,133
+administracion/rionegro/casas,ciudad,rionegro,Rionegro,casas,600000,0.0419,15000000,221
+administracion/rionegro/estrato-4,ciudad,rionegro,Rionegro,estrato-4,282000,0.0952,2500000,83
+administracion/rionegro/estrato-5,ciudad,rionegro,Rionegro,estrato-5,500000,0.0568,10400000,138
+administracion/rionegro/estrato-6,ciudad,rionegro,Rionegro,estrato-6,855000,0.0446,19000000,106
+administracion/rionegro/llano-grande,barrio,rionegro/llano-grande,"Llano Grande, Rionegro",,795000,0.0470,17500000,74
+administracion/rionegro/llanogrande,barrio,rionegro/llanogrande,"Llanogrande, Rionegro",,800000,0.0512,15000000,62
+administracion/sabaneta,ciudad,sabaneta,Sabaneta,,370000,0.1150,3200000,63
+administracion/sabaneta/apartamentos,ciudad,sabaneta,Sabaneta,apartamentos,370000,0.1153,3200000,61
+administracion/sabaneta/estrato-4,ciudad,sabaneta,Sabaneta,estrato-4,412000,0.1153,3350000,43
+administracion/santa-marta,ciudad,santa-marta,Santa Marta,,500000,0.1639,3000000,348
+administracion/santa-marta/1-habitacion,ciudad,santa-marta,Santa Marta,1-habitacion,400000,0.1609,2700000,105
+administracion/santa-marta/2-habitaciones,ciudad,santa-marta,Santa Marta,2-habitaciones,600000,0.1778,3500000,113
+administracion/santa-marta/3-habitaciones,ciudad,santa-marta,Santa Marta,3-habitaciones,668056,0.1636,4275000,88
+administracion/santa-marta/apartamentos,ciudad,santa-marta,Santa Marta,apartamentos,500000,0.1639,3000000,315
+administracion/santa-marta/bello-horizonte,barrio,santa-marta/bello-horizonte,"Bello Horizonte, Santa Marta",,700000,0.1622,4500000,38
+administracion/santa-marta/estrato-3,ciudad,santa-marta,Santa Marta,estrato-3,269000,0.1545,1600000,51
+administracion/santa-marta/estrato-4,ciudad,santa-marta,Santa Marta,estrato-4,404300,0.1646,2425000,60
+administracion/santa-marta/estrato-5,ciudad,santa-marta,Santa Marta,estrato-5,562264,0.1827,2875000,68
+administracion/santa-marta/estrato-6,ciudad,santa-marta,Santa Marta,estrato-6,700000,0.1638,4286500,160
+administracion/santa-marta/pozos-colorados,barrio,santa-marta/pozos-colorados,"Pozos Colorados, Santa Marta",,434000,0.1373,3200000,53
+administracion/soacha,ciudad,soacha,Soacha,,116788,0.1500,795000,202
+administracion/soacha/2-habitaciones,ciudad,soacha,Soacha,2-habitaciones,117000,0.1525,738500,88
+administracion/soacha/3-habitaciones,ciudad,soacha,Soacha,3-habitaciones,112800,0.1444,800000,103
+administracion/soacha/apartamentos,ciudad,soacha,Soacha,apartamentos,116500,0.1494,790000,191
+administracion/soacha/ciudad-verde,barrio,soacha/ciudad-verde,"Ciudad Verde, Soacha",,119063,0.1433,800000,58
+administracion/soacha/estrato-3,ciudad,soacha,Soacha,estrato-3,116788,0.1487,800000,164
+administracion/sopo,ciudad,sopo,Sopó,,2258240,0.1522,12000000,54
+administracion/sopo/casas,ciudad,sopo,Sopó,casas,2500000,0.1539,12550000,46
+administracion/tocancipa,ciudad,tocancipa,Tocancipá,,174000,0.1595,1000000,69
+administracion/tocancipa/3-habitaciones,ciudad,tocancipa,Tocancipá,3-habitaciones,170566,0.1631,1000000,52
+administracion/tocancipa/apartamentos,ciudad,tocancipa,Tocancipá,apartamentos,171950,0.1643,1000000,66
+administracion/tocancipa/verganzo,barrio,tocancipa/verganzo,"Verganzo, Tocancipá",,160000,0.1583,949658,27
+administracion/zipaquira,ciudad,zipaquira,Zipaquirá,,177472,0.1600,1120000,246
+administracion/zipaquira/3-habitaciones,ciudad,zipaquira,Zipaquirá,3-habitaciones,175000,0.1571,1120000,212
+administracion/zipaquira/algarra,barrio,zipaquira/algarra,"Algarra, Zipaquirá",,195000,0.1503,1300000,26
+administracion/zipaquira/apartamentos,ciudad,zipaquira,Zipaquirá,apartamentos,175000,0.1579,1100000,237
+administracion/zipaquira/estrato-3,ciudad,zipaquira,Zipaquirá,estrato-3,170000,0.1579,1000000,154
+administracion/zipaquira/estrato-4,ciudad,zipaquira,Zipaquirá,estrato-4,210000,0.1600,1300000,77
+administracion/zipaquira/las-villas,barrio,zipaquira/las-villas,"Las Villas, Zipaquirá",,200000,0.1758,1200000,40
+administracion/zipaquira/san-rafael,barrio,zipaquira/san-rafael,"San Rafael, Zipaquirá",,150000,0.1500,1000000,42
+administracion/zipaquira/villa-maria,barrio,zipaquira/villa-maria,"Villa Maria, Zipaquirá",,144000,0.1505,950000,30

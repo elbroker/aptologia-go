@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/la-estrella,ciudad,la-estrella,La Estrella,,0.0266,0.0505,0.0109,640,17
+bajas-precio-venta/la-estrella/apartamentos,ciudad,la-estrella,La Estrella,apartamentos,0.0269,0.0475,0.0115,520,14
+bajas-precio-venta/la-estrella/3-habitaciones,ciudad,la-estrella,La Estrella,3-habitaciones,0.0321,0.0505,0.0179,280,9
+bajas-precio-venta/la-estrella/estrato-4,ciudad,la-estrella,La Estrella,estrato-4,0.0364,0.0475,0.0030,330,12

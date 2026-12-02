@@ -1,0 +1,18 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-mascotas/sabaneta,ciudad,sabaneta,Sabaneta,,0.0175,0.0648,3200000,3100000,8763,568,8195
+prima-mascotas/sabaneta/apartamentos,ciudad,sabaneta,Sabaneta,apartamentos,0.0175,0.0652,3200000,3100000,8327,543,7784
+prima-mascotas/sabaneta/2-habitaciones,ciudad,sabaneta,Sabaneta,2-habitaciones,0.0303,0.0721,3000000,2850000,2595,187,2408
+prima-mascotas/sabaneta/3-habitaciones,ciudad,sabaneta,Sabaneta,3-habitaciones,-0.0149,0.0617,3200000,3200000,5384,332,5052
+prima-mascotas/sabaneta/estrato-2,ciudad,sabaneta,Sabaneta,estrato-2,0.0000,0.1508,1900000,2000000,252,38,214
+prima-mascotas/sabaneta/estrato-3,ciudad,sabaneta,Sabaneta,estrato-3,0.0000,0.0719,2500000,2400000,1098,79,1019
+prima-mascotas/sabaneta/estrato-4,ciudad,sabaneta,Sabaneta,estrato-4,0.0000,0.0797,3300000,3200000,5179,413,4766
+prima-mascotas/sabaneta/prados-de-sabaneta,barrio,sabaneta/prados-de-sabaneta,Prados de Sabaneta,,0.2222,0.1757,3188000,3000000,296,52,244
+prima-mascotas/sabaneta/monteazul,barrio,sabaneta/monteazul,Monteazul,,0.0769,0.1156,3250000,2950000,173,20,153
+prima-mascotas/sabaneta/la-doctora,barrio,sabaneta/la-doctora,La Doctora,,0.0333,0.0665,3250000,3100000,391,26,365
+prima-mascotas/sabaneta/mayorca,barrio,sabaneta/mayorca,Mayorca,,0.0323,0.0731,3200000,3000000,260,19,241
+prima-mascotas/sabaneta/maria-auxiliadora,barrio,sabaneta/maria-auxiliadora,Maria Auxiliadora,,0.0250,0.0964,2000000,1950000,280,27,253
+prima-mascotas/sabaneta/pan-de-azucar,barrio,sabaneta/pan-de-azucar,Pan de Azucar,,0.0167,0.1086,2850000,3100000,304,33,271
+prima-mascotas/sabaneta/san-jose,barrio,sabaneta/san-jose,San Jose,,-0.0149,0.0967,3200000,3200000,424,41,383
+prima-mascotas/sabaneta/las-lomitas,barrio,sabaneta/las-lomitas,Las Lomitas,,-0.0221,0.1121,3300000,3300000,669,75,594
+prima-mascotas/sabaneta/aves-maria,barrio,sabaneta/aves-maria,Aves Maria,,-0.0357,0.0964,3400000,3480000,612,59,553
+prima-mascotas/sabaneta/vereda-san-jose,barrio,sabaneta/vereda-san-jose,Vereda San Jose,,-0.1471,0.1677,2900000,3200000,167,28,139

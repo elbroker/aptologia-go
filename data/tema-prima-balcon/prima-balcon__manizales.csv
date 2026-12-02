@@ -1,0 +1,6 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/manizales,ciudad,manizales,Manizales,,0.2388,0.1648,2898000,1600000,1541,254,1287
+prima-balcon/manizales/apartamentos,ciudad,manizales,Manizales,apartamentos,0.2388,0.1954,2500000,1500000,865,169,696
+prima-balcon/manizales/2-habitaciones,ciudad,manizales,Manizales,2-habitaciones,0.5385,0.1471,2500000,1400000,374,55,319
+prima-balcon/manizales/3-habitaciones,ciudad,manizales,Manizales,3-habitaciones,0.1500,0.2778,2500000,1700000,342,95,247
+prima-balcon/manizales/estrato-6,ciudad,manizales,Manizales,estrato-6,0.6207,0.3636,4650000,3000000,297,108,189

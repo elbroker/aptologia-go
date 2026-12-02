@@ -1,0 +1,13 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-parqueadero/bello,ciudad,bello,Bello,,0.2162,0.6607,2300000,1800000,1733,1145,588
+prima-parqueadero/bello/apartamentos,ciudad,bello,Bello,apartamentos,0.2162,0.6845,2300000,1800000,1607,1100,507
+prima-parqueadero/bello/2-habitaciones,ciudad,bello,Bello,2-habitaciones,0.1077,0.5556,2075000,1700000,414,230,184
+prima-parqueadero/bello/3-habitaciones,ciudad,bello,Bello,3-habitaciones,0.2681,0.7426,2350000,1812000,1142,848,294
+prima-parqueadero/bello/estrato-3,ciudad,bello,Bello,estrato-3,0.1290,0.5331,2000000,1800000,891,475,416
+prima-parqueadero/bello/estrato-4,ciudad,bello,Bello,estrato-4,0.2152,0.8703,2500000,1975000,725,631,94
+prima-parqueadero/bello/navarra,barrio,bello/navarra,Navarra,,0.4857,0.6173,2250000,1700000,81,50,31
+prima-parqueadero/bello/cabanas,barrio,bello/cabanas,Cabañas,,0.3250,0.4085,2600000,1875000,71,29,42
+prima-parqueadero/bello/santa-ana,barrio,bello/santa-ana,Santa Ana,,0.2703,0.7614,2400000,1800000,197,150,47
+prima-parqueadero/bello/niquia,barrio,bello/niquia,Niquia,,0.2681,0.7600,2300000,1800000,200,152,48
+prima-parqueadero/bello/bucaros,barrio,bello/bucaros,Bucaros,,0.2162,0.6429,1900000,1800000,70,45,25
+prima-parqueadero/bello/la-gabriela,barrio,bello/la-gabriela,La Gabriela,,0.0667,0.6508,2000000,1840000,63,41,22

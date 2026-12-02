@@ -1,0 +1,6 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/tunja,ciudad,tunja,Tunja,,4933333,2.82,1480000,171
+ingreso-para-arrendar/tunja/apartamentos,ciudad,tunja,Tunja,apartamentos,5000000,2.86,1500000,117
+ingreso-para-arrendar/tunja/2-habitaciones,ciudad,tunja,Tunja,2-habitaciones,4966667,2.84,1490000,58
+ingreso-para-arrendar/tunja/estrato-3,ciudad,tunja,Tunja,estrato-3,3833333,2.19,1150000,49
+ingreso-para-arrendar/tunja/estrato-4,ciudad,tunja,Tunja,estrato-4,5333333,3.05,1600000,64

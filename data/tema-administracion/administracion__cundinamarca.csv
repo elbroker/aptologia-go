@@ -1,0 +1,4 @@
+estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos
+administracion/cundinamarca,ciudad,cundinamarca,Cundinamarca,,200000,0.1836,1050000,94
+administracion/cundinamarca/apartamentos,ciudad,cundinamarca,Cundinamarca,apartamentos,195988,0.1861,1030000,84
+administracion/cundinamarca/3-habitaciones,ciudad,cundinamarca,Cundinamarca,3-habitaciones,198500,0.1893,1025000,56

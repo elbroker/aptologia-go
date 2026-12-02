@@ -1,0 +1,7 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,La Ceja,Zona Norte,1860000,1860000,26900,,,1130000,3020000,64,0,3,65,0,48
+2,La Ceja,Zona Occidental,2010000,2010000,28500,,,1190000,3190000,70,0,3,86,0,41
+3,La Ceja,Zona Sur,2090000,2090000,27200,,,1140000,3150000,69,0,3,86,0,47
+4,La Ceja,Zona Oriental,2230000,2230000,27000,,,1190000,2760000,63,0,3,85,0,48
+5,La Ceja,La Milagrosa,2410000,2410000,35800,6290000,6.8,1500000,3330000,66,3.7,3,140,28,49
+6,La Ceja,El Tambo,2630000,2630000,37200,6620000,6.7,1610000,3700000,62,4.5,3,172,57,46

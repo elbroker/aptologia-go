@@ -1,0 +1,915 @@
+lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante
+Medellín,Medellín,2026-12-01,foto_diaria,indice_aptologia_apartamentos,75619,4100000,,
+Medellín,Medellín,2026-10,mes,todos,31227,4700000,48300,48800
+Medellín,Medellín,2026-10,mes,apartamento,24853,4700000,49600,
+Medellín,Medellín,2026-10,mes,casa,4051,8200000,34600,
+Medellín,Medellín,2026-10,mes,apartaestudio,2323,2600000,58300,
+Medellín,Medellín,2026-10,mes,1-habitaciones,2631,3900000,64700,
+Medellín,Medellín,2026-10,mes,2-habitaciones,8349,4150000,52400,
+Medellín,Medellín,2026-10,mes,3+-habitaciones,17924,5650000,43800,
+Medellín,Medellín,2026-11,mes,todos,34497,4780000,48800,49100
+Medellín,Medellín,2026-11,mes,apartamento,27363,4750000,50000,
+Medellín,Medellín,2026-11,mes,casa,4411,8500000,35000,
+Medellín,Medellín,2026-11,mes,apartaestudio,2723,2600000,57900,
+Medellín,Medellín,2026-11,mes,1-habitaciones,3031,3950000,64100,
+Medellín,Medellín,2026-11,mes,2-habitaciones,9134,4200000,52800,
+Medellín,Medellín,2026-11,mes,3+-habitaciones,19609,5750000,44400,
+Medellín,Medellín,2026-10-12,semana,todos,28261,4800000,48600,49100
+Medellín,Medellín,2026-10-19,semana,todos,27750,4900000,48800,49300
+Medellín,Medellín,2026-10-26,semana,todos,29450,4800000,48800,49300
+Medellín,Medellín,2026-11-02,semana,todos,31647,4800000,49100,49300
+Medellín,Medellín,2026-11-09,semana,todos,31563,4800000,48900,49300
+Bogotá,Bogotá,2026-12-01,foto_diaria,indice_aptologia_apartamentos,26048,2537000,,
+Bogotá,Bogotá,2026-10,mes,todos,7308,2500000,44600,44700
+Bogotá,Bogotá,2026-10,mes,apartamento,5690,2500000,43800,
+Bogotá,Bogotá,2026-10,mes,casa,575,6500000,28300,
+Bogotá,Bogotá,2026-10,mes,apartaestudio,1043,1800000,58300,
+Bogotá,Bogotá,2026-10,mes,1-habitaciones,1322,2100000,56300,
+Bogotá,Bogotá,2026-10,mes,2-habitaciones,2214,2000000,40700,
+Bogotá,Bogotá,2026-10,mes,3+-habitaciones,2729,4200000,37200,
+Bogotá,Bogotá,2026-11,mes,todos,26178,3150000,49000,49200
+Bogotá,Bogotá,2026-11,mes,apartamento,19359,3250000,49000,
+Bogotá,Bogotá,2026-11,mes,casa,2750,10000000,32000,
+Bogotá,Bogotá,2026-11,mes,apartaestudio,4069,1900000,62500,
+Bogotá,Bogotá,2026-11,mes,1-habitaciones,5216,2436000,60000,
+Bogotá,Bogotá,2026-11,mes,2-habitaciones,6849,2500000,43900,
+Bogotá,Bogotá,2026-11,mes,3+-habitaciones,10044,8000000,41700,
+Bogotá,Bogotá,2026-10-12,semana,todos,2480,2440000,43300,44100
+Bogotá,Bogotá,2026-10-19,semana,todos,2708,2600000,46000,45700
+Bogotá,Bogotá,2026-10-26,semana,todos,3370,2409000,45000,45900
+Bogotá,Bogotá,2026-11-02,semana,todos,24980,3200000,49200,49400
+Bogotá,Bogotá,2026-11-09,semana,todos,22617,3165000,50000,49900
+Envigado,Envigado,2026-12-01,foto_diaria,indice_aptologia_apartamentos,23069,4200000,,
+Envigado,Envigado,2026-10,mes,todos,10335,4600000,47800,47800
+Envigado,Envigado,2026-10,mes,apartamento,7998,4300000,48600,
+Envigado,Envigado,2026-10,mes,casa,2145,11500000,42900,
+Envigado,Envigado,2026-10,mes,apartaestudio,192,3050000,58100,
+Envigado,Envigado,2026-10,mes,1-habitaciones,310,4100000,59600,
+Envigado,Envigado,2026-10,mes,2-habitaciones,2859,4200000,51900,
+Envigado,Envigado,2026-10,mes,3+-habitaciones,6974,5150000,45300,
+Envigado,Envigado,2026-11,mes,todos,11657,4600000,48000,47700
+Envigado,Envigado,2026-11,mes,apartamento,9042,4350000,48700,
+Envigado,Envigado,2026-11,mes,casa,2385,11500000,42900,
+Envigado,Envigado,2026-11,mes,apartaestudio,230,3300000,58200,
+Envigado,Envigado,2026-11,mes,1-habitaciones,462,4000000,53900,
+Envigado,Envigado,2026-11,mes,2-habitaciones,3208,4200000,52100,
+Envigado,Envigado,2026-11,mes,3+-habitaciones,7757,5150000,45500,
+Envigado,Envigado,2026-10-12,semana,todos,9420,4650000,47900,48000
+Envigado,Envigado,2026-10-19,semana,todos,9283,4650000,47900,48000
+Envigado,Envigado,2026-10-26,semana,todos,9816,4650000,47900,47900
+Envigado,Envigado,2026-11-02,semana,todos,10134,4650000,48000,47900
+Envigado,Envigado,2026-11-09,semana,todos,10910,4650000,48000,47900
+Barranquilla,Barranquilla,2026-12-01,foto_diaria,indice_aptologia_apartamentos,15285,2600000,,
+Barranquilla,Barranquilla,2026-10,mes,todos,5342,2900000,32400,32700
+Barranquilla,Barranquilla,2026-10,mes,apartamento,4153,2780000,32700,
+Barranquilla,Barranquilla,2026-10,mes,casa,750,8000000,25300,
+Barranquilla,Barranquilla,2026-10,mes,apartaestudio,439,1940000,42500,
+Barranquilla,Barranquilla,2026-10,mes,1-habitaciones,394,2323000,44400,
+Barranquilla,Barranquilla,2026-10,mes,2-habitaciones,1587,2300000,32100,
+Barranquilla,Barranquilla,2026-10,mes,3+-habitaciones,2922,3830000,29900,
+Barranquilla,Barranquilla,2026-11,mes,todos,6842,3000000,33300,33500
+Barranquilla,Barranquilla,2026-11,mes,apartamento,5296,2830000,33600,
+Barranquilla,Barranquilla,2026-11,mes,casa,927,8000000,25000,
+Barranquilla,Barranquilla,2026-11,mes,apartaestudio,619,2000000,44000,
+Barranquilla,Barranquilla,2026-11,mes,1-habitaciones,532,2500000,44400,
+Barranquilla,Barranquilla,2026-11,mes,2-habitaciones,2027,2300000,33300,
+Barranquilla,Barranquilla,2026-11,mes,3+-habitaciones,3664,3900000,30100,
+Barranquilla,Barranquilla,2026-10-12,semana,todos,4935,2990000,32500,32900
+Barranquilla,Barranquilla,2026-10-19,semana,todos,4814,3000000,32700,33100
+Barranquilla,Barranquilla,2026-10-26,semana,todos,5010,2990000,32700,33000
+Barranquilla,Barranquilla,2026-11-02,semana,todos,5870,3000000,33300,33700
+Barranquilla,Barranquilla,2026-11-09,semana,todos,5906,2986000,32900,33100
+Rionegro,Rionegro,2026-12-01,foto_diaria,indice_aptologia_apartamentos,10564,2600000,,
+Rionegro,Rionegro,2026-10,mes,todos,4797,3000000,37500,38400
+Rionegro,Rionegro,2026-10,mes,apartamento,3382,2600000,37500,
+Rionegro,Rionegro,2026-10,mes,casa,1258,10000000,37300,
+Rionegro,Rionegro,2026-10,mes,apartaestudio,157,2200000,43600,
+Rionegro,Rionegro,2026-10,mes,1-habitaciones,270,2900000,48900,
+Rionegro,Rionegro,2026-10,mes,2-habitaciones,1917,2600000,38000,
+Rionegro,Rionegro,2026-10,mes,3+-habitaciones,2453,4000000,36300,
+Rionegro,Rionegro,2026-11,mes,todos,6118,3000000,37600,37900
+Rionegro,Rionegro,2026-11,mes,apartamento,4238,2650000,37500,
+Rionegro,Rionegro,2026-11,mes,casa,1653,9500000,37100,
+Rionegro,Rionegro,2026-11,mes,apartaestudio,227,2200000,43300,
+Rionegro,Rionegro,2026-11,mes,1-habitaciones,529,2700000,41500,
+Rionegro,Rionegro,2026-11,mes,2-habitaciones,2343,2600000,38300,
+Rionegro,Rionegro,2026-11,mes,3+-habitaciones,3019,4500000,36300,
+Rionegro,Rionegro,2026-10-12,semana,todos,4441,3000000,37500,38500
+Rionegro,Rionegro,2026-10-19,semana,todos,4340,3000000,37600,38600
+Rionegro,Rionegro,2026-10-26,semana,todos,4548,3000000,37700,38600
+Rionegro,Rionegro,2026-11-02,semana,todos,5111,3000000,37800,38000
+Rionegro,Rionegro,2026-11-09,semana,todos,5279,3000000,37800,38800
+Sabaneta,Sabaneta,2026-12-01,foto_diaria,indice_aptologia_apartamentos,13476,3000000,,
+Sabaneta,Sabaneta,2026-10,mes,todos,4745,3100000,40800,40800
+Sabaneta,Sabaneta,2026-10,mes,apartamento,4459,3100000,40900,
+Sabaneta,Sabaneta,2026-10,mes,casa,137,6500000,31000,
+Sabaneta,Sabaneta,2026-10,mes,apartaestudio,149,2100000,43600,
+Sabaneta,Sabaneta,2026-10,mes,1-habitaciones,146,2535000,47700,
+Sabaneta,Sabaneta,2026-10,mes,2-habitaciones,1514,2850000,41800,
+Sabaneta,Sabaneta,2026-10,mes,3+-habitaciones,2936,3300000,40000,
+Sabaneta,Sabaneta,2026-11,mes,todos,4841,3100000,40900,40900
+Sabaneta,Sabaneta,2026-11,mes,apartamento,4542,3100000,41000,
+Sabaneta,Sabaneta,2026-11,mes,casa,128,6500000,31300,
+Sabaneta,Sabaneta,2026-11,mes,apartaestudio,171,2300000,44000,
+Sabaneta,Sabaneta,2026-11,mes,1-habitaciones,205,2700000,45600,
+Sabaneta,Sabaneta,2026-11,mes,2-habitaciones,1475,2900000,41800,
+Sabaneta,Sabaneta,2026-11,mes,3+-habitaciones,2990,3300000,40100,
+Sabaneta,Sabaneta,2026-10-12,semana,todos,4091,3100000,40900,40900
+Sabaneta,Sabaneta,2026-10-19,semana,todos,3972,3100000,41000,41000
+Sabaneta,Sabaneta,2026-10-26,semana,todos,4383,3100000,40900,41000
+Sabaneta,Sabaneta,2026-11-02,semana,todos,4548,3100000,40900,40900
+Sabaneta,Sabaneta,2026-11-09,semana,todos,4360,3100000,40900,40900
+Cali,Cali,2026-12-01,foto_diaria,indice_aptologia_apartamentos,13092,2000000,,
+Cali,Cali,2026-10,mes,todos,3314,1900000,27500,28600
+Cali,Cali,2026-10,mes,apartamento,2146,1795000,27300,
+Cali,Cali,2026-10,mes,casa,592,8950000,23000,
+Cali,Cali,2026-10,mes,apartaestudio,576,1300000,35100,
+Cali,Cali,2026-10,mes,1-habitaciones,216,1900000,44400,
+Cali,Cali,2026-10,mes,2-habitaciones,938,1500000,24700,
+Cali,Cali,2026-10,mes,3+-habitaciones,1584,5000000,26700,
+Cali,Cali,2026-11,mes,todos,4496,2000000,27300,28400
+Cali,Cali,2026-11,mes,apartamento,2932,1800000,26900,
+Cali,Cali,2026-11,mes,casa,790,8500000,23200,
+Cali,Cali,2026-11,mes,apartaestudio,774,1300000,35100,
+Cali,Cali,2026-11,mes,1-habitaciones,286,2200000,43300,
+Cali,Cali,2026-11,mes,2-habitaciones,1270,1500000,24600,
+Cali,Cali,2026-11,mes,3+-habitaciones,2166,4500000,26500,
+Cali,Cali,2026-10-12,semana,todos,2800,2000000,27800,28800
+Cali,Cali,2026-10-19,semana,todos,2608,2000000,27800,28800
+Cali,Cali,2026-10-26,semana,todos,2781,2000000,27900,29000
+Cali,Cali,2026-11-02,semana,todos,4152,2000000,27400,28700
+Cali,Cali,2026-11-09,semana,todos,3019,2000000,27800,28800
+Cartagena,Cartagena,2026-12-01,foto_diaria,indice_aptologia_apartamentos,9096,3500000,,
+Cartagena,Cartagena,2026-10,mes,todos,2897,3800000,43000,42600
+Cartagena,Cartagena,2026-10,mes,apartamento,2543,3600000,43800,
+Cartagena,Cartagena,2026-10,mes,casa,303,7000000,29500,
+Cartagena,Cartagena,2026-10,mes,apartaestudio,51,2500000,54500,
+Cartagena,Cartagena,2026-10,mes,1-habitaciones,418,3000000,51600,
+Cartagena,Cartagena,2026-10,mes,2-habitaciones,1225,3400000,43900,
+Cartagena,Cartagena,2026-10,mes,3+-habitaciones,1203,5000000,37300,
+Cartagena,Cartagena,2026-11,mes,todos,4271,3800000,42400,42200
+Cartagena,Cartagena,2026-11,mes,apartamento,3725,3600000,43500,
+Cartagena,Cartagena,2026-11,mes,casa,469,7000000,29200,
+Cartagena,Cartagena,2026-11,mes,apartaestudio,77,2500000,53200,
+Cartagena,Cartagena,2026-11,mes,1-habitaciones,663,3000000,50000,
+Cartagena,Cartagena,2026-11,mes,2-habitaciones,1828,3400000,43800,
+Cartagena,Cartagena,2026-11,mes,3+-habitaciones,1703,5000000,36800,
+Cartagena,Cartagena,2026-10-12,semana,todos,2669,3800000,43100,42800
+Cartagena,Cartagena,2026-10-19,semana,todos,2622,3800000,43200,42900
+Cartagena,Cartagena,2026-10-26,semana,todos,2741,3800000,43100,42800
+Cartagena,Cartagena,2026-11-02,semana,todos,3261,3800000,42900,42500
+Cartagena,Cartagena,2026-11-09,semana,todos,3646,3766000,42700,42400
+Pereira,Pereira,2026-12-01,foto_diaria,indice_aptologia_apartamentos,6189,2600000,,
+Pereira,Pereira,2026-10,mes,todos,2720,3150000,30100,30500
+Pereira,Pereira,2026-10,mes,apartamento,1641,2800000,32900,
+Pereira,Pereira,2026-10,mes,casa,857,5900000,22600,
+Pereira,Pereira,2026-10,mes,apartaestudio,222,1850000,41300,
+Pereira,Pereira,2026-10,mes,1-habitaciones,107,2150000,37700,
+Pereira,Pereira,2026-10,mes,2-habitaciones,583,2600000,34600,
+Pereira,Pereira,2026-10,mes,3+-habitaciones,1808,3950000,27100,
+Pereira,Pereira,2026-11,mes,todos,3849,3100000,30000,30500
+Pereira,Pereira,2026-11,mes,apartamento,2360,2800000,32900,
+Pereira,Pereira,2026-11,mes,casa,1165,5800000,22800,
+Pereira,Pereira,2026-11,mes,apartaestudio,324,1900000,40700,
+Pereira,Pereira,2026-11,mes,1-habitaciones,149,1980000,37300,
+Pereira,Pereira,2026-11,mes,2-habitaciones,831,2600000,34800,
+Pereira,Pereira,2026-11,mes,3+-habitaciones,2545,3850000,27100,
+Pereira,Pereira,2026-10-12,semana,todos,2586,3200000,30000,30300
+Pereira,Pereira,2026-10-19,semana,todos,2543,3200000,30000,30300
+Pereira,Pereira,2026-10-26,semana,todos,2625,3150000,30000,30400
+Pereira,Pereira,2026-11-02,semana,todos,2913,3200000,30000,30600
+Pereira,Pereira,2026-11-09,semana,todos,3476,3000000,29900,30100
+Bello,Bello,2026-12-01,foto_diaria,indice_aptologia_apartamentos,7029,1900000,,
+Bello,Bello,2026-10,mes,todos,1534,2000000,33300,33300
+Bello,Bello,2026-10,mes,apartamento,1402,2000000,33300,
+Bello,Bello,2026-10,mes,casa,62,2500000,25400,
+Bello,Bello,2026-10,mes,apartaestudio,70,1370000,34400,
+Bello,Bello,2026-10,mes,1-habitaciones,23,1700000,37500,
+Bello,Bello,2026-10,mes,2-habitaciones,410,1800000,32700,
+Bello,Bello,2026-10,mes,3+-habitaciones,1031,2170000,33300,
+Bello,Bello,2026-11,mes,todos,2055,1950000,32900,32900
+Bello,Bello,2026-11,mes,apartamento,1846,2000000,33300,
+Bello,Bello,2026-11,mes,casa,88,2230000,24300,
+Bello,Bello,2026-11,mes,apartaestudio,121,1450000,32300,
+Bello,Bello,2026-11,mes,1-habitaciones,48,1725000,34800,
+Bello,Bello,2026-11,mes,2-habitaciones,502,1800000,32900,
+Bello,Bello,2026-11,mes,3+-habitaciones,1384,2100000,32900,
+Bello,Bello,2026-10-12,semana,todos,1240,2000000,33300,33100
+Bello,Bello,2026-10-19,semana,todos,1186,2000000,33300,33400
+Bello,Bello,2026-10-26,semana,todos,1349,2000000,33300,33400
+Bello,Bello,2026-11-02,semana,todos,1906,1950000,32900,32800
+Bello,Bello,2026-11-09,semana,todos,1437,2000000,33600,33500
+Chía,Chía,2026-12-01,foto_diaria,indice_aptologia_apartamentos,1969,2200000,,
+Chía,Chía,2026-10,mes,todos,1397,3700000,32400,32600
+Chía,Chía,2026-10,mes,apartamento,586,1700000,32900,
+Chía,Chía,2026-10,mes,casa,715,7900000,30200,
+Chía,Chía,2026-10,mes,apartaestudio,96,1625000,43200,
+Chía,Chía,2026-10,mes,1-habitaciones,138,1763000,42900,
+Chía,Chía,2026-10,mes,2-habitaciones,293,1500000,30000,
+Chía,Chía,2026-10,mes,3+-habitaciones,870,6800000,30900,
+Chía,Chía,2026-11,mes,todos,1530,3700000,32500,32500
+Chía,Chía,2026-11,mes,apartamento,639,1700000,33200,
+Chía,Chía,2026-11,mes,casa,782,8000000,30000,
+Chía,Chía,2026-11,mes,apartaestudio,109,1650000,43300,
+Chía,Chía,2026-11,mes,1-habitaciones,176,1850000,41700,
+Chía,Chía,2026-11,mes,2-habitaciones,307,1500000,30000,
+Chía,Chía,2026-11,mes,3+-habitaciones,938,7000000,30700,
+Chía,Chía,2026-10-12,semana,todos,1219,4200000,32500,32800
+Chía,Chía,2026-10-19,semana,todos,1187,4200000,32700,33100
+Chía,Chía,2026-10-26,semana,todos,1278,3900000,32500,32900
+Chía,Chía,2026-11-02,semana,todos,1461,3787000,32500,32400
+Chía,Chía,2026-11-09,semana,todos,1362,4000000,32900,32900
+Santa Marta,Santa Marta,2026-12-01,foto_diaria,indice_aptologia_apartamentos,2831,2580000,,
+Santa Marta,Santa Marta,2026-10,mes,todos,906,3000000,41700,41100
+Santa Marta,Santa Marta,2026-10,mes,apartamento,738,2974000,43100,
+Santa Marta,Santa Marta,2026-10,mes,casa,117,4700000,22700,
+Santa Marta,Santa Marta,2026-10,mes,apartaestudio,51,2400000,63200,
+Santa Marta,Santa Marta,2026-10,mes,1-habitaciones,237,2500000,52100,
+Santa Marta,Santa Marta,2026-10,mes,2-habitaciones,290,3300000,41800,
+Santa Marta,Santa Marta,2026-10,mes,3+-habitaciones,328,4000000,29300,
+Santa Marta,Santa Marta,2026-11,mes,todos,1342,2700000,38000,37900
+Santa Marta,Santa Marta,2026-11,mes,apartamento,1060,2700000,40500,
+Santa Marta,Santa Marta,2026-11,mes,casa,199,3500000,20200,
+Santa Marta,Santa Marta,2026-11,mes,apartaestudio,83,2400000,54300,
+Santa Marta,Santa Marta,2026-11,mes,1-habitaciones,311,2500000,52100,
+Santa Marta,Santa Marta,2026-11,mes,2-habitaciones,426,2800000,38300,
+Santa Marta,Santa Marta,2026-11,mes,3+-habitaciones,522,3000000,25700,
+Santa Marta,Santa Marta,2026-10-12,semana,todos,833,3000000,42400,41600
+Santa Marta,Santa Marta,2026-10-19,semana,todos,826,3000000,42000,41400
+Santa Marta,Santa Marta,2026-10-26,semana,todos,864,3000000,41700,41100
+Santa Marta,Santa Marta,2026-11-02,semana,todos,1296,2700000,38000,38300
+Santa Marta,Santa Marta,2026-11-09,semana,todos,1003,2800000,40500,39500
+Itagui,Itagui,2026-12-01,foto_diaria,indice_aptologia_apartamentos,4672,2600000,,
+Itagui,Itagui,2026-10,mes,todos,1273,2700000,39200,39000
+Itagui,Itagui,2026-10,mes,apartamento,1146,2700000,40000,
+Itagui,Itagui,2026-10,mes,casa,93,2600000,28300,
+Itagui,Itagui,2026-10,mes,apartaestudio,34,1300000,35600,
+Itagui,Itagui,2026-10,mes,1-habitaciones,27,2300000,35800,
+Itagui,Itagui,2026-10,mes,2-habitaciones,379,2500000,41300,
+Itagui,Itagui,2026-10,mes,3+-habitaciones,833,2800000,38600,
+Itagui,Itagui,2026-11,mes,todos,1308,2700000,38800,38800
+Itagui,Itagui,2026-11,mes,apartamento,1167,2700000,39700,
+Itagui,Itagui,2026-11,mes,casa,99,3000000,30000,
+Itagui,Itagui,2026-11,mes,apartaestudio,42,1400000,37100,
+Itagui,Itagui,2026-11,mes,1-habitaciones,39,2300000,35600,
+Itagui,Itagui,2026-11,mes,2-habitaciones,388,2500000,40900,
+Itagui,Itagui,2026-11,mes,3+-habitaciones,839,2800000,38300,
+Itagui,Itagui,2026-10-12,semana,todos,1027,2700000,39400,39000
+Itagui,Itagui,2026-10-19,semana,todos,963,2750000,39500,39200
+Itagui,Itagui,2026-10-26,semana,todos,1115,2700000,39500,39200
+Itagui,Itagui,2026-11-02,semana,todos,1196,2700000,38800,38800
+Itagui,Itagui,2026-11-09,semana,todos,1087,2700000,39500,39200
+El Retiro,El Retiro,2026-12-01,foto_diaria,indice_aptologia_apartamentos,2105,4000000,,
+El Retiro,El Retiro,2026-10,mes,todos,1139,5500000,46400,46300
+El Retiro,El Retiro,2026-10,mes,apartamento,566,4125000,49200,
+El Retiro,El Retiro,2026-10,mes,casa,520,11500000,40900,
+El Retiro,El Retiro,2026-10,mes,apartaestudio,53,3200000,56600,
+El Retiro,El Retiro,2026-10,mes,1-habitaciones,115,3900000,55600,
+El Retiro,El Retiro,2026-10,mes,2-habitaciones,437,4500000,48800,
+El Retiro,El Retiro,2026-10,mes,3+-habitaciones,534,11000000,41000,
+El Retiro,El Retiro,2026-11,mes,todos,1301,5500000,46700,46800
+El Retiro,El Retiro,2026-11,mes,apartamento,627,4200000,50000,
+El Retiro,El Retiro,2026-11,mes,casa,597,11500000,41700,
+El Retiro,El Retiro,2026-11,mes,apartaestudio,77,3300000,54700,
+El Retiro,El Retiro,2026-11,mes,1-habitaciones,145,4000000,56100,
+El Retiro,El Retiro,2026-11,mes,2-habitaciones,487,4500000,49500,
+El Retiro,El Retiro,2026-11,mes,3+-habitaciones,592,11400000,41700,
+El Retiro,El Retiro,2026-10-12,semana,todos,1088,5500000,46500,46400
+El Retiro,El Retiro,2026-10-19,semana,todos,1077,5500000,46700,46400
+El Retiro,El Retiro,2026-10-26,semana,todos,1079,5500000,46400,46300
+El Retiro,El Retiro,2026-11-02,semana,todos,1248,5600000,46900,46900
+El Retiro,El Retiro,2026-11-09,semana,todos,1125,5600000,46900,46700
+Bucaramanga,Bucaramanga,2026-12-01,foto_diaria,indice_aptologia_apartamentos,3134,2265000,,
+Bucaramanga,Bucaramanga,2026-10,mes,todos,971,2200000,26900,26800
+Bucaramanga,Bucaramanga,2026-10,mes,apartamento,660,2100000,26800,
+Bucaramanga,Bucaramanga,2026-10,mes,casa,192,5000000,23700,
+Bucaramanga,Bucaramanga,2026-10,mes,apartaestudio,119,1200000,32900,
+Bucaramanga,Bucaramanga,2026-10,mes,1-habitaciones,33,1800000,28000,
+Bucaramanga,Bucaramanga,2026-10,mes,2-habitaciones,193,1700000,28200,
+Bucaramanga,Bucaramanga,2026-10,mes,3+-habitaciones,626,2800000,25000,
+Bucaramanga,Bucaramanga,2026-11,mes,todos,1240,2300000,26700,26900
+Bucaramanga,Bucaramanga,2026-11,mes,apartamento,826,2163000,26700,
+Bucaramanga,Bucaramanga,2026-11,mes,casa,263,5000000,23500,
+Bucaramanga,Bucaramanga,2026-11,mes,apartaestudio,151,1200000,32900,
+Bucaramanga,Bucaramanga,2026-11,mes,1-habitaciones,51,1500000,28000,
+Bucaramanga,Bucaramanga,2026-11,mes,2-habitaciones,241,1600000,27600,
+Bucaramanga,Bucaramanga,2026-11,mes,3+-habitaciones,797,3000000,25000,
+Bucaramanga,Bucaramanga,2026-10-12,semana,todos,737,2400000,27600,27900
+Bucaramanga,Bucaramanga,2026-10-19,semana,todos,688,2400000,27500,27700
+Bucaramanga,Bucaramanga,2026-10-26,semana,todos,770,2300000,27100,27200
+Bucaramanga,Bucaramanga,2026-11-02,semana,todos,1123,2348000,26900,27300
+Bucaramanga,Bucaramanga,2026-11-09,semana,todos,773,2500000,27300,27200
+Cajicá,Cajicá,2026-12-01,foto_diaria,indice_aptologia_apartamentos,1665,2340000,,
+Cajicá,Cajicá,2026-10,mes,todos,1039,4700000,33300,33000
+Cajicá,Cajicá,2026-10,mes,apartamento,451,2075000,33700,
+Cajicá,Cajicá,2026-10,mes,casa,564,6950000,32100,
+Cajicá,Cajicá,2026-10,mes,apartaestudio,24,1700000,40700,
+Cajicá,Cajicá,2026-10,mes,1-habitaciones,35,1650000,37500,
+Cajicá,Cajicá,2026-10,mes,2-habitaciones,254,1850000,33700,
+Cajicá,Cajicá,2026-10,mes,3+-habitaciones,726,6200000,32200,
+Cajicá,Cajicá,2026-11,mes,todos,1167,4200000,33000,32500
+Cajicá,Cajicá,2026-11,mes,apartamento,515,2000000,33300,
+Cajicá,Cajicá,2026-11,mes,casa,626,7000000,31700,
+Cajicá,Cajicá,2026-11,mes,apartaestudio,26,1675000,40400,
+Cajicá,Cajicá,2026-11,mes,1-habitaciones,49,1790000,36700,
+Cajicá,Cajicá,2026-11,mes,2-habitaciones,284,1900000,33700,
+Cajicá,Cajicá,2026-11,mes,3+-habitaciones,808,6300000,31700,
+Cajicá,Cajicá,2026-10-12,semana,todos,914,5000000,33000,32900
+Cajicá,Cajicá,2026-10-19,semana,todos,892,5000000,33300,33100
+Cajicá,Cajicá,2026-10-26,semana,todos,947,4900000,33300,32900
+Cajicá,Cajicá,2026-11-02,semana,todos,1100,4500000,33300,32800
+Cajicá,Cajicá,2026-11-09,semana,todos,1058,4200000,33300,32700
+Armenia,Armenia,2026-12-01,foto_diaria,indice_aptologia_apartamentos,3494,2000000,,
+Armenia,Armenia,2026-10,mes,todos,624,2300000,30700,31800
+Armenia,Armenia,2026-10,mes,apartamento,403,2350000,30200,
+Armenia,Armenia,2026-10,mes,casa,94,6500000,23000,
+Armenia,Armenia,2026-10,mes,apartaestudio,127,1400000,38500,
+Armenia,Armenia,2026-10,mes,1-habitaciones,28,2125000,40100,
+Armenia,Armenia,2026-10,mes,2-habitaciones,175,2100000,33300,
+Armenia,Armenia,2026-10,mes,3+-habitaciones,294,3200000,27000,
+Armenia,Armenia,2026-11,mes,todos,1058,2100000,30400,30500
+Armenia,Armenia,2026-11,mes,apartamento,695,2250000,29800,
+Armenia,Armenia,2026-11,mes,casa,148,5500000,21400,
+Armenia,Armenia,2026-11,mes,apartaestudio,215,1450000,37500,
+Armenia,Armenia,2026-11,mes,1-habitaciones,54,1650000,33900,
+Armenia,Armenia,2026-11,mes,2-habitaciones,292,2000000,32700,
+Armenia,Armenia,2026-11,mes,3+-habitaciones,497,2900000,26600,
+Armenia,Armenia,2026-10-12,semana,todos,538,2300000,32000,32300
+Armenia,Armenia,2026-10-19,semana,todos,509,2350000,32100,32300
+Armenia,Armenia,2026-10-26,semana,todos,555,2300000,31300,32200
+Armenia,Armenia,2026-11-02,semana,todos,1000,2200000,30500,30700
+Armenia,Armenia,2026-11-09,semana,todos,698,2200000,31300,31400
+Manizales,Manizales,2026-12-01,foto_diaria,indice_aptologia_apartamentos,3412,1800000,,
+Manizales,Manizales,2026-10,mes,todos,671,2000000,30700,31200
+Manizales,Manizales,2026-10,mes,apartamento,379,2000000,30600,
+Manizales,Manizales,2026-10,mes,casa,137,6500000,25000,
+Manizales,Manizales,2026-10,mes,apartaestudio,155,1200000,36900,
+Manizales,Manizales,2026-10,mes,1-habitaciones,27,1390000,31000,
+Manizales,Manizales,2026-10,mes,2-habitaciones,166,1600000,31400,
+Manizales,Manizales,2026-10,mes,3+-habitaciones,323,3100000,28200,
+Manizales,Manizales,2026-11,mes,todos,872,1800000,30900,30900
+Manizales,Manizales,2026-11,mes,apartamento,480,1800000,30500,
+Manizales,Manizales,2026-11,mes,casa,180,6000000,25800,
+Manizales,Manizales,2026-11,mes,apartaestudio,212,1250000,36000,
+Manizales,Manizales,2026-11,mes,1-habitaciones,46,1625000,37200,
+Manizales,Manizales,2026-11,mes,2-habitaciones,223,1551000,31300,
+Manizales,Manizales,2026-11,mes,3+-habitaciones,391,3000000,27800,
+Manizales,Manizales,2026-10-12,semana,todos,555,2000000,30700,31400
+Manizales,Manizales,2026-10-19,semana,todos,528,2000000,31000,31600
+Manizales,Manizales,2026-10-26,semana,todos,573,2000000,31000,31500
+Manizales,Manizales,2026-11-02,semana,todos,750,1800000,31000,31500
+Manizales,Manizales,2026-11-09,semana,todos,697,1900000,31000,31100
+La estrella,La estrella,2026-12-01,foto_diaria,indice_aptologia_apartamentos,2394,2400000,,
+La estrella,La estrella,2026-10,mes,todos,672,2500000,37400,37300
+La estrella,La estrella,2026-10,mes,apartamento,610,2500000,38000,
+La estrella,La estrella,2026-10,mes,casa,49,4700000,29200,
+La estrella,La estrella,2026-10,mes,apartaestudio,13,1800000,37200,
+La estrella,La estrella,2026-10,mes,2-habitaciones,311,2300000,37500,
+La estrella,La estrella,2026-10,mes,3+-habitaciones,344,2800000,37300,
+La estrella,La estrella,2026-11,mes,todos,732,2500000,37500,37200
+La estrella,La estrella,2026-11,mes,apartamento,669,2500000,37700,
+La estrella,La estrella,2026-11,mes,casa,45,4500000,30600,
+La estrella,La estrella,2026-11,mes,apartaestudio,18,1775000,36900,
+La estrella,La estrella,2026-11,mes,1-habitaciones,20,1900000,36300,
+La estrella,La estrella,2026-11,mes,2-habitaciones,333,2300000,37900,
+La estrella,La estrella,2026-11,mes,3+-habitaciones,361,2700000,37300,
+La estrella,La estrella,2026-10-12,semana,todos,562,2600000,37700,37500
+La estrella,La estrella,2026-10-19,semana,todos,573,2550000,37600,37600
+La estrella,La estrella,2026-10-26,semana,todos,597,2500000,37900,37600
+La estrella,La estrella,2026-11-02,semana,todos,677,2500000,37500,37200
+La estrella,La estrella,2026-11-09,semana,todos,605,2500000,38200,37900
+La ceja,La ceja,2026-12-01,foto_diaria,indice_aptologia_apartamentos,2357,2400000,,
+La ceja,La ceja,2026-10,mes,todos,662,3000000,35300,34600
+La ceja,La ceja,2026-10,mes,apartamento,387,2600000,37000,
+La ceja,La ceja,2026-10,mes,casa,237,5000000,29600,
+La ceja,La ceja,2026-10,mes,apartaestudio,38,2000000,40300,
+La ceja,La ceja,2026-10,mes,1-habitaciones,25,2800000,38300,
+La ceja,La ceja,2026-10,mes,2-habitaciones,194,2500000,36100,
+La ceja,La ceja,2026-10,mes,3+-habitaciones,405,3500000,34300,
+La ceja,La ceja,2026-11,mes,todos,708,2800000,34400,34100
+La ceja,La ceja,2026-11,mes,apartamento,384,2500000,36000,
+La ceja,La ceja,2026-11,mes,casa,280,5000000,29500,
+La ceja,La ceja,2026-11,mes,apartaestudio,44,1925000,40000,
+La ceja,La ceja,2026-11,mes,1-habitaciones,35,2400000,36900,
+La ceja,La ceja,2026-11,mes,2-habitaciones,203,2400000,35900,
+La ceja,La ceja,2026-11,mes,3+-habitaciones,426,3500000,32900,
+La ceja,La ceja,2026-10-12,semana,todos,602,3000000,35700,34700
+La ceja,La ceja,2026-10-19,semana,todos,606,3000000,35700,34700
+La ceja,La ceja,2026-10-26,semana,todos,624,3000000,35700,34800
+La ceja,La ceja,2026-11-02,semana,todos,673,2800000,34500,34100
+La ceja,La ceja,2026-11-09,semana,todos,582,3000000,34700,34400
+Floridablanca,Floridablanca,2026-12-01,foto_diaria,indice_aptologia_apartamentos,1903,2300000,,
+Floridablanca,Floridablanca,2026-10,mes,todos,585,2400000,27300,27600
+Floridablanca,Floridablanca,2026-10,mes,apartamento,470,2300000,28600,
+Floridablanca,Floridablanca,2026-10,mes,casa,103,3500000,21300,
+Floridablanca,Floridablanca,2026-10,mes,apartaestudio,12,1400000,36500,
+Floridablanca,Floridablanca,2026-10,mes,1-habitaciones,6,2500000,25300,
+Floridablanca,Floridablanca,2026-10,mes,2-habitaciones,88,1800000,28400,
+Floridablanca,Floridablanca,2026-10,mes,3+-habitaciones,479,2500000,27300,
+Floridablanca,Floridablanca,2026-11,mes,todos,702,2400000,28400,28100
+Floridablanca,Floridablanca,2026-11,mes,apartamento,567,2350000,29000,
+Floridablanca,Floridablanca,2026-11,mes,casa,112,4400000,22900,
+Floridablanca,Floridablanca,2026-11,mes,apartaestudio,23,1450000,36400,
+Floridablanca,Floridablanca,2026-11,mes,1-habitaciones,7,1400000,24000,
+Floridablanca,Floridablanca,2026-11,mes,2-habitaciones,108,1900000,30100,
+Floridablanca,Floridablanca,2026-11,mes,3+-habitaciones,564,2500000,28100,
+Floridablanca,Floridablanca,2026-10-12,semana,todos,483,2450000,27700,27400
+Floridablanca,Floridablanca,2026-10-19,semana,todos,441,2500000,28800,28100
+Floridablanca,Floridablanca,2026-10-26,semana,todos,474,2500000,28800,28200
+Floridablanca,Floridablanca,2026-11-02,semana,todos,658,2446000,28500,28300
+Floridablanca,Floridablanca,2026-11-09,semana,todos,419,2400000,28200,27900
+Cúcuta,Cúcuta,2026-12-01,foto_diaria,indice_aptologia_apartamentos,3840,1400000,,
+Cúcuta,Cúcuta,2026-10,mes,todos,731,1500000,18300,18400
+Cúcuta,Cúcuta,2026-10,mes,apartamento,473,1400000,19300,
+Cúcuta,Cúcuta,2026-10,mes,casa,203,2500000,15600,
+Cúcuta,Cúcuta,2026-10,mes,apartaestudio,55,850000,23300,
+Cúcuta,Cúcuta,2026-10,mes,1-habitaciones,15,950000,19300,
+Cúcuta,Cúcuta,2026-10,mes,2-habitaciones,142,1200000,20000,
+Cúcuta,Cúcuta,2026-10,mes,3+-habitaciones,519,1800000,17700,
+Cúcuta,Cúcuta,2026-11,mes,todos,482,1543000,18800,18800
+Cúcuta,Cúcuta,2026-11,mes,apartamento,316,1379000,19200,
+Cúcuta,Cúcuta,2026-11,mes,casa,135,2800000,16700,
+Cúcuta,Cúcuta,2026-11,mes,apartaestudio,31,940000,24000,
+Cúcuta,Cúcuta,2026-11,mes,1-habitaciones,7,950000,19300,
+Cúcuta,Cúcuta,2026-11,mes,2-habitaciones,94,1200000,20700,
+Cúcuta,Cúcuta,2026-11,mes,3+-habitaciones,350,1800000,17900,
+Cúcuta,Cúcuta,2026-10-12,semana,todos,664,1516000,18300,18500
+Cúcuta,Cúcuta,2026-10-19,semana,todos,658,1528000,18500,18700
+Cúcuta,Cúcuta,2026-10-26,semana,todos,505,1600000,18800,19000
+Cúcuta,Cúcuta,2026-11-02,semana,todos,470,1543000,18800,18900
+Cúcuta,Cúcuta,2026-11-09,semana,todos,461,1540000,19100,19100
+Zipaquirá,Zipaquirá,2026-12-01,foto_diaria,indice_aptologia_apartamentos,1666,1417500,,
+Zipaquirá,Zipaquirá,2026-10,mes,todos,220,1284000,21400,21900
+Zipaquirá,Zipaquirá,2026-10,mes,apartamento,206,1244000,21400,
+Zipaquirá,Zipaquirá,2026-10,mes,casa,13,7000000,31700,
+Zipaquirá,Zipaquirá,2026-10,mes,2-habitaciones,21,1200000,22900,
+Zipaquirá,Zipaquirá,2026-10,mes,3+-habitaciones,198,1300000,21400,
+Zipaquirá,Zipaquirá,2026-11,mes,todos,476,1235000,20000,19900
+Zipaquirá,Zipaquirá,2026-11,mes,apartamento,443,1200000,19800,
+Zipaquirá,Zipaquirá,2026-11,mes,casa,26,4900000,21500,
+Zipaquirá,Zipaquirá,2026-11,mes,apartaestudio,7,1200000,21200,
+Zipaquirá,Zipaquirá,2026-11,mes,1-habitaciones,6,1625000,21600,
+Zipaquirá,Zipaquirá,2026-11,mes,2-habitaciones,45,1200000,21000,
+Zipaquirá,Zipaquirá,2026-11,mes,3+-habitaciones,418,1250000,19700,
+Zipaquirá,Zipaquirá,2026-10-12,semana,todos,197,1300000,21400,21800
+Zipaquirá,Zipaquirá,2026-10-19,semana,todos,179,1300000,21300,21600
+Zipaquirá,Zipaquirá,2026-10-26,semana,todos,183,1300000,21300,21700
+Zipaquirá,Zipaquirá,2026-11-02,semana,todos,457,1235000,19800,19900
+Zipaquirá,Zipaquirá,2026-11-09,semana,todos,310,1236000,19700,19800
+Soacha,Soacha,2026-12-01,foto_diaria,indice_aptologia_apartamentos,1720,900000,,
+Soacha,Soacha,2026-10,mes,todos,358,850000,16300,16700
+Soacha,Soacha,2026-10,mes,apartamento,331,830000,16400,
+Soacha,Soacha,2026-10,mes,casa,22,925000,15000,
+Soacha,Soacha,2026-10,mes,apartaestudio,5,650000,18800,
+Soacha,Soacha,2026-10,mes,2-habitaciones,174,800000,17900,
+Soacha,Soacha,2026-10,mes,3+-habitaciones,179,850000,15900,
+Soacha,Soacha,2026-11,mes,todos,464,800000,16300,16300
+Soacha,Soacha,2026-11,mes,apartamento,434,800000,16300,
+Soacha,Soacha,2026-11,mes,casa,24,900000,14400,
+Soacha,Soacha,2026-11,mes,apartaestudio,6,650000,18700,
+Soacha,Soacha,2026-11,mes,2-habitaciones,207,800000,17000,
+Soacha,Soacha,2026-11,mes,3+-habitaciones,249,820000,15800,
+Soacha,Soacha,2026-10-12,semana,todos,303,850000,16400,16800
+Soacha,Soacha,2026-10-19,semana,todos,301,830000,16500,16800
+Soacha,Soacha,2026-10-26,semana,todos,324,850000,16400,16800
+Soacha,Soacha,2026-11-02,semana,todos,378,800000,16100,16300
+Soacha,Soacha,2026-11-09,semana,todos,377,820000,16700,16600
+Ibagué,Ibagué,2026-12-01,foto_diaria,indice_aptologia_apartamentos,1725,1400000,,
+Ibagué,Ibagué,2026-10,mes,todos,453,1350000,21400,21500
+Ibagué,Ibagué,2026-10,mes,apartamento,392,1334000,21300,
+Ibagué,Ibagué,2026-10,mes,casa,34,4000000,18000,
+Ibagué,Ibagué,2026-10,mes,apartaestudio,27,1100000,27500,
+Ibagué,Ibagué,2026-10,mes,1-habitaciones,14,1650000,31200,
+Ibagué,Ibagué,2026-10,mes,2-habitaciones,125,1100000,21500,
+Ibagué,Ibagué,2026-10,mes,3+-habitaciones,287,1400000,20900,
+Ibagué,Ibagué,2026-11,mes,todos,458,1350000,21300,21300
+Ibagué,Ibagué,2026-11,mes,apartamento,396,1300000,21200,
+Ibagué,Ibagué,2026-11,mes,casa,40,4500000,17900,
+Ibagué,Ibagué,2026-11,mes,apartaestudio,22,1100000,26600,
+Ibagué,Ibagué,2026-11,mes,1-habitaciones,10,1650000,30900,
+Ibagué,Ibagué,2026-11,mes,2-habitaciones,125,1094000,20900,
+Ibagué,Ibagué,2026-11,mes,3+-habitaciones,301,1400000,21000,
+Ibagué,Ibagué,2026-10-12,semana,todos,373,1350000,21400,21600
+Ibagué,Ibagué,2026-10-19,semana,todos,356,1346000,21300,21400
+Ibagué,Ibagué,2026-10-26,semana,todos,398,1349000,21200,21300
+Ibagué,Ibagué,2026-11-02,semana,todos,407,1342000,21200,21200
+Ibagué,Ibagué,2026-11-09,semana,todos,409,1350000,21200,21300
+Jamundí,Jamundí,2026-12-01,foto_diaria,indice_aptologia_apartamentos,1613,1430000,,
+Jamundí,Jamundí,2026-10,mes,todos,246,1200000,19300,19100
+Jamundí,Jamundí,2026-10,mes,apartamento,181,1200000,20000,
+Jamundí,Jamundí,2026-10,mes,casa,59,2200000,16300,
+Jamundí,Jamundí,2026-10,mes,apartaestudio,6,910000,17400,
+Jamundí,Jamundí,2026-10,mes,2-habitaciones,156,1200000,19400,
+Jamundí,Jamundí,2026-10,mes,3+-habitaciones,84,1500000,19100,
+Jamundí,Jamundí,2026-11,mes,todos,399,1200000,19000,18500
+Jamundí,Jamundí,2026-11,mes,apartamento,296,1200000,19600,
+Jamundí,Jamundí,2026-11,mes,casa,92,1800000,13500,
+Jamundí,Jamundí,2026-11,mes,apartaestudio,11,700000,17200,
+Jamundí,Jamundí,2026-11,mes,1-habitaciones,6,1200000,19600,
+Jamundí,Jamundí,2026-11,mes,2-habitaciones,229,1170000,19500,
+Jamundí,Jamundí,2026-11,mes,3+-habitaciones,153,1300000,18300,
+Jamundí,Jamundí,2026-10-12,semana,todos,189,1200000,19300,18900
+Jamundí,Jamundí,2026-10-19,semana,todos,193,1200000,18800,18800
+Jamundí,Jamundí,2026-10-26,semana,todos,198,1200000,19300,19000
+Jamundí,Jamundí,2026-11-02,semana,todos,377,1200000,19000,18500
+Jamundí,Jamundí,2026-11-09,semana,todos,210,1200000,18800,18500
+Puerto Colombia,Puerto Colombia,2026-12-01,foto_diaria,indice_aptologia_apartamentos,1935,2444000,,
+Puerto Colombia,Puerto Colombia,2026-10,mes,todos,113,2600000,32700,32400
+Puerto Colombia,Puerto Colombia,2026-10,mes,apartamento,99,2550000,32200,
+Puerto Colombia,Puerto Colombia,2026-10,mes,casa,10,11271000,33200,
+Puerto Colombia,Puerto Colombia,2026-10,mes,2-habitaciones,60,2000000,32200,
+Puerto Colombia,Puerto Colombia,2026-10,mes,3+-habitaciones,49,3410000,32900,
+Puerto Colombia,Puerto Colombia,2026-11,mes,todos,377,2800000,34500,34900
+Puerto Colombia,Puerto Colombia,2026-11,mes,apartamento,324,2800000,34000,
+Puerto Colombia,Puerto Colombia,2026-11,mes,casa,30,9221000,33800,
+Puerto Colombia,Puerto Colombia,2026-11,mes,apartaestudio,23,2700000,47700,
+Puerto Colombia,Puerto Colombia,2026-11,mes,1-habitaciones,20,2800000,39400,
+Puerto Colombia,Puerto Colombia,2026-11,mes,2-habitaciones,177,2000000,32800,
+Puerto Colombia,Puerto Colombia,2026-11,mes,3+-habitaciones,157,3500000,34800,
+Puerto Colombia,Puerto Colombia,2026-10-12,semana,todos,104,2750000,32700,32400
+Puerto Colombia,Puerto Colombia,2026-10-19,semana,todos,100,2600000,32400,32100
+Puerto Colombia,Puerto Colombia,2026-10-26,semana,todos,104,2600000,32400,32000
+Puerto Colombia,Puerto Colombia,2026-11-02,semana,todos,355,2800000,34500,34900
+Puerto Colombia,Puerto Colombia,2026-11-09,semana,todos,132,2575000,32700,33200
+La calera,La calera,2026-12-01,foto_diaria,indice_aptologia_apartamentos,103,2500000,,
+La calera,La calera,2026-10,mes,todos,348,11000000,31400,31500
+La calera,La calera,2026-10,mes,apartamento,55,2200000,31000,
+La calera,La calera,2026-10,mes,casa,285,12000000,31400,
+La calera,La calera,2026-10,mes,apartaestudio,8,2400000,48000,
+La calera,La calera,2026-10,mes,1-habitaciones,9,1800000,35500,
+La calera,La calera,2026-10,mes,2-habitaciones,27,1525000,27500,
+La calera,La calera,2026-10,mes,3+-habitaciones,304,11855000,31400,
+La calera,La calera,2026-11,mes,todos,371,11000000,31900,32100
+La calera,La calera,2026-11,mes,apartamento,59,2200000,31000,
+La calera,La calera,2026-11,mes,casa,304,12428000,31800,
+La calera,La calera,2026-11,mes,apartaestudio,8,2400000,48000,
+La calera,La calera,2026-11,mes,1-habitaciones,14,2345000,34200,
+La calera,La calera,2026-11,mes,2-habitaciones,29,2000000,28000,
+La calera,La calera,2026-11,mes,3+-habitaciones,320,12000000,31900,
+La calera,La calera,2026-10-12,semana,todos,330,11000000,31300,31400
+La calera,La calera,2026-10-19,semana,todos,314,11000000,31300,31500
+La calera,La calera,2026-10-26,semana,todos,319,11000000,31400,31500
+La calera,La calera,2026-11-02,semana,todos,362,11000000,31900,31900
+La calera,La calera,2026-11-09,semana,todos,331,11000000,31600,31800
+Montería,Montería,2026-12-01,foto_diaria,indice_aptologia_apartamentos,1379,1725000,,
+Montería,Montería,2026-10,mes,todos,169,3000000,16800,18900
+Montería,Montería,2026-10,mes,apartamento,61,2000000,21500,
+Montería,Montería,2026-10,mes,casa,98,3650000,13600,
+Montería,Montería,2026-10,mes,apartaestudio,10,1800000,32000,
+Montería,Montería,2026-10,mes,1-habitaciones,11,3500000,17700,
+Montería,Montería,2026-10,mes,2-habitaciones,20,1175000,16500,
+Montería,Montería,2026-10,mes,3+-habitaciones,128,3500000,15200,
+Montería,Montería,2026-11,mes,todos,359,2500000,18900,18800
+Montería,Montería,2026-11,mes,apartamento,167,2000000,22400,
+Montería,Montería,2026-11,mes,casa,163,3500000,14600,
+Montería,Montería,2026-11,mes,apartaestudio,29,1500000,25900,
+Montería,Montería,2026-11,mes,1-habitaciones,24,3000000,20200,
+Montería,Montería,2026-11,mes,2-habitaciones,61,1200000,17200,
+Montería,Montería,2026-11,mes,3+-habitaciones,245,3000000,17800,
+Montería,Montería,2026-10-12,semana,todos,161,3000000,16900,18800
+Montería,Montería,2026-10-19,semana,todos,152,3000000,16800,19000
+Montería,Montería,2026-10-26,semana,todos,154,3000000,16700,18600
+Montería,Montería,2026-11-02,semana,todos,343,2500000,18800,18800
+Montería,Montería,2026-11-09,semana,todos,188,3000000,18300,19200
+Madrid,Madrid,2026-12-01,foto_diaria,indice_aptologia_apartamentos,1652,1300000,,
+Madrid,Madrid,2026-10,mes,todos,343,1150000,20000,20300
+Madrid,Madrid,2026-10,mes,apartamento,338,1150000,20000,
+Madrid,Madrid,2026-10,mes,2-habitaciones,75,1200000,22800,
+Madrid,Madrid,2026-10,mes,3+-habitaciones,267,1150000,19600,
+Madrid,Madrid,2026-11,mes,todos,345,1150000,20300,20300
+Madrid,Madrid,2026-11,mes,apartamento,342,1150000,20300,
+Madrid,Madrid,2026-11,mes,2-habitaciones,80,1200000,22400,
+Madrid,Madrid,2026-11,mes,3+-habitaciones,264,1150000,19600,
+Madrid,Madrid,2026-10-12,semana,todos,302,1150000,20000,20100
+Madrid,Madrid,2026-10-19,semana,todos,302,1150000,20000,20200
+Madrid,Madrid,2026-10-26,semana,todos,304,1150000,20000,20200
+Madrid,Madrid,2026-11-02,semana,todos,329,1150000,20300,20300
+Madrid,Madrid,2026-11-09,semana,todos,310,1150000,20400,20300
+Dosquebradas,Dosquebradas,2026-12-01,foto_diaria,indice_aptologia_apartamentos,1165,1735000,,
+Dosquebradas,Dosquebradas,2026-10,mes,todos,121,1600000,28300,28600
+Dosquebradas,Dosquebradas,2026-10,mes,apartamento,88,1600000,28400,
+Dosquebradas,Dosquebradas,2026-10,mes,casa,17,3350000,20800,
+Dosquebradas,Dosquebradas,2026-10,mes,apartaestudio,16,1550000,41200,
+Dosquebradas,Dosquebradas,2026-10,mes,1-habitaciones,5,2000000,41300,
+Dosquebradas,Dosquebradas,2026-10,mes,2-habitaciones,26,1600000,28700,
+Dosquebradas,Dosquebradas,2026-10,mes,3+-habitaciones,74,1625000,26400,
+Dosquebradas,Dosquebradas,2026-11,mes,todos,253,1750000,27400,28300
+Dosquebradas,Dosquebradas,2026-11,mes,apartamento,181,1700000,27800,
+Dosquebradas,Dosquebradas,2026-11,mes,casa,44,3325000,21500,
+Dosquebradas,Dosquebradas,2026-11,mes,apartaestudio,28,1500000,39300,
+Dosquebradas,Dosquebradas,2026-11,mes,1-habitaciones,13,1600000,30800,
+Dosquebradas,Dosquebradas,2026-11,mes,2-habitaciones,50,1700000,29800,
+Dosquebradas,Dosquebradas,2026-11,mes,3+-habitaciones,162,1850000,26200,
+Dosquebradas,Dosquebradas,2026-10-12,semana,todos,105,1650000,27800,28400
+Dosquebradas,Dosquebradas,2026-10-19,semana,todos,106,1650000,28700,28900
+Dosquebradas,Dosquebradas,2026-10-26,semana,todos,99,1650000,28700,28900
+Dosquebradas,Dosquebradas,2026-11-02,semana,todos,136,1600000,26800,28000
+Dosquebradas,Dosquebradas,2026-11-09,semana,todos,208,1800000,28100,29400
+Marinilla,Marinilla,2026-12-01,foto_diaria,indice_aptologia_apartamentos,1121,1800000,,
+Marinilla,Marinilla,2026-10,mes,todos,143,1750000,29100,29000
+Marinilla,Marinilla,2026-10,mes,apartamento,122,1700000,29100,
+Marinilla,Marinilla,2026-10,mes,casa,20,6700000,27900,
+Marinilla,Marinilla,2026-10,mes,1-habitaciones,5,1300000,32500,
+Marinilla,Marinilla,2026-10,mes,2-habitaciones,61,1700000,28800,
+Marinilla,Marinilla,2026-10,mes,3+-habitaciones,76,2050000,29200,
+Marinilla,Marinilla,2026-11,mes,todos,251,1750000,29300,29400
+Marinilla,Marinilla,2026-11,mes,apartamento,209,1700000,29300,
+Marinilla,Marinilla,2026-11,mes,casa,32,6500000,26700,
+Marinilla,Marinilla,2026-11,mes,apartaestudio,10,1300000,36700,
+Marinilla,Marinilla,2026-11,mes,1-habitaciones,12,1500000,32500,
+Marinilla,Marinilla,2026-11,mes,2-habitaciones,107,1700000,29900,
+Marinilla,Marinilla,2026-11,mes,3+-habitaciones,122,1825000,28500,
+Marinilla,Marinilla,2026-10-12,semana,todos,130,1750000,29100,29100
+Marinilla,Marinilla,2026-10-19,semana,todos,141,1750000,29100,29000
+Marinilla,Marinilla,2026-10-26,semana,todos,141,1750000,29200,29100
+Marinilla,Marinilla,2026-11-02,semana,todos,138,1750000,29100,28900
+Marinilla,Marinilla,2026-11-09,semana,todos,234,1750000,29400,29400
+Mosquera,Mosquera,2026-12-01,foto_diaria,indice_aptologia_apartamentos,970,1650000,,
+Mosquera,Mosquera,2026-10,mes,todos,260,1500000,27500,27800
+Mosquera,Mosquera,2026-10,mes,apartamento,235,1450000,28300,
+Mosquera,Mosquera,2026-10,mes,casa,25,3000000,21900,
+Mosquera,Mosquera,2026-10,mes,2-habitaciones,62,1300000,30100,
+Mosquera,Mosquera,2026-10,mes,3+-habitaciones,195,1610000,27100,
+Mosquera,Mosquera,2026-11,mes,todos,246,1500000,27400,27500
+Mosquera,Mosquera,2026-11,mes,apartamento,225,1495000,28000,
+Mosquera,Mosquera,2026-11,mes,casa,21,3100000,21900,
+Mosquera,Mosquera,2026-11,mes,1-habitaciones,5,1100000,25000,
+Mosquera,Mosquera,2026-11,mes,2-habitaciones,57,1300000,30200,
+Mosquera,Mosquera,2026-11,mes,3+-habitaciones,184,1650000,27100,
+Mosquera,Mosquera,2026-10-12,semana,todos,199,1500000,27600,27900
+Mosquera,Mosquera,2026-10-19,semana,todos,184,1500000,27300,27400
+Mosquera,Mosquera,2026-10-26,semana,todos,205,1500000,27300,27500
+Mosquera,Mosquera,2026-11-02,semana,todos,215,1500000,27400,27700
+Mosquera,Mosquera,2026-11-09,semana,todos,226,1517000,27900,27900
+Piedecuesta,Piedecuesta,2026-12-01,foto_diaria,indice_aptologia_apartamentos,899,1650000,,
+Piedecuesta,Piedecuesta,2026-10,mes,todos,175,1200000,17900,18500
+Piedecuesta,Piedecuesta,2026-10,mes,apartamento,128,1025000,17600,
+Piedecuesta,Piedecuesta,2026-10,mes,casa,37,2500000,19200,
+Piedecuesta,Piedecuesta,2026-10,mes,apartaestudio,10,1560000,28800,
+Piedecuesta,Piedecuesta,2026-10,mes,2-habitaciones,36,975000,18600,
+Piedecuesta,Piedecuesta,2026-10,mes,3+-habitaciones,125,1250000,17600,
+Piedecuesta,Piedecuesta,2026-11,mes,todos,243,1210000,18700,20100
+Piedecuesta,Piedecuesta,2026-11,mes,apartamento,184,1075000,17900,
+Piedecuesta,Piedecuesta,2026-11,mes,casa,41,6000000,24400,
+Piedecuesta,Piedecuesta,2026-11,mes,apartaestudio,18,775000,25900,
+Piedecuesta,Piedecuesta,2026-11,mes,1-habitaciones,5,1300000,15800,
+Piedecuesta,Piedecuesta,2026-11,mes,2-habitaciones,53,1200000,21100,
+Piedecuesta,Piedecuesta,2026-11,mes,3+-habitaciones,167,1250000,18500,
+Piedecuesta,Piedecuesta,2026-10-12,semana,todos,130,1275000,18400,19500
+Piedecuesta,Piedecuesta,2026-10-19,semana,todos,140,1240000,17800,18600
+Piedecuesta,Piedecuesta,2026-10-26,semana,todos,150,1208000,18000,18500
+Piedecuesta,Piedecuesta,2026-11-02,semana,todos,221,1250000,18800,20200
+Piedecuesta,Piedecuesta,2026-11-09,semana,todos,131,1300000,19200,20700
+El carmen de viboral,El carmen de viboral,2026-12-01,foto_diaria,indice_aptologia_apartamentos,436,1500000,,
+El carmen de viboral,El carmen de viboral,2026-10,mes,todos,212,1700000,26000,26700
+El carmen de viboral,El carmen de viboral,2026-10,mes,apartamento,115,1500000,25400,
+El carmen de viboral,El carmen de viboral,2026-10,mes,casa,95,10000000,28400,
+El carmen de viboral,El carmen de viboral,2026-10,mes,2-habitaciones,69,1400000,25000,
+El carmen de viboral,El carmen de viboral,2026-10,mes,3+-habitaciones,139,2700000,26700,
+El carmen de viboral,El carmen de viboral,2026-11,mes,todos,230,1800000,26000,26600
+El carmen de viboral,El carmen de viboral,2026-11,mes,apartamento,122,1500000,25000,
+El carmen de viboral,El carmen de viboral,2026-11,mes,casa,106,9500000,28200,
+El carmen de viboral,El carmen de viboral,2026-11,mes,1-habitaciones,6,6600000,28400,
+El carmen de viboral,El carmen de viboral,2026-11,mes,2-habitaciones,75,1500000,25000,
+El carmen de viboral,El carmen de viboral,2026-11,mes,3+-habitaciones,147,3000000,26600,
+El carmen de viboral,El carmen de viboral,2026-10-12,semana,todos,194,1700000,26000,27300
+El carmen de viboral,El carmen de viboral,2026-10-19,semana,todos,195,1700000,26000,26800
+El carmen de viboral,El carmen de viboral,2026-10-26,semana,todos,201,1700000,26000,26600
+El carmen de viboral,El carmen de viboral,2026-11-02,semana,todos,228,1800000,26000,26600
+El carmen de viboral,El carmen de viboral,2026-11-09,semana,todos,188,2000000,26200,26600
+Palmira,Palmira,2026-12-01,foto_diaria,indice_aptologia_apartamentos,932,1200000,,
+Palmira,Palmira,2026-10,mes,todos,115,1000000,20000,21100
+Palmira,Palmira,2026-10,mes,apartamento,68,1000000,20700,
+Palmira,Palmira,2026-10,mes,casa,35,1600000,13600,
+Palmira,Palmira,2026-10,mes,apartaestudio,12,730000,36500,
+Palmira,Palmira,2026-10,mes,1-habitaciones,6,830000,19500,
+Palmira,Palmira,2026-10,mes,2-habitaciones,50,950000,20000,
+Palmira,Palmira,2026-10,mes,3+-habitaciones,47,1450000,16700,
+Palmira,Palmira,2026-11,mes,todos,195,1000000,16700,17500
+Palmira,Palmira,2026-11,mes,apartamento,102,1000000,17000,
+Palmira,Palmira,2026-11,mes,casa,66,1150000,12800,
+Palmira,Palmira,2026-11,mes,apartaestudio,27,750000,31700,
+Palmira,Palmira,2026-11,mes,1-habitaciones,11,900000,19000,
+Palmira,Palmira,2026-11,mes,2-habitaciones,71,900000,15800,
+Palmira,Palmira,2026-11,mes,3+-habitaciones,86,1200000,14100,
+Palmira,Palmira,2026-10-12,semana,todos,103,1000000,20000,20700
+Palmira,Palmira,2026-10-19,semana,todos,92,1000000,20000,21100
+Palmira,Palmira,2026-10-26,semana,todos,95,1000000,20000,22000
+Palmira,Palmira,2026-11-02,semana,todos,164,950000,16700,18000
+Palmira,Palmira,2026-11-09,semana,todos,112,1052000,18200,19700
+Cota,Cota,2026-12-01,foto_diaria,indice_aptologia_apartamentos,555,2685000,,
+Cota,Cota,2026-10,mes,todos,101,7500000,33300,33300
+Cota,Cota,2026-10,mes,apartamento,6,1810000,32900,
+Cota,Cota,2026-10,mes,casa,94,7725000,33300,
+Cota,Cota,2026-10,mes,2-habitaciones,6,2150000,31000,
+Cota,Cota,2026-10,mes,3+-habitaciones,91,7800000,33200,
+Cota,Cota,2026-11,mes,todos,184,7500000,33000,35000
+Cota,Cota,2026-11,mes,apartamento,20,2000000,31500,
+Cota,Cota,2026-11,mes,casa,161,8200000,33500,
+Cota,Cota,2026-11,mes,1-habitaciones,22,7575000,25100,
+Cota,Cota,2026-11,mes,2-habitaciones,14,1850000,31700,
+Cota,Cota,2026-11,mes,3+-habitaciones,145,8000000,36600,
+Cota,Cota,2026-10-12,semana,todos,79,7650000,33300,33200
+Cota,Cota,2026-10-19,semana,todos,90,7500000,34000,35100
+Cota,Cota,2026-10-26,semana,todos,95,7500000,33500,33600
+Cota,Cota,2026-11-02,semana,todos,150,8000000,33500,35200
+Cota,Cota,2026-11-09,semana,todos,143,7200000,35100,36500
+Sopó,Sopó,2026-12-01,foto_diaria,indice_aptologia_apartamentos,601,2520000,,
+Sopó,Sopó,2026-10,mes,todos,102,11000000,28900,31100
+Sopó,Sopó,2026-10,mes,apartamento,16,1400000,25700,
+Sopó,Sopó,2026-10,mes,casa,85,12000000,32000,
+Sopó,Sopó,2026-10,mes,2-habitaciones,7,3500000,32000,
+Sopó,Sopó,2026-10,mes,3+-habitaciones,92,12000000,29000,
+Sopó,Sopó,2026-11,mes,todos,176,7350000,26800,27900
+Sopó,Sopó,2026-11,mes,apartamento,54,1400000,23600,
+Sopó,Sopó,2026-11,mes,casa,117,12000000,30000,
+Sopó,Sopó,2026-11,mes,apartaestudio,5,1600000,27100,
+Sopó,Sopó,2026-11,mes,1-habitaciones,59,1750000,20500,
+Sopó,Sopó,2026-11,mes,2-habitaciones,6,4350000,39100,
+Sopó,Sopó,2026-11,mes,3+-habitaciones,106,12900000,30400,
+Sopó,Sopó,2026-10-12,semana,todos,89,11000000,29000,31100
+Sopó,Sopó,2026-10-19,semana,todos,89,11500000,29000,31100
+Sopó,Sopó,2026-10-26,semana,todos,90,11750000,29500,31100
+Sopó,Sopó,2026-11-02,semana,todos,170,7350000,26700,28100
+Sopó,Sopó,2026-11-09,semana,todos,99,12000000,31800,31800
+Villavicencio,Villavicencio,2026-12-01,foto_diaria,indice_aptologia_apartamentos,714,1925000,,
+Villavicencio,Villavicencio,2026-10,mes,todos,152,1600000,21800,22600
+Villavicencio,Villavicencio,2026-10,mes,apartamento,97,1300000,25000,
+Villavicencio,Villavicencio,2026-10,mes,casa,49,4450000,16700,
+Villavicencio,Villavicencio,2026-10,mes,apartaestudio,6,780000,31000,
+Villavicencio,Villavicencio,2026-10,mes,1-habitaciones,12,1075000,31300,
+Villavicencio,Villavicencio,2026-10,mes,2-habitaciones,46,1175000,24400,
+Villavicencio,Villavicencio,2026-10,mes,3+-habitaciones,88,2700000,18700,
+Villavicencio,Villavicencio,2026-11,mes,todos,171,1800000,21900,23500
+Villavicencio,Villavicencio,2026-11,mes,apartamento,108,1400000,26400,
+Villavicencio,Villavicencio,2026-11,mes,casa,55,4000000,16700,
+Villavicencio,Villavicencio,2026-11,mes,apartaestudio,8,975000,35300,
+Villavicencio,Villavicencio,2026-11,mes,1-habitaciones,10,1200000,26700,
+Villavicencio,Villavicencio,2026-11,mes,2-habitaciones,49,1400000,26900,
+Villavicencio,Villavicencio,2026-11,mes,3+-habitaciones,104,2500000,19200,
+Villavicencio,Villavicencio,2026-10-12,semana,todos,131,1600000,21200,22300
+Villavicencio,Villavicencio,2026-10-19,semana,todos,127,1590000,21400,21700
+Villavicencio,Villavicencio,2026-10-26,semana,todos,133,1600000,21700,22700
+Villavicencio,Villavicencio,2026-11-02,semana,todos,156,1800000,21600,23200
+Villavicencio,Villavicencio,2026-11-09,semana,todos,146,1800000,21800,23100
+Tocancipá,Tocancipá,2026-12-01,foto_diaria,indice_aptologia_apartamentos,909,1540000,,
+Tocancipá,Tocancipá,2026-10,mes,todos,136,1100000,18400,18200
+Tocancipá,Tocancipá,2026-10,mes,apartamento,124,1063000,18000,
+Tocancipá,Tocancipá,2026-10,mes,casa,12,2650000,20000,
+Tocancipá,Tocancipá,2026-10,mes,2-habitaciones,31,1000000,18200,
+Tocancipá,Tocancipá,2026-10,mes,3+-habitaciones,104,1100000,18500,
+Tocancipá,Tocancipá,2026-11,mes,todos,170,1100000,18700,18500
+Tocancipá,Tocancipá,2026-11,mes,apartamento,155,1055000,18500,
+Tocancipá,Tocancipá,2026-11,mes,casa,15,3500000,20000,
+Tocancipá,Tocancipá,2026-11,mes,1-habitaciones,31,1000000,19000,
+Tocancipá,Tocancipá,2026-11,mes,2-habitaciones,31,1000000,18900,
+Tocancipá,Tocancipá,2026-11,mes,3+-habitaciones,108,1100000,18500,
+Tocancipá,Tocancipá,2026-10-12,semana,todos,121,1069000,18000,18000
+Tocancipá,Tocancipá,2026-10-19,semana,todos,121,1100000,18200,18200
+Tocancipá,Tocancipá,2026-10-26,semana,todos,117,1100000,18500,18200
+Tocancipá,Tocancipá,2026-11-02,semana,todos,160,1091000,18700,18400
+Tocancipá,Tocancipá,2026-11-09,semana,todos,125,1100000,18600,18700
+Copacabana,Copacabana,2026-12-01,foto_diaria,indice_aptologia_apartamentos,943,1850000,,
+Copacabana,Copacabana,2026-10,mes,todos,61,1900000,30000,30000
+Copacabana,Copacabana,2026-10,mes,apartamento,51,1800000,30900,
+Copacabana,Copacabana,2026-10,mes,casa,10,7250000,27100,
+Copacabana,Copacabana,2026-10,mes,2-habitaciones,23,1800000,31300,
+Copacabana,Copacabana,2026-10,mes,3+-habitaciones,35,1950000,28900,
+Copacabana,Copacabana,2026-11,mes,todos,168,1750000,28300,28000
+Copacabana,Copacabana,2026-11,mes,apartamento,140,1750000,29100,
+Copacabana,Copacabana,2026-11,mes,casa,21,3000000,20800,
+Copacabana,Copacabana,2026-11,mes,apartaestudio,7,1400000,24000,
+Copacabana,Copacabana,2026-11,mes,1-habitaciones,7,680000,22900,
+Copacabana,Copacabana,2026-11,mes,2-habitaciones,53,1700000,28600,
+Copacabana,Copacabana,2026-11,mes,3+-habitaciones,101,1850000,28300,
+Copacabana,Copacabana,2026-10-12,semana,todos,46,1800000,28600,29200
+Copacabana,Copacabana,2026-10-19,semana,todos,49,1800000,30000,29800
+Copacabana,Copacabana,2026-10-26,semana,todos,55,1900000,30800,30700
+Copacabana,Copacabana,2026-11-02,semana,todos,76,1875000,29900,29900
+Copacabana,Copacabana,2026-11-09,semana,todos,145,1750000,28600,29200
+Guarne,Guarne,2026-12-01,foto_diaria,indice_aptologia_apartamentos,609,2035000,,
+Guarne,Guarne,2026-10,mes,todos,124,5700000,31300,30800
+Guarne,Guarne,2026-10,mes,apartamento,22,1700000,31400,
+Guarne,Guarne,2026-10,mes,casa,92,7200000,31200,
+Guarne,Guarne,2026-10,mes,apartaestudio,10,1300000,30800,
+Guarne,Guarne,2026-10,mes,1-habitaciones,6,2250000,38300,
+Guarne,Guarne,2026-10,mes,2-habitaciones,28,2500000,31300,
+Guarne,Guarne,2026-10,mes,3+-habitaciones,80,7650000,30400,
+Guarne,Guarne,2026-11,mes,todos,154,5000000,31000,30800
+Guarne,Guarne,2026-11,mes,apartamento,26,1700000,30400,
+Guarne,Guarne,2026-11,mes,casa,112,7000000,30600,
+Guarne,Guarne,2026-11,mes,apartaestudio,16,1450000,33800,
+Guarne,Guarne,2026-11,mes,1-habitaciones,8,3400000,37200,
+Guarne,Guarne,2026-11,mes,2-habitaciones,36,2450000,31200,
+Guarne,Guarne,2026-11,mes,3+-habitaciones,94,7500000,30000,
+Guarne,Guarne,2026-10-12,semana,todos,115,5800000,31400,31400
+Guarne,Guarne,2026-10-19,semana,todos,116,5550000,31300,30900
+Guarne,Guarne,2026-10-26,semana,todos,117,5600000,31300,30600
+Guarne,Guarne,2026-11-02,semana,todos,145,5000000,31200,30800
+Guarne,Guarne,2026-11-09,semana,todos,129,5700000,31300,30600
+Girardot,Girardot,2026-12-01,foto_diaria,indice_aptologia_apartamentos,705,1645000,,
+Girardot,Girardot,2026-10,mes,todos,80,1125000,14600,16000
+Girardot,Girardot,2026-10,mes,apartamento,45,1050000,18100,
+Girardot,Girardot,2026-10,mes,casa,32,2525000,12700,
+Girardot,Girardot,2026-10,mes,1-habitaciones,7,450000,11300,
+Girardot,Girardot,2026-10,mes,2-habitaciones,23,1100000,20500,
+Girardot,Girardot,2026-10,mes,3+-habitaciones,47,1750000,14000,
+Girardot,Girardot,2026-11,mes,todos,153,1100000,12500,13700
+Girardot,Girardot,2026-11,mes,apartamento,83,950000,14400,
+Girardot,Girardot,2026-11,mes,casa,64,1500000,12100,
+Girardot,Girardot,2026-11,mes,apartaestudio,6,450000,10000,
+Girardot,Girardot,2026-11,mes,1-habitaciones,10,725000,11300,
+Girardot,Girardot,2026-11,mes,2-habitaciones,44,900000,17000,
+Girardot,Girardot,2026-11,mes,3+-habitaciones,93,1300000,12500,
+Girardot,Girardot,2026-10-12,semana,todos,72,1200000,14600,16400
+Girardot,Girardot,2026-10-19,semana,todos,69,1200000,14700,16000
+Girardot,Girardot,2026-10-26,semana,todos,73,1100000,14000,15500
+Girardot,Girardot,2026-11-02,semana,todos,148,1075000,12300,13500
+Girardot,Girardot,2026-11-09,semana,todos,76,1100000,13000,14500
+Girón,Girón,2026-12-01,foto_diaria,indice_aptologia_apartamentos,744,1572500,,
+Girón,Girón,2026-10,mes,todos,102,1100000,19100,19000
+Girón,Girón,2026-10,mes,apartamento,91,1100000,19100,
+Girón,Girón,2026-10,mes,casa,8,1500000,16600,
+Girón,Girón,2026-10,mes,2-habitaciones,28,900000,18400,
+Girón,Girón,2026-10,mes,3+-habitaciones,69,1200000,19100,
+Girón,Girón,2026-11,mes,todos,150,1084000,18800,18400
+Girón,Girón,2026-11,mes,apartamento,130,1050000,19000,
+Girón,Girón,2026-11,mes,casa,17,2000000,8300,
+Girón,Girón,2026-11,mes,2-habitaciones,42,900000,18100,
+Girón,Girón,2026-11,mes,3+-habitaciones,102,1196000,18600,
+Girón,Girón,2026-10-12,semana,todos,72,1115000,19000,19000
+Girón,Girón,2026-10-19,semana,todos,69,1100000,18900,19300
+Girón,Girón,2026-10-26,semana,todos,71,1050000,19100,20000
+Girón,Girón,2026-11-02,semana,todos,135,1050000,18300,18200
+Girón,Girón,2026-11-09,semana,todos,67,1060000,20400,20700
+Yumbo,Yumbo,2026-12-01,foto_diaria,indice_aptologia_apartamentos,942,1300000,,
+Yumbo,Yumbo,2026-10,mes,todos,76,1225000,21800,21700
+Yumbo,Yumbo,2026-10,mes,apartamento,73,1200000,21700,
+Yumbo,Yumbo,2026-10,mes,2-habitaciones,62,1200000,21500,
+Yumbo,Yumbo,2026-10,mes,3+-habitaciones,13,1350000,22900,
+Yumbo,Yumbo,2026-11,mes,todos,141,1250000,22000,21900
+Yumbo,Yumbo,2026-11,mes,apartamento,131,1200000,22000,
+Yumbo,Yumbo,2026-11,mes,casa,10,8100000,19100,
+Yumbo,Yumbo,2026-11,mes,2-habitaciones,102,1200000,22000,
+Yumbo,Yumbo,2026-11,mes,3+-habitaciones,35,1400000,22100,
+Yumbo,Yumbo,2026-10-12,semana,todos,50,1200000,21300,20700
+Yumbo,Yumbo,2026-10-19,semana,todos,55,1250000,22200,21600
+Yumbo,Yumbo,2026-10-26,semana,todos,64,1250000,22100,21800
+Yumbo,Yumbo,2026-11-02,semana,todos,130,1250000,22000,21900
+Yumbo,Yumbo,2026-11-09,semana,todos,73,1250000,21900,21800
+Tunja,Tunja,2026-12-01,foto_diaria,indice_aptologia_apartamentos,742,1600000,,
+Tunja,Tunja,2026-10,mes,todos,103,1350000,26400,25600
+Tunja,Tunja,2026-10,mes,apartamento,60,1500000,24500,
+Tunja,Tunja,2026-10,mes,casa,13,3800000,17000,
+Tunja,Tunja,2026-10,mes,apartaestudio,30,975000,30600,
+Tunja,Tunja,2026-10,mes,2-habitaciones,30,1500000,26900,
+Tunja,Tunja,2026-10,mes,3+-habitaciones,42,1825000,20800,
+Tunja,Tunja,2026-11,mes,todos,120,1300000,26900,26100
+Tunja,Tunja,2026-11,mes,apartamento,74,1500000,24800,
+Tunja,Tunja,2026-11,mes,casa,12,3500000,16700,
+Tunja,Tunja,2026-11,mes,apartaestudio,34,1125000,31800,
+Tunja,Tunja,2026-11,mes,2-habitaciones,39,1400000,26700,
+Tunja,Tunja,2026-11,mes,3+-habitaciones,45,1750000,20600,
+Tunja,Tunja,2026-10-12,semana,todos,74,1475000,27500,26600
+Tunja,Tunja,2026-10-19,semana,todos,84,1300000,26900,25700
+Tunja,Tunja,2026-10-26,semana,todos,90,1300000,26400,25300
+Tunja,Tunja,2026-11-02,semana,todos,94,1300000,25900,25100
+Tunja,Tunja,2026-11-09,semana,todos,114,1325000,27200,26200
+Apartadó,Apartadó,2026-12-01,foto_diaria,indice_aptologia_apartamentos,896,1692500,,
+Apartadó,Apartadó,2026-10,mes,todos,61,1500000,21100,20600
+Apartadó,Apartadó,2026-10,mes,apartamento,41,1300000,22100,
+Apartadó,Apartadó,2026-10,mes,casa,12,2950000,18000,
+Apartadó,Apartadó,2026-10,mes,apartaestudio,8,1225000,23600,
+Apartadó,Apartadó,2026-10,mes,1-habitaciones,10,1000000,20300,
+Apartadó,Apartadó,2026-10,mes,2-habitaciones,16,1058000,19000,
+Apartadó,Apartadó,2026-10,mes,3+-habitaciones,27,2200000,22100,
+Apartadó,Apartadó,2026-11,mes,todos,103,1250000,19000,18300
+Apartadó,Apartadó,2026-11,mes,apartamento,66,1150000,19900,
+Apartadó,Apartadó,2026-11,mes,casa,21,2530000,18500,
+Apartadó,Apartadó,2026-11,mes,apartaestudio,16,855000,17500,
+Apartadó,Apartadó,2026-11,mes,1-habitaciones,10,1000000,20300,
+Apartadó,Apartadó,2026-11,mes,2-habitaciones,34,973000,15300,
+Apartadó,Apartadó,2026-11,mes,3+-habitaciones,43,2200000,20900,
+Apartadó,Apartadó,2026-10-12,semana,todos,61,1500000,21100,20600
+Apartadó,Apartadó,2026-10-19,semana,todos,60,1500000,21000,20500
+Apartadó,Apartadó,2026-10-26,semana,todos,60,1500000,21000,20500
+Apartadó,Apartadó,2026-11-02,semana,todos,98,1225000,18900,18300
+Apartadó,Apartadó,2026-11-09,semana,todos,74,1380000,21000,20200
+Neiva,Neiva,2026-12-01,foto_diaria,indice_aptologia_apartamentos,798,1785000,,
+Neiva,Neiva,2026-10,mes,todos,61,2200000,20800,20400
+Neiva,Neiva,2026-10,mes,apartamento,31,1800000,21000,
+Neiva,Neiva,2026-10,mes,casa,27,3220000,16900,
+Neiva,Neiva,2026-10,mes,2-habitaciones,8,1942000,27100,
+Neiva,Neiva,2026-10,mes,3+-habitaciones,47,2050000,16900,
+Neiva,Neiva,2026-11,mes,todos,103,2000000,18500,19100
+Neiva,Neiva,2026-11,mes,apartamento,55,1500000,18500,
+Neiva,Neiva,2026-11,mes,casa,38,3650000,17800,
+Neiva,Neiva,2026-11,mes,apartaestudio,10,1290000,27100,
+Neiva,Neiva,2026-11,mes,1-habitaciones,10,2500000,31700,
+Neiva,Neiva,2026-11,mes,2-habitaciones,14,1275000,19500,
+Neiva,Neiva,2026-11,mes,3+-habitaciones,69,2000000,18300,
+Neiva,Neiva,2026-10-12,semana,todos,54,2265000,20900,20400
+Neiva,Neiva,2026-10-19,semana,todos,50,2215000,20800,20200
+Neiva,Neiva,2026-10-26,semana,todos,49,2200000,20800,20300
+Neiva,Neiva,2026-11-02,semana,todos,79,2000000,18000,18700
+Neiva,Neiva,2026-11-09,semana,todos,69,2200000,21400,23000

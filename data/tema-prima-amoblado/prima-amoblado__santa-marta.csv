@@ -1,0 +1,14 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-amoblado/santa-marta,ciudad,santa-marta,Santa Marta,,0.0545,0.3861,3175000,2600000,1523,588,935
+prima-amoblado/santa-marta/apartamentos,ciudad,santa-marta,Santa Marta,apartamentos,0.0545,0.4127,3425000,2565000,1260,520,740
+prima-amoblado/santa-marta/1-habitacion,ciudad,santa-marta,Santa Marta,1-habitacion,0.0545,0.5570,2550000,2500000,386,215,171
+prima-amoblado/santa-marta/2-habitaciones,ciudad,santa-marta,Santa Marta,2-habitaciones,0.2857,0.4049,3800000,2575000,494,200,294
+prima-amoblado/santa-marta/3-habitaciones,ciudad,santa-marta,Santa Marta,3-habitaciones,-0.0417,0.2837,4900000,2540000,349,99,250
+prima-amoblado/santa-marta/estrato-5,ciudad,santa-marta,Santa Marta,estrato-5,0.0000,0.4645,3000000,3050000,183,85,98
+prima-amoblado/santa-marta/estrato-6,ciudad,santa-marta,Santa Marta,estrato-6,0.0243,0.6011,3700000,4000000,539,324,215
+prima-amoblado/santa-marta/pozos-colorados,barrio,santa-marta/pozos-colorados,Pozos Colorados,,0.0545,0.6746,3200000,2800000,126,85,41
+prima-amoblado/santa-marta/rodadero,barrio,santa-marta/rodadero,Rodadero,,0.0417,0.5556,2500000,3250000,72,40,32
+prima-amoblado/santa-marta/bello-horizonte,barrio,santa-marta/bello-horizonte,Bello Horizonte,,0.0000,0.5784,4000000,4500000,102,59,43
+prima-amoblado/santa-marta/rodadero-sur,barrio,santa-marta/rodadero-sur,Rodadero Sur,,-0.0137,0.7037,3000000,3150000,81,57,24
+prima-amoblado/santa-marta/playa-salguero,barrio,santa-marta/playa-salguero,Playa Salguero,,-0.0783,0.6207,3600000,3650000,58,36,22
+prima-amoblado/santa-marta/rodadero-tradicional,barrio,santa-marta/rodadero-tradicional,Rodadero Tradicional,,-0.2593,0.1327,2350000,2500000,196,26,170

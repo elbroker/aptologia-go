@@ -1,0 +1,17 @@
+lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante
+Girón,Girón,2026-12-01,foto_diaria,indice_aptologia_apartamentos,744,1572500,,
+Girón,Girón,2026-10,mes,todos,102,1100000,19100,19000
+Girón,Girón,2026-10,mes,apartamento,91,1100000,19100,
+Girón,Girón,2026-10,mes,casa,8,1500000,16600,
+Girón,Girón,2026-10,mes,2-habitaciones,28,900000,18400,
+Girón,Girón,2026-10,mes,3+-habitaciones,69,1200000,19100,
+Girón,Girón,2026-11,mes,todos,150,1084000,18800,18400
+Girón,Girón,2026-11,mes,apartamento,130,1050000,19000,
+Girón,Girón,2026-11,mes,casa,17,2000000,8300,
+Girón,Girón,2026-11,mes,2-habitaciones,42,900000,18100,
+Girón,Girón,2026-11,mes,3+-habitaciones,102,1196000,18600,
+Girón,Girón,2026-10-12,semana,todos,72,1115000,19000,19000
+Girón,Girón,2026-10-19,semana,todos,69,1100000,18900,19300
+Girón,Girón,2026-10-26,semana,todos,71,1050000,19100,20000
+Girón,Girón,2026-11-02,semana,todos,135,1050000,18300,18200
+Girón,Girón,2026-11-09,semana,todos,67,1060000,20400,20700

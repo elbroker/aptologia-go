@@ -1,0 +1,9 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/manizales,ciudad,manizales,Manizales,,0.0086,0.0455,0.0131,6389,55
+bajas-precio-venta/manizales/apartamentos,ciudad,manizales,Manizales,apartamentos,0.0075,0.0468,0.0112,3479,26
+bajas-precio-venta/manizales/casas,ciudad,manizales,Manizales,casas,0.0084,0.0449,0.0169,2610,22
+bajas-precio-venta/manizales/3-habitaciones,ciudad,manizales,Manizales,3-habitaciones,0.0103,0.0538,0.0157,2037,21
+bajas-precio-venta/manizales/estrato-3,ciudad,manizales,Manizales,estrato-3,0.0077,0.0417,0.0167,1434,11
+bajas-precio-venta/manizales/estrato-4,ciudad,manizales,Manizales,estrato-4,0.0098,0.0494,0.0147,1427,14
+bajas-precio-venta/manizales/estrato-5,ciudad,manizales,Manizales,estrato-5,0.0127,0.0412,0.0076,787,10
+bajas-precio-venta/manizales/estrato-6,ciudad,manizales,Manizales,estrato-6,0.0070,0.0495,0.0111,2442,17

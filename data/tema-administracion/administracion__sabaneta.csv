@@ -1,0 +1,4 @@
+estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos
+administracion/sabaneta,ciudad,sabaneta,Sabaneta,,370000,0.1150,3200000,63
+administracion/sabaneta/apartamentos,ciudad,sabaneta,Sabaneta,apartamentos,370000,0.1153,3200000,61
+administracion/sabaneta/estrato-4,ciudad,sabaneta,Sabaneta,estrato-4,412000,0.1153,3350000,43

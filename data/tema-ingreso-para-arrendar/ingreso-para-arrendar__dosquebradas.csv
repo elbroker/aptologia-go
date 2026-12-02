@@ -1,0 +1,11 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/dosquebradas,ciudad,dosquebradas,Dosquebradas,,6333333,3.62,1900000,415
+ingreso-para-arrendar/dosquebradas/apartamentos,ciudad,dosquebradas,Dosquebradas,apartamentos,6000000,3.43,1800000,303
+ingreso-para-arrendar/dosquebradas/casas,ciudad,dosquebradas,Dosquebradas,casas,11166667,6.38,3350000,75
+ingreso-para-arrendar/dosquebradas/2-habitaciones,ciudad,dosquebradas,Dosquebradas,2-habitaciones,6416667,3.66,1925000,72
+ingreso-para-arrendar/dosquebradas/3-habitaciones,ciudad,dosquebradas,Dosquebradas,3-habitaciones,6000000,3.43,1800000,198
+ingreso-para-arrendar/dosquebradas/estrato-3,ciudad,dosquebradas,Dosquebradas,estrato-3,5500000,3.14,1650000,58
+ingreso-para-arrendar/dosquebradas/estrato-4,ciudad,dosquebradas,Dosquebradas,estrato-4,6166667,3.52,1850000,131
+ingreso-para-arrendar/dosquebradas/santa-monica-santa-monica,barrio,dosquebradas/santa-monica-santa-monica,Santa Mónica Santa Mónica,,7333333,4.19,2200000,49
+ingreso-para-arrendar/dosquebradas/la-macarena,barrio,dosquebradas/la-macarena,La Macarena,,7133333,4.07,2140000,53
+ingreso-para-arrendar/dosquebradas/la-pradera,barrio,dosquebradas/la-pradera,La Pradera,,5666667,3.24,1700000,92

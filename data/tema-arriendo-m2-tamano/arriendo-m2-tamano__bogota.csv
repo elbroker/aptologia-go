@@ -1,0 +1,74 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/bogota,ciudad,bogota,Bogotá,,0.2650,50000,28801,Menos de 40 m²:61755:6950|40 a 60 m²:42000:6347|60 a 80 m²:46667:3591|80 a 120 m²:48780:3284|Más de 120 m²:48819:8629
+arriendo-m2-tamano/bogota/apartamentos,ciudad,bogota,Bogotá,apartamentos,0.0272,50402,21586,Menos de 40 m²:58232:3863|40 a 60 m²:40000:5410|60 a 80 m²:46103:3322|80 a 120 m²:50000:3091|Más de 120 m²:56689:5900
+arriendo-m2-tamano/bogota/apartaestudios,ciudad,bogota,Bogotá,apartaestudios,0.1333,63711,4200,Menos de 40 m²:66667:3065|40 a 60 m²:56307:910|60 a 80 m²:60000:193|80 a 120 m²:58824:27
+arriendo-m2-tamano/bogota/casas,ciudad,bogota,Bogotá,casas,0.3090,32479,3015,Menos de 40 m²:42568:22|40 a 60 m²:26667:27|60 a 80 m²:27692:76|80 a 120 m²:30713:166|Más de 120 m²:32520:2724
+arriendo-m2-tamano/bogota/1-habitacion,ciudad,bogota,Bogotá,1-habitacion,-0.1056,62857,5906,Menos de 40 m²:63600:2869|40 a 60 m²:59649:1998|60 a 80 m²:65499:790|80 a 120 m²:72222:209|Más de 120 m²:71112:40
+arriendo-m2-tamano/bogota/2-habitaciones,ciudad,bogota,Bogotá,2-habitaciones,-0.3190,44444,7341,Menos de 40 m²:44063:854|40 a 60 m²:35556:2709|60 a 80 m²:46667:1561|80 a 120 m²:59444:1439|Más de 120 m²:64706:778
+arriendo-m2-tamano/bogota/3-habitaciones,ciudad,bogota,Bogotá,3-habitaciones,-0.5306,47619,6788,40 a 60 m²:27083:673|60 a 80 m²:34426:949|80 a 120 m²:41557:1326|Más de 120 m²:57692:3831
+arriendo-m2-tamano/bogota/estrato-2,ciudad,bogota,Bogotá,estrato-2,0.8536,24286,743,Menos de 40 m²:41791:195|40 a 60 m²:23333:385|60 a 80 m²:19261:92|80 a 120 m²:16667:33|Más de 120 m²:22545:38
+arriendo-m2-tamano/bogota/estrato-3,ciudad,bogota,Bogotá,estrato-3,1.2768,38298,5493,Menos de 40 m²:53125:2298|40 a 60 m²:33721:2026|60 a 80 m²:29136:582|80 a 120 m²:29091:282|Más de 120 m²:23333:305
+arriendo-m2-tamano/bogota/estrato-4,ciudad,bogota,Bogotá,estrato-4,1.0091,49819,6423,Menos de 40 m²:63889:2400|40 a 60 m²:47619:1508|60 a 80 m²:44050:999|80 a 120 m²:40000:659|Más de 120 m²:31800:857
+arriendo-m2-tamano/bogota/estrato-5,ciudad,bogota,Bogotá,estrato-5,1.0119,53533,3381,Menos de 40 m²:83333:500|40 a 60 m²:63029:536|60 a 80 m²:54430:513|80 a 120 m²:47916:578|Más de 120 m²:41420:1254
+arriendo-m2-tamano/bogota/estrato-6,ciudad,bogota,Bogotá,estrato-6,0.8499,63298,8163,Menos de 40 m²:105040:480|40 a 60 m²:74576:771|60 a 80 m²:70513:789|80 a 120 m²:65934:1168|Más de 120 m²:56782:4955
+arriendo-m2-tamano/bogota/el-contador,barrio,bogota/el-contador,El Contador,,1.9955,48268,92,Menos de 40 m²:78571:13|40 a 60 m²:54167:25|Más de 120 m²:26230:36
+arriendo-m2-tamano/bogota/cedritos,barrio,bogota/cedritos,Cedritos,,1.9138,44706,743,Menos de 40 m²:90909:112|40 a 60 m²:50000:226|60 a 80 m²:41026:177|80 a 120 m²:37209:127|Más de 120 m²:31200:101
+arriendo-m2-tamano/bogota/modelia,barrio,bogota/modelia,Modelia,,1.8584,58333,163,Menos de 40 m²:65293:92|60 a 80 m²:41401:20|80 a 120 m²:40686:15|Más de 120 m²:22843:25
+arriendo-m2-tamano/bogota/pasadena,barrio,bogota/pasadena,Pasadena,,1.6724,52525,205,Menos de 40 m²:77500:51|40 a 60 m²:60000:34|60 a 80 m²:49863:37|80 a 120 m²:45000:24|Más de 120 m²:29000:59
+arriendo-m2-tamano/bogota/puente-largo,barrio,bogota/puente-largo,Puente Largo,,1.6088,45745,66,Menos de 40 m²:74537:18|80 a 120 m²:37283:20|Más de 120 m²:28571:18
+arriendo-m2-tamano/bogota/la-castellana,barrio,bogota/la-castellana,La Castellana,,1.5526,45534,170,Menos de 40 m²:79915:58|40 a 60 m²:61538:20|80 a 120 m²:38835:17|Más de 120 m²:31307:66
+arriendo-m2-tamano/bogota/los-andes,barrio,bogota/los-andes,Los Andes,,1.5278,53228,66,Menos de 40 m²:70000:18|40 a 60 m²:71818:12|Más de 120 m²:27692:20
+arriendo-m2-tamano/bogota/engativa,barrio,bogota/engativa,Engativá,,1.4514,41250,171,Menos de 40 m²:58621:86|40 a 60 m²:28571:29|60 a 80 m²:34903:18|80 a 120 m²:31938:19|Más de 120 m²:23913:19
+arriendo-m2-tamano/bogota/chico-norte-iii,barrio,bogota/chico-norte-iii,Chico Norte Iii,,1.4038,71014,81,Menos de 40 m²:104167:17|40 a 60 m²:76415:23|60 a 80 m²:61842:21|Más de 120 m²:43333:13
+arriendo-m2-tamano/bogota/rincon-del-chico,barrio,bogota/rincon-del-chico,Rincon del Chico,,1.3564,51667,142,Menos de 40 m²:103960:14|40 a 60 m²:64000:22|80 a 120 m²:47680:28|Más de 120 m²:44118:68
+arriendo-m2-tamano/bogota/chico-navarra,barrio,bogota/chico-navarra,Chicó Navarra,,1.2869,62552,272,Menos de 40 m²:115385:13|40 a 60 m²:69328:54|60 a 80 m²:60833:48|80 a 120 m²:63636:43|Más de 120 m²:50454:114
+arriendo-m2-tamano/bogota/teusaquillo,barrio,bogota/teusaquillo,Teusaquillo,,1.2488,57500,206,Menos de 40 m²:71272:118|40 a 60 m²:55000:19|60 a 80 m²:43077:25|Más de 120 m²:31693:36
+arriendo-m2-tamano/bogota/santa-paula,barrio,bogota/santa-paula,Santa Paula,,1.2011,56670,266,Menos de 40 m²:93750:29|40 a 60 m²:60345:69|60 a 80 m²:66004:34|80 a 120 m²:54545:35|Más de 120 m²:42593:99
+arriendo-m2-tamano/bogota/quinta-paredes,barrio,bogota/quinta-paredes,Quinta Paredes,,1.1826,60241,111,Menos de 40 m²:83667:54|40 a 60 m²:50000:17|60 a 80 m²:47581:15|Más de 120 m²:38333:15
+arriendo-m2-tamano/bogota/santa-barbara-central,barrio,bogota/santa-barbara-central,Santa Barbara Central,,1.0706,49288,220,Menos de 40 m²:84211:17|40 a 60 m²:65385:25|60 a 80 m²:53846:35|80 a 120 m²:46877:62|Más de 120 m²:40670:81
+arriendo-m2-tamano/bogota/normandia,barrio,bogota/normandia,Normandia,,0.9733,34783,104,Menos de 40 m²:54792:18|40 a 60 m²:46000:17|60 a 80 m²:38699:12|Más de 120 m²:27767:46
+arriendo-m2-tamano/bogota/santa-barbara,barrio,bogota/santa-barbara,Santa Barbara,,0.9729,55778,612,Menos de 40 m²:83846:85|40 a 60 m²:68858:104|60 a 80 m²:57786:78|80 a 120 m²:47652:116|Más de 120 m²:42500:229
+arriendo-m2-tamano/bogota/el-chico,barrio,bogota/el-chico,El Chico,,0.9318,73620,398,Menos de 40 m²:125000:50|40 a 60 m²:82143:57|60 a 80 m²:82073:48|80 a 120 m²:63953:63|Más de 120 m²:64706:180
+arriendo-m2-tamano/bogota/nicolas-de-federman,barrio,bogota/nicolas-de-federman,Nicolas de Federman,,0.9316,47363,102,Menos de 40 m²:65895:20|40 a 60 m²:55429:24|60 a 80 m²:46377:13|80 a 120 m²:40230:23|Más de 120 m²:34115:22
+arriendo-m2-tamano/bogota/sin-datos,barrio,bogota/sin-datos,Sin Datos,,0.8827,42553,285,Menos de 40 m²:64286:89|40 a 60 m²:35278:104|60 a 80 m²:39789:30|80 a 120 m²:44375:20|Más de 120 m²:34145:42
+arriendo-m2-tamano/bogota/barrios-unidos,barrio,bogota/barrios-unidos,Barrios Unidos,,0.7944,54054,215,Menos de 40 m²:60000:139|40 a 60 m²:46890:32|Más de 120 m²:33438:32
+arriendo-m2-tamano/bogota/chico,barrio,bogota/chico,Chico,,0.7778,73802,570,Menos de 40 m²:114286:62|40 a 60 m²:76271:77|60 a 80 m²:72307:98|80 a 120 m²:72464:109|Más de 120 m²:64287:224
+arriendo-m2-tamano/bogota/la-macarena,barrio,bogota/la-macarena,La Macarena,,0.7593,58333,118,Menos de 40 m²:72381:44|40 a 60 m²:57143:38|60 a 80 m²:40323:21|Más de 120 m²:41143:12
+arriendo-m2-tamano/bogota/chico-norte,barrio,bogota/chico-norte,Chico Norte,,0.7305,75949,1316,Menos de 40 m²:113043:241|40 a 60 m²:79810:254|60 a 80 m²:75475:196|80 a 120 m²:68182:233|Más de 120 m²:65325:392
+arriendo-m2-tamano/bogota/fontibon,barrio,bogota/fontibon,Fontibon,,0.6936,36210,398,Menos de 40 m²:56852:115|40 a 60 m²:29622:199|60 a 80 m²:44444:29|80 a 120 m²:47443:32|Más de 120 m²:33569:23
+arriendo-m2-tamano/bogota/el-nogal,barrio,bogota/el-nogal,El Nogal,,0.6892,66154,325,Menos de 40 m²:101351:50|40 a 60 m²:91377:22|60 a 80 m²:88702:20|80 a 120 m²:73438:44|Más de 120 m²:60000:189
+arriendo-m2-tamano/bogota/chico-reservado,barrio,bogota/chico-reservado,Chicó Reservado,,0.6842,75565,448,Menos de 40 m²:115789:15|40 a 60 m²:98780:36|60 a 80 m²:79373:59|80 a 120 m²:80000:57|Más de 120 m²:68750:281
+arriendo-m2-tamano/bogota/san-jose-de-bavaria,barrio,bogota/san-jose-de-bavaria,San Jose de Bavaria,,0.6794,37158,229,Menos de 40 m²:48684:39|40 a 60 m²:45000:36|Más de 120 m²:28990:148
+arriendo-m2-tamano/bogota/galerias,barrio,bogota/galerias,Galerias,,0.6672,46857,114,Menos de 40 m²:55556:66|40 a 60 m²:47500:19|Más de 120 m²:33322:15
+arriendo-m2-tamano/bogota/santa-barbara-norte,barrio,bogota/santa-barbara-norte,Santa Barbara Norte,,0.6550,58333,109,Menos de 40 m²:76246:14|40 a 60 m²:68750:19|60 a 80 m²:60635:16|80 a 120 m²:57368:20|Más de 120 m²:46071:40
+arriendo-m2-tamano/bogota/santa-barbara-oriental,barrio,bogota/santa-barbara-oriental,Santa Barbara Oriental,,0.6548,62441,106,Menos de 40 m²:93774:22|40 a 60 m²:72174:13|80 a 120 m²:48780:23|Más de 120 m²:56667:37
+arriendo-m2-tamano/bogota/santa-ana-oriental,barrio,bogota/santa-ana-oriental,Santa Ana Oriental,,0.6176,64274,134,40 a 60 m²:97053:16|60 a 80 m²:96875:14|Más de 120 m²:60000:101
+arriendo-m2-tamano/bogota/san-patricio,barrio,bogota/san-patricio,San Patricio,,0.6084,56667,280,40 a 60 m²:70185:56|60 a 80 m²:62295:64|80 a 120 m²:58362:58|Más de 120 m²:43636:91
+arriendo-m2-tamano/bogota/centro-internacional,barrio,bogota/centro-internacional,Centro Internacional,,0.5583,61667,270,Menos de 40 m²:68750:155|40 a 60 m²:53659:57|60 a 80 m²:55738:35|80 a 120 m²:44118:18
+arriendo-m2-tamano/bogota/chapinero-alto,barrio,bogota/chapinero-alto,Chapinero Alto,,0.5354,57976,464,Menos de 40 m²:65000:135|40 a 60 m²:59808:156|60 a 80 m²:51806:81|80 a 120 m²:49938:30|Más de 120 m²:42333:62
+arriendo-m2-tamano/bogota/colina-campestre,barrio,bogota/colina-campestre,Colina Campestre,,0.5025,44741,332,Menos de 40 m²:52632:114|40 a 60 m²:40351:49|60 a 80 m²:38525:37|80 a 120 m²:38793:67|Más de 120 m²:35028:65
+arriendo-m2-tamano/bogota/ciudad-salitre,barrio,bogota/ciudad-salitre,Ciudad Salitre,,0.4776,62144,168,Menos de 40 m²:68954:60|40 a 60 m²:68333:29|60 a 80 m²:59662:32|80 a 120 m²:50000:29|Más de 120 m²:46667:18
+arriendo-m2-tamano/bogota/la-calleja,barrio,bogota/la-calleja,La Calleja,,0.4757,50536,140,40 a 60 m²:68654:20|60 a 80 m²:54209:25|80 a 120 m²:48889:25|Más de 120 m²:46524:62
+arriendo-m2-tamano/bogota/belmira,barrio,bogota/belmira,Belmira,,0.4634,46561,80,40 a 60 m²:54674:22|80 a 120 m²:38043:15|Más de 120 m²:37361:30
+arriendo-m2-tamano/bogota/santa-barbara-occidental,barrio,bogota/santa-barbara-occidental,Santa Barbara Occidental,,0.4549,55536,152,40 a 60 m²:62903:26|60 a 80 m²:59155:33|80 a 120 m²:52222:29|Más de 120 m²:43235:59
+arriendo-m2-tamano/bogota/suba,barrio,bogota/suba,Suba,,0.4521,38378,71,Menos de 40 m²:51614:21|40 a 60 m²:33333:23|Más de 120 m²:35545:12
+arriendo-m2-tamano/bogota/la-carolina,barrio,bogota/la-carolina,La Carolina,,0.3805,55107,170,60 a 80 m²:72600:18|80 a 120 m²:55914:37|Más de 120 m²:52589:106
+arriendo-m2-tamano/bogota/antiguo-country,barrio,bogota/antiguo-country,Antiguo Country,,0.3599,69250,172,Menos de 40 m²:99992:24|40 a 60 m²:58476:22|60 a 80 m²:69853:29|80 a 120 m²:62887:47|Más de 120 m²:73529:50
+arriendo-m2-tamano/bogota/el-redil,barrio,bogota/el-redil,El Redil,,0.3546,33992,205,Menos de 40 m²:45154:90|40 a 60 m²:25000:91|80 a 120 m²:33333:13
+arriendo-m2-tamano/bogota/chapinero-central,barrio,bogota/chapinero-central,Chapinero Central,,0.3361,56571,353,Menos de 40 m²:60000:244|40 a 60 m²:45800:54|60 a 80 m²:48333:16|80 a 120 m²:42683:15|Más de 120 m²:44908:24
+arriendo-m2-tamano/bogota/santa-bibiana,barrio,bogota/santa-bibiana,Santa Bibiana,,0.3327,61111,87,40 a 60 m²:66431:18|60 a 80 m²:58655:17|80 a 120 m²:63636:19|Más de 120 m²:49848:28
+arriendo-m2-tamano/bogota/lagos-de-torca,barrio,bogota/lagos-de-torca,Lagos de Torca,,0.3028,36667,273,Menos de 40 m²:45735:28|40 a 60 m²:35714:205|60 a 80 m²:40141:17|Más de 120 m²:35105:16
+arriendo-m2-tamano/bogota/chapinero,barrio,bogota/chapinero,Chapinero,,0.2742,58333,750,Menos de 40 m²:66647:327|40 a 60 m²:47723:152|60 a 80 m²:56667:63|80 a 120 m²:46488:40|Más de 120 m²:52304:168
+arriendo-m2-tamano/bogota/los-rosales,barrio,bogota/los-rosales,Los Rosales,,0.2668,59266,634,40 a 60 m²:73897:18|60 a 80 m²:64335:48|80 a 120 m²:66667:81|Más de 120 m²:58333:481
+arriendo-m2-tamano/bogota/el-salitre,barrio,bogota/el-salitre,El Salitre,,0.2610,71987,72,Menos de 40 m²:93527:22|40 a 60 m²:92116:18|60 a 80 m²:74167:12
+arriendo-m2-tamano/bogota/castilla,barrio,bogota/castilla,Castilla,,0.2514,34367,114,Menos de 40 m²:38350:30|40 a 60 m²:32606:56|60 a 80 m²:30645:19
+arriendo-m2-tamano/bogota/usaquen,barrio,bogota/usaquen,Usaquen,,0.2013,49261,217,Menos de 40 m²:59083:35|40 a 60 m²:43539:40|60 a 80 m²:47059:25|80 a 120 m²:44444:25|Más de 120 m²:49180:92
+arriendo-m2-tamano/bogota/hayuelos,barrio,bogota/hayuelos,Hayuelos,,0.1968,39872,102,Menos de 40 m²:45455:19|40 a 60 m²:40357:39|60 a 80 m²:37981:30
+arriendo-m2-tamano/bogota/bella-suiza,barrio,bogota/bella-suiza,Bella Suiza,,0.1926,53846,203,40 a 60 m²:62963:44|60 a 80 m²:50000:49|80 a 120 m²:51111:36|Más de 120 m²:52795:65
+arriendo-m2-tamano/bogota/la-cabrera,barrio,bogota/la-cabrera,La Cabrera,,0.1813,75000,570,40 a 60 m²:83678:16|60 a 80 m²:76923:37|80 a 120 m²:87500:76|Más de 120 m²:70833:433
+arriendo-m2-tamano/bogota/parque-del-virrey,barrio,bogota/parque-del-virrey,Parque del Virrey,,0.1600,73931,46,60 a 80 m²:82857:13|80 a 120 m²:76872:12|Más de 120 m²:71429:17
+arriendo-m2-tamano/bogota/la-felicidad,barrio,bogota/la-felicidad,La Felicidad,,0.1141,47778,133,Menos de 40 m²:53229:30|40 a 60 m²:47355:40|60 a 80 m²:46868:27|80 a 120 m²:47778:31
+arriendo-m2-tamano/bogota/rosales,barrio,bogota/rosales,Rosales,,0.1071,60000,163,60 a 80 m²:64286:13|80 a 120 m²:70755:25|Más de 120 m²:58065:119
+arriendo-m2-tamano/bogota/alameda,barrio,bogota/alameda,Alameda,,0.0109,42893,82,40 a 60 m²:42683:33|60 a 80 m²:44937:22|80 a 120 m²:42222:19
+arriendo-m2-tamano/bogota/el-virrey,barrio,bogota/el-virrey,El Virrey,,-0.0329,73529,180,40 a 60 m²:71111:21|60 a 80 m²:79499:20|80 a 120 m²:74457:46|Más de 120 m²:73529:90
+arriendo-m2-tamano/bogota/mazuren,barrio,bogota/mazuren,Mazuren,,-0.1814,40870,64,40 a 60 m²:32191:12|60 a 80 m²:37838:20|80 a 120 m²:39324:18

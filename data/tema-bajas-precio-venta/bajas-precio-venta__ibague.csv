@@ -1,0 +1,9 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/ibague,ciudad,ibague,Ibagué,,0.0276,0.0435,0.0125,1920,53
+bajas-precio-venta/ibague/apartamentos,ciudad,ibague,Ibagué,apartamentos,0.0280,0.0471,0.0132,1287,36
+bajas-precio-venta/ibague/casas,ciudad,ibague,Ibagué,casas,0.0234,0.0432,0.0117,599,14
+bajas-precio-venta/ibague/2-habitaciones,ciudad,ibague,Ibagué,2-habitaciones,0.0391,0.0714,0.0174,230,9
+bajas-precio-venta/ibague/3-habitaciones,ciudad,ibague,Ibagué,3-habitaciones,0.0278,0.0435,0.0134,971,27
+bajas-precio-venta/ibague/estrato-2,ciudad,ibague,Ibagué,estrato-2,0.0633,0.0513,0.0090,221,14
+bajas-precio-venta/ibague/estrato-3,ciudad,ibague,Ibagué,estrato-3,0.0247,0.0435,0.0082,607,15
+bajas-precio-venta/ibague/estrato-4,ciudad,ibague,Ibagué,estrato-4,0.0167,0.0386,0.0167,720,12

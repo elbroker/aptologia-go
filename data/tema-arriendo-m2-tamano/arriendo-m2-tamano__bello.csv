@@ -1,0 +1,10 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/bello,ciudad,bello,Bello,,0.8983,33824,2652,Menos de 40 m²:36911:73|40 a 60 m²:34000:1113|60 a 80 m²:33824:1082|80 a 120 m²:33738:321|Más de 120 m²:19444:63
+arriendo-m2-tamano/bello/apartamentos,ciudad,bello,Bello,apartamentos,0.4545,33962,2453,Menos de 40 m²:36364:21|40 a 60 m²:34000:1071|60 a 80 m²:33846:1057|80 a 120 m²:35000:278|Más de 120 m²:25000:26
+arriendo-m2-tamano/bello/casas,ciudad,bello,Bello,casas,0.3765,25000,111,60 a 80 m²:26548:22|80 a 120 m²:26066:42|Más de 120 m²:19286:37
+arriendo-m2-tamano/bello/3-habitaciones,ciudad,bello,Bello,3-habitaciones,-0.0148,34286,1668,40 a 60 m²:34483:573|60 a 80 m²:33871:829|80 a 120 m²:35000:253
+arriendo-m2-tamano/bello/estrato-3,ciudad,bello,Bello,estrato-3,0.9611,32380,1144,Menos de 40 m²:37143:41|40 a 60 m²:33333:602|60 a 80 m²:30833:393|80 a 120 m²:28750:81|Más de 120 m²:18939:27
+arriendo-m2-tamano/bello/estrato-4,ciudad,bello,Bello,estrato-4,-0.0003,36538,782,40 a 60 m²:36237:196|60 a 80 m²:36765:418|80 a 120 m²:36250:146
+arriendo-m2-tamano/bello/niquia,barrio,bello/niquia,Niquia,,0.0256,34730,230,40 a 60 m²:34545:66|60 a 80 m²:34641:118|80 a 120 m²:33684:30
+arriendo-m2-tamano/bello/san-jose-obrero,barrio,bello/san-jose-obrero,San Jose Obrero,,0.0065,40964,61,40 a 60 m²:40741:12|60 a 80 m²:42188:29|80 a 120 m²:40476:19
+arriendo-m2-tamano/bello/santa-ana,barrio,bello/santa-ana,Santa Ana,,-0.0394,35625,217,40 a 60 m²:34821:71|60 a 80 m²:35484:111|80 a 120 m²:36250:29

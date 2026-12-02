@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/el-retiro,ciudad,el-retiro,El Retiro,,0.0121,0.0656,0.0063,1741,21
+bajas-precio-venta/el-retiro/casas,ciudad,el-retiro,El Retiro,casas,0.0127,0.0656,0.0072,1106,14
+bajas-precio-venta/el-retiro/estrato-5,ciudad,el-retiro,El Retiro,estrato-5,0.0121,0.0547,0.0065,1073,13
+bajas-precio-venta/el-retiro/pantanillo,barrio,el-retiro/pantanillo,Pantanillo,,0.0304,0.0634,0.0122,329,10

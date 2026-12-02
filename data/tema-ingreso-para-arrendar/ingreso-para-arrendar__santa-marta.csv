@@ -1,0 +1,26 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/santa-marta,ciudad,santa-marta,Santa Marta,,10000000,5.71,3000000,1523
+ingreso-para-arrendar/santa-marta/apartamentos,ciudad,santa-marta,Santa Marta,apartamentos,10000000,5.71,3000000,1260
+ingreso-para-arrendar/santa-marta/apartaestudios,ciudad,santa-marta,Santa Marta,apartaestudios,7333333,4.19,2200000,81
+ingreso-para-arrendar/santa-marta/casas,ciudad,santa-marta,Santa Marta,casas,13408333,7.66,4022500,182
+ingreso-para-arrendar/santa-marta/1-habitacion,ciudad,santa-marta,Santa Marta,1-habitacion,8860000,5.06,2658000,386
+ingreso-para-arrendar/santa-marta/2-habitaciones,ciudad,santa-marta,Santa Marta,2-habitaciones,11116667,6.35,3335000,494
+ingreso-para-arrendar/santa-marta/3-habitaciones,ciudad,santa-marta,Santa Marta,3-habitaciones,11333333,6.47,3400000,349
+ingreso-para-arrendar/santa-marta/estrato-3,ciudad,santa-marta,Santa Marta,estrato-3,5700667,3.26,1710200,177
+ingreso-para-arrendar/santa-marta/estrato-4,ciudad,santa-marta,Santa Marta,estrato-4,8333333,4.76,2500000,187
+ingreso-para-arrendar/santa-marta/estrato-5,ciudad,santa-marta,Santa Marta,estrato-5,11556667,6.60,3467000,183
+ingreso-para-arrendar/santa-marta/estrato-6,ciudad,santa-marta,Santa Marta,estrato-6,13333333,7.62,4000000,539
+ingreso-para-arrendar/santa-marta/bellavista,barrio,santa-marta/bellavista,Bellavista,,18333333,10.47,5500000,39
+ingreso-para-arrendar/santa-marta/bello-horizonte,barrio,santa-marta/bello-horizonte,Bello Horizonte,,15333333,8.76,4600000,102
+ingreso-para-arrendar/santa-marta/playa-salguero,barrio,santa-marta/playa-salguero,Playa Salguero,,12666667,7.23,3800000,58
+ingreso-para-arrendar/santa-marta/acodis,barrio,santa-marta/acodis,Acodis,,11666667,6.66,3500000,66
+ingreso-para-arrendar/santa-marta/vista-hermosa,barrio,santa-marta/vista-hermosa,Vista Hermosa,,11666667,6.66,3500000,27
+ingreso-para-arrendar/santa-marta/urbanizacion-salguero,barrio,santa-marta/urbanizacion-salguero,Urbanizacion Salguero,,11666667,6.66,3500000,52
+ingreso-para-arrendar/santa-marta/pozos-colorados,barrio,santa-marta/pozos-colorados,Pozos Colorados,,11395000,6.51,3418500,126
+ingreso-para-arrendar/santa-marta/bavaria,barrio,santa-marta/bavaria,Bavaria,,10948333,6.25,3284500,52
+ingreso-para-arrendar/santa-marta/rodadero-sur,barrio,santa-marta/rodadero-sur,Rodadero Sur,,10666667,6.09,3200000,81
+ingreso-para-arrendar/santa-marta/centro,barrio,santa-marta/centro,Centro,,9343333,5.34,2803000,32
+ingreso-para-arrendar/santa-marta/rodadero,barrio,santa-marta/rodadero,Rodadero,,9188333,5.25,2756500,72
+ingreso-para-arrendar/santa-marta/el-rodadero,barrio,santa-marta/el-rodadero,El Rodadero,,8333333,4.76,2500000,26
+ingreso-para-arrendar/santa-marta/rodadero-tradicional,barrio,santa-marta/rodadero-tradicional,Rodadero Tradicional,,8333333,4.76,2500000,196
+ingreso-para-arrendar/santa-marta/don-jaca,barrio,santa-marta/don-jaca,Don Jaca,,8333333,4.76,2500000,35

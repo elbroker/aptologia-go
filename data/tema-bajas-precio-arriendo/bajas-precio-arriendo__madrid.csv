@@ -1,0 +1,7 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-arriendo/madrid,ciudad,madrid,Madrid,,0.1467,0.0769,0.0222,225,33
+bajas-precio-arriendo/madrid/apartamentos,ciudad,madrid,Madrid,apartamentos,0.1480,0.0769,0.0224,223,33
+bajas-precio-arriendo/madrid/3-habitaciones,ciudad,madrid,Madrid,3-habitaciones,0.1214,0.0769,0.0231,173,21
+bajas-precio-arriendo/madrid/estrato-3,ciudad,madrid,Madrid,estrato-3,0.1739,0.0801,0.0109,92,16
+bajas-precio-arriendo/madrid/estrato-4,ciudad,madrid,Madrid,estrato-4,0.1176,0.0839,0.0168,119,14
+bajas-precio-arriendo/madrid/la-prosperidad,barrio,madrid/la-prosperidad,La Prosperidad,,0.1148,0.0821,0.0082,122,14

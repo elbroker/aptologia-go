@@ -1,0 +1,8 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+dueno-directo/cali,ciudad,cali,Cali,,-0.0137,0.0751,1600000,2200000,3371,253,3118
+dueno-directo/cali/apartamentos,ciudad,cali,Cali,apartamentos,-0.0137,0.0830,1795000,1850000,2048,170,1878
+dueno-directo/cali/apartaestudios,ciudad,cali,Cali,apartaestudios,-0.0800,0.0934,1190000,1500000,696,65,631
+dueno-directo/cali/2-habitaciones,ciudad,cali,Cali,2-habitaciones,0.0000,0.0828,1600000,1500000,809,67,742
+dueno-directo/cali/3-habitaciones,ciudad,cali,Cali,3-habitaciones,-0.0071,0.0690,2150000,2700000,869,60,809
+dueno-directo/cali/estrato-4,ciudad,cali,Cali,estrato-4,0.0000,0.0825,1600000,1600000,970,80,890
+dueno-directo/cali/estrato-5,ciudad,cali,Cali,estrato-5,-0.0833,0.1125,1800000,3200000,800,90,710

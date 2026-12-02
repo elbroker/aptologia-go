@@ -1,0 +1,259 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-parqueadero/armenia,ciudad,armenia,Armenia,,-0.0278,0.8987,2500000,1550000,632,568,64
+prima-parqueadero/barranquilla,ciudad,barranquilla,Barranquilla,,0.1053,0.9121,3300000,1600000,7228,6593,635
+prima-parqueadero/barranquilla/1-habitacion,ciudad,barranquilla,Barranquilla,1-habitacion,-0.0385,0.9014,2450000,1500000,497,448,49
+prima-parqueadero/barranquilla/2-habitaciones,ciudad,barranquilla,Barranquilla,2-habitaciones,0.0969,0.8672,2604715,1500000,1920,1665,255
+prima-parqueadero/barranquilla/3-habitaciones,ciudad,barranquilla,Barranquilla,3-habitaciones,0.3514,0.9487,3500000,1700000,2826,2681,145
+prima-parqueadero/barranquilla/alameda-del-rio,barrio,barranquilla/alameda-del-rio,"Alameda del Rio, Barranquilla",,0.0969,0.4981,1500000,1300000,263,131,132
+prima-parqueadero/barranquilla/apartaestudios,ciudad,barranquilla,Barranquilla,apartaestudios,0.1964,0.8841,2200000,1300000,630,557,73
+prima-parqueadero/barranquilla/apartamentos,ciudad,barranquilla,Barranquilla,apartamentos,0.1250,0.9159,3090000,1500000,5419,4963,456
+prima-parqueadero/barranquilla/boston,barrio,barranquilla/boston,"Boston, Barranquilla",,-0.2680,0.7449,2500000,1900000,98,73,25
+prima-parqueadero/barranquilla/casas,ciudad,barranquilla,Barranquilla,casas,-0.1818,0.9101,8200000,8000000,1179,1073,106
+prima-parqueadero/barranquilla/el-porvenir,barrio,barranquilla/el-porvenir,"El Porvenir, Barranquilla",,0.2353,0.7824,2950000,1600000,170,133,37
+prima-parqueadero/barranquilla/el-prado,barrio,barranquilla/el-prado,"El Prado, Barranquilla",,-0.2000,0.8941,7750000,8000000,255,228,27
+prima-parqueadero/barranquilla/estrato-3,ciudad,barranquilla,Barranquilla,estrato-3,0.0566,0.6384,1800000,1392500,708,452,256
+prima-parqueadero/barranquilla/estrato-4,ciudad,barranquilla,Barranquilla,estrato-4,0.1111,0.9118,2850000,1800000,2165,1974,191
+prima-parqueadero/barranquilla/estrato-5,ciudad,barranquilla,Barranquilla,estrato-5,-0.0173,0.9590,3300000,2400000,2414,2315,99
+prima-parqueadero/barranquilla/estrato-6,ciudad,barranquilla,Barranquilla,estrato-6,-0.1912,0.9750,4700000,6561600,1843,1797,46
+prima-parqueadero/barranquilla/la-concepcion,barrio,barranquilla/la-concepcion,"La Concepcion, Barranquilla",,0.6657,0.6389,6000000,1700000,72,46,26
+prima-parqueadero/barranquilla/miramar,barrio,barranquilla/miramar,"Miramar, Barranquilla",,0.2286,0.9024,2300000,1800000,246,222,24
+prima-parqueadero/barranquilla/paraiso,barrio,barranquilla/paraiso,"Paraiso, Barranquilla",,0.1429,0.8614,2600000,1900000,166,143,23
+prima-parqueadero/bello,ciudad,bello,Bello,,0.2162,0.6607,2300000,1800000,1733,1145,588
+prima-parqueadero/bello/2-habitaciones,ciudad,bello,Bello,2-habitaciones,0.1077,0.5556,2075000,1700000,414,230,184
+prima-parqueadero/bello/3-habitaciones,ciudad,bello,Bello,3-habitaciones,0.2681,0.7426,2350000,1812000,1142,848,294
+prima-parqueadero/bello/apartamentos,ciudad,bello,Bello,apartamentos,0.2162,0.6845,2300000,1800000,1607,1100,507
+prima-parqueadero/bello/bucaros,barrio,bello/bucaros,"Bucaros, Bello",,0.2162,0.6429,1900000,1800000,70,45,25
+prima-parqueadero/bello/cabanas,barrio,bello/cabanas,"Cabañas, Bello",,0.3250,0.4085,2600000,1875000,71,29,42
+prima-parqueadero/bello/estrato-3,ciudad,bello,Bello,estrato-3,0.1290,0.5331,2000000,1800000,891,475,416
+prima-parqueadero/bello/estrato-4,ciudad,bello,Bello,estrato-4,0.2152,0.8703,2500000,1975000,725,631,94
+prima-parqueadero/bello/la-gabriela,barrio,bello/la-gabriela,"La Gabriela, Bello",,0.0667,0.6508,2000000,1840000,63,41,22
+prima-parqueadero/bello/navarra,barrio,bello/navarra,"Navarra, Bello",,0.4857,0.6173,2250000,1700000,81,50,31
+prima-parqueadero/bello/niquia,barrio,bello/niquia,"Niquia, Bello",,0.2681,0.7600,2300000,1800000,200,152,48
+prima-parqueadero/bello/santa-ana,barrio,bello/santa-ana,"Santa Ana, Bello",,0.2703,0.7614,2400000,1800000,197,150,47
+prima-parqueadero/bogota,ciudad,bogota,Bogotá,,0.2118,0.7830,5508000,1700000,20760,16255,4505
+prima-parqueadero/bogota/1-habitacion,ciudad,bogota,Bogotá,1-habitacion,0.2118,0.6527,3200000,1800000,4097,2674,1423
+prima-parqueadero/bogota/2-habitaciones,ciudad,bogota,Bogotá,2-habitaciones,0.1852,0.7290,4500000,1500000,4963,3618,1345
+prima-parqueadero/bogota/3-habitaciones,ciudad,bogota,Bogotá,3-habitaciones,0.6100,0.9361,8600000,1500000,5305,4966,339
+prima-parqueadero/bogota/apartaestudios,ciudad,bogota,Bogotá,apartaestudios,0.2400,0.5504,2700000,1780000,2529,1392,1137
+prima-parqueadero/bogota/apartamentos,ciudad,bogota,Bogotá,apartamentos,0.2118,0.7969,5400000,1650000,15547,12389,3158
+prima-parqueadero/bogota/barrios-unidos,barrio,bogota/barrios-unidos,"Barrios Unidos, Bogotá",,0.3333,0.5495,4500000,1550000,111,61,50
+prima-parqueadero/bogota/casas,ciudad,bogota,Bogotá,casas,-0.0526,0.9218,11000000,10000000,2684,2474,210
+prima-parqueadero/bogota/cedritos,barrio,bogota/cedritos,"Cedritos, Bogotá",,0.1659,0.9141,2800000,2000000,617,564,53
+prima-parqueadero/bogota/centro-internacional,barrio,bogota/centro-internacional,"Centro Internacional, Bogotá",,0.1111,0.5638,2900000,2125000,188,106,82
+prima-parqueadero/bogota/chapinero,barrio,bogota/chapinero,"Chapinero, Bogotá",,0.2118,0.7876,4300000,1930500,499,393,106
+prima-parqueadero/bogota/chapinero-alto,barrio,bogota/chapinero-alto,"Chapinero Alto, Bogotá",,0.3889,0.7789,3500000,2000000,303,236,67
+prima-parqueadero/bogota/chapinero-central,barrio,bogota/chapinero-central,"Chapinero Central, Bogotá",,0.2222,0.3432,2200000,1700000,169,58,111
+prima-parqueadero/bogota/chico,barrio,bogota/chico,"Chico, Bogotá",,0.2759,0.9440,7500000,3000000,554,523,31
+prima-parqueadero/bogota/chico-norte,barrio,bogota/chico-norte,"Chico Norte, Bogotá",,0.1515,0.9330,5800000,2630000,1074,1002,72
+prima-parqueadero/bogota/ciudad-salitre,barrio,bogota/ciudad-salitre,"Ciudad Salitre, Bogotá",,0.1224,0.8140,3840000,2465000,129,105,24
+prima-parqueadero/bogota/colina-campestre,barrio,bogota/colina-campestre,"Colina Campestre, Bogotá",,0.1989,0.8057,3600000,1800000,211,170,41
+prima-parqueadero/bogota/el-nogal,barrio,bogota/el-nogal,"El Nogal, Bogotá",,0.8354,0.9008,10000000,4133000,252,227,25
+prima-parqueadero/bogota/el-redil,barrio,bogota/el-redil,"El Redil, Bogotá",,0.5909,0.2662,1700000,1100000,154,41,113
+prima-parqueadero/bogota/estrato-2,ciudad,bogota,Bogotá,estrato-2,0.0556,0.3412,1550000,1130000,425,145,280
+prima-parqueadero/bogota/estrato-3,ciudad,bogota,Bogotá,estrato-3,0.1034,0.4091,2100000,1500000,3437,1406,2031
+prima-parqueadero/bogota/estrato-4,ciudad,bogota,Bogotá,estrato-4,0.1940,0.7059,3100000,1900000,5033,3553,1480
+prima-parqueadero/bogota/estrato-5,ciudad,bogota,Bogotá,estrato-5,0.3731,0.9219,5000000,2440000,3203,2953,250
+prima-parqueadero/bogota/estrato-6,ciudad,bogota,Bogotá,estrato-6,0.2672,0.9725,9610000,3100000,8156,7932,224
+prima-parqueadero/bogota/fontibon,barrio,bogota/fontibon,"Fontibon, Bogotá",,0.1852,0.5108,2800000,1400000,186,95,91
+prima-parqueadero/bogota/galerias,barrio,bogota/galerias,"Galerias, Bogotá",,-0.0125,0.5510,2370000,1786500,49,27,22
+prima-parqueadero/bogota/la-candelaria,barrio,bogota/la-candelaria,"La Candelaria, Bogotá",,0.2459,0.4151,2305000,1850000,53,22,31
+prima-parqueadero/bogota/la-castellana,barrio,bogota/la-castellana,"La Castellana, Bogotá",,0.2300,0.7143,6000000,1942500,133,95,38
+prima-parqueadero/bogota/la-macarena,barrio,bogota/la-macarena,"La Macarena, Bogotá",,0.1136,0.5600,3150000,2300000,75,42,33
+prima-parqueadero/bogota/lagos-de-torca,barrio,bogota/lagos-de-torca,"Lagos de Torca, Bogotá",,0.1667,0.5417,2400000,1500000,192,104,88
+prima-parqueadero/bogota/las-nieves,barrio,bogota/las-nieves,"Las Nieves, Bogotá",,0.0873,0.4255,2000000,1750000,141,60,81
+prima-parqueadero/bogota/modelia,barrio,bogota/modelia,"Modelia, Bogotá",,-0.0667,0.5510,3035000,1825000,98,54,44
+prima-parqueadero/bogota/montevideo,barrio,bogota/montevideo,"Montevideo, Bogotá",,0.5556,0.5094,3400000,1800000,53,27,26
+prima-parqueadero/bogota/pasadena,barrio,bogota/pasadena,"Pasadena, Bogotá",,0.4286,0.8467,3820000,2224000,150,127,23
+prima-parqueadero/bogota/polo-club,barrio,bogota/polo-club,"Polo Club, Bogotá",,0.2400,0.6471,6149500,2150000,68,44,24
+prima-parqueadero/bogota/san-jose-de-bavaria,barrio,bogota/san-jose-de-bavaria,"San Jose de Bavaria, Bogotá",,0.2222,0.8701,11000000,1800000,231,201,30
+prima-parqueadero/bogota/santa-barbara,barrio,bogota/santa-barbara,"Santa Barbara, Bogotá",,0.2000,0.9589,4900000,2600000,584,560,24
+prima-parqueadero/bogota/teusaquillo,barrio,bogota/teusaquillo,"Teusaquillo, Bogotá",,0.1667,0.5597,5200000,1900000,134,75,59
+prima-parqueadero/bogota/usaquen,barrio,bogota/usaquen,"Usaquen, Bogotá",,0.7500,0.7500,8500000,2200000,168,126,42
+prima-parqueadero/bucaramanga,ciudad,bucaramanga,Bucaramanga,,-0.0196,0.7910,2800000,1600000,622,492,130
+prima-parqueadero/cali,ciudad,cali,Cali,,0.0323,0.7793,4000000,1450000,2746,2140,606
+prima-parqueadero/cali/2-habitaciones,ciudad,cali,Cali,2-habitaciones,0.0667,0.6557,1700000,1400000,575,377,198
+prima-parqueadero/cali/3-habitaciones,ciudad,cali,Cali,3-habitaciones,0.0323,0.8377,4600000,1500000,770,645,125
+prima-parqueadero/cali/apartaestudios,ciudad,cali,Cali,apartaestudios,0.1000,0.6714,2000000,1145000,493,331,162
+prima-parqueadero/cali/apartamentos,ciudad,cali,Cali,apartamentos,0.0323,0.7687,3500000,1450000,1673,1286,387
+prima-parqueadero/cali/casas,ciudad,cali,Cali,casas,-0.1667,0.9017,10000000,6000000,580,523,57
+prima-parqueadero/cali/ciudad-melendez,barrio,cali/ciudad-melendez,"Ciudad Melendez, Cali",,0.0323,0.6538,1600000,1550000,52,34,18
+prima-parqueadero/cali/estrato-4,ciudad,cali,Cali,estrato-4,0.0667,0.7006,1700000,1500000,708,496,212
+prima-parqueadero/cali/estrato-5,ciudad,cali,Cali,estrato-5,0.1000,0.8496,3800000,1925000,705,599,106
+prima-parqueadero/cali/estrato-6,ciudad,cali,Cali,estrato-6,-0.0385,0.9454,7800000,2600000,897,848,49
+prima-parqueadero/cali/valle-del-lili,barrio,cali/valle-del-lili,"Valle del Lili, Cali",,0.3333,0.8261,1800000,1600000,138,114,24
+prima-parqueadero/cartagena,ciudad,cartagena,Cartagena,,0.2162,0.9131,4000000,2500000,3442,3143,299
+prima-parqueadero/cartagena/1-habitacion,ciudad,cartagena,Cartagena,1-habitacion,0.2789,0.8979,3000000,2607000,470,422,48
+prima-parqueadero/cartagena/2-habitaciones,ciudad,cartagena,Cartagena,2-habitaciones,0.0808,0.9226,3500000,2250000,1512,1395,117
+prima-parqueadero/cartagena/3-habitaciones,ciudad,cartagena,Cartagena,3-habitaciones,0.1306,0.9210,5220000,2345000,987,909,78
+prima-parqueadero/cartagena/apartamentos,ciudad,cartagena,Cartagena,apartamentos,0.2047,0.9185,3900000,2375000,3069,2819,250
+prima-parqueadero/cartagena/bocagrande,barrio,cartagena/bocagrande,"Bocagrande, Cartagena",,0.4286,0.9118,5275000,4205000,272,248,24
+prima-parqueadero/cartagena/casas,ciudad,cartagena,Cartagena,casas,1.1333,0.8734,8000000,6000000,316,276,40
+prima-parqueadero/cartagena/crespo,barrio,cartagena/crespo,"Crespo, Cartagena",,0.3871,0.8848,4500000,2900000,191,169,22
+prima-parqueadero/cartagena/estrato-3,ciudad,cartagena,Cartagena,estrato-3,0.0345,0.6329,2120000,1800000,286,181,105
+prima-parqueadero/cartagena/estrato-4,ciudad,cartagena,Cartagena,estrato-4,0.1284,0.8992,2850000,2300000,655,589,66
+prima-parqueadero/cartagena/estrato-5,ciudad,cartagena,Cartagena,estrato-5,0.1842,0.9430,4000000,3800000,1369,1291,78
+prima-parqueadero/cartagena/estrato-6,ciudad,cartagena,Cartagena,estrato-6,0.5039,0.9577,5458500,4584000,1088,1042,46
+prima-parqueadero/cartagena/manga,barrio,cartagena/manga,"Manga, Cartagena",,0.3953,0.9500,5705000,5925000,360,342,18
+prima-parqueadero/chia,ciudad,chia,Chía,,0.5078,0.9042,5900000,1450000,1295,1171,124
+prima-parqueadero/chia/2-habitaciones,ciudad,chia,Chía,2-habitaciones,0.5078,0.7000,1900000,1450000,210,147,63
+prima-parqueadero/chia/apartamentos,ciudad,chia,Chía,apartamentos,0.5078,0.7811,2250000,1450000,466,364,102
+prima-parqueadero/chia/estrato-3,ciudad,chia,Chía,estrato-3,0.1386,0.6742,2000000,1450000,310,209,101
+prima-parqueadero/colombia,pais,colombia,Colombia,,0.1667,0.8649,4500000,2000000,129037,111607,17430
+prima-parqueadero/colombia/1-habitacion,pais,colombia,Colombia,1-habitacion,0.1515,0.7564,3500000,1900000,10427,7887,2540
+prima-parqueadero/colombia/2-habitaciones,pais,colombia,Colombia,2-habitaciones,0.1667,0.8475,3700000,1800000,34822,29513,5309
+prima-parqueadero/colombia/3-habitaciones,pais,colombia,Colombia,3-habitaciones,0.1633,0.9184,4400000,2350000,49466,45428,4038
+prima-parqueadero/colombia/apartaestudios,pais,colombia,Colombia,apartaestudios,0.2000,0.6194,2700000,1700000,8487,5257,3230
+prima-parqueadero/colombia/apartamentos,pais,colombia,Colombia,apartamentos,0.1667,0.8761,4100000,2000000,99610,87270,12340
+prima-parqueadero/colombia/casas,pais,colombia,Colombia,casas,0.2195,0.9112,9300000,4700000,20940,19080,1860
+prima-parqueadero/colombia/estrato-3,pais,colombia,Colombia,estrato-3,0.0909,0.5394,2250000,1667500,14255,7689,6566
+prima-parqueadero/colombia/estrato-4,pais,colombia,Colombia,estrato-4,0.1310,0.8385,3120650,2200000,32160,26967,5193
+prima-parqueadero/colombia/estrato-5,pais,colombia,Colombia,estrato-5,0.1053,0.9294,4500000,3200000,37450,34805,2645
+prima-parqueadero/colombia/estrato-6,pais,colombia,Colombia,estrato-6,0.1149,0.9686,6700000,4800000,40951,39664,1287
+prima-parqueadero/cucuta,ciudad,cucuta,Cúcuta,,0.3636,0.7339,1750000,950000,620,455,165
+prima-parqueadero/cucuta/3-habitaciones,ciudad,cucuta,Cúcuta,3-habitaciones,0.3636,0.7743,1550000,1000000,257,199,58
+prima-parqueadero/cucuta/apartamentos,ciudad,cucuta,Cúcuta,apartamentos,0.3636,0.7220,1542500,945000,410,296,114
+prima-parqueadero/envigado,ciudad,envigado,Envigado,,0.1111,0.9411,4650000,3250000,15348,14444,904
+prima-parqueadero/envigado/2-habitaciones,ciudad,envigado,Envigado,2-habitaciones,-0.0444,0.9615,4250000,3800000,4259,4095,164
+prima-parqueadero/envigado/3-habitaciones,ciudad,envigado,Envigado,3-habitaciones,0.1392,0.9494,4500000,3450000,7110,6750,360
+prima-parqueadero/envigado/alcala,barrio,envigado/alcala,"Alcala, Envigado",,0.1071,0.6049,3500000,2925000,81,49,32
+prima-parqueadero/envigado/apartamentos,ciudad,envigado,Envigado,apartamentos,0.1111,0.9503,4500000,3600000,12128,11525,603
+prima-parqueadero/envigado/casas,ciudad,envigado,Envigado,casas,0.2706,0.9553,12000000,4700000,2886,2757,129
+prima-parqueadero/envigado/cumbres,barrio,envigado/cumbres,"Cumbres, Envigado",,0.0112,0.9805,4500000,4650000,922,904,18
+prima-parqueadero/envigado/el-dorado,barrio,envigado/el-dorado,"El Dorado, Envigado",,0.1481,0.3966,3200000,1700000,179,71,108
+prima-parqueadero/envigado/el-esmeraldal,barrio,envigado/el-esmeraldal,"El Esmeraldal, Envigado",,-0.0667,0.9067,4475000,4500000,375,340,35
+prima-parqueadero/envigado/el-portal,barrio,envigado/el-portal,"El Portal, Envigado",,0.1392,0.8980,4300000,3850000,196,176,20
+prima-parqueadero/envigado/estrato-3,ciudad,envigado,Envigado,estrato-3,0.2069,0.6286,3700000,2300000,964,606,358
+prima-parqueadero/envigado/estrato-4,ciudad,envigado,Envigado,estrato-4,0.0526,0.9355,3950000,3300000,3489,3264,225
+prima-parqueadero/envigado/estrato-5,ciudad,envigado,Envigado,estrato-5,0.0000,0.9761,4800000,4500000,8644,8437,207
+prima-parqueadero/envigado/la-magnolia,barrio,envigado/la-magnolia,"La Magnolia, Envigado",,0.4655,0.5217,4500000,3300000,69,36,33
+prima-parqueadero/envigado/la-mina,barrio,envigado/la-mina,"La Mina, Envigado",,0.1429,0.8588,5990000,2100000,177,152,25
+prima-parqueadero/envigado/loma-de-las-brujas,barrio,envigado/loma-de-las-brujas,"Loma de las Brujas, Envigado",,0.0353,0.9760,5500000,4400000,792,773,19
+prima-parqueadero/envigado/loma-del-barro,barrio,envigado/loma-del-barro,"Loma del Barro, Envigado",,0.1111,0.8403,3175000,2700000,119,100,19
+prima-parqueadero/envigado/loma-del-escobero,barrio,envigado/loma-del-escobero,"Loma del Escobero, Envigado",,0.1111,0.9754,5000000,4800000,854,833,21
+prima-parqueadero/envigado/mesa,barrio,envigado/mesa,"Mesa, Envigado",,0.5254,0.8806,4600000,3000000,268,236,32
+prima-parqueadero/envigado/zuniga,barrio,envigado/zuniga,"Zuñiga, Envigado",,0.0000,0.9504,5000000,4800000,464,441,23
+prima-parqueadero/itagui,ciudad,itagui,Itagüí,,0.1633,0.7346,2900000,2300000,1345,988,357
+prima-parqueadero/itagui/2-habitaciones,ciudad,itagui,Itagüí,2-habitaciones,0.0980,0.7188,2800000,2100000,377,271,106
+prima-parqueadero/itagui/3-habitaciones,ciudad,itagui,Itagüí,3-habitaciones,0.1633,0.8191,2900000,2450000,807,661,146
+prima-parqueadero/itagui/apartamentos,ciudad,itagui,Itagüí,apartamentos,0.1633,0.7670,2900000,2300000,1236,948,288
+prima-parqueadero/itagui/estrato-3,ciudad,itagui,Itagüí,estrato-3,0.1042,0.5272,2650000,2200000,497,262,235
+prima-parqueadero/itagui/estrato-4,ciudad,itagui,Itagüí,estrato-4,0.1071,0.8991,3000000,2800000,704,633,71
+prima-parqueadero/itagui/fatima,barrio,itagui/fatima,"Fatima, Itagüí",,0.0980,0.6761,2800000,2800000,71,48,23
+prima-parqueadero/itagui/suramerica,barrio,itagui/suramerica,"Suramerica, Itagüí",,0.0370,0.9147,2850000,2750000,258,236,22
+prima-parqueadero/itagui/viviendas-del-sur,barrio,itagui/viviendas-del-sur,"Viviendas del Sur, Itagüí",,0.1633,0.6563,2650000,2400000,64,42,22
+prima-parqueadero/la-estrella,ciudad,la-estrella,La Estrella,,0.0566,0.9244,2600000,1800000,820,758,62
+prima-parqueadero/la-estrella/apartamentos,ciudad,la-estrella,La Estrella,apartamentos,0.0566,0.9271,2600000,1700000,768,712,56
+prima-parqueadero/manizales,ciudad,manizales,Manizales,,0.0000,0.7363,3000000,1440000,565,416,149
+prima-parqueadero/medellin,ciudad,medellin,Medellín,,0.1631,0.8538,5350000,2600000,44302,37824,6478
+prima-parqueadero/medellin/1-habitacion,ciudad,medellin,Medellín,1-habitacion,0.1000,0.8011,4200000,2400000,3378,2706,672
+prima-parqueadero/medellin/2-habitaciones,ciudad,medellin,Medellín,2-habitaciones,0.1818,0.8400,4700000,2265000,11537,9691,1846
+prima-parqueadero/medellin/3-habitaciones,ciudad,medellin,Medellín,3-habitaciones,0.1667,0.9196,5500000,3000000,19232,17686,1546
+prima-parqueadero/medellin/altos-del-poblado,barrio,medellin/altos-del-poblado,"Altos del Poblado, Medellín",,0.2530,0.9785,6400000,5500000,839,821,18
+prima-parqueadero/medellin/apartaestudios,ciudad,medellin,Medellín,apartaestudios,0.1429,0.5460,3800000,1800000,2837,1549,1288
+prima-parqueadero/medellin/apartamentos,ciudad,medellin,Medellín,apartamentos,0.1600,0.8821,5200000,2600000,36515,32209,4306
+prima-parqueadero/medellin/barrio-cristobal,barrio,medellin/barrio-cristobal,"Barrio Cristobal, Medellín",,0.0000,0.4725,1900000,1900000,182,86,96
+prima-parqueadero/medellin/belen,barrio,medellin/belen,"Belén, Medellín",,0.3036,0.6966,4000000,2725000,534,372,162
+prima-parqueadero/medellin/belen-la-palma,barrio,medellin/belen-la-palma,"Belen la Palma, Medellín",,0.0000,0.6929,3600000,2800000,127,88,39
+prima-parqueadero/medellin/belen-rosales,barrio,medellin/belen-rosales,"Belen Rosales, Medellín",,0.2188,0.6591,4675000,2575000,88,58,30
+prima-parqueadero/medellin/belen-san-bernardo,barrio,medellin/belen-san-bernardo,"Belén San Bernardo, Medellín",,0.0015,0.2338,3150000,2300000,154,36,118
+prima-parqueadero/medellin/bolivariana,barrio,medellin/bolivariana,"Bolivariana, Medellín",,0.0714,0.7213,4050000,2700000,122,88,34
+prima-parqueadero/medellin/boston,barrio,medellin/boston,"Boston, Medellín",,0.2766,0.1991,3250000,1850000,221,44,177
+prima-parqueadero/medellin/buenos-aires,barrio,medellin/buenos-aires,"Buenos Aires, Medellín",,-0.0526,0.1545,1750000,1800000,123,19,104
+prima-parqueadero/medellin/calasanz,barrio,medellin/calasanz,"Calasanz, Medellín",,0.1818,0.7159,3200000,2400000,866,620,246
+prima-parqueadero/medellin/casas,ciudad,medellin,Medellín,casas,0.2449,0.8214,10000000,4500000,4950,4066,884
+prima-parqueadero/medellin/castropol,barrio,medellin/castropol,"Castropol, Medellín",,0.1238,0.9725,5500000,5300000,1602,1558,44
+prima-parqueadero/medellin/ciudad-del-rio,barrio,medellin/ciudad-del-rio,"Ciudad del Rio, Medellín",,-0.1000,0.9286,4500000,4500000,980,910,70
+prima-parqueadero/medellin/conquistadores,barrio,medellin/conquistadores,"Conquistadores, Medellín",,0.1173,0.8446,4300000,3200000,386,326,60
+prima-parqueadero/medellin/el-diamante-no-2,barrio,medellin/el-diamante-no-2,"El Diamante No. 2, Medellín",,0.0667,0.9469,5700000,5000000,358,339,19
+prima-parqueadero/medellin/el-nogal-los-almendros,barrio,medellin/el-nogal-los-almendros,"El Nogal-los Almendros, Medellín",,0.0179,0.7229,4550000,2900000,83,60,23
+prima-parqueadero/medellin/el-poblado,barrio,medellin/el-poblado,"El Poblado, Medellín",,0.1304,0.9452,5900000,5000000,7279,6880,399
+prima-parqueadero/medellin/el-tesoro,barrio,medellin/el-tesoro,"El Tesoro, Medellín",,0.0976,0.9730,8500000,5750000,1813,1764,49
+prima-parqueadero/medellin/estadio,barrio,medellin/estadio,"Estadio, Medellín",,0.2778,0.4901,4500000,2450000,304,149,155
+prima-parqueadero/medellin/estrato-3,ciudad,medellin,Medellín,estrato-3,0.0652,0.3270,2600000,1900000,2664,871,1793
+prima-parqueadero/medellin/estrato-4,ciudad,medellin,Medellín,estrato-4,0.1875,0.6882,3500000,2500000,6315,4346,1969
+prima-parqueadero/medellin/estrato-5,ciudad,medellin,Medellín,estrato-5,0.1169,0.8727,4500000,3340000,12343,10772,1571
+prima-parqueadero/medellin/estrato-6,ciudad,medellin,Medellín,estrato-6,0.1149,0.9677,6500000,5500000,21979,21268,711
+prima-parqueadero/medellin/florida-nueva,barrio,medellin/florida-nueva,"Florida Nueva, Medellín",,0.1304,0.5780,4200000,3050000,173,100,73
+prima-parqueadero/medellin/guayabal,barrio,medellin/guayabal,"Guayabal, Medellín",,0.3462,0.6017,3600000,2600000,118,71,47
+prima-parqueadero/medellin/la-aguacatala,barrio,medellin/la-aguacatala,"La Aguacatala, Medellín",,0.2698,0.8293,5200000,3150000,334,277,57
+prima-parqueadero/medellin/la-america,barrio,medellin/la-america,"La América, Medellín",,0.1500,0.6219,2800000,2500000,201,125,76
+prima-parqueadero/medellin/la-castellana,barrio,medellin/la-castellana,"La Castellana, Medellín",,0.1631,0.7886,4200000,2875000,492,388,104
+prima-parqueadero/medellin/la-floresta,barrio,medellin/la-floresta,"La Floresta, Medellín",,0.0417,0.5297,3900000,2550000,185,98,87
+prima-parqueadero/medellin/la-florida,barrio,medellin/la-florida,"La Florida, Medellín",,0.0769,0.9670,7100000,5500000,698,675,23
+prima-parqueadero/medellin/la-palma,barrio,medellin/la-palma,"La Palma, Medellín",,0.1250,0.5412,3500000,2200000,170,92,78
+prima-parqueadero/medellin/las-acacias,barrio,medellin/las-acacias,"Las Acacias, Medellín",,0.0400,0.8566,4500000,3450000,265,227,38
+prima-parqueadero/medellin/las-lomas,barrio,medellin/las-lomas,"Las Lomas, Medellín",,-0.0580,0.9499,6500000,7200000,399,379,20
+prima-parqueadero/medellin/las-palmas,barrio,medellin/las-palmas,"Las Palmas, Medellín",,0.0357,0.9606,4600000,4200000,736,707,29
+prima-parqueadero/medellin/laureles,barrio,medellin/laureles,"Laureles, Medellín",,0.2281,0.8642,4700000,3200000,2275,1966,309
+prima-parqueadero/medellin/loma-de-los-bernal,barrio,medellin/loma-de-los-bernal,"Loma de los Bernal, Medellín",,0.2661,0.9308,3450000,2500000,621,578,43
+prima-parqueadero/medellin/loma-del-indio,barrio,medellin/loma-del-indio,"Loma del Indio, Medellín",,0.1034,0.9220,3700000,3050000,359,331,28
+prima-parqueadero/medellin/lorena,barrio,medellin/lorena,"Lorena, Medellín",,0.1964,0.7729,4700000,2450000,273,211,62
+prima-parqueadero/medellin/los-balsos,barrio,medellin/los-balsos,"Los Balsos, Medellín",,0.1111,0.9838,6575000,6750000,2102,2068,34
+prima-parqueadero/medellin/los-colores,barrio,medellin/los-colores,"Los Colores, Medellín",,0.2093,0.8432,3800000,3200000,389,328,61
+prima-parqueadero/medellin/los-conquistadores,barrio,medellin/los-conquistadores,"Los Conquistadores, Medellín",,0.2000,0.8782,4200000,3350000,197,173,24
+prima-parqueadero/medellin/los-naranjos,barrio,medellin/los-naranjos,"Los Naranjos, Medellín",,-0.0372,0.9509,6450000,8000000,387,368,19
+prima-parqueadero/medellin/manila,barrio,medellin/manila,"Manila, Medellín",,0.4400,0.6667,4650000,11500000,141,94,47
+prima-parqueadero/medellin/pajarito,barrio,medellin/pajarito,"Pajarito, Medellín",,-0.0526,0.4727,1800000,1850000,55,26,29
+prima-parqueadero/medellin/patio-bonito,barrio,medellin/patio-bonito,"Patio Bonito, Medellín",,0.1333,0.9595,4525000,4850000,592,568,24
+prima-parqueadero/medellin/poblado,barrio,medellin/poblado,"Poblado, Medellín",,0.3043,0.9259,6000000,5400000,904,837,67
+prima-parqueadero/medellin/robledo,barrio,medellin/robledo,"Robledo, Medellín",,0.0714,0.3687,2000000,1700000,339,125,214
+prima-parqueadero/medellin/rodeo-alto,barrio,medellin/rodeo-alto,"Rodeo Alto, Medellín",,0.0638,0.7835,2500000,2400000,194,152,42
+prima-parqueadero/medellin/rosales,barrio,medellin/rosales,"Rosales, Medellín",,0.1661,0.5650,4100000,2800000,177,100,77
+prima-parqueadero/medellin/san-bernardo,barrio,medellin/san-bernardo,"San Bernardo, Medellín",,0.0192,0.5102,3400000,2600000,49,25,24
+prima-parqueadero/medellin/san-diego,barrio,medellin/san-diego,"San Diego, Medellín",,0.4468,0.8594,3800000,3200000,249,214,35
+prima-parqueadero/medellin/san-german,barrio,medellin/san-german,"San German, Medellín",,0.1111,0.9098,3300000,2950000,266,242,24
+prima-parqueadero/medellin/san-joaquin,barrio,medellin/san-joaquin,"San Joaquín, Medellín",,0.3519,0.6327,3400000,2700000,226,143,83
+prima-parqueadero/medellin/san-lucas,barrio,medellin/san-lucas,"San Lucas, Medellín",,-0.0044,0.9739,8000000,6000000,1151,1121,30
+prima-parqueadero/medellin/santa-fe,barrio,medellin/santa-fe,"Santa Fé, Medellín",,0.4634,0.8344,3725000,3400000,163,136,27
+prima-parqueadero/medellin/santa-maria-de-los-angeles,barrio,medellin/santa-maria-de-los-angeles,"Santa María de los Ángeles, Medellín",,0.0764,0.9787,5500000,4050000,1127,1103,24
+prima-parqueadero/medellin/santa-monica,barrio,medellin/santa-monica,"Santa Mónica, Medellín",,0.1000,0.3580,4500000,2150000,176,63,113
+prima-parqueadero/medellin/santa-teresita,barrio,medellin/santa-teresita,"Santa Teresita, Medellín",,-0.3271,0.7475,3600000,3700000,99,74,25
+prima-parqueadero/medellin/simon-bolivar,barrio,medellin/simon-bolivar,"Simon Bolivar, Medellín",,0.2258,0.5687,4200000,3000000,320,182,138
+prima-parqueadero/medellin/suramericana,barrio,medellin/suramericana,"Suramericana, Medellín",,0.3516,0.6019,4300000,3340000,108,65,43
+prima-parqueadero/medellin/velodromo,barrio,medellin/velodromo,"Velodromo, Medellín",,0.2182,0.4959,4200000,2900000,121,60,61
+prima-parqueadero/medellin/villa-carlota,barrio,medellin/villa-carlota,"Villa Carlota, Medellín",,0.0870,0.9080,4600000,4250000,326,296,30
+prima-parqueadero/pereira,ciudad,pereira,Pereira,,0.2113,0.9782,3280000,2100000,4319,4225,94
+prima-parqueadero/pereira/apartamentos,ciudad,pereira,Pereira,apartamentos,0.1111,0.9866,2850000,1675000,2683,2647,36
+prima-parqueadero/rionegro,ciudad,rionegro,Rionegro,,0.1221,0.9241,3000000,1800000,7723,7137,586
+prima-parqueadero/rionegro/1-habitacion,ciudad,rionegro,Rionegro,1-habitacion,-0.0435,0.9088,3000000,2250000,351,319,32
+prima-parqueadero/rionegro/2-habitaciones,ciudad,rionegro,Rionegro,2-habitaciones,0.1221,0.9029,2600000,1700000,3151,2845,306
+prima-parqueadero/rionegro/3-habitaciones,ciudad,rionegro,Rionegro,3-habitaciones,0.0714,0.9251,2800000,1800000,1856,1717,139
+prima-parqueadero/rionegro/apartamentos,ciudad,rionegro,Rionegro,apartamentos,0.1221,0.9104,2700000,1750000,5391,4908,483
+prima-parqueadero/rionegro/barro-blanco,barrio,rionegro/barro-blanco,"Barro Blanco, Rionegro",,0.0000,0.9542,2900000,2925000,524,500,24
+prima-parqueadero/rionegro/casas,ciudad,rionegro,Rionegro,casas,0.4455,0.9600,10550000,6550000,2100,2016,84
+prima-parqueadero/rionegro/cimarronas,barrio,rionegro/cimarronas,"Cimarronas, Rionegro",,0.0000,0.7086,1600000,1600000,151,107,44
+prima-parqueadero/rionegro/el-porvenir,barrio,rionegro/el-porvenir,"El Porvenir, Rionegro",,0.5072,0.9117,2700000,1750000,1008,919,89
+prima-parqueadero/rionegro/estrato-3,ciudad,rionegro,Rionegro,estrato-3,0.0893,0.7440,2300000,1650000,539,401,138
+prima-parqueadero/rionegro/estrato-4,ciudad,rionegro,Rionegro,estrato-4,0.0323,0.8908,2550000,1700000,2472,2202,270
+prima-parqueadero/rionegro/estrato-5,ciudad,rionegro,Rionegro,estrato-5,0.0000,0.9653,3100000,3000000,3830,3697,133
+prima-parqueadero/rionegro/fontibon,barrio,rionegro/fontibon,"Fontibon, Rionegro",,0.1221,0.8590,1700000,1550000,234,201,33
+prima-parqueadero/rionegro/llanogrande,barrio,rionegro/llanogrande,"Llanogrande, Rionegro",,0.5000,0.9487,12000000,7750000,429,407,22
+prima-parqueadero/rionegro/los-colegios,barrio,rionegro/los-colegios,"Los Colegios, Rionegro",,0.0377,0.9363,2700000,2650000,361,338,23
+prima-parqueadero/rionegro/san-antonio,barrio,rionegro/san-antonio,"San Antonio, Rionegro",,0.0612,0.9484,2700000,2400000,368,349,19
+prima-parqueadero/rionegro/san-antonio-de-pereira,barrio,rionegro/san-antonio-de-pereira,"San Antonio de Pereira, Rionegro",,0.0000,0.9089,2700000,2900000,428,389,39
+prima-parqueadero/sabaneta,ciudad,sabaneta,Sabaneta,,0.1591,0.8766,3200000,2400000,6515,5711,804
+prima-parqueadero/sabaneta/1-habitacion,ciudad,sabaneta,Sabaneta,1-habitacion,0.3684,0.6543,2771000,2200000,162,106,56
+prima-parqueadero/sabaneta/2-habitaciones,ciudad,sabaneta,Sabaneta,2-habitaciones,0.2308,0.8485,3000000,2300000,1874,1590,284
+prima-parqueadero/sabaneta/3-habitaciones,ciudad,sabaneta,Sabaneta,3-habitaciones,0.1071,0.9110,3300000,2700000,4078,3715,363
+prima-parqueadero/sabaneta/apartaestudios,ciudad,sabaneta,Sabaneta,apartaestudios,0.2658,0.5172,2500000,1850000,145,75,70
+prima-parqueadero/sabaneta/apartamentos,ciudad,sabaneta,Sabaneta,apartamentos,0.1591,0.8848,3200000,2500000,6190,5477,713
+prima-parqueadero/sabaneta/aves-maria,barrio,sabaneta/aves-maria,"Aves Maria, Sabaneta",,-0.0278,0.9609,3500000,3100000,588,565,23
+prima-parqueadero/sabaneta/calle-larga,barrio,sabaneta/calle-larga,"Calle Larga, Sabaneta",,0.0400,0.6373,2800000,2500000,193,123,70
+prima-parqueadero/sabaneta/canaveralejo,barrio,sabaneta/canaveralejo,"Cañaveralejo, Sabaneta",,0.3333,0.8851,3100000,2100000,174,154,20
+prima-parqueadero/sabaneta/entreamigos,barrio,sabaneta/entreamigos,"Entreamigos, Sabaneta",,0.0714,0.7788,3100000,2400000,113,88,25
+prima-parqueadero/sabaneta/estrato-2,ciudad,sabaneta,Sabaneta,estrato-2,0.0270,0.4699,2100000,2000000,183,86,97
+prima-parqueadero/sabaneta/estrato-3,ciudad,sabaneta,Sabaneta,estrato-3,0.1127,0.6601,2700000,2100000,909,600,309
+prima-parqueadero/sabaneta/estrato-4,ciudad,sabaneta,Sabaneta,estrato-4,0.0583,0.9342,3200000,3000000,5016,4686,330
+prima-parqueadero/sabaneta/la-doctora,barrio,sabaneta/la-doctora,"La Doctora, Sabaneta",,0.1071,0.8981,3200000,2700000,363,326,37
+prima-parqueadero/sabaneta/la-florida,barrio,sabaneta/la-florida,"La Florida, Sabaneta",,0.3182,0.8298,2950000,2175000,141,117,24
+prima-parqueadero/sabaneta/las-lomitas,barrio,sabaneta/las-lomitas,"Las Lomitas, Sabaneta",,-0.0286,0.9415,3300000,3350000,615,579,36
+prima-parqueadero/sabaneta/maria-auxiliadora,barrio,sabaneta/maria-auxiliadora,"Maria Auxiliadora, Sabaneta",,0.4865,0.3382,2100000,1900000,207,70,137
+prima-parqueadero/sabaneta/mayorca,barrio,sabaneta/mayorca,"Mayorca, Sabaneta",,-0.0303,0.8929,3200000,2950000,224,200,24
+prima-parqueadero/sabaneta/pan-de-azucar,barrio,sabaneta/pan-de-azucar,"Pan de Azucar, Sabaneta",,0.2170,0.9187,3100000,2200000,283,260,23
+prima-parqueadero/sabaneta/prados-de-sabaneta,barrio,sabaneta/prados-de-sabaneta,"Prados de Sabaneta, Sabaneta",,0.4286,0.9329,3100000,2700000,283,264,19
+prima-parqueadero/sabaneta/san-jose,barrio,sabaneta/san-jose,"San Jose, Sabaneta",,0.0303,0.9137,3200000,3150000,394,360,34
+prima-parqueadero/santa-marta,ciudad,santa-marta,Santa Marta,,-0.1034,0.8637,3150000,2500000,954,824,130
+prima-parqueadero/santa-marta/1-habitacion,ciudad,santa-marta,Santa Marta,1-habitacion,-0.1034,0.7745,2625000,2500000,235,182,53
+prima-parqueadero/santa-marta/apartamentos,ciudad,santa-marta,Santa Marta,apartamentos,-0.1034,0.8739,3050000,2500000,785,686,99
+prima-parqueadero/santa-marta/estrato-6,ciudad,santa-marta,Santa Marta,estrato-6,-0.0603,0.8723,4000000,3475000,470,410,60
+prima-parqueadero/santa-marta/pozos-colorados,barrio,santa-marta/pozos-colorados,"Pozos Colorados, Santa Marta",,-0.1034,0.8144,3500000,2900000,97,79,18

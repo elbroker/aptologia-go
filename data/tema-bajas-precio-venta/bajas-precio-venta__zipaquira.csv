@@ -1,0 +1,8 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/zipaquira,ciudad,zipaquira,Zipaquirá,,0.0573,0.0364,0.0265,942,54
+bajas-precio-venta/zipaquira/apartamentos,ciudad,zipaquira,Zipaquirá,apartamentos,0.0559,0.0410,0.0286,734,41
+bajas-precio-venta/zipaquira/casas,ciudad,zipaquira,Zipaquirá,casas,0.0609,0.0274,0.0203,197,12
+bajas-precio-venta/zipaquira/3-habitaciones,ciudad,zipaquira,Zipaquirá,3-habitaciones,0.0573,0.0410,0.0213,611,35
+bajas-precio-venta/zipaquira/estrato-3,ciudad,zipaquira,Zipaquirá,estrato-3,0.0567,0.0417,0.0307,423,24
+bajas-precio-venta/zipaquira/estrato-4,ciudad,zipaquira,Zipaquirá,estrato-4,0.0682,0.0354,0.0262,381,26
+bajas-precio-venta/zipaquira/las-villas,barrio,zipaquira/las-villas,Las Villas,,0.0855,0.0345,0.0256,117,10

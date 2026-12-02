@@ -1,0 +1,50 @@
+fecha,ciudad_id,ciudad,portal,avisos,con_telefono,pct
+2026-09-03,barranquilla,Barranquilla,Rentola,1766,0,0
+2026-09-03,barranquilla,Barranquilla,Metrocuadrado,1264,1259,99.6
+2026-09-03,bogota,Bogotá,Rentola,13390,0,0
+2026-09-03,bogota,Bogotá,Metrocuadrado,12703,12238,96.3
+2026-09-03,bogota,Bogotá,Fincaraíz,10326,0,0
+2026-09-03,bogota,Bogotá,MercadoLibre,5075,0,0
+2026-09-03,bogota,Bogotá,Ciencuadras,4818,4778,99.2
+2026-09-03,bogota,Bogotá,Punto Propiedad,3250,0,0
+2026-09-03,bogota,Bogotá,Facebook Marketplace,1962,10,0.5
+2026-09-03,bogota,Bogotá,Instagram,1200,261,21.8
+2026-09-03,bogota,Bogotá,Wasi (plantilla),1081,1081,100
+2026-09-03,bogota,Bogotá,DOMUS (plantilla),704,430,61.1
+2026-09-03,bogota,Bogotá,TikTok,525,229,43.6
+2026-09-03,bogota,Bogotá,Wasi Red Inmobiliaria,314,0,0
+2026-09-03,bogota,Bogotá,Houm,308,0,0
+2026-09-03,bogota,Bogotá,Red de sitios Wasi,297,297,100
+2026-09-03,bogota,Bogotá,DOMUS Red (MLS),295,295,100
+2026-09-03,bogota,Bogotá,AptUno,223,0,0
+2026-09-03,bucaramanga,Bucaramanga,Fincaraíz,1826,0,0
+2026-09-03,bucaramanga,Bucaramanga,Ciencuadras,1202,1110,92.3
+2026-09-03,bucaramanga,Bucaramanga,Rentola,1057,0,0
+2026-09-03,bucaramanga,Bucaramanga,Punto Propiedad,383,0,0
+2026-09-03,bucaramanga,Bucaramanga,Metrocuadrado,365,365,100
+2026-09-03,cali,Cali,Fincaraíz,3289,0,0
+2026-09-03,cali,Cali,Rentola,1982,0,0
+2026-09-03,cali,Cali,Ciencuadras,1880,1786,95
+2026-09-03,cali,Cali,Metrocuadrado,1825,1824,99.9
+2026-09-03,cali,Cali,Punto Propiedad,1592,0,0
+2026-09-03,chia,Chía,Fincaraíz,1360,0,0
+2026-09-03,chia,Chía,Metrocuadrado,691,673,97.4
+2026-09-03,chia,Chía,Rentola,390,0,0
+2026-09-03,chia,Chía,Ciencuadras,375,283,75.5
+2026-09-03,chia,Chía,Punto Propiedad,271,0,0
+2026-09-03,medellin,Medellín,Ciencuadras,36913,36328,98.4
+2026-09-03,medellin,Medellín,Fincaraíz,29348,0,0
+2026-09-03,medellin,Medellín,Metrocuadrado,16096,15723,97.7
+2026-09-03,medellin,Medellín,Rentola,14372,0,0
+2026-09-03,medellin,Medellín,Punto Propiedad,9642,0,0
+2026-09-03,medellin,Medellín,Wasi (plantilla),1617,1617,100
+2026-09-03,medellin,Medellín,Wasi Red Inmobiliaria,911,0,0
+2026-09-03,medellin,Medellín,Coninsa Ramón H.,423,0,0
+2026-09-03,medellin,Medellín,Red de sitios Wasi,355,355,100
+2026-09-03,rionegro,Rionegro,Fincaraíz,5195,0,0
+2026-09-03,rionegro,Rionegro,Rentola,2858,0,0
+2026-09-03,rionegro,Rionegro,Ciencuadras,2834,2419,85.4
+2026-09-03,rionegro,Rionegro,Metrocuadrado,1672,1583,94.7
+2026-09-03,soacha,Soacha,Rentola,231,0,0
+2026-09-03,soacha,Soacha,Fincaraíz,223,0,0
+2026-09-03,soacha,Soacha,Punto Propiedad,221,0,0

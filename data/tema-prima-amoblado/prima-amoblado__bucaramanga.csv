@@ -1,0 +1,4 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-amoblado/bucaramanga,ciudad,bucaramanga,Bucaramanga,,0.1964,0.0553,2700000,2600000,1319,73,1246
+prima-amoblado/bucaramanga/apartamentos,ciudad,bucaramanga,Bucaramanga,apartamentos,0.1964,0.0809,2700000,2349000,853,69,784
+prima-amoblado/bucaramanga/3-habitaciones,ciudad,bucaramanga,Bucaramanga,3-habitaciones,0.4079,0.0881,3300000,2500000,477,42,435

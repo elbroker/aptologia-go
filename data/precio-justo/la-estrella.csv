@@ -1,0 +1,71 @@
+﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos
+La Estrella,,apartamento,,,5347000,6214000,7356000,1183
+La Estrella,,casa,,,4545000,5527000,6731000,245
+La Estrella,,apartamento,,3,5000000,5455000,5929000,280
+La Estrella,,apartamento,,4,6402000,7200000,7756000,403
+La Estrella,,apartamento,,5,6145000,7897000,8571000,13
+La Estrella,,casa,,5,5156000,6583000,7824000,19
+La Estrella,,casa,,4,4800000,5563000,6667000,69
+La Estrella,,casa,,3,4488000,5188000,6625000,27
+La Estrella,,apartaestudio,,,5360000,5667000,6045000,8
+La Estrella,Caqueta,apartamento,,,6011000,6734000,7528000,26
+La Estrella,Caqueta,apartamento,2,,7164000,7419000,7687000,13
+La Estrella,Caqueta,apartamento,3,,5641000,6064000,6328000,12
+La Estrella,Caqueta,casa,,,4497000,5224000,6667000,13
+La Estrella,Casa Jardín,apartamento,,,5489000,5600000,7568000,9
+La Estrella,Centro,apartamento,,,4145000,5233000,5857000,13
+La Estrella,Ditaires,apartamento,,,6894000,7067000,7460000,13
+La Estrella,Ditaires,apartamento,3,,6807000,7000000,7521000,8
+La Estrella,El Pedrero,apartamento,,,5296000,5462000,5675000,14
+La Estrella,El Pedrero,apartamento,2,,5147000,5392000,5545000,11
+La Estrella,Ferreria,apartamento,,,5674000,6215000,6986000,8
+La Estrella,La Aldea,apartamento,,,5937000,6828000,8022000,186
+La Estrella,La Aldea,apartamento,2,,6165000,7077000,7996000,78
+La Estrella,La Aldea,apartamento,3,,5894000,6590000,8043000,103
+La Estrella,La Aldea,casa,,,4785000,5769000,7000000,21
+La Estrella,La Aldea,casa,4 o más,,4913000,6194000,6983000,16
+La Estrella,La Chinca,apartamento,,,7268000,7459000,7714000,12
+La Estrella,La Estrella,apartamento,,,5415000,6190000,7166000,60
+La Estrella,La Estrella,apartamento,2,,5294000,5893000,7031000,25
+La Estrella,,apartamento,,2,4691000,5000000,5091000,9
+La Estrella,La Estrella,apartamento,3,,5450000,6400000,7266000,35
+La Estrella,La Estrella,casa,,,4520000,5115000,6502000,28
+La Estrella,La Estrella,casa,4 o más,,4498000,4734000,6052000,18
+La Estrella,La Ferreira,apartamento,,,5547000,6176000,6718000,23
+La Estrella,La Ferreira,apartamento,3,,5752000,6327000,7045000,19
+La Estrella,La Ferreria,apartamento,,,6032000,6771000,7338000,92
+La Estrella,La Ferreria,apartamento,3,,6023000,6791000,7436000,57
+La Estrella,La Ferreria,apartamento,2,,6313000,6807000,7185000,32
+La Estrella,La Inmaculada,apartamento,,,4791000,5137000,5613000,47
+La Estrella,La Inmaculada,apartamento,2,,4745000,5113000,5654000,32
+La Estrella,La Inmaculada,apartamento,3,,4808000,5182000,5259000,13
+La Estrella,La Tablaza,apartamento,,,4808000,5279000,5639000,124
+La Estrella,La Tablaza,apartamento,3,,4813000,5224000,5644000,55
+La Estrella,La Tablaza,apartamento,2,,4784000,5350000,5639000,68
+La Estrella,La Tablaza,casa,,,4778000,5563000,6725000,21
+La Estrella,La Tablaza,casa,4 o más,,4911000,5438000,6615000,16
+La Estrella,Las Brisas,apartamento,,,5221000,7068000,7457000,14
+La Estrella,Nueva Aldea,apartamento,,,7209000,8228000,9432000,8
+La Estrella,Pan de Azucar,apartamento,,,5748000,5905000,6442000,10
+La Estrella,Parque,apartamento,,,5805000,6437000,7250000,10
+La Estrella,Poblado del Sur,apartamento,,,5443000,6284000,7426000,52
+La Estrella,Poblado del Sur,apartamento,3,,5417000,5716000,6622000,25
+La Estrella,Poblado del Sur,apartamento,2,,5849000,7305000,7578000,24
+La Estrella,Poblado del Sur,casa,,,4545000,5357000,5889000,11
+La Estrella,Pueblo Viejo,apartamento,,,5022000,5455000,5963000,54
+La Estrella,Pueblo Viejo,apartamento,2,,5139000,5490000,5926000,31
+La Estrella,Pueblo Viejo,apartamento,3,,4803000,5420000,6021000,22
+La Estrella,Suramérica,apartamento,,,6438000,7086000,7792000,97
+La Estrella,Suramérica,apartamento,2,,6767000,7475000,8428000,34
+La Estrella,Suramérica,apartamento,3,,6197000,6667000,7632000,54
+La Estrella,Suramérica,casa,,,5051000,5692000,6610000,29
+La Estrella,Suramérica,casa,3,,5051000,5778000,6610000,13
+La Estrella,Suramérica,casa,4 o más,,5029000,5641000,6714000,16
+La Estrella,Tablaza,apartamento,,,5185000,5490000,6078000,25
+La Estrella,Tablaza,apartamento,3,,4808000,5094000,5490000,9
+La Estrella,Tablaza,apartamento,2,,5317000,5852000,6133000,16
+La Estrella,Toledo,apartamento,,,6881000,7386000,7941000,71
+La Estrella,Toledo,apartamento,2,,7161000,7583000,7976000,35
+La Estrella,Toledo,apartamento,3,,6839000,7310000,7805000,34
+La Estrella,Toledo,casa,,,4569000,5753000,6970000,11
+La Estrella,Toledo,casa,3,,5269000,6189000,7574000,8

@@ -1,0 +1,26 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,Bogotá,Ciudad Usme,2950000,,,2950000,,,,,,2,0,46,
+2,Bogotá,Centro usme urbano,3070000,,,3070000,,,,,,2,2,21,
+3,Bogotá,Usme Centro,3110000,,,3110000,,,,,,2,16,104,
+4,Bogotá,Bosa San Bernardino,3610000,,,3610000,,,,,,2,8,100,
+5,Bogotá,Campo verde,3620000,,,3620000,,,,,19,2,16,98,
+6,Bogotá,Bosa Brasil,3620000,,,3620000,,,,,,2,5,21,
+7,Bogotá,Villas del Progreso,3630000,,,3630000,,,,,,2,1,23,
+8,Bogotá,San Bernardino xxii,3640000,,,3640000,,,,,,2,11,38,
+9,Bogotá,Bosa Ciudadela el Recreo,3650000,,,3650000,,,,,,,5,20,
+10,Bogotá,Nuevo Recreo,3670000,,,3670000,,,,,,2,5,30,
+11,Bogotá,Patio Bonito I,3710000,1580000,30600,3710000,9.9,1120000,,21,0,1,36,31,46
+12,Bogotá,San Bernardino,3720000,1880000,40900,3720000,13.2,,3760000,26,1.9,3,41,26,48
+13,Bogotá,Tintal Sur,3720000,,,3720000,,,,,,2,0,87,
+14,Bogotá,Bosa Porvenir,3750000,1190000,26400,3750000,8.4,1190000,,30,3.8,1,40,37,52
+15,Bogotá,Parques de Bogotá,3800000,1150000,27400,3800000,8.7,880000,2780000,19,2.9,2,50,38,60
+16,Bogotá,El Corzo,3830000,,,3830000,,,,,,2,11,46,
+17,Bogotá,Ciudadela el recreo,3830000,,,3830000,,,,,,2,0,28,
+18,Bogotá,El Porvenir II Etapa,3880000,1720000,40500,3880000,12.5,,4650000,46,0,4,49,52,53
+19,Bogotá,Los Pantanos,3880000,,,3880000,,,,,,2,3,20,
+20,Bogotá,Bosa San Diego,3950000,,,3950000,,,,,,2,0,22,
+21,Bogotá,Bosa Occidental,3960000,,,3960000,,,,,,2,2,43,
+22,Bogotá,Los Laureles,4000000,,,4000000,,,,,,2,2,52,
+23,Bogotá,Tierra Buena,4010000,1270000,26000,4010000,7.8,,1450000,24,6.3,2,68,94,67
+24,Bogotá,Ub. sabana de tibabuyes,4020000,,,4020000,,,,,,3,2,25,
+25,Bogotá,Molinos,4070000,2220000,41300,4070000,12.2,,4640000,40,1.9,4,43,27,50

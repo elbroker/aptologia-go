@@ -1,0 +1,9 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/palmira,ciudad,palmira,Palmira,,3333333,1.90,1000000,238
+ingreso-para-arrendar/palmira/apartamentos,ciudad,palmira,Palmira,apartamentos,3333333,1.90,1000000,147
+ingreso-para-arrendar/palmira/casas,ciudad,palmira,Palmira,casas,5333333,3.05,1600000,53
+ingreso-para-arrendar/palmira/2-habitaciones,ciudad,palmira,Palmira,2-habitaciones,3375000,1.93,1012500,80
+ingreso-para-arrendar/palmira/estrato-3,ciudad,palmira,Palmira,estrato-3,3666667,2.09,1100000,67
+ingreso-para-arrendar/palmira/estrato-4,ciudad,palmira,Palmira,estrato-4,2533333,1.45,760000,60
+ingreso-para-arrendar/palmira/sin-datos,barrio,palmira/sin-datos,Sin Datos,,3333333,1.90,1000000,36
+ingreso-para-arrendar/palmira/las-americas,barrio,palmira/las-americas,Las Americas,,2533333,1.45,760000,29

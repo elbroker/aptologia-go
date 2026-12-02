@@ -1,0 +1,4 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-amoblado/cucuta,ciudad,cucuta,Cúcuta,,0.7766,0.0337,2325000,1400000,1603,54,1549
+prima-amoblado/cucuta/apartamentos,ciudad,cucuta,Cúcuta,apartamentos,0.7766,0.0422,2375000,1260000,1137,48,1089
+prima-amoblado/cucuta/el-centro,barrio,cucuta/el-centro,El Centro,,0.7766,0.0379,2300000,1500000,554,21,533

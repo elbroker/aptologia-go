@@ -1,0 +1,7 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-arriendo/armenia,ciudad,armenia,Armenia,,0.1002,0.0722,0.0091,439,44
+bajas-precio-arriendo/armenia/apartamentos,ciudad,armenia,Armenia,apartamentos,0.0969,0.0741,0.0039,258,25
+bajas-precio-arriendo/armenia/apartaestudios,ciudad,armenia,Armenia,apartaestudios,0.1700,0.0667,0.0200,100,17
+bajas-precio-arriendo/armenia/2-habitaciones,ciudad,armenia,Armenia,2-habitaciones,0.0930,0.0578,0.0078,129,12
+bajas-precio-arriendo/armenia/3-habitaciones,ciudad,armenia,Armenia,3-habitaciones,0.0982,0.0800,0.0000,112,11
+bajas-precio-arriendo/armenia/estrato-5,ciudad,armenia,Armenia,estrato-5,0.1039,0.0755,0.0087,231,24

@@ -1,0 +1,7 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/copacabana,ciudad,copacabana,Copacabana,,6166667,3.52,1850000,264
+ingreso-para-arrendar/copacabana/apartamentos,ciudad,copacabana,Copacabana,apartamentos,6000000,3.43,1800000,217
+ingreso-para-arrendar/copacabana/2-habitaciones,ciudad,copacabana,Copacabana,2-habitaciones,6000000,3.43,1800000,87
+ingreso-para-arrendar/copacabana/3-habitaciones,ciudad,copacabana,Copacabana,3-habitaciones,6333333,3.62,1900000,110
+ingreso-para-arrendar/copacabana/estrato-3,ciudad,copacabana,Copacabana,estrato-3,6166667,3.52,1850000,118
+ingreso-para-arrendar/copacabana/machado,barrio,copacabana/machado,Machado,,5833333,3.33,1750000,73

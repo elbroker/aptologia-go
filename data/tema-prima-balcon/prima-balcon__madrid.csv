@@ -1,0 +1,8 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/madrid,ciudad,madrid,Madrid,,0.1479,0.3333,1200000,1100000,585,195,390
+prima-balcon/madrid/apartamentos,ciudad,madrid,Madrid,apartamentos,0.1479,0.3362,1200000,1100000,577,194,383
+prima-balcon/madrid/2-habitaciones,ciudad,madrid,Madrid,2-habitaciones,0.2000,0.2703,1200000,1100000,111,30,81
+prima-balcon/madrid/3-habitaciones,ciudad,madrid,Madrid,3-habitaciones,0.1479,0.3505,1200000,1100000,465,163,302
+prima-balcon/madrid/estrato-3,ciudad,madrid,Madrid,estrato-3,0.0891,0.3421,1200000,1120000,152,52,100
+prima-balcon/madrid/estrato-4,ciudad,madrid,Madrid,estrato-4,0.1745,0.6216,1200000,1200000,185,115,70
+prima-balcon/madrid/la-prosperidad,barrio,madrid/la-prosperidad,La Prosperidad,,0.1479,0.6409,1155000,1000000,181,116,65

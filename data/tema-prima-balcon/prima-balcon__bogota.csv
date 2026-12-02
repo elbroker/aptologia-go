@@ -1,0 +1,77 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/bogota,ciudad,bogota,Bogotá,,0.2258,0.2451,5600000,2600000,29424,7213,22211
+prima-balcon/bogota/apartamentos,ciudad,bogota,Bogotá,apartamentos,0.2281,0.2748,5915000,2600000,21729,5972,15757
+prima-balcon/bogota/apartaestudios,ciudad,bogota,Bogotá,apartaestudios,0.2667,0.1622,2795000,1800000,4236,687,3549
+prima-balcon/bogota/casas,ciudad,bogota,Bogotá,casas,0.0305,0.1602,13000000,10000000,3459,554,2905
+prima-balcon/bogota/1-habitacion,ciudad,bogota,Bogotá,1-habitacion,0.1429,0.2254,3300000,2100000,5946,1340,4606
+prima-balcon/bogota/2-habitaciones,ciudad,bogota,Bogotá,2-habitaciones,0.2390,0.2340,4806223,1921800,7359,1722,5637
+prima-balcon/bogota/3-habitaciones,ciudad,bogota,Bogotá,3-habitaciones,0.3900,0.3498,10000000,5000000,6819,2385,4434
+prima-balcon/bogota/estrato-3,ciudad,bogota,Bogotá,estrato-3,0.0870,0.1141,1900000,1600000,5550,633,4917
+prima-balcon/bogota/estrato-4,ciudad,bogota,Bogotá,estrato-4,0.2333,0.2340,3000000,2250000,6509,1523,4986
+prima-balcon/bogota/estrato-5,ciudad,bogota,Bogotá,estrato-5,0.2414,0.3363,5000000,4300000,3464,1165,2299
+prima-balcon/bogota/estrato-6,ciudad,bogota,Bogotá,estrato-6,0.2095,0.4220,10500000,8500000,8373,3533,4840
+prima-balcon/bogota/polo-club,barrio,bogota/polo-club,Polo Club,,0.8143,0.2308,2600000,3040000,117,27,90
+prima-balcon/bogota/usaquen,barrio,bogota/usaquen,Usaquen,,0.8062,0.2522,8975000,4000000,230,58,172
+prima-balcon/bogota/alameda,barrio,bogota/alameda,Alameda,,0.7971,0.3780,3330000,1800000,82,31,51
+prima-balcon/bogota/bella-suiza,barrio,bogota/bella-suiza,Bella Suiza,,0.7922,0.3173,6975000,3700000,208,66,142
+prima-balcon/bogota/lagos-de-torca,barrio,bogota/lagos-de-torca,Lagos de Torca,,0.5625,0.1782,2850000,1600000,275,49,226
+prima-balcon/bogota/antiguo-country,barrio,bogota/antiguo-country,Antiguo Country,,0.5333,0.2849,7800000,4800000,172,49,123
+prima-balcon/bogota/santa-teresa,barrio,bogota/santa-teresa,Santa Teresa,,0.5000,0.5192,2136900,1750000,52,27,25
+prima-balcon/bogota/las-rosales,barrio,bogota/las-rosales,Las Rosales,,0.4908,0.4426,17000000,11250000,61,27,34
+prima-balcon/bogota/chapinero,barrio,bogota/chapinero,Chapinero,,0.4794,0.1859,4000000,2250000,764,142,622
+prima-balcon/bogota/los-rosales,barrio,bogota/los-rosales,Los Rosales,,0.4696,0.3909,13800000,10000000,637,249,388
+prima-balcon/bogota/santa-barbara-central,barrio,bogota/santa-barbara-central,Santa Barbara Central,,0.4667,0.1920,4500000,4600000,224,43,181
+prima-balcon/bogota/colina-campestre,barrio,bogota/colina-campestre,Colina Campestre,,0.4417,0.2425,4500000,2000000,334,81,253
+prima-balcon/bogota/chapinero-alto,barrio,bogota/chapinero-alto,Chapinero Alto,,0.4000,0.2770,3600000,2664500,473,131,342
+prima-balcon/bogota/la-cabrera,barrio,bogota/la-cabrera,La Cabrera,,0.4000,0.4081,18600000,12500000,571,233,338
+prima-balcon/bogota/santa-barbara-alta,barrio,bogota/santa-barbara-alta,Santa Barbara Alta,,0.3333,0.3237,23000000,15000000,173,56,117
+prima-balcon/bogota/santa-ana,barrio,bogota/santa-ana,Santa Ana,,0.3333,0.4538,15000000,10000000,130,59,71
+prima-balcon/bogota/barrios-unidos,barrio,bogota/barrios-unidos,Barrios Unidos,,0.3333,0.1946,2000000,1700000,221,43,178
+prima-balcon/bogota/lisboa,barrio,bogota/lisboa,Lisboa,,0.3182,0.5094,3500000,2700000,53,27,26
+prima-balcon/bogota/la-felicidad,barrio,bogota/la-felicidad,La Felicidad,,0.3175,0.2932,4000000,2151550,133,39,94
+prima-balcon/bogota/santa-barbara,barrio,bogota/santa-barbara,Santa Barbara,,0.2760,0.3780,5000000,4500000,619,234,385
+prima-balcon/bogota/cedritos,barrio,bogota/cedritos,Cedritos,,0.2667,0.2309,3200000,2500000,745,172,573
+prima-balcon/bogota/la-carolina,barrio,bogota/la-carolina,La Carolina,,0.2632,0.2500,11000000,7805000,172,43,129
+prima-balcon/bogota/chico-norte,barrio,bogota/chico-norte,Chico Norte,,0.2623,0.4195,6000000,4800000,1330,558,772
+prima-balcon/bogota/chico,barrio,bogota/chico,Chico,,0.2615,0.4646,7500000,5800000,579,269,310
+prima-balcon/bogota/nicolas-de-federman,barrio,bogota/nicolas-de-federman,Nicolas de Federman,,0.2522,0.2212,3200000,3200000,104,23,81
+prima-balcon/bogota/santa-barbara-oriental,barrio,bogota/santa-barbara-oriental,Santa Barbara Oriental,,0.2500,0.3333,4000000,4600000,108,36,72
+prima-balcon/bogota/cabrera,barrio,bogota/cabrera,Cabrera,,0.2400,0.5547,18000000,12800000,137,76,61
+prima-balcon/bogota/rincon-del-chico,barrio,bogota/rincon-del-chico,Rincon del Chico,,0.2273,0.1806,5995850,5500000,144,26,118
+prima-balcon/bogota/santa-bibiana,barrio,bogota/santa-bibiana,Santa Bibiana,,0.2254,0.3563,5000000,4650000,87,31,56
+prima-balcon/bogota/pasadena,barrio,bogota/pasadena,Pasadena,,0.2234,0.3140,3000000,3820000,207,65,142
+prima-balcon/bogota/belmira,barrio,bogota/belmira,Belmira,,0.1905,0.3875,3500000,3600000,80,31,49
+prima-balcon/bogota/chapinero-central,barrio,bogota/chapinero-central,Chapinero Central,,0.1812,0.1092,2100000,1775000,357,39,318
+prima-balcon/bogota/ciudad-salitre,barrio,bogota/ciudad-salitre,Ciudad Salitre,,0.1699,0.3393,4200000,2500000,168,57,111
+prima-balcon/bogota/el-chico,barrio,bogota/el-chico,El Chico,,0.1639,0.3012,9500000,6000000,405,122,283
+prima-balcon/bogota/el-nogal,barrio,bogota/el-nogal,El Nogal,,0.1529,0.2156,12000000,8500000,334,72,262
+prima-balcon/bogota/las-nieves,barrio,bogota/las-nieves,Las Nieves,,0.1471,0.0954,2250000,1750000,262,25,237
+prima-balcon/bogota/santa-barbara-occidental,barrio,bogota/santa-barbara-occidental,Santa Barbara Occidental,,0.1429,0.3806,5200000,4488500,155,59,96
+prima-balcon/bogota/rosales,barrio,bogota/rosales,Rosales,,0.1386,0.3455,11000000,10500000,165,57,108
+prima-balcon/bogota/virrey,barrio,bogota/virrey,Virrey,,0.1304,0.5479,9032000,6200000,73,40,33
+prima-balcon/bogota/nogal,barrio,bogota/nogal,Nogal,,0.1290,0.3385,14500000,9000000,65,22,43
+prima-balcon/bogota/chico-virrey,barrio,bogota/chico-virrey,Chico Virrey,,0.1240,0.4783,9500000,8500000,46,22,24
+prima-balcon/bogota/cerros-de-suba,barrio,bogota/cerros-de-suba,Cerros de Suba,,0.1186,0.4694,9100000,11004500,49,23,26
+prima-balcon/bogota/san-patricio,barrio,bogota/san-patricio,San Patricio,,0.1144,0.4574,5317000,5000000,282,129,153
+prima-balcon/bogota/mazuren,barrio,bogota/mazuren,Mazuren,,0.1104,0.3125,3175000,2041350,64,20,44
+prima-balcon/bogota/el-virrey,barrio,bogota/el-virrey,El Virrey,,0.1071,0.5333,12150000,6850000,180,96,84
+prima-balcon/bogota/san-jose-de-bavaria,barrio,bogota/san-jose-de-bavaria,San Jose de Bavaria,,0.1056,0.1838,5850000,8850000,272,50,222
+prima-balcon/bogota/centro-internacional,barrio,bogota/centro-internacional,Centro Internacional,,0.1000,0.3000,2900000,2200000,270,81,189
+prima-balcon/bogota/nuevo-country,barrio,bogota/nuevo-country,Nuevo Country,,0.0909,0.4762,3100000,2250000,42,20,22
+prima-balcon/bogota/bosque-medina,barrio,bogota/bosque-medina,Bosque Medina,,0.0817,0.4500,12500000,15600000,80,36,44
+prima-balcon/bogota/chico-norte-iii,barrio,bogota/chico-norte-iii,Chico Norte Iii,,0.0541,0.4815,4050000,4000000,81,39,42
+prima-balcon/bogota/chico-navarra,barrio,bogota/chico-navarra,Chicó Navarra,,0.0535,0.4270,6900000,5000000,274,117,157
+prima-balcon/bogota/bosques-del-marques,barrio,bogota/bosques-del-marques,Bosques del Marques,,0.0247,0.5091,18000000,16000000,55,28,27
+prima-balcon/bogota/chico-reservado,barrio,bogota/chico-reservado,Chicó Reservado,,0.0000,0.4435,13500000,9238600,451,200,251
+prima-balcon/bogota/santa-paula,barrio,bogota/santa-paula,Santa Paula,,0.0000,0.3480,5000000,4150000,273,95,178
+prima-balcon/bogota/santa-ana-oriental,barrio,bogota/santa-ana-oriental,Santa Ana Oriental,,0.0000,0.4028,13040000,16525000,144,58,86
+prima-balcon/bogota/la-calleja,barrio,bogota/la-calleja,La Calleja,,-0.0022,0.2979,4750000,5300000,141,42,99
+prima-balcon/bogota/la-macarena,barrio,bogota/la-macarena,La Macarena,,-0.0204,0.2712,2500000,2425000,118,32,86
+prima-balcon/bogota/teusaquillo,barrio,bogota/teusaquillo,Teusaquillo,,-0.0347,0.1853,2250000,2350000,232,43,189
+prima-balcon/bogota/guaymaral,barrio,bogota/guaymaral,Guaymaral,,-0.0647,0.2143,13000000,7323500,238,51,187
+prima-balcon/bogota/el-refugio,barrio,bogota/el-refugio,El Refugio,,-0.0667,0.4126,12500000,15000000,143,59,84
+prima-balcon/bogota/el-contador,barrio,bogota/el-contador,El Contador,,-0.0769,0.3011,3500000,3500000,93,28,65
+prima-balcon/bogota/quinta-paredes,barrio,bogota/quinta-paredes,Quinta Paredes,,-0.0943,0.2000,2552000,2614000,115,23,92
+prima-balcon/bogota/la-castellana,barrio,bogota/la-castellana,La Castellana,,-0.1167,0.1591,2256000,4000000,176,28,148
+prima-balcon/bogota/fontibon,barrio,bogota/fontibon,Fontibon,,-0.2632,0.1529,1300000,1550000,399,61,338
+prima-balcon/bogota/chico-alto,barrio,bogota/chico-alto,Chicó Alto,,-0.2836,0.2786,14000000,14000000,140,39,101

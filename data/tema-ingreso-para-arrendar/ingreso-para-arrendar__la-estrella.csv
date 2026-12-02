@@ -1,0 +1,18 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/la-estrella,ciudad,la-estrella,La Estrella,,8333333,4.76,2500000,1378
+ingreso-para-arrendar/la-estrella/apartamentos,ciudad,la-estrella,La Estrella,apartamentos,8333333,4.76,2500000,1289
+ingreso-para-arrendar/la-estrella/casas,ciudad,la-estrella,La Estrella,casas,15166667,8.66,4550000,78
+ingreso-para-arrendar/la-estrella/2-habitaciones,ciudad,la-estrella,La Estrella,2-habitaciones,8000000,4.57,2400000,599
+ingreso-para-arrendar/la-estrella/3-habitaciones,ciudad,la-estrella,La Estrella,3-habitaciones,9000000,5.14,2700000,663
+ingreso-para-arrendar/la-estrella/estrato-3,ciudad,la-estrella,La Estrella,estrato-3,7000000,4.00,2100000,299
+ingreso-para-arrendar/la-estrella/estrato-4,ciudad,la-estrella,La Estrella,estrato-4,9000000,5.14,2700000,600
+ingreso-para-arrendar/la-estrella/san-agustin-suramerica,barrio,la-estrella/san-agustin-suramerica,San Agustín Suramerica,,10583333,6.04,3175000,30
+ingreso-para-arrendar/la-estrella/toledo,barrio,la-estrella/toledo,Toledo,,9333333,5.33,2800000,71
+ingreso-para-arrendar/la-estrella/poblado-del-sur,barrio,la-estrella/poblado-del-sur,Poblado del Sur,,9333333,5.33,2800000,42
+ingreso-para-arrendar/la-estrella/suramerica,barrio,la-estrella/suramerica,Suramérica,,9000000,5.14,2700000,53
+ingreso-para-arrendar/la-estrella/la-aldea,barrio,la-estrella/la-aldea,La Aldea,,8666667,4.95,2600000,308
+ingreso-para-arrendar/la-estrella/centro,barrio,la-estrella/centro,Centro,,8666667,4.95,2600000,27
+ingreso-para-arrendar/la-estrella/la-ferreira,barrio,la-estrella/la-ferreira,La Ferreira,,8333333,4.76,2500000,24
+ingreso-para-arrendar/la-estrella/la-ferreria,barrio,la-estrella/la-ferreria,La Ferreria,,8333333,4.76,2500000,115
+ingreso-para-arrendar/la-estrella/las-brisas,barrio,la-estrella/las-brisas,Las Brisas,,8333333,4.76,2500000,24
+ingreso-para-arrendar/la-estrella/la-tablaza,barrio,la-estrella/la-tablaza,La Tablaza,,6000000,3.43,1800000,61

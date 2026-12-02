@@ -1,0 +1,10 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-parqueadero/itagui,ciudad,itagui,Itagüí,,0.1633,0.7346,2900000,2300000,1345,988,357
+prima-parqueadero/itagui/apartamentos,ciudad,itagui,Itagüí,apartamentos,0.1633,0.7670,2900000,2300000,1236,948,288
+prima-parqueadero/itagui/2-habitaciones,ciudad,itagui,Itagüí,2-habitaciones,0.0980,0.7188,2800000,2100000,377,271,106
+prima-parqueadero/itagui/3-habitaciones,ciudad,itagui,Itagüí,3-habitaciones,0.1633,0.8191,2900000,2450000,807,661,146
+prima-parqueadero/itagui/estrato-3,ciudad,itagui,Itagüí,estrato-3,0.1042,0.5272,2650000,2200000,497,262,235
+prima-parqueadero/itagui/estrato-4,ciudad,itagui,Itagüí,estrato-4,0.1071,0.8991,3000000,2800000,704,633,71
+prima-parqueadero/itagui/viviendas-del-sur,barrio,itagui/viviendas-del-sur,Viviendas del Sur,,0.1633,0.6563,2650000,2400000,64,42,22
+prima-parqueadero/itagui/fatima,barrio,itagui/fatima,Fatima,,0.0980,0.6761,2800000,2800000,71,48,23
+prima-parqueadero/itagui/suramerica,barrio,itagui/suramerica,Suramerica,,0.0370,0.9147,2850000,2750000,258,236,22

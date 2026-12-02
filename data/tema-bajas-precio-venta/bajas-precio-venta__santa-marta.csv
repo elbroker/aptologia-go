@@ -1,0 +1,18 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/santa-marta,ciudad,santa-marta,Santa Marta,,0.0297,0.0588,0.0103,5145,153
+bajas-precio-venta/santa-marta/apartamentos,ciudad,santa-marta,Santa Marta,apartamentos,0.0292,0.0577,0.0102,3833,112
+bajas-precio-venta/santa-marta/apartaestudios,ciudad,santa-marta,Santa Marta,apartaestudios,0.0646,0.0469,0.0000,325,21
+bajas-precio-venta/santa-marta/casas,ciudad,santa-marta,Santa Marta,casas,0.0203,0.1055,0.0142,987,20
+bajas-precio-venta/santa-marta/1-habitacion,ciudad,santa-marta,Santa Marta,1-habitacion,0.0376,0.0417,0.0064,1090,41
+bajas-precio-venta/santa-marta/2-habitaciones,ciudad,santa-marta,Santa Marta,2-habitaciones,0.0279,0.0594,0.0103,1361,38
+bajas-precio-venta/santa-marta/3-habitaciones,ciudad,santa-marta,Santa Marta,3-habitaciones,0.0239,0.0815,0.0150,1131,27
+bajas-precio-venta/santa-marta/estrato-3,ciudad,santa-marta,Santa Marta,estrato-3,0.0244,0.0645,0.0067,451,11
+bajas-precio-venta/santa-marta/estrato-4,ciudad,santa-marta,Santa Marta,estrato-4,0.0331,0.0549,0.0132,756,25
+bajas-precio-venta/santa-marta/estrato-5,ciudad,santa-marta,Santa Marta,estrato-5,0.0317,0.0435,0.0141,853,27
+bajas-precio-venta/santa-marta/estrato-6,ciudad,santa-marta,Santa Marta,estrato-6,0.0309,0.0645,0.0092,2811,87
+bajas-precio-venta/santa-marta/bello-horizonte,barrio,santa-marta/bello-horizonte,Bello Horizonte,,0.0438,0.0800,0.0158,571,25
+bajas-precio-venta/santa-marta/rodadero-sur,barrio,santa-marta/rodadero-sur,Rodadero Sur,,0.0411,0.0938,0.0127,316,13
+bajas-precio-venta/santa-marta/urbanizacion-salguero,barrio,santa-marta/urbanizacion-salguero,Urbanizacion Salguero,,0.0386,0.0404,0.0215,233,9
+bajas-precio-venta/santa-marta/playa-salguero,barrio,santa-marta/playa-salguero,Playa Salguero,,0.0336,0.0420,0.0042,238,8
+bajas-precio-venta/santa-marta/pozos-colorados,barrio,santa-marta/pozos-colorados,Pozos Colorados,,0.0287,0.0556,0.0045,663,19
+bajas-precio-venta/santa-marta/rodadero,barrio,santa-marta/rodadero,Rodadero,,0.0202,0.0536,0.0020,495,10

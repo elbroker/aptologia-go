@@ -1,0 +1,3 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-parqueadero/pereira,ciudad,pereira,Pereira,,0.2113,0.9782,3280000,2100000,4319,4225,94
+prima-parqueadero/pereira/apartamentos,ciudad,pereira,Pereira,apartamentos,0.1111,0.9866,2850000,1675000,2683,2647,36

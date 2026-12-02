@@ -1,0 +1,7 @@
+estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos
+administracion/madrid,ciudad,madrid,Madrid,,186495,0.1892,1000000,135
+administracion/madrid/apartamentos,ciudad,madrid,Madrid,apartamentos,186495,0.1892,1000000,135
+administracion/madrid/3-habitaciones,ciudad,madrid,Madrid,3-habitaciones,195327,0.1943,1000000,104
+administracion/madrid/estrato-3,ciudad,madrid,Madrid,estrato-3,185748,0.1861,1000000,52
+administracion/madrid/estrato-4,ciudad,madrid,Madrid,estrato-4,197750,0.1957,1000836,69
+administracion/madrid/la-prosperidad,barrio,madrid/la-prosperidad,La Prosperidad,,200000,0.2000,994850,76

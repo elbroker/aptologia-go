@@ -1,0 +1,17 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-amoblado/rionegro,ciudad,rionegro,Rionegro,,0.3636,0.0688,7500000,2800000,10343,712,9631
+prima-amoblado/rionegro/apartamentos,ciudad,rionegro,Rionegro,apartamentos,0.3462,0.0380,3950000,2600000,7427,282,7145
+prima-amoblado/rionegro/apartaestudios,ciudad,rionegro,Rionegro,apartaestudios,0.2500,0.1405,2775000,2200000,299,42,257
+prima-amoblado/rionegro/casas,ciudad,rionegro,Rionegro,casas,0.4130,0.1483,15750000,9200000,2617,388,2229
+prima-amoblado/rionegro/1-habitacion,ciudad,rionegro,Rionegro,1-habitacion,0.2500,0.2191,4200000,2500000,461,101,360
+prima-amoblado/rionegro/2-habitaciones,ciudad,rionegro,Rionegro,2-habitaciones,0.5000,0.0293,3850000,2500000,4330,127,4203
+prima-amoblado/rionegro/3-habitaciones,ciudad,rionegro,Rionegro,3-habitaciones,0.3462,0.0198,3500000,2700000,2579,51,2528
+prima-amoblado/rionegro/estrato-3,ciudad,rionegro,Rionegro,estrato-3,0.3382,0.0701,3980000,1750000,728,51,677
+prima-amoblado/rionegro/estrato-4,ciudad,rionegro,Rionegro,estrato-4,0.3824,0.0379,4500000,2300000,2823,107,2716
+prima-amoblado/rionegro/estrato-5,ciudad,rionegro,Rionegro,estrato-5,0.1818,0.0768,7000000,3000000,3957,304,3653
+prima-amoblado/rionegro/estrato-6,ciudad,rionegro,Rionegro,estrato-6,0.2436,0.1792,18000000,10000000,759,136,623
+prima-amoblado/rionegro/el-porvenir,barrio,rionegro/el-porvenir,El Porvenir,,0.3636,0.0375,5600000,2500000,1253,47,1206
+prima-amoblado/rionegro/san-antonio-de-pereira,barrio,rionegro/san-antonio-de-pereira,San Antonio de Pereira,,0.3252,0.0467,4000000,2700000,450,21,429
+prima-amoblado/rionegro/llanogrande,barrio,rionegro/llanogrande,Llanogrande,,0.3167,0.1991,15000000,11250000,437,87,350
+prima-amoblado/rionegro/llano-grande,barrio,rionegro/llano-grande,Llano Grande,,0.2500,0.1788,11400000,9400000,604,108,496
+prima-amoblado/rionegro/sajonia,barrio,rionegro/sajonia,Sajonia,,-0.4621,0.0923,7800000,6500000,195,18,177

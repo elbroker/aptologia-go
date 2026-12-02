@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/funza,ciudad,funza,Funza,,0.0348,0.0484,0.0274,402,14
+bajas-precio-venta/funza/apartamentos,ciudad,funza,Funza,apartamentos,0.0460,0.0449,0.0172,174,8
+bajas-precio-venta/funza/3-habitaciones,ciudad,funza,Funza,3-habitaciones,0.0556,0.0449,0.0208,144,8
+bajas-precio-venta/funza/estrato-3,ciudad,funza,Funza,estrato-3,0.0449,0.0484,0.0353,312,14

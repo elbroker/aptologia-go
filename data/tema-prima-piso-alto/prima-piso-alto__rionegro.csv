@@ -1,0 +1,13 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-piso-alto/rionegro,ciudad,rionegro,Rionegro,,0.0567,0.7075,2600000,2700000,1422,1006,416
+prima-piso-alto/rionegro/apartamentos,ciudad,rionegro,Rionegro,apartamentos,0.0567,0.7075,2600000,2700000,1422,1006,416
+prima-piso-alto/rionegro/2-habitaciones,ciudad,rionegro,Rionegro,2-habitaciones,0.0588,0.6958,2600000,2600000,825,574,251
+prima-piso-alto/rionegro/3-habitaciones,ciudad,rionegro,Rionegro,3-habitaciones,0.0000,0.7641,2750000,2700000,513,392,121
+prima-piso-alto/rionegro/estrato-3,ciudad,rionegro,Rionegro,estrato-3,0.0294,0.5956,1650000,1700000,136,81,55
+prima-piso-alto/rionegro/estrato-4,ciudad,rionegro,Rionegro,estrato-4,0.1029,0.7235,2200000,1800000,510,369,141
+prima-piso-alto/rionegro/estrato-5,ciudad,rionegro,Rionegro,estrato-5,0.0182,0.7703,2800000,3100000,679,523,156
+prima-piso-alto/rionegro/el-porvenir,barrio,rionegro/el-porvenir,El Porvenir,,0.3061,0.7989,2600000,2625000,179,143,36
+prima-piso-alto/rionegro/barro-blanco,barrio,rionegro/barro-blanco,Barro Blanco,,0.1200,0.8014,2900000,2625000,141,113,28
+prima-piso-alto/rionegro/fontibon,barrio,rionegro/fontibon,Fontibon,,0.0588,0.6667,1800000,1700000,93,62,31
+prima-piso-alto/rionegro/san-antonio-de-pereira,barrio,rionegro/san-antonio-de-pereira,San Antonio de Pereira,,0.0000,0.8176,2600000,2600000,159,130,29
+prima-piso-alto/rionegro/llano-grande,barrio,rionegro/llano-grande,Llano Grande,,-0.6778,0.3784,2700000,6650000,74,28,46

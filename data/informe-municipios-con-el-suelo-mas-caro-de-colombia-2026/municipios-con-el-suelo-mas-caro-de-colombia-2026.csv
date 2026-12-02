@@ -1,0 +1,21 @@
+puesto,lugar,dentro_de,metrica,valor,n,periodo,fuente
+1,Bogotá,Colombia,valor-suelo-m2,2590000,41754,2026,UAECD/IGAC
+2,Tocancipá,Colombia,valor-suelo-m2,1036000,88,2026,UAECD/IGAC
+3,Piamonte,Colombia,valor-suelo-m2,1025000,8,2026,UAECD/IGAC
+4,Medellín,Colombia,valor-suelo-m2,807871,10332,2026,UAECD/IGAC
+5,Chinchiná,Colombia,valor-suelo-m2,800000,65,2025,UAECD/IGAC
+6,Tabio,Colombia,valor-suelo-m2,721000,23,2025,UAECD/IGAC
+7,Mosquera,Colombia,valor-suelo-m2,715000,26,2026,UAECD/IGAC
+8,Tenjo,Colombia,valor-suelo-m2,708593,57,2024,UAECD/IGAC
+9,Circasia,Colombia,valor-suelo-m2,669600,141,2026,UAECD/IGAC
+10,Santana,Colombia,valor-suelo-m2,667500,14,2026,UAECD/IGAC
+11,Garagoa,Colombia,valor-suelo-m2,650000,13,2026,UAECD/IGAC
+12,Tibaná,Colombia,valor-suelo-m2,640000,5,2026,UAECD/IGAC
+13,Sogamoso,Colombia,valor-suelo-m2,600000,42,2026,UAECD/IGAC
+14,Pacho,Colombia,valor-suelo-m2,590000,57,2026,UAECD/IGAC
+15,Simacota,Colombia,valor-suelo-m2,550000,8,2026,UAECD/IGAC
+16,Santa Rosa de Cabal,Colombia,valor-suelo-m2,540000,398,2026,UAECD/IGAC
+17,Chinú,Colombia,valor-suelo-m2,500000,11,2026,UAECD/IGAC
+18,Turmequé,Colombia,valor-suelo-m2,480000,6,2026,UAECD/IGAC
+19,La Plata,Colombia,valor-suelo-m2,464000,28,2024,UAECD/IGAC
+20,La Calera,Colombia,valor-suelo-m2,460000,15,2026,UAECD/IGAC

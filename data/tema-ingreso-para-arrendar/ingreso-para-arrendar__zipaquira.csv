@@ -1,0 +1,12 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/zipaquira,ciudad,zipaquira,Zipaquirá,,4766667,2.72,1430000,569
+ingreso-para-arrendar/zipaquira/apartamentos,ciudad,zipaquira,Zipaquirá,apartamentos,4666667,2.67,1400000,529
+ingreso-para-arrendar/zipaquira/2-habitaciones,ciudad,zipaquira,Zipaquirá,2-habitaciones,5374000,3.07,1612200,72
+ingreso-para-arrendar/zipaquira/3-habitaciones,ciudad,zipaquira,Zipaquirá,3-habitaciones,4500000,2.57,1350000,436
+ingreso-para-arrendar/zipaquira/estrato-3,ciudad,zipaquira,Zipaquirá,estrato-3,4000000,2.28,1200000,233
+ingreso-para-arrendar/zipaquira/estrato-4,ciudad,zipaquira,Zipaquirá,estrato-4,5000000,2.86,1500000,118
+ingreso-para-arrendar/zipaquira/algarra-iii,barrio,zipaquira/algarra-iii,Algarra Iii,,22500000,12.85,6750000,120
+ingreso-para-arrendar/zipaquira/algarra,barrio,zipaquira/algarra,Algarra,,5000000,2.86,1500000,31
+ingreso-para-arrendar/zipaquira/las-villas,barrio,zipaquira/las-villas,Las Villas,,4750000,2.71,1425000,66
+ingreso-para-arrendar/zipaquira/san-rafael,barrio,zipaquira/san-rafael,San Rafael,,3716667,2.12,1115000,74
+ingreso-para-arrendar/zipaquira/villa-maria,barrio,zipaquira/villa-maria,Villa Maria,,3640000,2.08,1092000,45

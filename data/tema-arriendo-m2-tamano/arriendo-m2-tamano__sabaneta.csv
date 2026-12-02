@@ -1,0 +1,26 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/sabaneta,ciudad,sabaneta,Sabaneta,,0.6696,40714,8713,Menos de 40 m²:53333:61|40 a 60 m²:42593:1132|60 a 80 m²:41912:4204|80 a 120 m²:39286:2771|Más de 120 m²:31944:545
+arriendo-m2-tamano/sabaneta/apartamentos,ciudad,sabaneta,Sabaneta,apartamentos,0.9412,40741,8292,Menos de 40 m²:64706:25|40 a 60 m²:42232:990|60 a 80 m²:41912:4157|80 a 120 m²:39286:2742|Más de 120 m²:33333:378
+arriendo-m2-tamano/sabaneta/apartaestudios,ciudad,sabaneta,Sabaneta,apartaestudios,0.3338,44444,209,Menos de 40 m²:51299:36|40 a 60 m²:44444:136|60 a 80 m²:38462:26
+arriendo-m2-tamano/sabaneta/1-habitacion,ciudad,sabaneta,Sabaneta,1-habitacion,0.4976,50000,244,Menos de 40 m²:64706:25|40 a 60 m²:50000:161|60 a 80 m²:43205:52
+arriendo-m2-tamano/sabaneta/2-habitaciones,ciudad,sabaneta,Sabaneta,2-habitaciones,0.1255,41538,2580,40 a 60 m²:42373:559|60 a 80 m²:42500:1526|80 a 120 m²:37647:476
+arriendo-m2-tamano/sabaneta/3-habitaciones,ciudad,sabaneta,Sabaneta,3-habitaciones,0.0871,40244,5369,40 a 60 m²:38182:268|60 a 80 m²:41667:2572|80 a 120 m²:39796:2233|Más de 120 m²:35124:296
+arriendo-m2-tamano/sabaneta/estrato-3,ciudad,sabaneta,Sabaneta,estrato-3,1.0533,38182,1093,Menos de 40 m²:55000:24|40 a 60 m²:38889:347|60 a 80 m²:38333:521|80 a 120 m²:35276:158|Más de 120 m²:26786:43
+arriendo-m2-tamano/sabaneta/estrato-4,ciudad,sabaneta,Sabaneta,estrato-4,0.6061,41333,5158,Menos de 40 m²:53125:22|40 a 60 m²:48276:392|60 a 80 m²:42667:2541|80 a 120 m²:39773:1888|Más de 120 m²:33077:315
+arriendo-m2-tamano/sabaneta/estrato-5,ciudad,sabaneta,Sabaneta,estrato-5,0.7019,41267,266,40 a 60 m²:47000:20|60 a 80 m²:46818:98|80 a 120 m²:40000:91|Más de 120 m²:27615:57
+arriendo-m2-tamano/sabaneta/la-doctora,barrio,sabaneta/la-doctora,La Doctora,,0.4746,40000,386,40 a 60 m²:43103:25|60 a 80 m²:42667:224|80 a 120 m²:39535:81|Más de 120 m²:29231:56
+arriendo-m2-tamano/sabaneta/aves-maria,barrio,sabaneta/aves-maria,Aves Maria,,0.4455,38462,607,40 a 60 m²:48182:23|60 a 80 m²:41176:215|80 a 120 m²:37273:285|Más de 120 m²:33333:84
+arriendo-m2-tamano/sabaneta/las-lomitas,barrio,sabaneta/las-lomitas,Las Lomitas,,0.3831,40000,667,40 a 60 m²:45763:31|60 a 80 m²:42105:285|80 a 120 m²:37574:298|Más de 120 m²:33088:53
+arriendo-m2-tamano/sabaneta/prados-de-sabaneta,barrio,sabaneta/prados-de-sabaneta,Prados de Sabaneta,,0.3369,41667,296,40 a 60 m²:51852:32|60 a 80 m²:42857:175|80 a 120 m²:38787:82
+arriendo-m2-tamano/sabaneta/vegas-de-la-doctora,barrio,sabaneta/vegas-de-la-doctora,Vegas de la Doctora,,0.3344,38430,111,60 a 80 m²:43056:35|80 a 120 m²:37750:46|Más de 120 m²:32266:24
+arriendo-m2-tamano/sabaneta/entreamigos,barrio,sabaneta/entreamigos,Entreamigos,,0.1990,40297,150,40 a 60 m²:46414:24|60 a 80 m²:40909:78|80 a 120 m²:38710:33
+arriendo-m2-tamano/sabaneta/calle-larga,barrio,sabaneta/calle-larga,Calle Larga,,0.1924,41667,227,40 a 60 m²:44643:58|60 a 80 m²:40323:123|80 a 120 m²:37441:32
+arriendo-m2-tamano/sabaneta/monteazul,barrio,sabaneta/monteazul,Monteazul,,0.1858,43333,173,40 a 60 m²:47937:32|60 a 80 m²:43377:104|80 a 120 m²:40427:36
+arriendo-m2-tamano/sabaneta/san-jose,barrio,sabaneta/san-jose,San Jose,,0.1589,40506,423,40 a 60 m²:38889:39|60 a 80 m²:41667:174|80 a 120 m²:40000:187|Más de 120 m²:33557:23
+arriendo-m2-tamano/sabaneta/mayorca,barrio,sabaneta/mayorca,Mayorca,,0.0940,42782,260,40 a 60 m²:43636:33|60 a 80 m²:43333:163|80 a 120 m²:39886:60
+arriendo-m2-tamano/sabaneta/tres-esquinas,barrio,sabaneta/tres-esquinas,Tres Esquinas,,0.0853,42424,133,40 a 60 m²:44768:24|60 a 80 m²:42424:81|80 a 120 m²:41250:27
+arriendo-m2-tamano/sabaneta/la-florida,barrio,sabaneta/la-florida,La Florida,,0.0820,41333,163,40 a 60 m²:40741:35|60 a 80 m²:41333:89|80 a 120 m²:37652:28
+arriendo-m2-tamano/sabaneta/pan-de-azucar,barrio,sabaneta/pan-de-azucar,Pan de Azucar,,0.0705,42308,300,40 a 60 m²:42818:46|60 a 80 m²:43077:193|80 a 120 m²:40000:52
+arriendo-m2-tamano/sabaneta/canaveralejo,barrio,sabaneta/canaveralejo,Cañaveralejo,,0.0169,41379,179,40 a 60 m²:40909:22|60 a 80 m²:42857:108|80 a 120 m²:40230:47
+arriendo-m2-tamano/sabaneta/loma-de-san-jose,barrio,sabaneta/loma-de-san-jose,Loma de San Jose,,-0.0342,40000,98,40 a 60 m²:38535:14|60 a 80 m²:41262:42|80 a 120 m²:39898:38
+arriendo-m2-tamano/sabaneta/vereda-san-jose,barrio,sabaneta/vereda-san-jose,Vereda San Jose,,-0.1022,39474,165,40 a 60 m²:35913:20|60 a 80 m²:38333:64|80 a 120 m²:40000:76

@@ -1,0 +1,4 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/guarne,ciudad,guarne,Guarne,,20000000,11.42,6000000,229
+ingreso-para-arrendar/guarne/casas,ciudad,guarne,Guarne,casas,23333333,13.33,7000000,180
+ingreso-para-arrendar/guarne/estrato-3,ciudad,guarne,Guarne,estrato-3,10000000,5.71,3000000,67

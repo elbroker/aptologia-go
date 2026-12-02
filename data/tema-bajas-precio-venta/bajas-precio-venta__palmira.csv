@@ -1,0 +1,3 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/palmira,ciudad,palmira,Palmira,,0.0347,0.0611,0.0162,432,15
+bajas-precio-venta/palmira/casas,ciudad,palmira,Palmira,casas,0.0342,0.0611,0.0062,322,11

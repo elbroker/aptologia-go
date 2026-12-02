@@ -1,0 +1,3 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/cucuta,ciudad,cucuta,Cúcuta,,0.0101,0.0870,0.0092,1091,11
+bajas-precio-venta/cucuta/casas,ciudad,cucuta,Cúcuta,casas,0.0128,0.1010,0.0064,627,8

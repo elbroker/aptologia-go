@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/soacha,ciudad,soacha,Soacha,,0.3675,16418,632,Menos de 40 m²:20513:45|40 a 60 m²:16405:468|60 a 80 m²:15000:99
+arriendo-m2-tamano/soacha/apartamentos,ciudad,soacha,Soacha,apartamentos,0.2700,16442,592,Menos de 40 m²:20125:40|40 a 60 m²:16435:457|60 a 80 m²:15846:88
+arriendo-m2-tamano/soacha/2-habitaciones,ciudad,soacha,Soacha,2-habitaciones,0.3158,16889,300,Menos de 40 m²:19737:32|40 a 60 m²:16409:241|60 a 80 m²:15000:22
+arriendo-m2-tamano/soacha/estrato-3,ciudad,soacha,Soacha,estrato-3,0.2821,16667,309,Menos de 40 m²:20513:26|40 a 60 m²:16500:235|60 a 80 m²:16000:41

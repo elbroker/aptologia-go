@@ -1,0 +1,13 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/monteria,ciudad,monteria,Montería,,9333333,5.33,2800000,479
+ingreso-para-arrendar/monteria/apartamentos,ciudad,monteria,Montería,apartamentos,6000000,3.43,1800000,221
+ingreso-para-arrendar/monteria/casas,ciudad,monteria,Montería,casas,13333333,7.62,4000000,241
+ingreso-para-arrendar/monteria/2-habitaciones,ciudad,monteria,Montería,2-habitaciones,4500000,2.57,1350000,73
+ingreso-para-arrendar/monteria/3-habitaciones,ciudad,monteria,Montería,3-habitaciones,7000000,4.00,2100000,87
+ingreso-para-arrendar/monteria/estrato-3,ciudad,monteria,Montería,estrato-3,11666667,6.66,3500000,53
+ingreso-para-arrendar/monteria/estrato-4,ciudad,monteria,Montería,estrato-4,11000000,6.28,3300000,42
+ingreso-para-arrendar/monteria/estrato-5,ciudad,monteria,Montería,estrato-5,10000000,5.71,3000000,64
+ingreso-para-arrendar/monteria/centro,barrio,monteria/centro,Centro,,11666667,6.66,3500000,52
+ingreso-para-arrendar/monteria/la-castellana,barrio,monteria/la-castellana,La Castellana,,9333333,5.33,2800000,210
+ingreso-para-arrendar/monteria/el-recreo,barrio,monteria/el-recreo,El Recreo,,9000000,5.14,2700000,64
+ingreso-para-arrendar/monteria/el-centro,barrio,monteria/el-centro,El Centro,,4833333,2.76,1450000,24

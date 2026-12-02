@@ -1,0 +1,6 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-arriendo/floridablanca,ciudad,floridablanca,Floridablanca,,0.1296,0.0769,0.0121,247,32
+bajas-precio-arriendo/floridablanca/apartamentos,ciudad,floridablanca,Floridablanca,apartamentos,0.1444,0.0769,0.0160,187,27
+bajas-precio-arriendo/floridablanca/3-habitaciones,ciudad,floridablanca,Floridablanca,3-habitaciones,0.1074,0.0817,0.0134,149,16
+bajas-precio-arriendo/floridablanca/estrato-5,ciudad,floridablanca,Floridablanca,estrato-5,0.1518,0.0909,0.0000,112,17
+bajas-precio-arriendo/floridablanca/canaveral,barrio,floridablanca/canaveral,Cañaveral,,0.1075,0.0812,0.0215,93,10

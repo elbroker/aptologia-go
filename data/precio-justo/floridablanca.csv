@@ -1,0 +1,109 @@
+﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos
+Floridablanca,,apartamento,,4,4294000,5000000,5632000,458
+Floridablanca,,apartamento,,,4281000,5106000,5875000,1520
+Floridablanca,Abadia Conj Res Monte Casino,apartamento,,,5269000,5410000,6170000,9
+Floridablanca,,apartamento,,5,4907000,5543000,6393000,412
+Floridablanca,Abadías,apartamento,,,5323000,5448000,5769000,29
+Floridablanca,Abadías,apartamento,3,,5331000,5497000,5796000,24
+Floridablanca,,casa,,4,3696000,4286000,5119000,137
+Floridablanca,,casa,,,3640000,4608000,5600000,746
+Floridablanca,,casa,,5,4375000,4961000,5500000,175
+Floridablanca,,apartamento,,3,3300000,4032000,4914000,159
+Floridablanca,Altos de Cañaveral Campes,apartamento,,,4683000,4796000,5180000,15
+Floridablanca,Altos de Cañaveral Campes,apartamento,3,,4632000,4776000,4971000,11
+Floridablanca,,apartamento,,2,2500000,3058000,4083000,20
+Floridablanca,,casa,,6,5256000,6981000,8071000,112
+Floridablanca,Anillo Vial,apartamento,,,4990000,5458000,5874000,68
+Floridablanca,Anillo Vial,apartamento,2,,4780000,5087000,5430000,12
+Floridablanca,Anillo Vial,apartamento,3,,5044000,5607000,6103000,48
+Floridablanca,,apartamento,,6,5570000,7503000,9181000,36
+Floridablanca,Anillo Vial,casa,,,4098000,5011000,5270000,25
+Floridablanca,Anillo Vial,casa,4 o más,,4099000,4770000,5206000,18
+Floridablanca,,casa,,3,2654000,3292000,4446000,68
+Floridablanca,,apartaestudio,,3,3846000,4000000,7151000,10
+Floridablanca,,apartaestudio,,,4000000,7178000,7833000,20
+Floridablanca,Bellavista,apartamento,,,2890000,3269000,4268000,17
+Floridablanca,Bellavista,apartamento,3,,2922000,3152000,3993000,10
+Floridablanca,Bellavista,casa,,,2725000,3158000,3365000,8
+Floridablanca,Bucarica,apartamento,,,2321000,2739000,3307000,10
+Floridablanca,Bucarica,apartamento,3,,2313000,2727000,2917000,9
+Floridablanca,,casa,,2,2365000,3061000,4396000,16
+Floridablanca,Calle 200,apartamento,,,4796000,4947000,5233000,13
+Floridablanca,Calle 200,apartamento,3,,4802000,4947000,5484000,11
+Floridablanca,Cañaveral,apartamento,,,4261000,5349000,6410000,481
+Floridablanca,Cañaveral,apartamento,3,,4476000,5533000,6499000,378
+Floridablanca,Cañaveral,apartamento,2,,5111000,5722000,6587000,36
+Floridablanca,Cañaveral,apartamento,4 o más,,3190000,3920000,4614000,63
+Floridablanca,Cañaveral,casa,,,3981000,4560000,5270000,185
+Floridablanca,Cañaveral,casa,4 o más,,3944000,4528000,5187000,134
+Floridablanca,Cañaveral,casa,3,,4000000,4885000,5528000,47
+Floridablanca,Cañaveral Alto,apartamento,,,8180000,8234000,8362000,8
+Floridablanca,Casco Antiguo,apartamento,,,4200000,4821000,5448000,25
+Floridablanca,Casco Antiguo,apartamento,3,,4070000,4750000,5385000,17
+Floridablanca,Casco Antiguo,casa,,,3123000,3848000,4946000,12
+Floridablanca,Casco Antiguo - Floridablanca,apartamento,,,4455000,5216000,5634000,34
+Floridablanca,Casco Antiguo - Floridablanca,apartamento,2,,4822000,5385000,5824000,8
+Floridablanca,Casco Antiguo - Floridablanca,apartamento,3,,4297000,5075000,5410000,24
+Floridablanca,Casco Antiguo - Floridablanca,casa,,,3442000,4427000,5465000,20
+Floridablanca,Casco Antiguo - Floridablanca,casa,4 o más,,2975000,4325000,5465000,16
+Floridablanca,El Bosque,apartamento,,,3982000,5339000,6439000,48
+Floridablanca,El Bosque,apartamento,3,,3929000,4858000,6439000,40
+Floridablanca,El Bosque,casa,,,4393000,4800000,5496000,8
+Floridablanca,El Recreo,apartamento,,,5000000,5333000,5684000,33
+Floridablanca,El Recreo,apartamento,3,,5038000,5350000,5655000,30
+Floridablanca,Florida,apartamento,,,5028000,5776000,6816000,10
+Floridablanca,Floridablanca,apartamento,,,4114000,5111000,5662000,27
+Floridablanca,Floridablanca,apartamento,3,,4385000,5301000,5662000,19
+Floridablanca,Floridablanca,casa,,,2843000,3821000,4982000,11
+Floridablanca,Guayanas,apartamento,,,4632000,4947000,5317000,11
+Floridablanca,Guayanas,apartamento,3,,4618000,4933000,5093000,8
+Floridablanca,La Paz,apartamento,,,4667000,4947000,5328000,17
+Floridablanca,La Paz,apartamento,3,,4698000,4947000,5215000,15
+Floridablanca,Lagos 3,apartamento,,,6864000,6919000,7242000,10
+Floridablanca,Lagos I,apartamento,,,4639000,4795000,5211000,9
+Floridablanca,Lagos I,casa,,,3090000,3827000,4375000,15
+Floridablanca,Lagos I,casa,4 o más,,2734000,3816000,4361000,12
+Floridablanca,Lagos Iii,casa,,,2694000,2923000,3534000,13
+Floridablanca,Lagos Iii,casa,4 o más,,2694000,2923000,3534000,13
+Floridablanca,Los Andes,apartamento,,,4498000,5483000,6015000,38
+Floridablanca,Los Andes,apartamento,3,,4433000,5556000,5949000,33
+Floridablanca,Los Andes,casa,,,3188000,4039000,6106000,24
+Floridablanca,Los Andes,casa,3,,3595000,4015000,5819000,10
+Floridablanca,Los Andes,casa,4 o más,,3098000,4250000,6330000,13
+Floridablanca,Mediterrane,apartamento,,,5122000,5439000,5947000,46
+Floridablanca,Mediterrane,apartamento,3,,5078000,5368000,5896000,38
+Floridablanca,Menzuly,apartamento,,,4734000,5000000,5106000,9
+Floridablanca,Palomitas,apartamento,,,3966000,4614000,5658000,16
+Floridablanca,Palomitas,apartamento,3,,3864000,4541000,5325000,9
+Floridablanca,Palomitas del Progreso,apartamento,,,3850000,4311000,5613000,8
+Floridablanca,Piemonti,casa,,,2531000,3074000,3945000,10
+Floridablanca,Río Frío,apartamento,,,4909000,5172000,5730000,54
+Floridablanca,Río Frío,apartamento,3,,4907000,5197000,5781000,41
+Floridablanca,Río Frío,apartamento,2,,5002000,5121000,5296000,10
+Floridablanca,Río Frío,casa,,,4467000,4780000,5051000,20
+Floridablanca,Río Frío,casa,3,,4536000,5014000,5270000,8
+Floridablanca,Río Frío,casa,4 o más,,4290000,4726000,4890000,11
+Floridablanca,Ruitoque,apartamento,,,4583000,4851000,5213000,33
+Floridablanca,Ruitoque,apartamento,3,,4478000,4751000,5114000,28
+Floridablanca,Ruitoque,casa,,,5052000,6600000,8172000,55
+Floridablanca,Ruitoque,casa,3,,4262000,5227000,5600000,15
+Floridablanca,Ruitoque,casa,4 o más,,5445000,6944000,8537000,38
+Floridablanca,Ruitoque Alto,casa,,,3750000,5960000,7084000,19
+Floridablanca,Ruitoque Alto,casa,4 o más,,3900000,5960000,7206000,17
+Floridablanca,Ruitoque Bajo,apartamento,,,4670000,5412000,6044000,8
+Floridablanca,Ruitoque Bajo,casa,,,3668000,4744000,5720000,22
+Floridablanca,Ruitoque Bajo,casa,3,,5146000,5682000,6428000,8
+Floridablanca,Ruitoque Bajo,casa,4 o más,,4043000,4421000,5063000,12
+Floridablanca,Ruitoque Condominio,casa,,,7500000,8468000,9898000,37
+Floridablanca,Ruitoque Condominio,casa,4 o más,,7582000,8239000,9966000,32
+Floridablanca,Santa Ana,apartamento,,,3336000,4014000,4292000,14
+Floridablanca,Santa Ana,apartamento,3,,3492000,4028000,4167000,9
+Floridablanca,Santa Coloma,apartamento,,,5071000,5273000,5799000,11
+Floridablanca,Santa Coloma,apartamento,3,,5071000,5273000,5799000,11
+Floridablanca,Versalles,apartamento,,,4615000,5038000,5337000,28
+Floridablanca,Versalles,apartamento,3,,4567000,5025000,5326000,27
+Floridablanca,Versalles,casa,,,4897000,5129000,5416000,28
+Floridablanca,Versalles,casa,3,,4934000,5129000,5324000,22
+Floridablanca,Versalles Real,apartamento,,,4533000,5005000,5149000,12
+Floridablanca,Versalles Real,apartamento,3,,4705000,5025000,5225000,10
+Floridablanca,Versalles Real,casa,,,4335000,4643000,5298000,9

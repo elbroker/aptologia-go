@@ -1,0 +1,8 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/la-ceja,ciudad,la-ceja,La Ceja,,0.0800,35294,1089,40 a 60 m²:32000:169|60 a 80 m²:37323:458|80 a 120 m²:34066:69|Más de 120 m²:29630:386
+arriendo-m2-tamano/la-ceja/apartamentos,ciudad,la-ceja,La Ceja,apartamentos,0.4050,36364,656,40 a 60 m²:30909:143|60 a 80 m²:37500:434|80 a 120 m²:32500:47|Más de 120 m²:22000:29
+arriendo-m2-tamano/la-ceja/3-habitaciones,ciudad,la-ceja,La Ceja,3-habitaciones,0.2728,36765,311,40 a 60 m²:29700:24|60 a 80 m²:37500:233|80 a 120 m²:32917:34|Más de 120 m²:23333:20
+arriendo-m2-tamano/la-ceja/estrato-3,ciudad,la-ceja,La Ceja,estrato-3,0.0500,29412,137,40 a 60 m²:30000:56|60 a 80 m²:29333:43|Más de 120 m²:28571:29
+arriendo-m2-tamano/la-ceja/estrato-4,ciudad,la-ceja,La Ceja,estrato-4,0.3340,36765,317,40 a 60 m²:38298:33|60 a 80 m²:38235:155|80 a 120 m²:35000:24|Más de 120 m²:28709:102
+arriendo-m2-tamano/la-ceja/el-tambo,barrio,la-ceja/el-tambo,El Tambo,,0.2798,35150,60,40 a 60 m²:38393:12|60 a 80 m²:38689:20|Más de 120 m²:30000:25
+arriendo-m2-tamano/la-ceja/san-nicolas,barrio,la-ceja/san-nicolas,San Nicolas,,0.2109,36151,94,40 a 60 m²:30612:23|60 a 80 m²:38235:51|Más de 120 m²:25280:18

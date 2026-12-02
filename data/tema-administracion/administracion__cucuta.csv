@@ -1,0 +1,8 @@
+estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos
+administracion/cucuta,ciudad,cucuta,Cúcuta,,286000,0.2117,1400000,201
+administracion/cucuta/apartamentos,ciudad,cucuta,Cúcuta,apartamentos,280750,0.2155,1350000,174
+administracion/cucuta/3-habitaciones,ciudad,cucuta,Cúcuta,3-habitaciones,283800,0.2187,1362000,130
+administracion/cucuta/estrato-3,ciudad,cucuta,Cúcuta,estrato-3,200000,0.1892,1180000,81
+administracion/cucuta/estrato-4,ciudad,cucuta,Cúcuta,estrato-4,330000,0.2293,1500000,64
+administracion/cucuta/estrato-5,ciudad,cucuta,Cúcuta,estrato-5,435600,0.2344,1885000,46
+administracion/cucuta/prados-del-este,barrio,cucuta/prados-del-este,Prados del Este,,200000,0.1918,1155000,32

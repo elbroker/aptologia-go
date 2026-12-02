@@ -1,0 +1,21 @@
+lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante
+Santa Marta,Santa Marta,2026-12-01,foto_diaria,indice_aptologia_apartamentos,2831,2580000,,
+Santa Marta,Santa Marta,2026-10,mes,todos,906,3000000,41700,41100
+Santa Marta,Santa Marta,2026-10,mes,apartamento,738,2974000,43100,
+Santa Marta,Santa Marta,2026-10,mes,casa,117,4700000,22700,
+Santa Marta,Santa Marta,2026-10,mes,apartaestudio,51,2400000,63200,
+Santa Marta,Santa Marta,2026-10,mes,1-habitaciones,237,2500000,52100,
+Santa Marta,Santa Marta,2026-10,mes,2-habitaciones,290,3300000,41800,
+Santa Marta,Santa Marta,2026-10,mes,3+-habitaciones,328,4000000,29300,
+Santa Marta,Santa Marta,2026-11,mes,todos,1342,2700000,38000,37900
+Santa Marta,Santa Marta,2026-11,mes,apartamento,1060,2700000,40500,
+Santa Marta,Santa Marta,2026-11,mes,casa,199,3500000,20200,
+Santa Marta,Santa Marta,2026-11,mes,apartaestudio,83,2400000,54300,
+Santa Marta,Santa Marta,2026-11,mes,1-habitaciones,311,2500000,52100,
+Santa Marta,Santa Marta,2026-11,mes,2-habitaciones,426,2800000,38300,
+Santa Marta,Santa Marta,2026-11,mes,3+-habitaciones,522,3000000,25700,
+Santa Marta,Santa Marta,2026-10-12,semana,todos,833,3000000,42400,41600
+Santa Marta,Santa Marta,2026-10-19,semana,todos,826,3000000,42000,41400
+Santa Marta,Santa Marta,2026-10-26,semana,todos,864,3000000,41700,41100
+Santa Marta,Santa Marta,2026-11-02,semana,todos,1296,2700000,38000,38300
+Santa Marta,Santa Marta,2026-11-09,semana,todos,1003,2800000,40500,39500

@@ -1,0 +1,95 @@
+estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos
+administracion/bogota,ciudad,bogota,Bogotá,,617000,0.1545,3800000,11869
+administracion/bogota/apartamentos,ciudad,bogota,Bogotá,apartamentos,700000,0.1597,4100000,9563
+administracion/bogota/apartaestudios,ciudad,bogota,Bogotá,apartaestudios,300000,0.1466,1900000,1418
+administracion/bogota/casas,ciudad,bogota,Bogotá,casas,1000000,0.1129,12000000,888
+administracion/bogota/1-habitacion,ciudad,bogota,Bogotá,1-habitacion,400000,0.1572,2400000,2432
+administracion/bogota/2-habitaciones,ciudad,bogota,Bogotá,2-habitaciones,551000,0.1566,3000000,2864
+administracion/bogota/3-habitaciones,ciudad,bogota,Bogotá,3-habitaciones,1500000,0.1608,9000000,3416
+administracion/bogota/estrato-2,ciudad,bogota,Bogotá,estrato-2,174000,0.1500,1100000,173
+administracion/bogota/estrato-3,ciudad,bogota,Bogotá,estrato-3,210570,0.1399,1542000,1716
+administracion/bogota/estrato-4,ciudad,bogota,Bogotá,estrato-4,350000,0.1548,2200000,2443
+administracion/bogota/estrato-5,ciudad,bogota,Bogotá,estrato-5,700000,0.1545,4300000,1607
+administracion/bogota/estrato-6,ciudad,bogota,Bogotá,estrato-6,1551000,0.1600,10000000,5247
+administracion/bogota/bosques-del-marques,barrio,bogota/bosques-del-marques,Bosques del Marques,,2855950,0.1730,18000000,26
+administracion/bogota/santa-barbara-alta,barrio,bogota/santa-barbara-alta,Santa Barbara Alta,,2800000,0.1479,18000000,109
+administracion/bogota/chico-alto,barrio,bogota/chico-alto,Chicó Alto,,2600000,0.1654,15100000,77
+administracion/bogota/el-refugio,barrio,bogota/el-refugio,El Refugio,,2450000,0.1625,14990000,91
+administracion/bogota/la-cabrera,barrio,bogota/la-cabrera,La Cabrera,,2250000,0.1429,16000000,329
+administracion/bogota/bosque-medina,barrio,bogota/bosque-medina,Bosque Medina,,2186000,0.1652,15000000,52
+administracion/bogota/hacienda-san-simon,barrio,bogota/hacienda-san-simon,Hacienda San Simon,,2130000,0.1515,13500000,61
+administracion/bogota/cabrera,barrio,bogota/cabrera,Cabrera,,2105700,0.1402,16000000,103
+administracion/bogota/las-rosales,barrio,bogota/las-rosales,Las Rosales,,2074500,0.1735,13000000,42
+administracion/bogota/chico-reservado,barrio,bogota/chico-reservado,Chicó Reservado,,2000000,0.1563,12000000,267
+administracion/bogota/los-rosales,barrio,bogota/los-rosales,Los Rosales,,2000000,0.1800,11000000,445
+administracion/bogota/nogal,barrio,bogota/nogal,Nogal,,1977000,0.1529,12500000,47
+administracion/bogota/rosales,barrio,bogota/rosales,Rosales,,1871500,0.1705,10900000,126
+administracion/bogota/guaymaral,barrio,bogota/guaymaral,Guaymaral,,1775000,0.1491,12000000,91
+administracion/bogota/refugio,barrio,bogota/refugio,Refugio,,1700000,0.1500,11000000,29
+administracion/bogota/cerros-de-suba,barrio,bogota/cerros-de-suba,Cerros de Suba,,1688000,0.1774,9500000,27
+administracion/bogota/la-carolina,barrio,bogota/la-carolina,La Carolina,,1536000,0.1388,10500000,94
+administracion/bogota/el-nogal,barrio,bogota/el-nogal,El Nogal,,1523000,0.1650,9000000,180
+administracion/bogota/el-virrey,barrio,bogota/el-virrey,El Virrey,,1512000,0.1549,8630000,68
+administracion/bogota/parque-del-virrey,barrio,bogota/parque-del-virrey,Parque del Virrey,,1500000,0.1449,8500000,31
+administracion/bogota/santa-ana-oriental,barrio,bogota/santa-ana-oriental,Santa Ana Oriental,,1475000,0.1462,14000000,101
+administracion/bogota/chico-virrey,barrio,bogota/chico-virrey,Chico Virrey,,1350000,0.1558,8500000,28
+administracion/bogota/santa-ana,barrio,bogota/santa-ana,Santa Ana,,1350000,0.1364,12000000,65
+administracion/bogota/el-chico,barrio,bogota/el-chico,El Chico,,1300000,0.1593,7500000,149
+administracion/bogota/virrey,barrio,bogota/virrey,Virrey,,1250000,0.1392,7100000,32
+administracion/bogota/chico,barrio,bogota/chico,Chico,,1200000,0.1522,7130000,347
+administracion/bogota/rincon-del-chico,barrio,bogota/rincon-del-chico,Rincon del Chico,,1074000,0.1930,5000000,67
+administracion/bogota/bosque-de-pinos,barrio,bogota/bosque-de-pinos,Bosque de Pinos,,1006750,0.1192,11500000,44
+administracion/bogota/san-patricio,barrio,bogota/san-patricio,San Patricio,,916595,0.1813,5317000,145
+administracion/bogota/chico-norte,barrio,bogota/chico-norte,Chico Norte,,900000,0.1512,5300000,625
+administracion/bogota/chico-navarra,barrio,bogota/chico-navarra,Chicó Navarra,,886000,0.1714,5200000,119
+administracion/bogota/antiguo-country,barrio,bogota/antiguo-country,Antiguo Country,,884650,0.1684,4750000,84
+administracion/bogota/santa-barbara-occidental,barrio,bogota/santa-barbara-occidental,Santa Barbara Occidental,,870000,0.1713,4000000,80
+administracion/bogota/bella-suiza,barrio,bogota/bella-suiza,Bella Suiza,,857000,0.1778,4357700,95
+administracion/bogota/san-jose-de-bavaria,barrio,bogota/san-jose-de-bavaria,San Jose de Bavaria,,850000,0.1025,9000000,163
+administracion/bogota/santa-barbara-oriental,barrio,bogota/santa-barbara-oriental,Santa Barbara Oriental,,771000,0.1487,4000300,46
+administracion/bogota/santa-barbara,barrio,bogota/santa-barbara,Santa Barbara,,751250,0.1776,3975000,308
+administracion/bogota/santa-paula,barrio,bogota/santa-paula,Santa Paula,,745000,0.1731,4255000,131
+administracion/bogota/santa-barbara-central,barrio,bogota/santa-barbara-central,Santa Barbara Central,,710000,0.1737,4300000,116
+administracion/bogota/santa-bibiana,barrio,bogota/santa-bibiana,Santa Bibiana,,700000,0.1525,4800000,47
+administracion/bogota/chico-norte-iii,barrio,bogota/chico-norte-iii,Chico Norte Iii,,700000,0.1571,3936000,49
+administracion/bogota/la-calleja,barrio,bogota/la-calleja,La Calleja,,700000,0.1578,4804250,70
+administracion/bogota/niza,barrio,bogota/niza,Niza,,640000,0.1240,8000000,27
+administracion/bogota/usaquen,barrio,bogota/usaquen,Usaquen,,602000,0.1531,5550000,110
+administracion/bogota/lisboa,barrio,bogota/lisboa,Lisboa,,580600,0.1792,3000000,24
+administracion/bogota/nicolas-de-federman,barrio,bogota/nicolas-de-federman,Nicolas de Federman,,572500,0.1212,3750417,28
+administracion/bogota/belmira,barrio,bogota/belmira,Belmira,,520000,0.1522,3500000,27
+administracion/bogota/chapinero-alto,barrio,bogota/chapinero-alto,Chapinero Alto,,500000,0.1747,2704600,179
+administracion/bogota/el-contador,barrio,bogota/el-contador,El Contador,,497000,0.1796,2550000,26
+administracion/bogota/la-castellana,barrio,bogota/la-castellana,La Castellana,,485800,0.1865,2200000,38
+administracion/bogota/puente-largo,barrio,bogota/puente-largo,Puente Largo,,450630,0.1448,2543370,26
+administracion/bogota/pasadena,barrio,bogota/pasadena,Pasadena,,448650,0.1566,2765706,70
+administracion/bogota/chapinero,barrio,bogota/chapinero,Chapinero,,444500,0.1677,2333000,306
+administracion/bogota/cedritos,barrio,bogota/cedritos,Cedritos,,437600,0.1707,2500000,369
+administracion/bogota/san-felipe,barrio,bogota/san-felipe,San Felipe,,400000,0.2000,2000000,24
+administracion/bogota/barrios-unidos,barrio,bogota/barrios-unidos,Barrios Unidos,,400000,0.2000,2000000,54
+administracion/bogota/mazuren,barrio,bogota/mazuren,Mazuren,,389550,0.1658,2610000,32
+administracion/bogota/quinta-paredes,barrio,bogota/quinta-paredes,Quinta Paredes,,365413,0.1724,2160000,38
+administracion/bogota/ciudad-salitre,barrio,bogota/ciudad-salitre,Ciudad Salitre,,364800,0.1266,2870000,57
+administracion/bogota/marly,barrio,bogota/marly,Marly,,354489,0.2246,1850000,30
+administracion/bogota/colina-campestre,barrio,bogota/colina-campestre,Colina Campestre,,350000,0.1429,2226000,158
+administracion/bogota/centro-internacional,barrio,bogota/centro-internacional,Centro Internacional,,350000,0.1252,2500000,104
+administracion/bogota/la-macarena,barrio,bogota/la-macarena,La Macarena,,350000,0.1241,3000000,46
+administracion/bogota/teusaquillo,barrio,bogota/teusaquillo,Teusaquillo,,300000,0.1497,1916500,52
+administracion/bogota/gran-america,barrio,bogota/gran-america,Gran America,,300000,0.1437,1908000,27
+administracion/bogota/torca,barrio,bogota/torca,Torca,,300000,0.1290,2370000,31
+administracion/bogota/chapinero-central,barrio,bogota/chapinero-central,Chapinero Central,,296000,0.1905,1600000,108
+administracion/bogota/suba,barrio,bogota/suba,Suba,,281700,0.1333,1870000,49
+administracion/bogota/galerias,barrio,bogota/galerias,Galerias,,280000,0.1662,1723000,33
+administracion/bogota/las-nieves,barrio,bogota/las-nieves,Las Nieves,,278900,0.1575,1748100,88
+administracion/bogota/la-candelaria,barrio,bogota/la-candelaria,La Candelaria,,275000,0.1523,1945000,30
+administracion/bogota/la-felicidad,barrio,bogota/la-felicidad,La Felicidad,,257000,0.1299,2033100,39
+administracion/bogota/hayuelos,barrio,bogota/hayuelos,Hayuelos,,250000,0.1399,1780600,25
+administracion/bogota/mirandela,barrio,bogota/mirandela,Mirandela,,250000,0.2000,1230000,46
+administracion/bogota/el-redil,barrio,bogota/el-redil,El Redil,,250000,0.2074,1100000,131
+administracion/bogota/mirandela-1,barrio,bogota/mirandela-1,Mirandela 1,,250000,0.2290,1200000,24
+administracion/bogota/alameda,barrio,bogota/alameda,Alameda,,236000,0.1094,2550000,31
+administracion/bogota/engativa,barrio,bogota/engativa,Engativá,,230000,0.1294,1831500,34
+administracion/bogota/modelia,barrio,bogota/modelia,Modelia,,225509,0.1372,1825000,36
+administracion/bogota/lagos-de-torca,barrio,bogota/lagos-de-torca,Lagos de Torca,,206450,0.1325,1600000,100
+administracion/bogota/fontibon,barrio,bogota/fontibon,Fontibon,,199100,0.1367,1370000,105
+administracion/bogota/las-aguas,barrio,bogota/las-aguas,Las Aguas,,180000,0.1221,1420000,33

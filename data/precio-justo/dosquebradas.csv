@@ -1,0 +1,191 @@
+﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos
+Dosquebradas,,apartamento,,3,3780000,4268000,4754000,378
+Dosquebradas,,apartamento,,,3975000,4600000,5385000,2153
+Dosquebradas,,casa,,3,2500000,3167000,3810000,273
+Dosquebradas,,casa,,,2500000,3233000,4302000,1524
+Dosquebradas,,casa,,2,1868000,2700000,3392000,67
+Dosquebradas,,apartamento,,4,4396000,5000000,5741000,380
+Dosquebradas,,casa,,5,3628000,4246000,5492000,24
+Dosquebradas,,apartaestudio,,,5311000,6000000,6424000,108
+Dosquebradas,,apartamento,,5,4711000,5806000,6279000,27
+Dosquebradas,,casa,,4,3100000,3794000,4858000,176
+Dosquebradas,Bombay,apartamento,,,4498000,5380000,5567000,8
+Dosquebradas,Bombay,apartamento,3,,4498000,5380000,5567000,8
+Dosquebradas,Bombay,casa,,,2792000,2932000,3343000,8
+Dosquebradas,Bosques de la Acuarela,apartamento,,,4315000,4947000,5700000,11
+Dosquebradas,Bosques de la Acuarela,casa,,,1827000,2667000,3125000,21
+Dosquebradas,Bosques de la Acuarela,casa,3,,2198000,2775000,3159000,12
+Dosquebradas,,casa,,6,3809000,4019000,6027000,14
+Dosquebradas,,apartamento,,6,4932000,5556000,6739000,19
+Dosquebradas,Camilo Torres Etapa I,apartamento,,,3485000,3836000,4068000,14
+Dosquebradas,Camilo Torres Etapa I,apartamento,3,,3462000,3750000,4070000,13
+Dosquebradas,Camilo Torres Etapa I,casa,,,1556000,2000000,2800000,13
+Dosquebradas,,apartaestudio,,4,5393000,5981000,6292000,46
+Dosquebradas,,apartaestudio,,3,4907000,6000000,6277000,11
+Dosquebradas,Campestre A,apartamento,,,3750000,4907000,5479000,21
+Dosquebradas,Campestre A,apartamento,3,,3604000,4338000,5164000,14
+Dosquebradas,Campestre A,casa,,,2075000,3258000,4029000,32
+Dosquebradas,Campestre A,casa,3,,2544000,3784000,4960000,10
+Dosquebradas,Campestre A,casa,4 o más,,2051000,3214000,3750000,21
+Dosquebradas,Campestre B,casa,,,2436000,3289000,3485000,9
+Dosquebradas,Campestre Etapa A,casa,,,2225000,2491000,3410000,12
+Dosquebradas,Circunvalar de Dosquebradas,apartamento,,,3273000,4231000,4667000,9
+Dosquebradas,Ciudad Natura,apartamento,,,5491000,5978000,6725000,14
+Dosquebradas,Ciudad Natura,apartamento,2,,5642000,6196000,6803000,10
+Dosquebradas,Colinas del Bosque,casa,,,3143000,3640000,4000000,8
+Dosquebradas,Dosquebradas,apartamento,,,3560000,4520000,4809000,18
+Dosquebradas,Dosquebradas,apartamento,3,,3562000,4685000,4904000,12
+Dosquebradas,Dosquebradas,casa,,,2071000,3333000,4114000,15
+Dosquebradas,Dosquebradas,casa,4 o más,,2107000,2719000,3555000,8
+Dosquebradas,,apartamento,,2,3333000,3668000,4213000,22
+Dosquebradas,El Estanquillo,casa,,,3632000,4125000,5504000,8
+Dosquebradas,El Japón,apartamento,,,3951000,4462000,4878000,28
+Dosquebradas,El Japón,apartamento,3,,3948000,4218000,4628000,18
+Dosquebradas,El Japón,casa,,,2268000,2692000,3331000,19
+Dosquebradas,El Japón,casa,4 o más,,2161000,3021000,3354000,11
+Dosquebradas,El Progreso,apartamento,,,3836000,4298000,4630000,17
+Dosquebradas,El Progreso,apartamento,3,,3805000,4298000,4574000,15
+Dosquebradas,El Progreso,casa,,,2900000,4143000,5141000,12
+Dosquebradas,Estación Gutiérrez,casa,,,2305000,2887000,3211000,14
+Dosquebradas,Estación Gutiérrez,casa,4 o más,,1826000,3000000,3304000,8
+Dosquebradas,Frailes,apartamento,,,4110000,4570000,5000000,166
+Dosquebradas,Frailes,apartamento,3,,4051000,4568000,4979000,114
+Dosquebradas,Frailes,apartamento,2,,4183000,4523000,5043000,47
+Dosquebradas,Frailes,casa,,,2688000,3625000,5032000,44
+Dosquebradas,Frailes,casa,3,,3556000,4155000,6442000,17
+Dosquebradas,Frailes,casa,4 o más,,2178000,3303000,4348000,24
+Dosquebradas,Gaitan,apartamento,,,4259000,4681000,4894000,25
+Dosquebradas,Gaitan,apartamento,3,,4167000,4681000,4909000,17
+Dosquebradas,Guadalupe,apartamento,,,4156000,4583000,5108000,37
+Dosquebradas,Guadalupe,apartamento,3,,4361000,4631000,5107000,30
+Dosquebradas,Guadalupe,casa,,,2800000,3167000,3778000,53
+Dosquebradas,Guadalupe,casa,4 o más,,2679000,3050000,3480000,38
+Dosquebradas,Guadalupe,casa,3,,3139000,3480000,4019000,15
+Dosquebradas,Júpiter,casa,,,2500000,2829000,3051000,12
+Dosquebradas,La Aurora,apartamento,,,3284000,3881000,4783000,9
+Dosquebradas,La Aurora,apartamento,3,,3534000,4104000,4944000,8
+Dosquebradas,La Badea,apartamento,,,4775000,5676000,6277000,115
+Dosquebradas,La Badea,apartamento,3,,4554000,5294000,6042000,61
+Dosquebradas,La Badea,apartamento,2,,4923000,5794000,6308000,45
+Dosquebradas,La Badea,apartamento,1,,6111000,6279000,6708000,9
+Dosquebradas,La Badea,casa,,,2553000,3529000,4322000,27
+Dosquebradas,La Badea,casa,4 o más,,2167000,2881000,3529000,13
+Dosquebradas,La Badea,casa,3,,3376000,4111000,4534000,11
+Dosquebradas,La Capilla,apartamento,,,3333000,3462000,3621000,9
+Dosquebradas,La Capilla,apartamento,3,,3333000,3462000,3621000,9
+Dosquebradas,La Giralda,apartamento,,,4545000,4634000,4808000,19
+Dosquebradas,La Giralda,apartamento,3,,4582000,4712000,4859000,15
+Dosquebradas,La Graciela,apartamento,,,3179000,3970000,4843000,19
+Dosquebradas,La Graciela,apartamento,2,,3024000,3248000,4404000,10
+Dosquebradas,La Graciela,apartamento,3,,3980000,4478000,4986000,8
+Dosquebradas,La Graciela,casa,,,2560000,3111000,3542000,12
+Dosquebradas,La Graciela,casa,4 o más,,2204000,3000000,3211000,8
+Dosquebradas,La Macarena,apartaestudio,,,6071000,6550000,7385000,17
+Dosquebradas,La Macarena,apartaestudio,1,,6071000,6550000,7385000,17
+Dosquebradas,La Macarena,apartamento,,,5306000,5850000,6374000,130
+Dosquebradas,La Macarena,apartamento,3,,5000000,5789000,6322000,62
+Dosquebradas,La Macarena,apartamento,2,,5492000,5971000,6400000,59
+Dosquebradas,La Macarena,casa,,,2947000,4471000,5963000,25
+Dosquebradas,La Macarena,casa,4 o más,,2744000,3167000,5970000,19
+Dosquebradas,La Pradera,apartaestudio,,,5465000,5981000,6418000,26
+Dosquebradas,La Pradera,apartaestudio,1,,5435000,5962000,6452000,25
+Dosquebradas,La Pradera,apartamento,,,4074000,4630000,5284000,301
+Dosquebradas,La Pradera,apartamento,1,,4906000,5769000,6452000,17
+Dosquebradas,La Pradera,apartamento,2,,4188000,4781000,5475000,62
+Dosquebradas,La Pradera,apartamento,3,,4004000,4500000,5075000,215
+Dosquebradas,La Pradera,casa,,,2721000,3267000,4410000,223
+Dosquebradas,La Pradera,casa,4 o más,,2692000,3156000,3750000,129
+Dosquebradas,La Pradera,casa,3,,2820000,3783000,4697000,84
+Dosquebradas,La Romelia,casa,,,3494000,3750000,4152000,11
+Dosquebradas,La Romelia Alta y Baja,apartamento,,,3714000,4156000,4592000,31
+Dosquebradas,La Romelia Alta y Baja,apartamento,2,,3814000,4200000,4355000,9
+Dosquebradas,La Romelia Alta y Baja,apartamento,3,,3707000,4099000,4761000,22
+Dosquebradas,La Romelia Alta y Baja,casa,,,2367000,3333000,3974000,67
+Dosquebradas,La Romelia Alta y Baja,casa,3,,3056000,3754000,4175000,24
+Dosquebradas,La Romelia Alta y Baja,casa,4 o más,,2102000,3063000,3762000,36
+Dosquebradas,La Sultana,apartamento,,,3987000,4340000,4953000,50
+Dosquebradas,La Sultana,apartamento,2,,4021000,4304000,4965000,17
+Dosquebradas,La Sultana,apartamento,3,,3895000,4263000,4841000,31
+Dosquebradas,La Sultana,casa,,,2573000,3214000,4578000,35
+Dosquebradas,La Sultana,casa,3,,2410000,3813000,4713000,10
+Dosquebradas,La Sultana,casa,4 o más,,2774000,3212000,4523000,22
+Dosquebradas,Lagos de la Pradera,apartamento,,,4691000,5000000,5364000,15
+Dosquebradas,Lagos de la Pradera,apartamento,3,,4526000,4764000,4977000,10
+Dosquebradas,Las Colinas,apartamento,,,3810000,5401000,6164000,17
+Dosquebradas,Las Colinas,apartamento,2,,3850000,5782000,6202000,8
+Dosquebradas,Las Colinas,casa,,,2017000,2988000,4067000,18
+Dosquebradas,Las Colinas,casa,4 o más,,1736000,2500000,3143000,9
+Dosquebradas,Las Violetas,apartamento,,,3800000,4375000,4840000,156
+Dosquebradas,Las Violetas,apartamento,3,,3773000,4336000,4824000,114
+Dosquebradas,Las Violetas,apartamento,2,,4020000,4495000,4847000,38
+Dosquebradas,Las Violetas,casa,,,2524000,3404000,4248000,50
+Dosquebradas,Las Violetas,casa,3,,2754000,3740000,4365000,26
+Dosquebradas,Las Violetas,casa,4 o más,,1688000,3278000,3458000,21
+Dosquebradas,Las Violetas Et. Iii,apartamento,,,3211000,4000000,4544000,19
+Dosquebradas,Las Violetas Et. Iii,apartamento,3,,3173000,3861000,4561000,16
+Dosquebradas,Los Molinos,apartamento,,,3454000,4238000,4883000,108
+Dosquebradas,Los Molinos,apartamento,2,,3349000,3966000,4706000,23
+Dosquebradas,Los Molinos,apartamento,3,,3509000,4286000,4808000,77
+Dosquebradas,Los Molinos,casa,,,2176000,3294000,4524000,76
+Dosquebradas,Los Molinos,casa,4 o más,,2270000,3000000,4767000,43
+Dosquebradas,Los Molinos,casa,3,,2405000,3695000,4360000,28
+Dosquebradas,Los Naranjos,apartamento,,,2779000,3810000,4467000,11
+Dosquebradas,Los Naranjos,apartamento,3,,2923000,4087000,4432000,8
+Dosquebradas,Los Naranjos,casa,,,2242000,3232000,3782000,18
+Dosquebradas,Los Naranjos,casa,4 o más,,2189000,3214000,3973000,15
+Dosquebradas,Macarena,apartamento,,,5411000,6000000,6289000,26
+Dosquebradas,Macarena,apartamento,3,,5763000,5833000,6337000,11
+Dosquebradas,Macarena,apartamento,2,,5311000,6000000,6282000,14
+Dosquebradas,Maracay,casa,,,3179000,3833000,4368000,9
+Dosquebradas,Milan,apartamento,,,4396000,4758000,5147000,29
+Dosquebradas,Milan,apartamento,3,,4281000,4615000,5111000,11
+Dosquebradas,Milan,apartamento,2,,4267000,4609000,4963000,14
+Dosquebradas,Milan,casa,,,3100000,4464000,5484000,17
+Dosquebradas,Milan,casa,4 o más,,3263000,4373000,5567000,14
+Dosquebradas,Molivento,apartamento,,,4286000,4638000,5127000,17
+Dosquebradas,Molivento,apartamento,3,,4341000,4638000,5110000,15
+Dosquebradas,Molivento,casa,,,4850000,5303000,5421000,12
+Dosquebradas,Molivento,casa,4 o más,,4638000,5267000,5354000,8
+Dosquebradas,Montebonito,casa,,,3109000,3695000,3906000,8
+Dosquebradas,Piamonte,casa,,,2325000,2667000,2979000,8
+Dosquebradas,Playa Rica,apartamento,,,3667000,4537000,5213000,73
+Dosquebradas,Playa Rica,apartamento,2,,2675000,3198000,4572000,14
+Dosquebradas,Playa Rica,apartamento,3,,4139000,4630000,5372000,53
+Dosquebradas,Playa Rica,casa,,,2472000,3000000,3516000,67
+Dosquebradas,Playa Rica,casa,3,,2458000,2762000,3363000,22
+Dosquebradas,Playa Rica,casa,4 o más,,2600000,3113000,3662000,41
+Dosquebradas,Quintas del Bosque,casa,,,2479000,2562000,2700000,8
+Dosquebradas,Romelia Alta,casa,,,2905000,3382000,3969000,8
+Dosquebradas,San Diego San Diego,apartamento,,,3830000,4281000,4793000,26
+Dosquebradas,San Diego San Diego,apartamento,3,,3923000,4281000,4663000,22
+Dosquebradas,San Diego San Diego,casa,,,2365000,3180000,4497000,26
+Dosquebradas,San Diego San Diego,casa,3,,2487000,3611000,4494000,11
+Dosquebradas,San Diego San Diego,casa,4 o más,,2428000,3180000,4649000,14
+Dosquebradas,Santa Isabel,apartamento,,,3874000,4500000,5152000,28
+Dosquebradas,Santa Isabel,apartamento,3,,3923000,4298000,4703000,15
+Dosquebradas,Santa Isabel,apartamento,2,,4043000,4672000,5640000,11
+Dosquebradas,Santa Isabel,casa,,,3040000,3259000,4131000,32
+Dosquebradas,Santa Isabel,casa,4 o más,,3082000,3225000,4123000,20
+Dosquebradas,Santa Isabel Et. Ii,apartamento,,,3725000,4017000,4324000,8
+Dosquebradas,Santa Isabel Et. Ii,casa,,,2333000,3063000,3222000,9
+Dosquebradas,Santa Monica,apartamento,,,3489000,3959000,4098000,12
+Dosquebradas,Santa Monica,apartamento,3,,3647000,4036000,4151000,9
+Dosquebradas,Santa Monica,casa,,,2850000,3000000,3560000,26
+Dosquebradas,Santa Monica,casa,4 o más,,2864000,3000000,3365000,20
+Dosquebradas,Santa Mónica Santa Mónica,apartamento,,,4388000,5267000,6133000,80
+Dosquebradas,Santa Mónica Santa Mónica,apartamento,2,,5228000,6108000,6382000,31
+Dosquebradas,Santa Mónica Santa Mónica,apartamento,3,,4201000,5000000,5495000,42
+Dosquebradas,Santa Mónica Santa Mónica,casa,,,2778000,3500000,5020000,39
+Dosquebradas,Santa Mónica Santa Mónica,casa,4 o más,,2685000,3183000,4019000,30
+Dosquebradas,Santa Mónica Santa Mónica,casa,3,,4804000,4842000,5567000,9
+Dosquebradas,Valher,apartamento,,,3909000,5068000,5405000,28
+Dosquebradas,Valher,apartamento,3,,4181000,5135000,5385000,19
+Dosquebradas,Valher,casa,,,2570000,3286000,3461000,23
+Dosquebradas,Valher,casa,4 o más,,2570000,2965000,3427000,16
+Dosquebradas,Via Frailes,apartamento,,,3996000,4302000,4700000,8
+Dosquebradas,Vía las Violetas - Frailes,apartamento,,,3048000,3497000,4218000,12
+Dosquebradas,Vía las Violetas - Frailes,apartamento,3,,2963000,3091000,3704000,9
+Dosquebradas,Villa del Campo,apartamento,,,4500000,4861000,5456000,12
+Dosquebradas,Villa del Campo,apartamento,3,,4500000,4722000,5528000,11
+Dosquebradas,Villavento,apartamento,,,4439000,4583000,5142000,11
+Dosquebradas,Villavento,apartamento,3,,4439000,4583000,5142000,11

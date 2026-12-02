@@ -1,0 +1,153 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_nuevo_viejo,venta_m2_mediana,avisos,bandas
+venta-m2-antiguedad/armenia,ciudad,armenia,Armenia,,0.3939,5208333,2764,Hasta 5 años:5468750:1848|6 a 15 años:5167256:643|16 a 30 años:3923445:254
+venta-m2-antiguedad/armenia/la-castellana,barrio,armenia/la-castellana,"La Castellana, Armenia",,0.5792,6159882,134,Hasta 5 años:6640000:91|6 a 15 años:5978447:24|16 a 30 años:4204545:16
+venta-m2-antiguedad/armenia/norte,barrio,armenia/norte,"Norte, Armenia",,0.4341,5325073,92,Hasta 5 años:5925739:42|6 a 15 años:5383824:28|16 a 30 años:4131908:18
+venta-m2-antiguedad/barranquilla,ciudad,barranquilla,Barranquilla,,0.4392,4392208,10250,Hasta 5 años:4615385:6485|6 a 15 años:4578383:2350|16 a 30 años:3360000:1364|Más de 30 años:3206997:51
+venta-m2-antiguedad/barranquilla/alto-prado,barrio,barranquilla/alto-prado,"Alto Prado, Barranquilla",,0.3303,3691983,501,Hasta 5 años:4543269:40|6 a 15 años:4883721:149|16 a 30 años:3415261:298
+venta-m2-antiguedad/barranquilla/altos-de-riomar,barrio,barranquilla/altos-de-riomar,"Altos de Riomar, Barranquilla",,0.2068,3979592,765,Hasta 5 años:4100249:436|6 a 15 años:5189995:164|16 a 30 años:3397727:159
+venta-m2-antiguedad/barranquilla/altos-del-limon,barrio,barranquilla/altos-del-limon,"Altos del Limon, Barranquilla",,0.7377,5561798,141,Hasta 5 años:6432749:89|6 a 15 años:5862069:27|16 a 30 años:3701852:22
+venta-m2-antiguedad/barranquilla/andalucia,barrio,barranquilla/andalucia,"Andalucia, Barranquilla",,0.4004,4305556,137,Hasta 5 años:4393305:87|6 a 15 años:5251011:28|16 a 30 años:3137255:21
+venta-m2-antiguedad/barranquilla/boston,barrio,barranquilla/boston,"Boston, Barranquilla",,0.4375,3832168,192,Hasta 5 años:4375000:130|6 a 15 años:4113049:33|16 a 30 años:3043478:29
+venta-m2-antiguedad/barranquilla/ciudad-jardin,barrio,barranquilla/ciudad-jardin,"Ciudad Jardin, Barranquilla",,0.2907,4166667,406,Hasta 5 años:4211723:262|6 a 15 años:4190141:111|16 a 30 años:3263158:33
+venta-m2-antiguedad/barranquilla/el-golf,barrio,barranquilla/el-golf,"El Golf, Barranquilla",,0.3522,5037166,209,Hasta 5 años:5521472:109|6 a 15 años:8000000:37|16 a 30 años:4083333:59
+venta-m2-antiguedad/barranquilla/el-porvenir,barrio,barranquilla/el-porvenir,"El Porvenir, Barranquilla",,0.0392,3625000,103,Hasta 5 años:3679245:57|6 a 15 años:4061269:22|16 a 30 años:3540509:24
+venta-m2-antiguedad/barranquilla/el-prado,barrio,barranquilla/el-prado,"El Prado, Barranquilla",,0.0104,3188235,290,Hasta 5 años:3168880:160|6 a 15 años:3333333:30|16 a 30 años:3136201:98
+venta-m2-antiguedad/barranquilla/el-recreo,barrio,barranquilla/el-recreo,"El Recreo, Barranquilla",,0.0035,3584645,104,Hasta 5 años:3579545:62|6 a 15 años:3797468:25|16 a 30 años:3566980:17
+venta-m2-antiguedad/barranquilla/el-tabor,barrio,barranquilla/el-tabor,"El Tabor, Barranquilla",,0.1050,3582090,135,Hasta 5 años:3576759:76|6 a 15 años:3929854:36|16 a 30 años:3236912:22
+venta-m2-antiguedad/barranquilla/las-delicias,barrio,barranquilla/las-delicias,"Las Delicias, Barranquilla",,0.1573,3400000,87,Hasta 5 años:3430769:50|6 a 15 años:4159212:20|16 a 30 años:2964552:17
+venta-m2-antiguedad/barranquilla/miramar,barrio,barranquilla/miramar,"Miramar, Barranquilla",,0.3610,4731183,479,Hasta 5 años:4916667:313|6 a 15 años:4474937:142|16 a 30 años:3612486:24
+venta-m2-antiguedad/barranquilla/riomar,barrio,barranquilla/riomar,"Riomar, Barranquilla",,0.7821,4801248,392,Hasta 5 años:6168831:149|6 a 15 años:5555556:119|16 a 30 años:3461538:119
+venta-m2-antiguedad/barranquilla/san-vicente,barrio,barranquilla/san-vicente,"San Vicente, Barranquilla",,0.1249,4218750,143,Hasta 5 años:4204963:88|6 a 15 años:4558824:35|16 a 30 años:3738095:20
+venta-m2-antiguedad/barranquilla/santa-monica,barrio,barranquilla/santa-monica,"Santa Monica, Barranquilla",,0.1522,4300833,54,Hasta 5 años:4480769:22|6 a 15 años:4924242:17|16 a 30 años:3888889:15
+venta-m2-antiguedad/barranquilla/villa-country,barrio,barranquilla/villa-country,"Villa Country, Barranquilla",,0.2401,4107143,257,Hasta 5 años:4500000:138|6 a 15 años:4147059:45|16 a 30 años:3628714:72
+venta-m2-antiguedad/barranquilla/villa-santos,barrio,barranquilla/villa-santos,"Villa Santos, Barranquilla",,0.4131,4782609,554,Hasta 5 años:4782609:299|6 a 15 años:5000000:200|16 a 30 años:3384545:50
+venta-m2-antiguedad/bello,ciudad,bello,Bello,,0.2520,5462963,3163,Hasta 5 años:5673077:2065|6 a 15 años:5272727:882|16 a 30 años:4531250:209
+venta-m2-antiguedad/bello/cabanas,barrio,bello/cabanas,"Cabañas, Bello",,0.2274,5000000,118,Hasta 5 años:5590278:48|6 a 15 años:5000000:49|16 a 30 años:4554730:20
+venta-m2-antiguedad/bello/niquia,barrio,bello/niquia,"Niquia, Bello",,0.2444,5644737,413,Hasta 5 años:5714286:223|6 a 15 años:5697368:141|16 a 30 años:4592105:48
+venta-m2-antiguedad/bello/santa-ana,barrio,bello/santa-ana,"Santa Ana, Bello",,0.2872,6533597,288,Hasta 5 años:6690909:210|6 a 15 años:6196439:58|16 a 30 años:5198226:20
+venta-m2-antiguedad/bogota,ciudad,bogota,Bogotá,,0.1363,7183908,23379,Hasta 5 años:7222222:20803|6 a 15 años:7769486:810|16 a 30 años:6887076:939|Más de 30 años:6355932:827
+venta-m2-antiguedad/bogota/bella-suiza,barrio,bogota/bella-suiza,"Bella Suiza, Bogotá",,0.0464,7714286,305,Hasta 5 años:7737143:258|6 a 15 años:8843583:16|16 a 30 años:7394366:23
+venta-m2-antiguedad/bogota/cedritos,barrio,bogota/cedritos,"Cedritos, Bogotá",,0.2690,6867470,776,Hasta 5 años:6904158:696|6 a 15 años:7788760:32|16 a 30 años:6421642:24|Más de 30 años:5440485:24
+venta-m2-antiguedad/bogota/chico,barrio,bogota/chico,"Chico, Bogotá",,0.5743,8993976,217,Hasta 5 años:11052632:85|6 a 15 años:11535714:24|16 a 30 años:8993976:43|Más de 30 años:7020873:65
+venta-m2-antiguedad/bogota/chico-navarra,barrio,bogota/chico-navarra,"Chicó Navarra, Bogotá",,0.3507,8160237,519,Hasta 5 años:8278556:464|16 a 30 años:7911392:29|Más de 30 años:6129032:17
+venta-m2-antiguedad/bogota/colina-campestre,barrio,bogota/colina-campestre,"Colina Campestre, Bogotá",,0.1901,7212899,596,Hasta 5 años:7272727:552|6 a 15 años:7668712:17|16 a 30 años:6111111:21
+venta-m2-antiguedad/bogota/san-patricio,barrio,bogota/san-patricio,"San Patricio, Bogotá",,0.2228,7961165,345,Hasta 5 años:8000000:288|16 a 30 años:7549069:17|Más de 30 años:6542553:29
+venta-m2-antiguedad/bogota/santa-barbara,barrio,bogota/santa-barbara,"Santa Barbara, Bogotá",,0.1276,7118644,1053,Hasta 5 años:7142857:889|6 a 15 años:9323130:30|16 a 30 años:7008547:55|Más de 30 años:6334842:79
+venta-m2-antiguedad/bucaramanga,ciudad,bucaramanga,Bucaramanga,,0.1774,4705882,2869,Hasta 5 años:4762620:2202|6 a 15 años:5000000:432|16 a 30 años:4044944:233
+venta-m2-antiguedad/bucaramanga/cabecera-del-llano,barrio,bucaramanga/cabecera-del-llano,"Cabecera del Llano, Bucaramanga",,0.4075,5560748,447,Hasta 5 años:5869565:371|6 a 15 años:6628788:31|16 a 30 años:4170310:45
+venta-m2-antiguedad/bucaramanga/sotomayor,barrio,bucaramanga/sotomayor,"Sotomayor, Bucaramanga",,0.1503,4606543,250,Hasta 5 años:4705882:185|6 a 15 años:5000000:33|16 a 30 años:4090909:31
+venta-m2-antiguedad/cali,ciudad,cali,Cali,,0.2958,4596774,12551,Hasta 5 años:4711945:7828|6 a 15 años:4614035:3293|16 a 30 años:4029851:1311|Más de 30 años:3636364:119
+venta-m2-antiguedad/cali/bellavista,barrio,cali/bellavista,"Bellavista, Cali",,0.1781,6181818,264,Hasta 5 años:6343583:208|6 a 15 años:5977099:36|16 a 30 años:5384615:19
+venta-m2-antiguedad/cali/caney,barrio,cali/caney,"Caney, Cali",,0.0021,4050633,188,Hasta 5 años:4062500:111|6 a 15 años:4000000:57|16 a 30 años:4054012:20
+venta-m2-antiguedad/cali/ciudad-jardin,barrio,cali/ciudad-jardin,"Ciudad Jardin, Cali",,0.2561,6363636,495,Hasta 5 años:6636102:318|6 a 15 años:5666667:135|16 a 30 años:5283094:40
+venta-m2-antiguedad/cali/cristales,barrio,cali/cristales,"Cristales, Cali",,0.3053,6280738,238,Hasta 5 años:6377575:172|6 a 15 años:6375839:43|16 a 30 años:4885851:20
+venta-m2-antiguedad/cali/el-ingenio,barrio,cali/el-ingenio,"El Ingenio, Cali",,0.0649,4511628,251,Hasta 5 años:4500000:156|6 a 15 años:4565217:63|16 a 30 años:4225853:28
+venta-m2-antiguedad/cali/el-limonar,barrio,cali/el-limonar,"El Limonar, Cali",,0.1204,4032459,73,Hasta 5 años:4051724:35|6 a 15 años:4327273:21|16 a 30 años:3616197:16
+venta-m2-antiguedad/cali/juanambu,barrio,cali/juanambu,"Juanambu, Cali",,0.2333,6250000,139,Hasta 5 años:6508876:87|6 a 15 años:6684783:23|16 a 30 años:5277778:27
+venta-m2-antiguedad/cali/la-hacienda,barrio,cali/la-hacienda,"La Hacienda, Cali",,0.0366,5000000,117,Hasta 5 años:5000000:59|6 a 15 años:5079365:41|16 a 30 años:4823321:16
+venta-m2-antiguedad/cali/normandia,barrio,cali/normandia,"Normandia, Cali",,0.2893,6198347,331,Hasta 5 años:6392857:187|6 a 15 años:6384488:106|16 a 30 años:4958333:33
+venta-m2-antiguedad/cali/prados-del-norte,barrio,cali/prados-del-norte,"Prados del Norte, Cali",,0.1375,4202128,114,Hasta 5 años:4333333:59|6 a 15 años:4500000:33|16 a 30 años:3809524:19
+venta-m2-antiguedad/cali/quintas-de-don-simon,barrio,cali/quintas-de-don-simon,"Quintas de Don Simon, Cali",,-0.0098,4357143,93,Hasta 5 años:4331933:54|6 a 15 años:4347826:21|16 a 30 años:4375000:17
+venta-m2-antiguedad/cali/santa-anita,barrio,cali/santa-anita,"Santa Anita, Cali",,0.0694,4000000,97,Hasta 5 años:4090164:54|6 a 15 años:4329897:19|16 a 30 años:3824601:23
+venta-m2-antiguedad/cali/santa-rita,barrio,cali/santa-rita,"Santa Rita, Cali",,0.5680,6641791,103,Hasta 5 años:7017544:65|6 a 15 años:6641791:21|16 a 30 años:4475338:16
+venta-m2-antiguedad/cali/santa-teresita,barrio,cali/santa-teresita,"Santa Teresita, Cali",,0.3538,5666667,504,Hasta 5 años:6160256:286|6 a 15 años:6027397:119|16 a 30 años:4550448:96
+venta-m2-antiguedad/cali/valle-del-lili,barrio,cali/valle-del-lili,"Valle del Lili, Cali",,0.0850,4639175,1232,Hasta 5 años:4725137:934|6 a 15 años:4384615:275|16 a 30 años:4354839:23
+venta-m2-antiguedad/cali/versalles,barrio,cali/versalles,"Versalles, Cali",,-0.0330,3208333,115,Hasta 5 años:3205128:63|6 a 15 años:3257329:17|16 a 30 años:3314607:33
+venta-m2-antiguedad/cartagena,ciudad,cartagena,Cartagena,,0.6479,8144280,6808,Hasta 5 años:8239689:4366|6 a 15 años:8888889:1658|16 a 30 años:6476190:743|Más de 30 años:5000000:41
+venta-m2-antiguedad/cartagena/bocagrande,barrio,cartagena/bocagrande,"Bocagrande, Cartagena",,0.5029,10109371,998,Hasta 5 años:10115607:581|6 a 15 años:12967537:226|16 a 30 años:6730769:179
+venta-m2-antiguedad/cartagena/castillogrande,barrio,cartagena/castillogrande,"Castillogrande, Cartagena",,0.3385,10317460,339,Hasta 5 años:10736890:220|6 a 15 años:10707547:72|16 a 30 años:8021390:47
+venta-m2-antiguedad/cartagena/crespo,barrio,cartagena/crespo,"Crespo, Cartagena",,0.3927,6845238,312,Hasta 5 años:7118437:172|6 a 15 años:7000000:105|16 a 30 años:5111111:32
+venta-m2-antiguedad/cartagena/el-laguito,barrio,cartagena/el-laguito,"El Laguito, Cartagena",,-0.0306,8828431,328,Hasta 5 años:8363636:175|6 a 15 años:9300000:75|16 a 30 años:8627568:78
+venta-m2-antiguedad/cartagena/manga,barrio,cartagena/manga,"Manga, Cartagena",,0.4967,6236111,460,Hasta 5 años:6714286:295|6 a 15 años:7000000:83|16 a 30 años:5000000:65|Más de 30 años:4485981:17
+venta-m2-antiguedad/cartagena/marbella,barrio,cartagena/marbella,"Marbella, Cartagena",,0.2734,7017544,185,Hasta 5 años:7222222:119|6 a 15 años:7263253:44|16 a 30 años:5671642:21
+venta-m2-antiguedad/cartagena/pie-de-la-popa,barrio,cartagena/pie-de-la-popa,"Pie de la Popa, Cartagena",,0.0535,3951613,131,Hasta 5 años:4000000:73|6 a 15 años:4750000:19|16 a 30 años:3796846:38
+venta-m2-antiguedad/chia,ciudad,chia,Chía,,0.0747,5531915,1773,Hasta 5 años:5614035:1361|6 a 15 años:5312500:383|16 a 30 años:5223881:27
+venta-m2-antiguedad/colombia,pais,colombia,Colombia,,0.1301,6285714,146300,Hasta 5 años:6530612:103937|6 a 15 años:5957170:27586|16 a 30 años:5224872:13188|Más de 30 años:5778947:1589
+venta-m2-antiguedad/cucuta,ciudad,cucuta,Cúcuta,,0.3150,3283898,761,Hasta 5 años:3456790:279|6 a 15 años:3416654:308|16 a 30 años:2843602:117|Más de 30 años:2628812:57
+venta-m2-antiguedad/envigado,ciudad,envigado,Envigado,,0.3906,8547449,7836,Hasta 5 años:8767123:5597|6 a 15 años:8301887:1763|16 a 30 años:6705882:447|Más de 30 años:6304348:29
+venta-m2-antiguedad/envigado/el-dorado,barrio,envigado/el-dorado,"El Dorado, Envigado",,0.2018,6383333,106,Hasta 5 años:6523810:66|6 a 15 años:7152778:25|16 a 30 años:5428571:15
+venta-m2-antiguedad/envigado/el-portal,barrio,envigado/el-portal,"El Portal, Envigado",,0.0988,7522124,188,Hasta 5 años:7954545:121|6 a 15 años:7370968:33|16 a 30 años:7239208:32
+venta-m2-antiguedad/envigado/loma-de-las-brujas,barrio,envigado/loma-de-las-brujas,"Loma de las Brujas, Envigado",,0.3968,9000000,554,Hasta 5 años:9115266:404|6 a 15 años:8625000:133|16 a 30 años:6525862:16
+venta-m2-antiguedad/envigado/zuniga,barrio,envigado/zuniga,"Zuñiga, Envigado",,0.1605,7876106,282,Hasta 5 años:8024691:194|6 a 15 años:7828283:65|16 a 30 años:6914894:21
+venta-m2-antiguedad/floridablanca,ciudad,floridablanca,Floridablanca,,0.2651,5164706,1105,Hasta 5 años:5252525:837|6 a 15 años:5102564:213|16 a 30 años:4151862:54
+venta-m2-antiguedad/floridablanca/canaveral,barrio,floridablanca/canaveral,"Cañaveral, Floridablanca",,0.3813,5463820,422,Hasta 5 años:5600000:351|6 a 15 años:5357143:53|16 a 30 años:4054054:17
+venta-m2-antiguedad/ibague,ciudad,ibague,Ibagué,,0.2782,4032258,1565,Hasta 5 años:4166667:968|6 a 15 años:3833333:485|16 a 30 años:3259715:94
+venta-m2-antiguedad/itagui,ciudad,itagui,Itagüí,,0.3888,6914346,2822,Hasta 5 años:7259656:1919|6 a 15 años:6548294:735|16 a 30 años:5227273:163
+venta-m2-antiguedad/itagui/ditaires,barrio,itagui/ditaires,"Ditaires, Itagüí",,0.1690,7110031,350,Hasta 5 años:7236842:247|6 a 15 años:6784736:86|16 a 30 años:6190476:17
+venta-m2-antiguedad/itagui/santa-maria,barrio,itagui/santa-maria,"Santa Maria, Itagüí",,0.4669,6153846,99,Hasta 5 años:7347670:29|6 a 15 años:6422619:44|16 a 30 años:5008929:24
+venta-m2-antiguedad/itagui/suramerica,barrio,itagui/suramerica,"Suramerica, Itagüí",,0.1875,7320513,638,Hasta 5 años:7565789:431|6 a 15 años:6785714:187|16 a 30 años:6371261:20
+venta-m2-antiguedad/itagui/viviendas-del-sur,barrio,itagui/viviendas-del-sur,"Viviendas del Sur, Itagüí",,0.1806,6571429,237,Hasta 5 años:6611529:140|6 a 15 años:6694643:79|16 a 30 años:5600379:18
+venta-m2-antiguedad/manizales,ciudad,manizales,Manizales,,0.2685,5724342,3840,Hasta 5 años:6034483:2839|6 a 15 años:5670103:465|16 a 30 años:4500000:503|Más de 30 años:4757282:33
+venta-m2-antiguedad/manizales/chipre,barrio,manizales/chipre,"Chipre, Manizales",,0.2568,5742424,176,Hasta 5 años:5777778:135|6 a 15 años:5561798:25|16 a 30 años:4597289:16
+venta-m2-antiguedad/manizales/milan,barrio,manizales/milan,"Milan, Manizales",,0.4600,7142857,247,Hasta 5 años:7222222:195|6 a 15 años:7500000:30|16 a 30 años:4946809:20
+venta-m2-antiguedad/manizales/palermo,barrio,manizales/palermo,"Palermo, Manizales",,0.1125,5000000,459,Hasta 5 años:5165289:312|6 a 15 años:6076923:44|16 a 30 años:4642857:97
+venta-m2-antiguedad/medellin,ciudad,medellin,Medellín,,0.3347,7627119,28666,Hasta 5 años:8050424:17416|6 a 15 años:7763932:6186|16 a 30 años:6428571:4787|Más de 30 años:6031746:277
+venta-m2-antiguedad/medellin/alejandria,barrio,medellin/alejandria,"Alejandría, Medellín",,0.1435,8000000,329,Hasta 5 años:7954545:173|6 a 15 años:9062500:95|16 a 30 años:6956522:59
+venta-m2-antiguedad/medellin/altos-del-poblado,barrio,medellin/altos-del-poblado,"Altos del Poblado, Medellín",,0.5958,11025641,417,Hasta 5 años:11398601:319|6 a 15 años:10184049:83|16 a 30 años:7142857:15
+venta-m2-antiguedad/medellin/belen,barrio,medellin/belen,"Belén, Medellín",,0.1343,6852419,594,Hasta 5 años:7117052:406|6 a 15 años:6832661:112|16 a 30 años:6274510:71
+venta-m2-antiguedad/medellin/bolivariana,barrio,medellin/bolivariana,"Bolivariana, Medellín",,0.0632,6444444,142,Hasta 5 años:6613333:81|6 a 15 años:6580645:27|16 a 30 años:6220238:32
+venta-m2-antiguedad/medellin/boston,barrio,medellin/boston,"Boston, Medellín",,0.0200,5192593,218,Hasta 5 años:5192593:136|6 a 15 años:5763889:35|16 a 30 años:5090909:45
+venta-m2-antiguedad/medellin/buenos-aires,barrio,medellin/buenos-aires,"Buenos Aires, Medellín",,0.1475,5205479,77,Hasta 5 años:5500000:25|6 a 15 años:5588235:19|16 a 30 años:4793033:30
+venta-m2-antiguedad/medellin/calasanz,barrio,medellin/calasanz,"Calasanz, Medellín",,0.2146,6851852,807,Hasta 5 años:7049180:471|6 a 15 años:6986842:180|16 a 30 años:5803571:143
+venta-m2-antiguedad/medellin/castropol,barrio,medellin/castropol,"Castropol, Medellín",,0.2643,8636364,838,Hasta 5 años:8823529:491|6 a 15 años:8900000:219|16 a 30 años:6979167:124
+venta-m2-antiguedad/medellin/centro,barrio,medellin/centro,"Centro, Medellín",,0.0051,3809524,100,Hasta 5 años:3769231:25|6 a 15 años:3943089:15|16 a 30 años:3750000:55
+venta-m2-antiguedad/medellin/conquistadores,barrio,medellin/conquistadores,"Conquistadores, Medellín",,0.3110,7234483,440,Hasta 5 años:7768595:249|6 a 15 años:7421429:89|16 a 30 años:5925926:91
+venta-m2-antiguedad/medellin/el-campestre,barrio,medellin/el-campestre,"El Campestre, Medellín",,0.3840,8888889,181,Hasta 5 años:9473684:125|6 a 15 años:9192915:28|16 a 30 años:6845238:27
+venta-m2-antiguedad/medellin/el-diamante-no-2,barrio,medellin/el-diamante-no-2,"El Diamante No. 2, Medellín",,0.2148,7333333,189,Hasta 5 años:7680000:109|6 a 15 años:7596879:36|16 a 30 años:6321839:43
+venta-m2-antiguedad/medellin/el-poblado,barrio,medellin/el-poblado,"El Poblado, Medellín",,0.2883,8840580,4169,Hasta 5 años:9015835:3422|6 a 15 años:9267788:370|16 a 30 años:7313433:349|Más de 30 años:6998362:28
+venta-m2-antiguedad/medellin/el-tesoro,barrio,medellin/el-tesoro,"El Tesoro, Medellín",,0.2252,8750000,672,Hasta 5 años:9070982:368|6 a 15 años:8823529:184|16 a 30 años:7403846:118
+venta-m2-antiguedad/medellin/estadio,barrio,medellin/estadio,"Estadio, Medellín",,0.1611,5845070,126,Hasta 5 años:5909091:63|6 a 15 años:5997475:30|16 a 30 años:5089041:30
+venta-m2-antiguedad/medellin/florida-nueva,barrio,medellin/florida-nueva,"Florida Nueva, Medellín",,0.0572,6086420,115,Hasta 5 años:6145251:63|6 a 15 años:6611111:17|16 a 30 años:5813008:35
+venta-m2-antiguedad/medellin/la-aguacatala,barrio,medellin/la-aguacatala,"La Aguacatala, Medellín",,0.1625,7647059,145,Hasta 5 años:8266667:87|6 a 15 años:8913187:22|16 a 30 años:7111278:34
+venta-m2-antiguedad/medellin/la-america,barrio,medellin/la-america,"La América, Medellín",,0.1131,6071429,142,Hasta 5 años:6285714:69|6 a 15 años:5773810:32|16 a 30 años:5647059:41
+venta-m2-antiguedad/medellin/la-castellana,barrio,medellin/la-castellana,"La Castellana, Medellín",,0.0805,7307692,379,Hasta 5 años:7428571:242|6 a 15 años:7205769:80|16 a 30 años:6875000:57
+venta-m2-antiguedad/medellin/la-florida,barrio,medellin/la-florida,"La Florida, Medellín",,0.1544,7598684,453,Hasta 5 años:8075729:228|6 a 15 años:8040000:110|16 a 30 años:6995575:112
+venta-m2-antiguedad/medellin/la-frontera,barrio,medellin/la-frontera,"La Frontera, Medellín",,-0.0012,7991531,114,Hasta 5 años:7986577:63|6 a 15 años:8167939:21|16 a 30 años:7996485:29
+venta-m2-antiguedad/medellin/la-mota,barrio,medellin/la-mota,"La Mota, Medellín",,0.0737,6428571,72,Hasta 5 años:6789474:29|6 a 15 años:6428571:25|16 a 30 años:6323329:18
+venta-m2-antiguedad/medellin/lalinde,barrio,medellin/lalinde,"Lalinde, Medellín",,0.6883,10000000,232,Hasta 5 años:12009259:160|6 a 15 años:9497088:45|16 a 30 años:7113402:27
+venta-m2-antiguedad/medellin/las-acacias,barrio,medellin/las-acacias,"Las Acacias, Medellín",,0.1590,6283784,202,Hasta 5 años:6715686:92|6 a 15 años:6305088:44|16 a 30 años:5794393:63
+venta-m2-antiguedad/medellin/las-lomas,barrio,medellin/las-lomas,"Las Lomas, Medellín",,0.2015,8381761,251,Hasta 5 años:9054422:144|6 a 15 años:9200000:47|16 a 30 años:7535714:58
+venta-m2-antiguedad/medellin/las-palmas,barrio,medellin/las-palmas,"Las Palmas, Medellín",,0.4821,10385546,475,Hasta 5 años:10617151:354|6 a 15 años:9848214:82|16 a 30 años:7163804:36
+venta-m2-antiguedad/medellin/laureles,barrio,medellin/laureles,"Laureles, Medellín",,0.1550,6884058,2551,Hasta 5 años:7165418:1620|6 a 15 años:7135338:423|16 a 30 años:6116505:483|Más de 30 años:6203879:25
+venta-m2-antiguedad/medellin/loma-de-los-bernal,barrio,medellin/loma-de-los-bernal,"Loma de los Bernal, Medellín",,0.1213,7761194,591,Hasta 5 años:7852113:306|6 a 15 años:7926829:221|16 a 30 años:7002854:63
+venta-m2-antiguedad/medellin/loma-del-indio,barrio,medellin/loma-del-indio,"Loma del Indio, Medellín",,0.1333,7972973,343,Hasta 5 años:8166667:183|6 a 15 años:7972973:125|16 a 30 años:7205882:33
+venta-m2-antiguedad/medellin/lorena,barrio,medellin/lorena,"Lorena, Medellín",,0.0893,7272727,194,Hasta 5 años:7450343:102|6 a 15 años:7288049:46|16 a 30 años:6839271:40
+venta-m2-antiguedad/medellin/los-balsos,barrio,medellin/los-balsos,"Los Balsos, Medellín",,0.2138,8606061,996,Hasta 5 años:8974359:547|6 a 15 años:9040000:281|16 a 30 años:7393741:166
+venta-m2-antiguedad/medellin/los-colores,barrio,medellin/los-colores,"Los Colores, Medellín",,0.4012,7779412,369,Hasta 5 años:8838598:204|6 a 15 años:7349398:93|16 a 30 años:6307692:69
+venta-m2-antiguedad/medellin/los-conquistadores,barrio,medellin/los-conquistadores,"Los Conquistadores, Medellín",,0.2492,6388762,114,Hasta 5 años:7026707:46|6 a 15 años:6214286:41|16 a 30 años:5625000:26
+venta-m2-antiguedad/medellin/los-naranjos,barrio,medellin/los-naranjos,"Los Naranjos, Medellín",,0.3488,8695652,202,Hasta 5 años:9100432:130|6 a 15 años:8974359:47|16 a 30 años:6746881:24
+venta-m2-antiguedad/medellin/milla-de-oro,barrio,medellin/milla-de-oro,"Milla de Oro, Medellín",,0.0403,8055556,137,Hasta 5 años:8058442:90|6 a 15 años:8554217:23|16 a 30 años:7745976:24
+venta-m2-antiguedad/medellin/patio-bonito,barrio,medellin/patio-bonito,"Patio Bonito, Medellín",,0.0634,6787639,264,Hasta 5 años:6901324:130|6 a 15 años:7039683:30|16 a 30 años:6490000:99
+venta-m2-antiguedad/medellin/poblado,barrio,medellin/poblado,"Poblado, Medellín",,0.5154,8716224,606,Hasta 5 años:10200000:231|6 a 15 años:9021179:182|16 a 30 años:7750000:178|Más de 30 años:6730769:15
+venta-m2-antiguedad/medellin/provenza,barrio,medellin/provenza,"Provenza, Medellín",,0.0661,10098197,154,Hasta 5 años:9933775:89|6 a 15 años:11400000:33|16 a 30 años:9318182:29
+venta-m2-antiguedad/medellin/robledo,barrio,medellin/robledo,"Robledo, Medellín",,0.1244,5090909,337,Hasta 5 años:5326087:177|6 a 15 años:5208333:83|16 a 30 años:4736842:75
+venta-m2-antiguedad/medellin/san-diego,barrio,medellin/san-diego,"San Diego, Medellín",,0.2423,8066667,129,Hasta 5 años:8281693:88|6 a 15 años:8461538:21|16 a 30 años:6666667:17
+venta-m2-antiguedad/medellin/san-joaquin,barrio,medellin/san-joaquin,"San Joaquín, Medellín",,0.0273,5939982,158,Hasta 5 años:5884615:85|6 a 15 años:6315499:28|16 a 30 años:5728155:45
+venta-m2-antiguedad/medellin/san-lucas,barrio,medellin/san-lucas,"San Lucas, Medellín",,0.1948,8013257,496,Hasta 5 años:8214286:249|6 a 15 años:8510638:129|16 a 30 años:6875000:113
+venta-m2-antiguedad/medellin/santa-maria-de-los-angeles,barrio,medellin/santa-maria-de-los-angeles,"Santa María de los Ángeles, Medellín",,0.1793,8376068,389,Hasta 5 años:8661417:219|6 a 15 años:8684561:118|16 a 30 años:7344633:51
+venta-m2-antiguedad/medellin/simon-bolivar,barrio,medellin/simon-bolivar,"Simon Bolivar, Medellín",,0.0749,5410461,126,Hasta 5 años:5487805:61|6 a 15 años:6000000:27|16 a 30 años:5105586:36
+venta-m2-antiguedad/monteria,ciudad,monteria,Montería,,-0.0730,3640658,344,Hasta 5 años:3429730:168|6 a 15 años:3772920:91|16 a 30 años:3700000:85
+venta-m2-antiguedad/monteria/la-castellana,barrio,monteria/la-castellana,"La Castellana, Montería",,-0.0412,3692105,80,Hasta 5 años:3618857:38|6 a 15 años:3750000:19|16 a 30 años:3774510:23
+venta-m2-antiguedad/pereira,ciudad,pereira,Pereira,,0.3984,5555556,5596,Hasta 5 años:5966327:3526|6 a 15 años:5211268:1181|16 a 30 años:4266667:875
+venta-m2-antiguedad/pereira/alamos,barrio,pereira/alamos,"Alamos, Pereira",,0.4159,5437500,289,Hasta 5 años:6343284:53|6 a 15 años:5892857:127|16 a 30 años:4480011:108
+venta-m2-antiguedad/pereira/centro,barrio,pereira/centro,"Centro, Pereira",,-0.0298,3605442,243,Hasta 5 años:3288770:19|6 a 15 años:3798701:63|16 a 30 años:3389831:157
+venta-m2-antiguedad/pereira/circunvalar,barrio,pereira/circunvalar,"Circunvalar, Pereira",,0.7918,4901396,124,Hasta 5 años:7663333:15|6 a 15 años:5483936:40|16 a 30 años:4277003:68
+venta-m2-antiguedad/pereira/los-alpes,barrio,pereira/los-alpes,"Los Alpes, Pereira",,0.3307,5700000,189,Hasta 5 años:6201550:105|6 a 15 años:5818182:29|16 a 30 años:4660194:55
+venta-m2-antiguedad/pereira/pinares,barrio,pereira/pinares,"Pinares, Pereira",,0.3748,5919540,942,Hasta 5 años:6631579:541|6 a 15 años:5813953:203|16 a 30 años:4823529:197
+venta-m2-antiguedad/rionegro,ciudad,rionegro,Rionegro,,0.3585,7401299,4044,Hasta 5 años:7500000:3397|6 a 15 años:6920443:578|16 a 30 años:5520833:69
+venta-m2-antiguedad/sabaneta,ciudad,sabaneta,Sabaneta,,0.2215,7142857,5714,Hasta 5 años:7297297:3980|6 a 15 años:6931818:1464|16 a 30 años:5974008:268
+venta-m2-antiguedad/sabaneta/aves-maria,barrio,sabaneta/aves-maria,"Aves Maria, Sabaneta",,0.0884,6666667,446,Hasta 5 años:6857143:292|6 a 15 años:6534210:123|16 a 30 años:6300000:31
+venta-m2-antiguedad/sabaneta/calle-larga,barrio,sabaneta/calle-larga,"Calle Larga, Sabaneta",,0.2726,6956522,173,Hasta 5 años:7105263:110|6 a 15 años:6985068:48|16 a 30 años:5583333:15
+venta-m2-antiguedad/sabaneta/la-doctora,barrio,sabaneta/la-doctora,"La Doctora, Sabaneta",,0.3933,7142857,409,Hasta 5 años:7530279:262|6 a 15 años:6798693:122|16 a 30 años:5404494:25
+venta-m2-antiguedad/sabaneta/las-lomitas,barrio,sabaneta/las-lomitas,"Las Lomitas, Sabaneta",,0.1503,7054793,654,Hasta 5 años:7164179:495|6 a 15 años:6818182:127|16 a 30 años:6228239:32
+venta-m2-antiguedad/sabaneta/maria-auxiliadora,barrio,sabaneta/maria-auxiliadora,"Maria Auxiliadora, Sabaneta",,0.1068,5530000,164,Hasta 5 años:5588235:102|6 a 15 años:5560000:44|16 a 30 años:5049020:18
+venta-m2-antiguedad/sabaneta/san-jose,barrio,sabaneta/san-jose,"San Jose, Sabaneta",,0.1075,7142857,479,Hasta 5 años:7368421:357|6 a 15 años:6565657:103|16 a 30 años:6653401:19
+venta-m2-antiguedad/santa-marta,ciudad,santa-marta,Santa Marta,,0.5701,8714286,5037,Hasta 5 años:9285714:3379|6 a 15 años:8000000:1249|16 a 30 años:5582579:346|Más de 30 años:5913978:63
+venta-m2-antiguedad/santa-marta/bavaria,barrio,santa-marta/bavaria,"Bavaria, Santa Marta",,0.4595,4247788,212,Hasta 5 años:4523379:106|6 a 15 años:4512210:82|16 a 30 años:3099343:24
+venta-m2-antiguedad/santa-marta/bello-horizonte,barrio,santa-marta/bello-horizonte,"Bello Horizonte, Santa Marta",,0.4129,10940170,674,Hasta 5 años:11333333:448|6 a 15 años:9838107:181|16 a 30 años:8021390:37
+venta-m2-antiguedad/santa-marta/pozos-colorados,barrio,santa-marta/pozos-colorados,"Pozos Colorados, Santa Marta",,0.1060,10512821,746,Hasta 5 años:10635081:572|6 a 15 años:10322581:159|16 a 30 años:9615385:15
+venta-m2-antiguedad/santa-marta/rodadero,barrio,santa-marta/rodadero,"Rodadero, Santa Marta",,0.0472,5900621,519,Hasta 5 años:5969231:297|6 a 15 años:6124810:96|16 a 30 años:5363636:101|Más de 30 años:5700000:25
+venta-m2-antiguedad/santa-marta/rodadero-sur,barrio,santa-marta/rodadero-sur,"Rodadero Sur, Santa Marta",,0.2574,7538164,378,Hasta 5 años:8415842:257|6 a 15 años:7407407:62|16 a 30 años:6321839:44|Más de 30 años:6692913:15
+venta-m2-antiguedad/soacha,ciudad,soacha,Soacha,,0.0278,3265306,976,Hasta 5 años:3267949:504|6 a 15 años:3271141:419|16 a 30 años:3179569:52
+venta-m2-antiguedad/tunja,ciudad,tunja,Tunja,,0.1151,4568966,362,Hasta 5 años:4576271:233|6 a 15 años:4681687:92|16 a 30 años:4103958:32
+venta-m2-antiguedad/villavicencio,ciudad,villavicencio,Villavicencio,,0.1324,4046032,418,Hasta 5 años:4032218:278|6 a 15 años:4383232:110|16 a 30 años:3560672:28

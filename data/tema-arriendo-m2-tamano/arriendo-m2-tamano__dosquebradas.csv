@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/dosquebradas,ciudad,dosquebradas,Dosquebradas,,0.8552,28448,396,Menos de 40 m²:41892:34|40 a 60 m²:30217:122|60 a 80 m²:27500:139|80 a 120 m²:26163:41|Más de 120 m²:22581:60
+arriendo-m2-tamano/dosquebradas/apartamentos,ciudad,dosquebradas,Dosquebradas,apartamentos,0.1856,28704,289,40 a 60 m²:29639:108|60 a 80 m²:27500:133|80 a 120 m²:25000:26
+arriendo-m2-tamano/dosquebradas/3-habitaciones,ciudad,dosquebradas,Dosquebradas,3-habitaciones,0.1579,27200,189,40 a 60 m²:28947:65|60 a 80 m²:26624:94|80 a 120 m²:25000:22
+arriendo-m2-tamano/dosquebradas/la-pradera,barrio,dosquebradas/la-pradera,La Pradera,,1.1644,27350,88,Menos de 40 m²:41892:15|40 a 60 m²:28947:23|60 a 80 m²:25385:25|Más de 120 m²:19355:19

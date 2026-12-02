@@ -1,0 +1,6 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/tocancipa,ciudad,tocancipa,Tocancipá,,0.0113,0.3380,1124000,1072800,216,73,143
+prima-balcon/tocancipa/apartamentos,ciudad,tocancipa,Tocancipá,apartamentos,0.0113,0.3366,1100000,1069000,205,69,136
+prima-balcon/tocancipa/3-habitaciones,ciudad,tocancipa,Tocancipá,3-habitaciones,-0.0326,0.3490,1100000,1054602,149,52,97
+prima-balcon/tocancipa/estrato-3,ciudad,tocancipa,Tocancipá,estrato-3,-0.0833,0.5641,1109450,1061651,78,44,34
+prima-balcon/tocancipa/verganzo,barrio,tocancipa/verganzo,Verganzo,,0.1887,0.4386,1200000,1022500,57,25,32

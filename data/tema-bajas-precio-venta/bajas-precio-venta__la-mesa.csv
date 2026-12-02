@@ -1,0 +1,3 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/la-mesa,ciudad,la-mesa,La Mesa,,0.0563,0.0651,0.0094,213,12
+bajas-precio-venta/la-mesa/casas,ciudad,la-mesa,La Mesa,casas,0.0549,0.0672,0.0110,182,10

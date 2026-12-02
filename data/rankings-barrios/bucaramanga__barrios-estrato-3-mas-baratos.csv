@@ -1,0 +1,6 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,Bucaramanga,El Porvenir,1820000,1820000,32300,,,,2740000,46,0,3,58,15,41
+2,Bucaramanga,Alarcón,2170000,2170000,33200,4120000,9.7,1430000,3200000,48,0,3,46,112,33
+3,Bucaramanga,Jardines de Coaviconsa,2400000,2400000,33200,4470000,8.9,1490000,3170000,54,0,3,49,62,37
+4,Bucaramanga,Fontana,2520000,2520000,32400,,,,3220000,46,0,3,46,17,26
+5,Bucaramanga,La Victoria,2570000,2570000,33000,6380000,6.2,1370000,3700000,46,0,3,49,26,25

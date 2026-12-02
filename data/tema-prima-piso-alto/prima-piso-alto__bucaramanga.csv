@@ -1,0 +1,4 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-piso-alto/bucaramanga,ciudad,bucaramanga,Bucaramanga,,0.3929,0.5931,2850000,1600000,204,121,83
+prima-piso-alto/bucaramanga/apartamentos,ciudad,bucaramanga,Bucaramanga,apartamentos,0.3929,0.5931,2850000,1600000,204,121,83
+prima-piso-alto/bucaramanga/3-habitaciones,ciudad,bucaramanga,Bucaramanga,3-habitaciones,0.3929,0.6190,2875000,1600000,126,78,48

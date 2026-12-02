@@ -1,0 +1,8 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,Madrid,El Cortijo,1020000,1850000,24300,,,1020000,2700000,60,0.9,2,89,10,51
+2,Madrid,San Pedro,1230000,1540000,28800,3780000,9.1,1230000,2300000,55,3.7,3,113,65,49
+3,Madrid,La Prosperidad,1250000,1200000,21100,3490000,7.3,1250000,1180000,62,16.4,4,256,362,78
+4,Madrid,Sosiego,1550000,1490000,29700,3520000,10.1,1550000,1200000,61,1.2,4,282,245,62
+5,Madrid,Urbanización el Pinar,1550000,2250000,35800,3910000,11,1550000,3260000,66,0,4,94,54,39
+6,Madrid,Urbanización Hacienda Casablanca,1590000,2300000,35700,3640000,11.8,1590000,3760000,64,0,4,85,86,29
+7,Madrid,Zona Centro,1650000,2410000,34000,3400000,12,1650000,3580000,62,2.7,4,87,21,38

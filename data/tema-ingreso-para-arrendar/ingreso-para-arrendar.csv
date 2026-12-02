@@ -1,0 +1,1368 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/antioquia,ciudad,antioquia,Antioquia,,12415667,7.09,3724700,125
+ingreso-para-arrendar/antioquia/apartamentos,ciudad,antioquia,Antioquia,apartamentos,11666667,6.66,3500000,105
+ingreso-para-arrendar/apartado,ciudad,apartado,Apartadó,,5000000,2.86,1500000,184
+ingreso-para-arrendar/apartado/2-habitaciones,ciudad,apartado,Apartadó,2-habitaciones,3500000,2.00,1050000,55
+ingreso-para-arrendar/apartado/3-habitaciones,ciudad,apartado,Apartadó,3-habitaciones,6000000,3.43,1800000,48
+ingreso-para-arrendar/apartado/apartamentos,ciudad,apartado,Apartadó,apartamentos,4333333,2.47,1300000,135
+ingreso-para-arrendar/apartado/casas,ciudad,apartado,Apartadó,casas,11000000,6.28,3300000,41
+ingreso-para-arrendar/armenia,ciudad,armenia,Armenia,,8000000,4.57,2400000,1123
+ingreso-para-arrendar/armenia/1-habitacion,ciudad,armenia,Armenia,1-habitacion,6666667,3.81,2000000,64
+ingreso-para-arrendar/armenia/2-habitaciones,ciudad,armenia,Armenia,2-habitaciones,7633333,4.36,2290000,315
+ingreso-para-arrendar/armenia/3-habitaciones,ciudad,armenia,Armenia,3-habitaciones,8833333,5.05,2650000,364
+ingreso-para-arrendar/armenia/apartaestudios,ciudad,armenia,Armenia,apartaestudios,5133333,2.93,1540000,159
+ingreso-para-arrendar/armenia/apartamentos,ciudad,armenia,Armenia,apartamentos,8000000,4.57,2400000,783
+ingreso-para-arrendar/armenia/avenida-19-norte,barrio,armenia/avenida-19-norte,"Avenida 19 Norte, Armenia",,7666667,4.38,2300000,43
+ingreso-para-arrendar/armenia/avenida-centenario,barrio,armenia/avenida-centenario,"Avenida Centenario, Armenia",,9583333,5.47,2875000,54
+ingreso-para-arrendar/armenia/casas,ciudad,armenia,Armenia,casas,20000000,11.42,6000000,181
+ingreso-para-arrendar/armenia/conjunto-residencial-coinca,barrio,armenia/conjunto-residencial-coinca,"Conjunto Residencial Coinca, Armenia",,8333333,4.76,2500000,86
+ingreso-para-arrendar/armenia/estrato-3,ciudad,armenia,Armenia,estrato-3,4666667,2.67,1400000,93
+ingreso-para-arrendar/armenia/estrato-4,ciudad,armenia,Armenia,estrato-4,6666667,3.81,2000000,134
+ingreso-para-arrendar/armenia/estrato-5,ciudad,armenia,Armenia,estrato-5,8333333,4.76,2500000,369
+ingreso-para-arrendar/armenia/estrato-6,ciudad,armenia,Armenia,estrato-6,12209277,6.97,3662783,103
+ingreso-para-arrendar/armenia/fundadores,barrio,armenia/fundadores,"Fundadores, Armenia",,7000000,4.00,2100000,24
+ingreso-para-arrendar/armenia/la-castellana,barrio,armenia/la-castellana,"La Castellana, Armenia",,8333333,4.76,2500000,72
+ingreso-para-arrendar/armenia/laureles,barrio,armenia/laureles,"Laureles, Armenia",,8000000,4.57,2400000,63
+ingreso-para-arrendar/armenia/norte,barrio,armenia/norte,"Norte, Armenia",,6666667,3.81,2000000,35
+ingreso-para-arrendar/armenia/oro-negro,barrio,armenia/oro-negro,"Oro Negro, Armenia",,4900000,2.80,1470000,27
+ingreso-para-arrendar/armenia/providencia,barrio,armenia/providencia,"Providencia, Armenia",,8666667,4.95,2600000,63
+ingreso-para-arrendar/armenia/sector-centro,barrio,armenia/sector-centro,"Sector Centro, Armenia",,7000000,4.00,2100000,102
+ingreso-para-arrendar/atlantico,ciudad,atlantico,Atlantico,,8031667,4.59,2409500,146
+ingreso-para-arrendar/atlantico/2-habitaciones,ciudad,atlantico,Atlantico,2-habitaciones,6000000,3.43,1800000,83
+ingreso-para-arrendar/atlantico/apartamentos,ciudad,atlantico,Atlantico,apartamentos,6311667,3.60,1893500,114
+ingreso-para-arrendar/atlantico/estrato-3,ciudad,atlantico,Atlantico,estrato-3,5666667,3.24,1700000,77
+ingreso-para-arrendar/atlantico/salgar,barrio,atlantico/salgar,"Salgar, Atlantico",,9000000,5.14,2700000,25
+ingreso-para-arrendar/barbosa,ciudad,barbosa,Barbosa,,4333333,2.47,1300000,61
+ingreso-para-arrendar/barbosa/apartamentos,ciudad,barbosa,Barbosa,apartamentos,4333333,2.47,1300000,48
+ingreso-para-arrendar/barranquilla,ciudad,barranquilla,Barranquilla,,10166667,5.81,3050000,11454
+ingreso-para-arrendar/barranquilla/1-habitacion,ciudad,barranquilla,Barranquilla,1-habitacion,7666667,4.38,2300000,941
+ingreso-para-arrendar/barranquilla/2-habitaciones,ciudad,barranquilla,Barranquilla,2-habitaciones,7666667,4.38,2300000,3341
+ingreso-para-arrendar/barranquilla/3-habitaciones,ciudad,barranquilla,Barranquilla,3-habitaciones,11666667,6.66,3500000,4345
+ingreso-para-arrendar/barranquilla/abajo,barrio,barranquilla/abajo,"Abajo, Barranquilla",,2833333,1.62,850000,50
+ingreso-para-arrendar/barranquilla/alameda-del-rio,barrio,barranquilla/alameda-del-rio,"Alameda del Rio, Barranquilla",,4852503,2.77,1455751,382
+ingreso-para-arrendar/barranquilla/altamira,barrio,barranquilla/altamira,"Altamira, Barranquilla",,10000000,5.71,3000000,111
+ingreso-para-arrendar/barranquilla/alto-prado,barrio,barranquilla/alto-prado,"Alto Prado, Barranquilla",,13000000,7.42,3900000,633
+ingreso-para-arrendar/barranquilla/altos-de-riomar,barrio,barranquilla/altos-de-riomar,"Altos de Riomar, Barranquilla",,14000000,8.00,4200000,698
+ingreso-para-arrendar/barranquilla/altos-del-limon,barrio,barranquilla/altos-del-limon,"Altos del Limon, Barranquilla",,12333333,7.04,3700000,146
+ingreso-para-arrendar/barranquilla/altos-del-parque,barrio,barranquilla/altos-del-parque,"Altos del Parque, Barranquilla",,14666667,8.38,4400000,27
+ingreso-para-arrendar/barranquilla/altos-del-prado,barrio,barranquilla/altos-del-prado,"Altos del Prado, Barranquilla",,13333333,7.62,4000000,379
+ingreso-para-arrendar/barranquilla/andalucia,barrio,barranquilla/andalucia,"Andalucia, Barranquilla",,9666667,5.52,2900000,138
+ingreso-para-arrendar/barranquilla/apartaestudios,ciudad,barranquilla,Barranquilla,apartaestudios,7000000,4.00,2100000,769
+ingreso-para-arrendar/barranquilla/apartamentos,ciudad,barranquilla,Barranquilla,apartamentos,9666667,5.52,2900000,8908
+ingreso-para-arrendar/barranquilla/barranquillita,barrio,barranquilla/barranquillita,"Barranquillita, Barranquilla",,6416667,3.66,1925000,28
+ingreso-para-arrendar/barranquilla/bellavista,barrio,barranquilla/bellavista,"Bellavista, Barranquilla",,16500000,9.42,4950000,72
+ingreso-para-arrendar/barranquilla/betania,barrio,barranquilla/betania,"Betania, Barranquilla",,9533333,5.44,2860000,30
+ingreso-para-arrendar/barranquilla/boston,barrio,barranquilla/boston,"Boston, Barranquilla",,7666667,4.38,2300000,146
+ingreso-para-arrendar/barranquilla/buenavista,barrio,barranquilla/buenavista,"Buenavista, Barranquilla",,18333333,10.47,5500000,120
+ingreso-para-arrendar/barranquilla/casas,ciudad,barranquilla,Barranquilla,casas,26666667,15.23,8000000,1777
+ingreso-para-arrendar/barranquilla/cevillar,barrio,barranquilla/cevillar,"Cevillar, Barranquilla",,6666667,3.81,2000000,46
+ingreso-para-arrendar/barranquilla/chiquinquira,barrio,barranquilla/chiquinquira,"Chiquinquira, Barranquilla",,4000000,2.28,1200000,26
+ingreso-para-arrendar/barranquilla/ciudad-jardin,barrio,barranquilla/ciudad-jardin,"Ciudad Jardin, Barranquilla",,8333333,4.76,2500000,406
+ingreso-para-arrendar/barranquilla/ciudad-mallorquin,barrio,barranquilla/ciudad-mallorquin,"Ciudad Mallorquin, Barranquilla",,5666667,3.24,1700000,222
+ingreso-para-arrendar/barranquilla/conjunto-residencial-villa-campestre,barrio,barranquilla/conjunto-residencial-villa-campestre,"Conjunto Residencial Villa Campestre, Barranquilla",,8333333,4.76,2500000,60
+ingreso-para-arrendar/barranquilla/cr-la-castellana,barrio,barranquilla/cr-la-castellana,"Cr.la Castellana, Barranquilla",,18333333,10.47,5500000,59
+ingreso-para-arrendar/barranquilla/delicias,barrio,barranquilla/delicias,"Delicias, Barranquilla",,5666667,3.24,1700000,24
+ingreso-para-arrendar/barranquilla/el-golf,barrio,barranquilla/el-golf,"El Golf, Barranquilla",,13333333,7.62,4000000,189
+ingreso-para-arrendar/barranquilla/el-limoncito,barrio,barranquilla/el-limoncito,"El Limoncito, Barranquilla",,10000000,5.71,3000000,37
+ingreso-para-arrendar/barranquilla/el-oasis,barrio,barranquilla/el-oasis,"El Oasis, Barranquilla",,13333333,7.62,4000000,56
+ingreso-para-arrendar/barranquilla/el-poblado,barrio,barranquilla/el-poblado,"El Poblado, Barranquilla",,11000000,6.28,3300000,136
+ingreso-para-arrendar/barranquilla/el-porvenir,barrio,barranquilla/el-porvenir,"El Porvenir, Barranquilla",,8420000,4.81,2526000,230
+ingreso-para-arrendar/barranquilla/el-prado,barrio,barranquilla/el-prado,"El Prado, Barranquilla",,23333333,13.33,7000000,363
+ingreso-para-arrendar/barranquilla/el-recreo,barrio,barranquilla/el-recreo,"El Recreo, Barranquilla",,5416667,3.09,1625000,108
+ingreso-para-arrendar/barranquilla/el-silencio,barrio,barranquilla/el-silencio,"El Silencio, Barranquilla",,5436667,3.11,1631000,33
+ingreso-para-arrendar/barranquilla/el-tabor,barrio,barranquilla/el-tabor,"El Tabor, Barranquilla",,11333333,6.47,3400000,203
+ingreso-para-arrendar/barranquilla/estrato-2,ciudad,barranquilla,Barranquilla,estrato-2,3666667,2.09,1100000,134
+ingreso-para-arrendar/barranquilla/estrato-3,ciudad,barranquilla,Barranquilla,estrato-3,5333333,3.05,1600000,1254
+ingreso-para-arrendar/barranquilla/estrato-4,ciudad,barranquilla,Barranquilla,estrato-4,9333333,5.33,2800000,2588
+ingreso-para-arrendar/barranquilla/estrato-5,ciudad,barranquilla,Barranquilla,estrato-5,11666667,6.66,3500000,2636
+ingreso-para-arrendar/barranquilla/estrato-6,ciudad,barranquilla,Barranquilla,estrato-6,17000000,9.71,5100000,1947
+ingreso-para-arrendar/barranquilla/granadillo,barrio,barranquilla/granadillo,"Granadillo, Barranquilla",,8967353,5.12,2690206,170
+ingreso-para-arrendar/barranquilla/la-campina,barrio,barranquilla/la-campina,"La Campiña, Barranquilla",,11333333,6.47,3400000,141
+ingreso-para-arrendar/barranquilla/la-castellana,barrio,barranquilla/la-castellana,"La Castellana, Barranquilla",,19333333,11.04,5800000,71
+ingreso-para-arrendar/barranquilla/la-concepcion,barrio,barranquilla/la-concepcion,"La Concepcion, Barranquilla",,6465667,3.69,1939700,133
+ingreso-para-arrendar/barranquilla/la-cumbre,barrio,barranquilla/la-cumbre,"La Cumbre, Barranquilla",,7333333,4.19,2200000,119
+ingreso-para-arrendar/barranquilla/lago-alto,barrio,barranquilla/lago-alto,"Lago Alto, Barranquilla",,12333333,7.04,3700000,39
+ingreso-para-arrendar/barranquilla/las-delicias,barrio,barranquilla/las-delicias,"Las Delicias, Barranquilla",,6000000,3.43,1800000,49
+ingreso-para-arrendar/barranquilla/las-tres-avemarias,barrio,barranquilla/las-tres-avemarias,"Las Tres Avemarias, Barranquilla",,15000000,8.57,4500000,93
+ingreso-para-arrendar/barranquilla/localidad-norte-centro-historico,barrio,barranquilla/localidad-norte-centro-historico,"Localidad Norte Centro Histórico, Barranquilla",,6666667,3.81,2000000,231
+ingreso-para-arrendar/barranquilla/los-alpes,barrio,barranquilla/los-alpes,"Los Alpes, Barranquilla",,8333333,4.76,2500000,142
+ingreso-para-arrendar/barranquilla/los-andes,barrio,barranquilla/los-andes,"Los Andes, Barranquilla",,5533333,3.16,1660000,31
+ingreso-para-arrendar/barranquilla/los-angeles,barrio,barranquilla/los-angeles,"Los Angeles, Barranquilla",,4833333,2.76,1450000,27
+ingreso-para-arrendar/barranquilla/los-nogales,barrio,barranquilla/los-nogales,"Los Nogales, Barranquilla",,10000000,5.71,3000000,29
+ingreso-para-arrendar/barranquilla/miramar,barrio,barranquilla/miramar,"Miramar, Barranquilla",,7445442,4.25,2233633,280
+ingreso-para-arrendar/barranquilla/nuevo-horizonte,barrio,barranquilla/nuevo-horizonte,"Nuevo Horizonte, Barranquilla",,8583333,4.90,2575000,108
+ingreso-para-arrendar/barranquilla/paraiso,barrio,barranquilla/paraiso,"Paraiso, Barranquilla",,8333333,4.76,2500000,251
+ingreso-para-arrendar/barranquilla/portal-de-genoves,barrio,barranquilla/portal-de-genoves,"Portal de Genovés, Barranquilla",,14308333,8.17,4292500,34
+ingreso-para-arrendar/barranquilla/porvenir,barrio,barranquilla/porvenir,"Porvenir, Barranquilla",,14000000,8.00,4200000,27
+ingreso-para-arrendar/barranquilla/rio-alto,barrio,barranquilla/rio-alto,"Rio Alto, Barranquilla",,11666667,6.66,3500000,157
+ingreso-para-arrendar/barranquilla/riomar,barrio,barranquilla/riomar,"Riomar, Barranquilla",,13995000,7.99,4198500,482
+ingreso-para-arrendar/barranquilla/rosario,barrio,barranquilla/rosario,"Rosario, Barranquilla",,9000000,5.14,2700000,38
+ingreso-para-arrendar/barranquilla/san-felipe,barrio,barranquilla/san-felipe,"San Felipe, Barranquilla",,5626667,3.21,1688000,32
+ingreso-para-arrendar/barranquilla/san-isidro,barrio,barranquilla/san-isidro,"San Isidro, Barranquilla",,4500000,2.57,1350000,44
+ingreso-para-arrendar/barranquilla/san-salvador,barrio,barranquilla/san-salvador,"San Salvador, Barranquilla",,14000000,8.00,4200000,198
+ingreso-para-arrendar/barranquilla/san-vicente,barrio,barranquilla/san-vicente,"San Vicente, Barranquilla",,8666667,4.95,2600000,312
+ingreso-para-arrendar/barranquilla/santa-monica,barrio,barranquilla/santa-monica,"Santa Monica, Barranquilla",,10833333,6.19,3250000,65
+ingreso-para-arrendar/barranquilla/sin-datos,barrio,barranquilla/sin-datos,"Sin Datos, Barranquilla",,8333333,4.76,2500000,258
+ingreso-para-arrendar/barranquilla/ub-altos-de-parque,barrio,barranquilla/ub-altos-de-parque,"Ub. Altos de Parque, Barranquilla",,15166667,8.66,4550000,54
+ingreso-para-arrendar/barranquilla/via-40,barrio,barranquilla/via-40,"Via 40, Barranquilla",,13283667,7.59,3985100,29
+ingreso-para-arrendar/barranquilla/villa-campestre,barrio,barranquilla/villa-campestre,"Villa Campestre, Barranquilla",,12666667,7.23,3800000,250
+ingreso-para-arrendar/barranquilla/villa-carolina,barrio,barranquilla/villa-carolina,"Villa Carolina, Barranquilla",,8666667,4.95,2600000,257
+ingreso-para-arrendar/barranquilla/villa-country,barrio,barranquilla/villa-country,"Villa Country, Barranquilla",,12000000,6.85,3600000,224
+ingreso-para-arrendar/barranquilla/villa-del-este,barrio,barranquilla/villa-del-este,"Villa del Este, Barranquilla",,9333333,5.33,2800000,43
+ingreso-para-arrendar/barranquilla/villa-santos,barrio,barranquilla/villa-santos,"Villa Santos, Barranquilla",,12000000,6.85,3600000,755
+ingreso-para-arrendar/bello,ciudad,bello,Bello,,6666667,3.81,2000000,2682
+ingreso-para-arrendar/bello/1-habitacion,ciudad,bello,Bello,1-habitacion,5500000,3.14,1650000,65
+ingreso-para-arrendar/bello/2-habitaciones,ciudad,bello,Bello,2-habitaciones,6000000,3.43,1800000,691
+ingreso-para-arrendar/bello/3-habitaciones,ciudad,bello,Bello,3-habitaciones,7333333,4.19,2200000,1674
+ingreso-para-arrendar/bello/amazonia,barrio,bello/amazonia,"Amazonia, Bello",,8000000,4.57,2400000,59
+ingreso-para-arrendar/bello/apartaestudios,ciudad,bello,Bello,apartaestudios,4333333,2.47,1300000,88
+ingreso-para-arrendar/bello/apartamentos,ciudad,bello,Bello,apartamentos,6666667,3.81,2000000,2475
+ingreso-para-arrendar/bello/barrio-cabanas,barrio,bello/barrio-cabanas,"Barrio Cabañas, Bello",,8166667,4.66,2450000,40
+ingreso-para-arrendar/bello/bellavista,barrio,bello/bellavista,"Bellavista, Bello",,6333333,3.62,1900000,43
+ingreso-para-arrendar/bello/bucaros,barrio,bello/bucaros,"Bucaros, Bello",,6166667,3.52,1850000,120
+ingreso-para-arrendar/bello/cabanas,barrio,bello/cabanas,"Cabañas, Bello",,7333333,4.19,2200000,75
+ingreso-para-arrendar/bello/casas,ciudad,bello,Bello,casas,7666667,4.38,2300000,119
+ingreso-para-arrendar/bello/centro,barrio,bello/centro,"Centro, Bello",,6333333,3.62,1900000,76
+ingreso-para-arrendar/bello/ciudad-niquia,barrio,bello/ciudad-niquia,"Ciudad Niquía, Bello",,7333333,4.19,2200000,34
+ingreso-para-arrendar/bello/el-trapiche,barrio,bello/el-trapiche,"El Trapiche, Bello",,5666667,3.24,1700000,33
+ingreso-para-arrendar/bello/estrato-2,ciudad,bello,Bello,estrato-2,5333333,3.05,1600000,62
+ingreso-para-arrendar/bello/estrato-3,ciudad,bello,Bello,estrato-3,6166667,3.52,1850000,1147
+ingreso-para-arrendar/bello/estrato-4,ciudad,bello,Bello,estrato-4,8000000,4.57,2400000,786
+ingreso-para-arrendar/bello/fabricato,barrio,bello/fabricato,"Fabricato, Bello",,9666667,5.52,2900000,31
+ingreso-para-arrendar/bello/la-gabriela,barrio,bello/la-gabriela,"La Gabriela, Bello",,6333333,3.62,1900000,80
+ingreso-para-arrendar/bello/la-madera,barrio,bello/la-madera,"La Madera, Bello",,7333333,4.19,2200000,31
+ingreso-para-arrendar/bello/la-navarra,barrio,bello/la-navarra,"La Navarra, Bello",,6066667,3.46,1820000,76
+ingreso-para-arrendar/bello/los-bucaros,barrio,bello/los-bucaros,"Los Búcaros, Bello",,6000000,3.43,1800000,36
+ingreso-para-arrendar/bello/madera,barrio,bello/madera,"Madera, Bello",,7000000,4.00,2100000,44
+ingreso-para-arrendar/bello/navarra,barrio,bello/navarra,"Navarra, Bello",,6000000,3.43,1800000,85
+ingreso-para-arrendar/bello/niquia,barrio,bello/niquia,"Niquia, Bello",,7666667,4.38,2300000,231
+ingreso-para-arrendar/bello/san-gabriel,barrio,bello/san-gabriel,"San Gabriel, Bello",,5666667,3.24,1700000,33
+ingreso-para-arrendar/bello/san-jose-obrero,barrio,bello/san-jose-obrero,"San Jose Obrero, Bello",,10000000,5.71,3000000,61
+ingreso-para-arrendar/bello/santa-ana,barrio,bello/santa-ana,"Santa Ana, Bello",,7666667,4.38,2300000,219
+ingreso-para-arrendar/bello/serramonte,barrio,bello/serramonte,"Serramonte, Bello",,6166667,3.52,1850000,35
+ingreso-para-arrendar/bogota,ciudad,bogota,Bogotá,,11666667,6.66,3500000,29424
+ingreso-para-arrendar/bogota/1-habitacion,ciudad,bogota,Bogotá,1-habitacion,8333333,4.76,2500000,5946
+ingreso-para-arrendar/bogota/2-habitaciones,ciudad,bogota,Bogotá,2-habitaciones,8666667,4.95,2600000,7359
+ingreso-para-arrendar/bogota/3-habitaciones,ciudad,bogota,Bogotá,3-habitaciones,23580000,13.47,7074000,6819
+ingreso-para-arrendar/bogota/alameda,barrio,bogota/alameda,"Alameda, Bogotá",,9083333,5.19,2725000,82
+ingreso-para-arrendar/bogota/alamos,barrio,bogota/alamos,"Alamos, Bogotá",,5616667,3.21,1685000,50
+ingreso-para-arrendar/bogota/alcala,barrio,bogota/alcala,"Alcala, Bogotá",,6333333,3.62,1900000,27
+ingreso-para-arrendar/bogota/alcazares,barrio,bogota/alcazares,"Alcazares, Bogotá",,7666667,4.38,2300000,37
+ingreso-para-arrendar/bogota/alhambra,barrio,bogota/alhambra,"Alhambra, Bogotá",,16433333,9.39,4930000,60
+ingreso-para-arrendar/bogota/altos-de-bella-suiza,barrio,bogota/altos-de-bella-suiza,"Altos de Bella Suiza, Bogotá",,16933333,9.67,5080000,38
+ingreso-para-arrendar/bogota/andes-norte,barrio,bogota/andes-norte,"Andes Norte, Bogotá",,6666667,3.81,2000000,47
+ingreso-para-arrendar/bogota/antiguo-country,barrio,bogota/antiguo-country,"Antiguo Country, Bogotá",,18913333,10.80,5674000,172
+ingreso-para-arrendar/bogota/apartaestudios,ciudad,bogota,Bogotá,apartaestudios,6666667,3.81,2000000,4236
+ingreso-para-arrendar/bogota/apartamentos,ciudad,bogota,Bogotá,apartamentos,11666667,6.66,3500000,21729
+ingreso-para-arrendar/bogota/balcones-del-salitre,barrio,bogota/balcones-del-salitre,"Balcones del Salitre, Bogotá",,11000000,6.28,3300000,30
+ingreso-para-arrendar/bogota/barrancas,barrio,bogota/barrancas,"Barrancas, Bogotá",,5666667,3.24,1700000,34
+ingreso-para-arrendar/bogota/barrancas-norte,barrio,bogota/barrancas-norte,"Barrancas Norte, Bogotá",,5950000,3.40,1785000,44
+ingreso-para-arrendar/bogota/barrios-unidos,barrio,bogota/barrios-unidos,"Barrios Unidos, Bogotá",,6333333,3.62,1900000,221
+ingreso-para-arrendar/bogota/batan,barrio,bogota/batan,"Batán, Bogotá",,11666667,6.66,3500000,30
+ingreso-para-arrendar/bogota/belalcazar,barrio,bogota/belalcazar,"Belalcazar, Bogotá",,6666667,3.81,2000000,40
+ingreso-para-arrendar/bogota/belen,barrio,bogota/belen,"Belen, Bogotá",,5190000,2.96,1557000,26
+ingreso-para-arrendar/bogota/bella-suiza,barrio,bogota/bella-suiza,"Bella Suiza, Bogotá",,14666667,8.38,4400000,208
+ingreso-para-arrendar/bogota/belmira,barrio,bogota/belmira,"Belmira, Bogotá",,12750000,7.28,3825000,80
+ingreso-para-arrendar/bogota/bonanza,barrio,bogota/bonanza,"Bonanza, Bogotá",,5666667,3.24,1700000,32
+ingreso-para-arrendar/bogota/bosque-de-pinos,barrio,bogota/bosque-de-pinos,"Bosque de Pinos, Bogotá",,29000000,16.56,8700000,71
+ingreso-para-arrendar/bogota/bosque-izquierdo,barrio,bogota/bosque-izquierdo,"Bosque Izquierdo, Bogotá",,9333333,5.33,2800000,24
+ingreso-para-arrendar/bogota/bosque-medina,barrio,bogota/bosque-medina,"Bosque Medina, Bogotá",,48620000,27.77,14586000,80
+ingreso-para-arrendar/bogota/bosques-del-marques,barrio,bogota/bosques-del-marques,"Bosques del Marques, Bogotá",,60000000,34.27,18000000,55
+ingreso-para-arrendar/bogota/britalia,barrio,bogota/britalia,"Britalia, Bogotá",,7335333,4.19,2200600,31
+ingreso-para-arrendar/bogota/cabrera,barrio,bogota/cabrera,"Cabrera, Bogotá",,60000000,34.27,18000000,137
+ingreso-para-arrendar/bogota/camino-de-arrayanes,barrio,bogota/camino-de-arrayanes,"Camino de Arrayanes, Bogotá",,27500000,15.71,8250000,26
+ingreso-para-arrendar/bogota/cantalejo,barrio,bogota/cantalejo,"Cantalejo, Bogotá",,8416667,4.81,2525000,24
+ingreso-para-arrendar/bogota/casa-blanca,barrio,bogota/casa-blanca,"Casa Blanca, Bogotá",,20666667,11.80,6200000,42
+ingreso-para-arrendar/bogota/casas,ciudad,bogota,Bogotá,casas,36466667,20.83,10940000,3459
+ingreso-para-arrendar/bogota/castilla,barrio,bogota/castilla,"Castilla, Bogotá",,5333333,3.05,1600000,114
+ingreso-para-arrendar/bogota/cedritos,barrio,bogota/cedritos,"Cedritos, Bogotá",,9666667,5.52,2900000,745
+ingreso-para-arrendar/bogota/cedro-golf,barrio,bogota/cedro-golf,"Cedro Golf, Bogotá",,7666667,4.38,2300000,44
+ingreso-para-arrendar/bogota/centro-internacional,barrio,bogota/centro-internacional,"Centro Internacional, Bogotá",,8333333,4.76,2500000,270
+ingreso-para-arrendar/bogota/cerros-de-suba,barrio,bogota/cerros-de-suba,"Cerros de Suba, Bogotá",,36666667,20.94,11000000,49
+ingreso-para-arrendar/bogota/chapinero,barrio,bogota/chapinero,"Chapinero, Bogotá",,8666667,4.95,2600000,764
+ingreso-para-arrendar/bogota/chapinero-alto,barrio,bogota/chapinero-alto,"Chapinero Alto, Bogotá",,10833333,6.19,3250000,473
+ingreso-para-arrendar/bogota/chapinero-central,barrio,bogota/chapinero-central,"Chapinero Central, Bogotá",,6166667,3.52,1850000,357
+ingreso-para-arrendar/bogota/chapinero-marly,barrio,bogota/chapinero-marly,"Chapinero Marly, Bogotá",,6333333,3.62,1900000,25
+ingreso-para-arrendar/bogota/chapinero-norte,barrio,bogota/chapinero-norte,"Chapinero Norte, Bogotá",,8666667,4.95,2600000,39
+ingreso-para-arrendar/bogota/chapinero-occidental,barrio,bogota/chapinero-occidental,"Chapinero Occidental, Bogotá",,6250000,3.57,1875000,24
+ingreso-para-arrendar/bogota/chico,barrio,bogota/chico,"Chico, Bogotá",,24333333,13.90,7300000,579
+ingreso-para-arrendar/bogota/chico-alto,barrio,bogota/chico-alto,"Chicó Alto, Bogotá",,51666667,29.51,15500000,140
+ingreso-para-arrendar/bogota/chico-museo,barrio,bogota/chico-museo,"Chico Museo, Bogotá",,46416667,26.51,13925000,24
+ingreso-para-arrendar/bogota/chico-navarra,barrio,bogota/chico-navarra,"Chicó Navarra, Bogotá",,20000000,11.42,6000000,274
+ingreso-para-arrendar/bogota/chico-norte,barrio,bogota/chico-norte,"Chico Norte, Bogotá",,19000000,10.85,5700000,1330
+ingreso-para-arrendar/bogota/chico-norte-ii,barrio,bogota/chico-norte-ii,"Chico Norte Ii, Bogotá",,22333333,12.76,6700000,33
+ingreso-para-arrendar/bogota/chico-norte-iii,barrio,bogota/chico-norte-iii,"Chico Norte Iii, Bogotá",,14515000,8.29,4354500,81
+ingreso-para-arrendar/bogota/chico-reservado,barrio,bogota/chico-reservado,"Chicó Reservado, Bogotá",,40000000,22.85,12000000,451
+ingreso-para-arrendar/bogota/chico-san-patricio,barrio,bogota/chico-san-patricio,"Chico San Patricio, Bogotá",,17666667,10.09,5300000,29
+ingreso-para-arrendar/bogota/chico-virrey,barrio,bogota/chico-virrey,"Chico Virrey, Bogotá",,31238333,17.84,9371500,46
+ingreso-para-arrendar/bogota/ciudad-la-salle,barrio,bogota/ciudad-la-salle,"Ciudad la Salle, Bogotá",,8625000,4.93,2587500,42
+ingreso-para-arrendar/bogota/ciudad-montes,barrio,bogota/ciudad-montes,"Ciudad Montes, Bogotá",,6000000,3.43,1800000,26
+ingreso-para-arrendar/bogota/ciudad-salitre,barrio,bogota/ciudad-salitre,"Ciudad Salitre, Bogotá",,10666667,6.09,3200000,168
+ingreso-para-arrendar/bogota/ciudad-salitre-nor-oriental,barrio,bogota/ciudad-salitre-nor-oriental,"Ciudad Salitre Nor Oriental, Bogotá",,17333333,9.90,5200000,81
+ingreso-para-arrendar/bogota/ciudad-salitre-occidente,barrio,bogota/ciudad-salitre-occidente,"Ciudad Salitre Occidente, Bogotá",,13833333,7.90,4150000,48
+ingreso-para-arrendar/bogota/ciudad-salitre-oriental,barrio,bogota/ciudad-salitre-oriental,"Ciudad Salitre Oriental, Bogotá",,11000000,6.28,3300000,34
+ingreso-para-arrendar/bogota/colina-campestre,barrio,bogota/colina-campestre,"Colina Campestre, Bogotá",,8300000,4.74,2490000,334
+ingreso-para-arrendar/bogota/corferias,barrio,bogota/corferias,"Corferias, Bogotá",,6000000,3.43,1800000,31
+ingreso-para-arrendar/bogota/eduardo-santos,barrio,bogota/eduardo-santos,"Eduardo Santos, Bogotá",,4616667,2.64,1385000,28
+ingreso-para-arrendar/bogota/el-batan,barrio,bogota/el-batan,"El Batán, Bogotá",,11666667,6.66,3500000,40
+ingreso-para-arrendar/bogota/el-chico,barrio,bogota/el-chico,"El Chico, Bogotá",,24500000,13.99,7350000,405
+ingreso-para-arrendar/bogota/el-contador,barrio,bogota/el-contador,"El Contador, Bogotá",,12623333,7.21,3787000,93
+ingreso-para-arrendar/bogota/el-lago,barrio,bogota/el-lago,"El Lago, Bogotá",,13666667,7.81,4100000,33
+ingreso-para-arrendar/bogota/el-liston,barrio,bogota/el-liston,"El Liston, Bogotá",,5256633,3.00,1576990,27
+ingreso-para-arrendar/bogota/el-nogal,barrio,bogota/el-nogal,"El Nogal, Bogotá",,32750000,18.70,9825000,334
+ingreso-para-arrendar/bogota/el-recuerdo,barrio,bogota/el-recuerdo,"El Recuerdo, Bogotá",,9666667,5.52,2900000,64
+ingreso-para-arrendar/bogota/el-redil,barrio,bogota/el-redil,"El Redil, Bogotá",,4949333,2.83,1484800,205
+ingreso-para-arrendar/bogota/el-refugio,barrio,bogota/el-refugio,"El Refugio, Bogotá",,50000000,28.56,15000000,143
+ingreso-para-arrendar/bogota/el-refugio-i,barrio,bogota/el-refugio-i,"El Refugio I, Bogotá",,28333333,16.18,8500000,34
+ingreso-para-arrendar/bogota/el-retiro,barrio,bogota/el-retiro,"El Retiro, Bogotá",,30618333,17.49,9185500,52
+ingreso-para-arrendar/bogota/el-salitre,barrio,bogota/el-salitre,"El Salitre, Bogotá",,13333333,7.62,4000000,73
+ingreso-para-arrendar/bogota/el-tintal,barrio,bogota/el-tintal,"El Tintal, Bogotá",,4511597,2.58,1353479,37
+ingreso-para-arrendar/bogota/el-tuno,barrio,bogota/el-tuno,"El Tuno, Bogotá",,3000000,1.71,900000,25
+ingreso-para-arrendar/bogota/el-virrey,barrio,bogota/el-virrey,"El Virrey, Bogotá",,31666667,18.09,9500000,180
+ingreso-para-arrendar/bogota/emaus,barrio,bogota/emaus,"Emaus, Bogotá",,26000000,14.85,7800000,49
+ingreso-para-arrendar/bogota/engativa,barrio,bogota/engativa,"Engativá, Bogotá",,6000000,3.43,1800000,175
+ingreso-para-arrendar/bogota/estrato-2,ciudad,bogota,Bogotá,estrato-2,4000000,2.28,1200000,753
+ingreso-para-arrendar/bogota/estrato-3,ciudad,bogota,Bogotá,estrato-3,5666667,3.24,1700000,5550
+ingreso-para-arrendar/bogota/estrato-4,ciudad,bogota,Bogotá,estrato-4,8666667,4.95,2600000,6509
+ingreso-para-arrendar/bogota/estrato-5,ciudad,bogota,Bogotá,estrato-5,16666667,9.52,5000000,3464
+ingreso-para-arrendar/bogota/estrato-6,ciudad,bogota,Bogotá,estrato-6,34000000,19.42,10200000,8373
+ingreso-para-arrendar/bogota/florencia,barrio,bogota/florencia,"Florencia, Bogotá",,4166667,2.38,1250000,27
+ingreso-para-arrendar/bogota/florida-blanca,barrio,bogota/florida-blanca,"Florida Blanca, Bogotá",,5000000,2.86,1500000,26
+ingreso-para-arrendar/bogota/fontibon,barrio,bogota/fontibon,"Fontibon, Bogotá",,5333333,3.05,1600000,399
+ingreso-para-arrendar/bogota/galan,barrio,bogota/galan,"Galan, Bogotá",,5000000,2.86,1500000,29
+ingreso-para-arrendar/bogota/galerias,barrio,bogota/galerias,"Galerias, Bogotá",,6666667,3.81,2000000,115
+ingreso-para-arrendar/bogota/gran-america,barrio,bogota/gran-america,"Gran America, Bogotá",,6000000,3.43,1800000,85
+ingreso-para-arrendar/bogota/gran-granada,barrio,bogota/gran-granada,"Gran Granada, Bogotá",,7666667,4.38,2300000,33
+ingreso-para-arrendar/bogota/gratamira,barrio,bogota/gratamira,"Gratamira, Bogotá",,12976667,7.41,3893000,35
+ingreso-para-arrendar/bogota/guaymaral,barrio,bogota/guaymaral,"Guaymaral, Bogotá",,38333333,21.89,11500000,238
+ingreso-para-arrendar/bogota/hacienda-san-simon,barrio,bogota/hacienda-san-simon,"Hacienda San Simon, Bogotá",,53300000,30.44,15990000,63
+ingreso-para-arrendar/bogota/hayuelos,barrio,bogota/hayuelos,"Hayuelos, Bogotá",,7000000,4.00,2100000,102
+ingreso-para-arrendar/bogota/industrial-centenario,barrio,bogota/industrial-centenario,"Industrial Centenario, Bogotá",,5250000,3.00,1575000,34
+ingreso-para-arrendar/bogota/javeriana,barrio,bogota/javeriana,"Javeriana, Bogotá",,5163333,2.95,1549000,27
+ingreso-para-arrendar/bogota/jose-joaquin-vargas,barrio,bogota/jose-joaquin-vargas,"Jose Joaquin Vargas, Bogotá",,6333333,3.62,1900000,49
+ingreso-para-arrendar/bogota/kennedy-central,barrio,bogota/kennedy-central,"Kennedy Central, Bogotá",,5000000,2.86,1500000,25
+ingreso-para-arrendar/bogota/la-cabrera,barrio,bogota/la-cabrera,"La Cabrera, Bogotá",,53333333,30.46,16000000,571
+ingreso-para-arrendar/bogota/la-calleja,barrio,bogota/la-calleja,"La Calleja, Bogotá",,19000000,10.85,5700000,141
+ingreso-para-arrendar/bogota/la-candelaria,barrio,bogota/la-candelaria,"La Candelaria, Bogotá",,6666667,3.81,2000000,104
+ingreso-para-arrendar/bogota/la-carolina,barrio,bogota/la-carolina,"La Carolina, Bogotá",,30769867,17.57,9230960,172
+ingreso-para-arrendar/bogota/la-castellana,barrio,bogota/la-castellana,"La Castellana, Bogotá",,13333333,7.62,4000000,176
+ingreso-para-arrendar/bogota/la-felicidad,barrio,bogota/la-felicidad,"La Felicidad, Bogotá",,9366667,5.35,2810000,133
+ingreso-para-arrendar/bogota/la-floresta,barrio,bogota/la-floresta,"La Floresta, Bogotá",,9866667,5.64,2960000,49
+ingreso-para-arrendar/bogota/la-macarena,barrio,bogota/la-macarena,"La Macarena, Bogotá",,8500000,4.85,2550000,118
+ingreso-para-arrendar/bogota/la-salle,barrio,bogota/la-salle,"La Salle, Bogotá",,6000000,3.43,1800000,47
+ingreso-para-arrendar/bogota/la-soledad,barrio,bogota/la-soledad,"La Soledad, Bogotá",,11666667,6.66,3500000,77
+ingreso-para-arrendar/bogota/la-veracruz,barrio,bogota/la-veracruz,"La Veracruz, Bogotá",,6000000,3.43,1800000,59
+ingreso-para-arrendar/bogota/lago-gaitan,barrio,bogota/lago-gaitan,"Lago Gaitan, Bogotá",,21666667,12.37,6500000,41
+ingreso-para-arrendar/bogota/lagos-de-cordoba,barrio,bogota/lagos-de-cordoba,"Lagos de Cordoba, Bogotá",,13366667,7.63,4010000,27
+ingreso-para-arrendar/bogota/lagos-de-torca,barrio,bogota/lagos-de-torca,"Lagos de Torca, Bogotá",,5666667,3.24,1700000,275
+ingreso-para-arrendar/bogota/las-aguas,barrio,bogota/las-aguas,"Las Aguas, Bogotá",,6166667,3.52,1850000,84
+ingreso-para-arrendar/bogota/las-brisas,barrio,bogota/las-brisas,"Las Brisas, Bogotá",,4833333,2.76,1450000,38
+ingreso-para-arrendar/bogota/las-nieves,barrio,bogota/las-nieves,"Las Nieves, Bogotá",,6333333,3.62,1900000,262
+ingreso-para-arrendar/bogota/las-rosales,barrio,bogota/las-rosales,"Las Rosales, Bogotá",,48180000,27.52,14454000,61
+ingreso-para-arrendar/bogota/las-villas,barrio,bogota/las-villas,"Las Villas, Bogotá",,10666667,6.09,3200000,30
+ingreso-para-arrendar/bogota/lisboa,barrio,bogota/lisboa,"Lisboa, Bogotá",,11666667,6.66,3500000,53
+ingreso-para-arrendar/bogota/lisboa-usaquen,barrio,bogota/lisboa-usaquen,"Lisboa Usaquén, Bogotá",,9785000,5.59,2935500,28
+ingreso-para-arrendar/bogota/los-alcazares,barrio,bogota/los-alcazares,"Los Alcazares, Bogotá",,11666667,6.66,3500000,33
+ingreso-para-arrendar/bogota/los-andes,barrio,bogota/los-andes,"Los Andes, Bogotá",,13066667,7.46,3920000,66
+ingreso-para-arrendar/bogota/los-cedros,barrio,bogota/los-cedros,"Los Cedros, Bogotá",,9853518,5.63,2956056,32
+ingreso-para-arrendar/bogota/los-monjes,barrio,bogota/los-monjes,"Los Monjes, Bogotá",,6000000,3.43,1800000,56
+ingreso-para-arrendar/bogota/los-rosales,barrio,bogota/los-rosales,"Los Rosales, Bogotá",,43333333,24.75,13000000,637
+ingreso-para-arrendar/bogota/los-rosales-norte,barrio,bogota/los-rosales-norte,"Los Rosales Norte, Bogotá",,43333333,24.75,13000000,95
+ingreso-para-arrendar/bogota/madelena,barrio,bogota/madelena,"Madelena, Bogotá",,4666667,2.67,1400000,63
+ingreso-para-arrendar/bogota/marly,barrio,bogota/marly,"Marly, Bogotá",,7366667,4.21,2210000,73
+ingreso-para-arrendar/bogota/mazuren,barrio,bogota/mazuren,"Mazuren, Bogotá",,10478000,5.98,3143400,64
+ingreso-para-arrendar/bogota/mirandela,barrio,bogota/mirandela,"Mirandela, Bogotá",,5933333,3.39,1780000,78
+ingreso-para-arrendar/bogota/mirandela-1,barrio,bogota/mirandela-1,"Mirandela 1, Bogotá",,4833333,2.76,1450000,24
+ingreso-para-arrendar/bogota/modelia,barrio,bogota/modelia,"Modelia, Bogotá",,7333333,4.19,2200000,163
+ingreso-para-arrendar/bogota/molinos-norte,barrio,bogota/molinos-norte,"Molinos Norte, Bogotá",,18166667,10.38,5450000,26
+ingreso-para-arrendar/bogota/montearroyo,barrio,bogota/montearroyo,"Montearroyo, Bogotá",,73333333,41.88,22000000,29
+ingreso-para-arrendar/bogota/montevideo,barrio,bogota/montevideo,"Montevideo, Bogotá",,6666667,3.81,2000000,77
+ingreso-para-arrendar/bogota/montevideo-occidente,barrio,bogota/montevideo-occidente,"Montevideo Occidente, Bogotá",,11166667,6.38,3350000,28
+ingreso-para-arrendar/bogota/morato,barrio,bogota/morato,"Morato, Bogotá",,7833333,4.47,2350000,25
+ingreso-para-arrendar/bogota/multicentro,barrio,bogota/multicentro,"Multicentro, Bogotá",,28333333,16.18,8500000,32
+ingreso-para-arrendar/bogota/nicolas-de-federman,barrio,bogota/nicolas-de-federman,"Nicolas de Federman, Bogotá",,11208333,6.40,3362500,104
+ingreso-para-arrendar/bogota/niza,barrio,bogota/niza,"Niza, Bogotá",,20000000,11.42,6000000,85
+ingreso-para-arrendar/bogota/niza-norte,barrio,bogota/niza-norte,"Niza Norte, Bogotá",,12333333,7.04,3700000,47
+ingreso-para-arrendar/bogota/nogal,barrio,bogota/nogal,"Nogal, Bogotá",,45000000,25.70,13500000,65
+ingreso-para-arrendar/bogota/normandia,barrio,bogota/normandia,"Normandia, Bogotá",,11166667,6.38,3350000,106
+ingreso-para-arrendar/bogota/normandia-occidental,barrio,bogota/normandia-occidental,"Normandia Occidental, Bogotá",,7770000,4.44,2331000,32
+ingreso-para-arrendar/bogota/norte,barrio,bogota/norte,"Norte, Bogotá",,46666667,26.65,14000000,27
+ingreso-para-arrendar/bogota/nueva-autopista,barrio,bogota/nueva-autopista,"Nueva Autopista, Bogotá",,11833333,6.76,3550000,28
+ingreso-para-arrendar/bogota/nueva-castilla,barrio,bogota/nueva-castilla,"Nueva Castilla, Bogotá",,5166667,2.95,1550000,32
+ingreso-para-arrendar/bogota/nueva-zelandia,barrio,bogota/nueva-zelandia,"Nueva Zelandia, Bogotá",,5833333,3.33,1750000,55
+ingreso-para-arrendar/bogota/nuevo-country,barrio,bogota/nuevo-country,"Nuevo Country, Bogotá",,10250000,5.85,3075000,42
+ingreso-para-arrendar/bogota/palermo,barrio,bogota/palermo,"Palermo, Bogotá",,6000000,3.43,1800000,56
+ingreso-para-arrendar/bogota/paloquemao,barrio,bogota/paloquemao,"Paloquemao, Bogotá",,5666667,3.24,1700000,62
+ingreso-para-arrendar/bogota/pardo-rubio,barrio,bogota/pardo-rubio,"Pardo Rubio, Bogotá",,7466667,4.26,2240000,64
+ingreso-para-arrendar/bogota/parque-del-virrey,barrio,bogota/parque-del-virrey,"Parque del Virrey, Bogotá",,28333333,16.18,8500000,47
+ingreso-para-arrendar/bogota/pasadena,barrio,bogota/pasadena,"Pasadena, Bogotá",,12233333,6.99,3670000,207
+ingreso-para-arrendar/bogota/polo-club,barrio,bogota/polo-club,"Polo Club, Bogotá",,9333333,5.33,2800000,117
+ingreso-para-arrendar/bogota/pontevedra,barrio,bogota/pontevedra,"Pontevedra, Bogotá",,10753333,6.14,3226000,32
+ingreso-para-arrendar/bogota/prado-pinzon,barrio,bogota/prado-pinzon,"Prado Pinzon, Bogotá",,5927000,3.39,1778100,34
+ingreso-para-arrendar/bogota/prado-veraniego,barrio,bogota/prado-veraniego,"Prado Veraniego, Bogotá",,7500000,4.28,2250000,60
+ingreso-para-arrendar/bogota/puente-aranda,barrio,bogota/puente-aranda,"Puente Aranda, Bogotá",,5833333,3.33,1750000,63
+ingreso-para-arrendar/bogota/puente-grande,barrio,bogota/puente-grande,"Puente Grande, Bogotá",,4263667,2.44,1279100,36
+ingreso-para-arrendar/bogota/puente-largo,barrio,bogota/puente-largo,"Puente Largo, Bogotá",,13166667,7.52,3950000,66
+ingreso-para-arrendar/bogota/quinta-camacho,barrio,bogota/quinta-camacho,"Quinta Camacho, Bogotá",,41516667,23.71,12455000,98
+ingreso-para-arrendar/bogota/quinta-paredes,barrio,bogota/quinta-paredes,"Quinta Paredes, Bogotá",,9666667,5.52,2900000,115
+ingreso-para-arrendar/bogota/rafael-uribe,barrio,bogota/rafael-uribe,"Rafael Uribe, Bogotá",,5000000,2.86,1500000,26
+ingreso-para-arrendar/bogota/refugio,barrio,bogota/refugio,"Refugio, Bogotá",,51666667,29.51,15500000,43
+ingreso-para-arrendar/bogota/restrepo,barrio,bogota/restrepo,"Restrepo, Bogotá",,4333333,2.47,1300000,35
+ingreso-para-arrendar/bogota/ricaurte,barrio,bogota/ricaurte,"Ricaurte, Bogotá",,5000000,2.86,1500000,42
+ingreso-para-arrendar/bogota/rincon-del-chico,barrio,bogota/rincon-del-chico,"Rincon del Chico, Bogotá",,20456667,11.68,6137000,144
+ingreso-para-arrendar/bogota/rosales,barrio,bogota/rosales,"Rosales, Bogotá",,40520000,23.14,12156000,165
+ingreso-para-arrendar/bogota/sagrado-corazon,barrio,bogota/sagrado-corazon,"Sagrado Corazon, Bogotá",,7666667,4.38,2300000,24
+ingreso-para-arrendar/bogota/salitre,barrio,bogota/salitre,"Salitre, Bogotá",,12000000,6.85,3600000,35
+ingreso-para-arrendar/bogota/samper-mendoza,barrio,bogota/samper-mendoza,"Samper Mendoza, Bogotá",,5333333,3.05,1600000,50
+ingreso-para-arrendar/bogota/san-antonio-norte,barrio,bogota/san-antonio-norte,"San Antonio Norte, Bogotá",,5345333,3.05,1603600,42
+ingreso-para-arrendar/bogota/san-cristobal-norte,barrio,bogota/san-cristobal-norte,"San Cristobal Norte, Bogotá",,5666667,3.24,1700000,51
+ingreso-para-arrendar/bogota/san-diego,barrio,bogota/san-diego,"San Diego, Bogotá",,6225930,3.56,1867779,33
+ingreso-para-arrendar/bogota/san-felipe,barrio,bogota/san-felipe,"San Felipe, Bogotá",,7443333,4.25,2233000,71
+ingreso-para-arrendar/bogota/san-jose-de-bavaria,barrio,bogota/san-jose-de-bavaria,"San Jose de Bavaria, Bogotá",,29400000,16.79,8820000,272
+ingreso-para-arrendar/bogota/san-jose-de-usaquen,barrio,bogota/san-jose-de-usaquen,"San Jose de Usaquen, Bogotá",,6000000,3.43,1800000,31
+ingreso-para-arrendar/bogota/san-luis,barrio,bogota/san-luis,"San Luis, Bogotá",,6500000,3.71,1950000,60
+ingreso-para-arrendar/bogota/san-martin,barrio,bogota/san-martin,"San Martin, Bogotá",,9300000,5.31,2790000,47
+ingreso-para-arrendar/bogota/san-patricio,barrio,bogota/san-patricio,"San Patricio, Bogotá",,18666667,10.66,5600000,282
+ingreso-para-arrendar/bogota/san-simon,barrio,bogota/san-simon,"San Simón, Bogotá",,50203333,28.67,15061000,25
+ingreso-para-arrendar/bogota/santa-ana,barrio,bogota/santa-ana,"Santa Ana, Bogotá",,43333333,24.75,13000000,130
+ingreso-para-arrendar/bogota/santa-ana-norte,barrio,bogota/santa-ana-norte,"Santa Ana Norte, Bogotá",,57333333,32.74,17200000,26
+ingreso-para-arrendar/bogota/santa-ana-occidental,barrio,bogota/santa-ana-occidental,"Santa Ana Occidental, Bogotá",,28166667,16.09,8450000,44
+ingreso-para-arrendar/bogota/santa-ana-oriental,barrio,bogota/santa-ana-oriental,"Santa Ana Oriental, Bogotá",,59057627,33.73,17717288,144
+ingreso-para-arrendar/bogota/santa-barbara,barrio,bogota/santa-barbara,"Santa Barbara, Bogotá",,17095667,9.76,5128700,619
+ingreso-para-arrendar/bogota/santa-barbara-alta,barrio,bogota/santa-barbara-alta,"Santa Barbara Alta, Bogotá",,65333333,37.31,19600000,173
+ingreso-para-arrendar/bogota/santa-barbara-central,barrio,bogota/santa-barbara-central,"Santa Barbara Central, Bogotá",,16718333,9.55,5015500,224
+ingreso-para-arrendar/bogota/santa-barbara-norte,barrio,bogota/santa-barbara-norte,"Santa Barbara Norte, Bogotá",,17833333,10.19,5350000,113
+ingreso-para-arrendar/bogota/santa-barbara-occidental,barrio,bogota/santa-barbara-occidental,"Santa Barbara Occidental, Bogotá",,16666667,9.52,5000000,155
+ingreso-para-arrendar/bogota/santa-barbara-oriental,barrio,bogota/santa-barbara-oriental,"Santa Barbara Oriental, Bogotá",,16666667,9.52,5000000,108
+ingreso-para-arrendar/bogota/santa-bibiana,barrio,bogota/santa-bibiana,"Santa Bibiana, Bogotá",,17766667,10.15,5330000,87
+ingreso-para-arrendar/bogota/santa-fe,barrio,bogota/santa-fe,"Santa Fe, Bogotá",,6666667,3.81,2000000,48
+ingreso-para-arrendar/bogota/santa-isabel,barrio,bogota/santa-isabel,"Santa Isabel, Bogotá",,5666667,3.24,1700000,42
+ingreso-para-arrendar/bogota/santa-maria-del-lago,barrio,bogota/santa-maria-del-lago,"Santa Maria del Lago, Bogotá",,7897333,4.51,2369200,26
+ingreso-para-arrendar/bogota/santa-paula,barrio,bogota/santa-paula,"Santa Paula, Bogotá",,17333333,9.90,5200000,273
+ingreso-para-arrendar/bogota/santa-teresa,barrio,bogota/santa-teresa,"Santa Teresa, Bogotá",,7228167,4.13,2168450,52
+ingreso-para-arrendar/bogota/siete-de-agosto,barrio,bogota/siete-de-agosto,"Siete de Agosto, Bogotá",,4833333,2.76,1450000,25
+ingreso-para-arrendar/bogota/sin-datos,barrio,bogota/sin-datos,"Sin Datos, Bogotá",,6500000,3.71,1950000,287
+ingreso-para-arrendar/bogota/sotileza,barrio,bogota/sotileza,"Sotileza, Bogotá",,36705583,20.96,11011675,36
+ingreso-para-arrendar/bogota/suba,barrio,bogota/suba,"Suba, Bogotá",,6816667,3.89,2045000,77
+ingreso-para-arrendar/bogota/sucre,barrio,bogota/sucre,"Sucre, Bogotá",,7370000,4.21,2211000,32
+ingreso-para-arrendar/bogota/teusaquillo,barrio,bogota/teusaquillo,"Teusaquillo, Bogotá",,8000000,4.57,2400000,232
+ingreso-para-arrendar/bogota/tintala,barrio,bogota/tintala,"Tintala, Bogotá",,5000000,2.86,1500000,27
+ingreso-para-arrendar/bogota/toberin,barrio,bogota/toberin,"Toberin, Bogotá",,5833333,3.33,1750000,33
+ingreso-para-arrendar/bogota/torca,barrio,bogota/torca,"Torca, Bogotá",,6613667,3.78,1984100,70
+ingreso-para-arrendar/bogota/usaquen,barrio,bogota/usaquen,"Usaquen, Bogotá",,17321667,9.89,5196500,230
+ingreso-para-arrendar/bogota/usatama,barrio,bogota/usatama,"Usatama, Bogotá",,6000000,3.43,1800000,34
+ingreso-para-arrendar/bogota/villa-del-prado,barrio,bogota/villa-del-prado,"Villa del Prado, Bogotá",,7333333,4.19,2200000,50
+ingreso-para-arrendar/bogota/villas-de-aranjuez,barrio,bogota/villas-de-aranjuez,"Villas de Aranjuez, Bogotá",,8333333,4.76,2500000,38
+ingreso-para-arrendar/bogota/villas-de-granada,barrio,bogota/villas-de-granada,"Villas de Granada, Bogotá",,4750000,2.71,1425000,46
+ingreso-para-arrendar/bogota/villemar,barrio,bogota/villemar,"Villemar, Bogotá",,5890000,3.36,1767000,31
+ingreso-para-arrendar/bogota/virrey,barrio,bogota/virrey,"Virrey, Bogotá",,27666667,15.80,8300000,73
+ingreso-para-arrendar/bucaramanga,ciudad,bucaramanga,Bucaramanga,,9333333,5.33,2800000,1319
+ingreso-para-arrendar/bucaramanga/1-habitacion,ciudad,bucaramanga,Bucaramanga,1-habitacion,5000000,2.86,1500000,58
+ingreso-para-arrendar/bucaramanga/2-habitaciones,ciudad,bucaramanga,Bucaramanga,2-habitaciones,6856667,3.92,2057000,213
+ingreso-para-arrendar/bucaramanga/3-habitaciones,ciudad,bucaramanga,Bucaramanga,3-habitaciones,9600000,5.48,2880000,477
+ingreso-para-arrendar/bucaramanga/antonia-santos-centro,barrio,bucaramanga/antonia-santos-centro,"Antonia Santos Centro, Bucaramanga",,5216667,2.98,1565000,26
+ingreso-para-arrendar/bucaramanga/apartaestudios,ciudad,bucaramanga,Bucaramanga,apartaestudios,4500000,2.57,1350000,112
+ingreso-para-arrendar/bucaramanga/apartamentos,ciudad,bucaramanga,Bucaramanga,apartamentos,8666667,4.95,2600000,853
+ingreso-para-arrendar/bucaramanga/cabecera-del-llano,barrio,bucaramanga/cabecera-del-llano,"Cabecera del Llano, Bucaramanga",,15320000,8.75,4596000,189
+ingreso-para-arrendar/bucaramanga/casas,ciudad,bucaramanga,Bucaramanga,casas,16666667,9.52,5000000,354
+ingreso-para-arrendar/bucaramanga/el-prado,barrio,bucaramanga/el-prado,"El Prado, Bucaramanga",,5833333,3.33,1750000,69
+ingreso-para-arrendar/bucaramanga/el-tejar,barrio,bucaramanga/el-tejar,"El Tejar, Bucaramanga",,10833333,6.19,3250000,29
+ingreso-para-arrendar/bucaramanga/estrato-3,ciudad,bucaramanga,Bucaramanga,estrato-3,5333333,3.05,1600000,185
+ingreso-para-arrendar/bucaramanga/estrato-4,ciudad,bucaramanga,Bucaramanga,estrato-4,8666667,4.95,2600000,356
+ingreso-para-arrendar/bucaramanga/estrato-5,ciudad,bucaramanga,Bucaramanga,estrato-5,13108333,7.49,3932500,134
+ingreso-para-arrendar/bucaramanga/estrato-6,ciudad,bucaramanga,Bucaramanga,estrato-6,20000000,11.42,6000000,156
+ingreso-para-arrendar/bucaramanga/la-aurora,barrio,bucaramanga/la-aurora,"La Aurora, Bucaramanga",,11671445,6.67,3501434,36
+ingreso-para-arrendar/bucaramanga/la-floresta,barrio,bucaramanga/la-floresta,"La Floresta, Bucaramanga",,10560000,6.03,3168000,28
+ingreso-para-arrendar/bucaramanga/lagos-del-cacique,barrio,bucaramanga/lagos-del-cacique,"Lagos del Cacique, Bucaramanga",,30185000,17.24,9055500,24
+ingreso-para-arrendar/bucaramanga/mejoras-publicas,barrio,bucaramanga/mejoras-publicas,"Mejoras Publicas, Bucaramanga",,10706667,6.11,3212000,64
+ingreso-para-arrendar/bucaramanga/provenza,barrio,bucaramanga/provenza,"Provenza, Bucaramanga",,7759833,4.43,2327950,48
+ingreso-para-arrendar/bucaramanga/san-alonso,barrio,bucaramanga/san-alonso,"San Alonso, Bucaramanga",,10000000,5.71,3000000,59
+ingreso-para-arrendar/bucaramanga/san-francisco,barrio,bucaramanga/san-francisco,"San Francisco, Bucaramanga",,5525000,3.16,1657500,66
+ingreso-para-arrendar/bucaramanga/sin-datos,barrio,bucaramanga/sin-datos,"Sin Datos, Bucaramanga",,8333333,4.76,2500000,48
+ingreso-para-arrendar/bucaramanga/sotomayor,barrio,bucaramanga/sotomayor,"Sotomayor, Bucaramanga",,11666667,6.66,3500000,85
+ingreso-para-arrendar/cajica,ciudad,cajica,Cajicá,,16666667,9.52,5000000,1309
+ingreso-para-arrendar/cajica/1-habitacion,ciudad,cajica,Cajicá,1-habitacion,6083333,3.47,1825000,48
+ingreso-para-arrendar/cajica/2-habitaciones,ciudad,cajica,Cajicá,2-habitaciones,6500000,3.71,1950000,301
+ingreso-para-arrendar/cajica/3-habitaciones,ciudad,cajica,Cajicá,3-habitaciones,9000000,5.14,2700000,209
+ingreso-para-arrendar/cajica/apartamentos,ciudad,cajica,Cajicá,apartamentos,7333333,4.19,2200000,558
+ingreso-para-arrendar/cajica/calahorra,barrio,cajica/calahorra,"Calahorra, Cajicá",,12333333,7.04,3700000,198
+ingreso-para-arrendar/cajica/canelon,barrio,cajica/canelon,"Canelon, Cajicá",,20666667,11.80,6200000,130
+ingreso-para-arrendar/cajica/casas,ciudad,cajica,Cajicá,casas,25000000,14.28,7500000,721
+ingreso-para-arrendar/cajica/centro,barrio,cajica/centro,"Centro, Cajicá",,8666667,4.95,2600000,63
+ingreso-para-arrendar/cajica/chuntame,barrio,cajica/chuntame,"Chuntame, Cajicá",,20000000,11.42,6000000,121
+ingreso-para-arrendar/cajica/el-misterio,barrio,cajica/el-misterio,"El Misterio, Cajicá",,9333333,5.33,2800000,33
+ingreso-para-arrendar/cajica/estrato-3,ciudad,cajica,Cajicá,estrato-3,5970000,3.41,1791000,127
+ingreso-para-arrendar/cajica/estrato-4,ciudad,cajica,Cajicá,estrato-4,9000000,5.14,2700000,457
+ingreso-para-arrendar/cajica/estrato-5,ciudad,cajica,Cajicá,estrato-5,23333333,13.33,7000000,398
+ingreso-para-arrendar/cajica/estrato-6,ciudad,cajica,Cajicá,estrato-6,38866667,22.20,11660000,142
+ingreso-para-arrendar/caldas,ciudad,caldas,Caldas,,5916667,3.38,1775000,60
+ingreso-para-arrendar/caldas/apartamentos,ciudad,caldas,Caldas,apartamentos,5833333,3.33,1750000,47
+ingreso-para-arrendar/cali,ciudad,cali,Cali,,6676087,3.81,2002826,6044
+ingreso-para-arrendar/cali/1-habitacion,ciudad,cali,Cali,1-habitacion,6666667,3.81,2000000,554
+ingreso-para-arrendar/cali/2-habitaciones,ciudad,cali,Cali,2-habitaciones,5000000,2.86,1500000,1478
+ingreso-para-arrendar/cali/3-habitaciones,ciudad,cali,Cali,3-habitaciones,8666667,4.95,2600000,1635
+ingreso-para-arrendar/cali/aguacatal,barrio,cali/aguacatal,"Aguacatal, Cali",,23710000,13.54,7113000,38
+ingreso-para-arrendar/cali/alameda,barrio,cali/alameda,"Alameda, Cali",,3966667,2.27,1190000,36
+ingreso-para-arrendar/cali/apartaestudios,ciudad,cali,Cali,apartaestudios,4333333,2.47,1300000,1016
+ingreso-para-arrendar/cali/apartamentos,ciudad,cali,Cali,apartamentos,6166667,3.52,1850000,3934
+ingreso-para-arrendar/cali/arboleda,barrio,cali/arboleda,"Arboleda, Cali",,25666667,14.66,7700000,27
+ingreso-para-arrendar/cali/arboledas,barrio,cali/arboledas,"Arboledas, Cali",,36666667,20.94,11000000,42
+ingreso-para-arrendar/cali/bellavista,barrio,cali/bellavista,"Bellavista, Cali",,16666667,9.52,5000000,120
+ingreso-para-arrendar/cali/bochalema,barrio,cali/bochalema,"Bochalema, Cali",,5366667,3.07,1610000,124
+ingreso-para-arrendar/cali/brisas-de-los-alamos,barrio,cali/brisas-de-los-alamos,"Brisas de los Alamos, Cali",,4333333,2.47,1300000,33
+ingreso-para-arrendar/cali/brisas-del-limonar,barrio,cali/brisas-del-limonar,"Brisas del Limonar, Cali",,6000000,3.43,1800000,33
+ingreso-para-arrendar/cali/cachipay,barrio,cali/cachipay,"Cachipay, Cali",,5000000,2.86,1500000,24
+ingreso-para-arrendar/cali/caney,barrio,cali/caney,"Caney, Cali",,4500000,2.57,1350000,56
+ingreso-para-arrendar/cali/casas,ciudad,cali,Cali,casas,30000000,17.13,9000000,1094
+ingreso-para-arrendar/cali/centenario,barrio,cali/centenario,"Centenario, Cali",,9250000,5.28,2775000,28
+ingreso-para-arrendar/cali/chipichape,barrio,cali/chipichape,"Chipichape, Cali",,7333333,4.19,2200000,71
+ingreso-para-arrendar/cali/ciudad-2000,barrio,cali/ciudad-2000,"Ciudad 2000, Cali",,4216667,2.41,1265000,34
+ingreso-para-arrendar/cali/ciudad-bochalema,barrio,cali/ciudad-bochalema,"Ciudad Bochalema, Cali",,4666667,2.67,1400000,45
+ingreso-para-arrendar/cali/ciudad-jardin,barrio,cali/ciudad-jardin,"Ciudad Jardin, Cali",,22333333,12.76,6700000,276
+ingreso-para-arrendar/cali/ciudad-melendez,barrio,cali/ciudad-melendez,"Ciudad Melendez, Cali",,5333333,3.05,1600000,103
+ingreso-para-arrendar/cali/ciudad-pacifica,barrio,cali/ciudad-pacifica,"Ciudad Pacifica, Cali",,4666667,2.67,1400000,70
+ingreso-para-arrendar/cali/cristales,barrio,cali/cristales,"Cristales, Cali",,17000000,9.71,5100000,77
+ingreso-para-arrendar/cali/departamental,barrio,cali/departamental,"Departamental, Cali",,4000000,2.28,1200000,29
+ingreso-para-arrendar/cali/el-caney,barrio,cali/el-caney,"El Caney, Cali",,5000000,2.86,1500000,27
+ingreso-para-arrendar/cali/el-ingenio,barrio,cali/el-ingenio,"El Ingenio, Cali",,8333333,4.76,2500000,68
+ingreso-para-arrendar/cali/el-jardin,barrio,cali/el-jardin,"El Jardin, Cali",,3000000,1.71,900000,57
+ingreso-para-arrendar/cali/el-limonar,barrio,cali/el-limonar,"El Limonar, Cali",,7333333,4.19,2200000,30
+ingreso-para-arrendar/cali/el-penon,barrio,cali/el-penon,"El Peñon, Cali",,9916667,5.66,2975000,38
+ingreso-para-arrendar/cali/el-refugio,barrio,cali/el-refugio,"El Refugio, Cali",,6000000,3.43,1800000,34
+ingreso-para-arrendar/cali/estrato-2,ciudad,cali,Cali,estrato-2,2666667,1.52,800000,100
+ingreso-para-arrendar/cali/estrato-3,ciudad,cali,Cali,estrato-3,3333333,1.90,1000000,739
+ingreso-para-arrendar/cali/estrato-4,ciudad,cali,Cali,estrato-4,5333333,3.05,1600000,1246
+ingreso-para-arrendar/cali/estrato-5,ciudad,cali,Cali,estrato-5,10000000,5.71,3000000,1011
+ingreso-para-arrendar/cali/estrato-6,ciudad,cali,Cali,estrato-6,23333333,13.33,7000000,1169
+ingreso-para-arrendar/cali/granada,barrio,cali/granada,"Granada, Cali",,12500000,7.14,3750000,56
+ingreso-para-arrendar/cali/hacienda-kachipay,barrio,cali/hacienda-kachipay,"Hacienda Kachipay, Cali",,4700000,2.68,1410000,27
+ingreso-para-arrendar/cali/juanambu,barrio,cali/juanambu,"Juanambu, Cali",,21666667,12.37,6500000,67
+ingreso-para-arrendar/cali/kachipay,barrio,cali/kachipay,"Kachipay, Cali",,5166667,2.95,1550000,31
+ingreso-para-arrendar/cali/la-arboleda,barrio,cali/la-arboleda,"La Arboleda, Cali",,21083333,12.04,6325000,24
+ingreso-para-arrendar/cali/la-flora,barrio,cali/la-flora,"La Flora, Cali",,6823333,3.90,2047000,107
+ingreso-para-arrendar/cali/la-selva,barrio,cali/la-selva,"La Selva, Cali",,6250000,3.57,1875000,36
+ingreso-para-arrendar/cali/melendez,barrio,cali/melendez,"Melendez, Cali",,4666667,2.67,1400000,55
+ingreso-para-arrendar/cali/miraflores,barrio,cali/miraflores,"Miraflores, Cali",,8366667,4.78,2510000,76
+ingreso-para-arrendar/cali/normandia,barrio,cali/normandia,"Normandia, Cali",,25000000,14.28,7500000,129
+ingreso-para-arrendar/cali/nueva-tequendama,barrio,cali/nueva-tequendama,"Nueva Tequendama, Cali",,18333333,10.47,5500000,29
+ingreso-para-arrendar/cali/oeste,barrio,cali/oeste,"Oeste, Cali",,16666667,9.52,5000000,29
+ingreso-para-arrendar/cali/pance,barrio,cali/pance,"Pance, Cali",,16666667,9.52,5000000,451
+ingreso-para-arrendar/cali/parcelaciones-pance,barrio,cali/parcelaciones-pance,"Parcelaciones Pance, Cali",,8333333,4.76,2500000,230
+ingreso-para-arrendar/cali/prados-del-norte,barrio,cali/prados-del-norte,"Prados del Norte, Cali",,7000000,4.00,2100000,53
+ingreso-para-arrendar/cali/salomia,barrio,cali/salomia,"Salomia, Cali",,3166667,1.81,950000,25
+ingreso-para-arrendar/cali/san-antonio,barrio,cali/san-antonio,"San Antonio, Cali",,20000000,11.42,6000000,32
+ingreso-para-arrendar/cali/san-fernando,barrio,cali/san-fernando,"San Fernando, Cali",,8666667,4.95,2600000,59
+ingreso-para-arrendar/cali/san-fernando-nuevo,barrio,cali/san-fernando-nuevo,"San Fernando Nuevo, Cali",,7666667,4.38,2300000,35
+ingreso-para-arrendar/cali/san-fernando-viejo,barrio,cali/san-fernando-viejo,"San Fernando Viejo, Cali",,13333333,7.62,4000000,55
+ingreso-para-arrendar/cali/san-vicente,barrio,cali/san-vicente,"San Vicente, Cali",,15000000,8.57,4500000,69
+ingreso-para-arrendar/cali/santa-anita,barrio,cali/santa-anita,"Santa Anita, Cali",,3833333,2.19,1150000,42
+ingreso-para-arrendar/cali/santa-isabel,barrio,cali/santa-isabel,"Santa Isabel, Cali",,11166667,6.38,3350000,27
+ingreso-para-arrendar/cali/santa-monica,barrio,cali/santa-monica,"Santa Monica, Cali",,22333333,12.76,6700000,91
+ingreso-para-arrendar/cali/santa-monica-residencial,barrio,cali/santa-monica-residencial,"Santa Monica Residencial, Cali",,23333333,13.33,7000000,34
+ingreso-para-arrendar/cali/santa-rita,barrio,cali/santa-rita,"Santa Rita, Cali",,25000000,14.28,7500000,64
+ingreso-para-arrendar/cali/santa-teresita,barrio,cali/santa-teresita,"Santa Teresita, Cali",,22000000,12.56,6600000,147
+ingreso-para-arrendar/cali/tequendama,barrio,cali/tequendama,"Tequendama, Cali",,23333333,13.33,7000000,39
+ingreso-para-arrendar/cali/urbanizacion-la-flora,barrio,cali/urbanizacion-la-flora,"Urbanizacion la Flora, Cali",,6000000,3.43,1800000,58
+ingreso-para-arrendar/cali/valle-del-lili,barrio,cali/valle-del-lili,"Valle del Lili, Cali",,5666667,3.24,1700000,405
+ingreso-para-arrendar/cali/versalles,barrio,cali/versalles,"Versalles, Cali",,12333333,7.04,3700000,66
+ingreso-para-arrendar/cali/vipasa,barrio,cali/vipasa,"Vipasa, Cali",,4250000,2.43,1275000,32
+ingreso-para-arrendar/candelaria,ciudad,candelaria,Candelaria,,2500000,1.43,750000,102
+ingreso-para-arrendar/candelaria/2-habitaciones,ciudad,candelaria,Candelaria,2-habitaciones,2833333,1.62,850000,60
+ingreso-para-arrendar/candelaria/apartamentos,ciudad,candelaria,Candelaria,apartamentos,2833333,1.62,850000,73
+ingreso-para-arrendar/candelaria/estrato-3,ciudad,candelaria,Candelaria,estrato-3,2666667,1.52,800000,49
+ingreso-para-arrendar/candelaria/poblado-campestre,barrio,candelaria/poblado-campestre,"Poblado Campestre, Candelaria",,2500000,1.43,750000,33
+ingreso-para-arrendar/candelaria/sin-datos,barrio,candelaria/sin-datos,"Sin Datos, Candelaria",,2500000,1.43,750000,26
+ingreso-para-arrendar/cartagena,ciudad,cartagena,Cartagena,,13333333,7.62,4000000,5664
+ingreso-para-arrendar/cartagena/1-habitacion,ciudad,cartagena,Cartagena,1-habitacion,10666667,6.09,3200000,756
+ingreso-para-arrendar/cartagena/2-habitaciones,ciudad,cartagena,Cartagena,2-habitaciones,11333333,6.47,3400000,2393
+ingreso-para-arrendar/cartagena/3-habitaciones,ciudad,cartagena,Cartagena,3-habitaciones,16000000,9.14,4800000,1617
+ingreso-para-arrendar/cartagena/alto-bosque,barrio,cartagena/alto-bosque,"Alto Bosque, Cartagena",,6030000,3.44,1809000,26
+ingreso-para-arrendar/cartagena/apartaestudios,ciudad,cartagena,Cartagena,apartaestudios,8333333,4.76,2500000,88
+ingreso-para-arrendar/cartagena/apartamentos,ciudad,cartagena,Cartagena,apartamentos,12666667,7.23,3800000,4938
+ingreso-para-arrendar/cartagena/boca-grande,barrio,cartagena/boca-grande,"Boca Grande, Cartagena",,16666667,9.52,5000000,117
+ingreso-para-arrendar/cartagena/bocagrande,barrio,cartagena/bocagrande,"Bocagrande, Cartagena",,17333333,9.90,5200000,471
+ingreso-para-arrendar/cartagena/cabrero,barrio,cartagena/cabrero,"Cabrero, Cartagena",,15836667,9.04,4751000,44
+ingreso-para-arrendar/cartagena/cartagena-de-indias,barrio,cartagena/cartagena-de-indias,"Cartagena de Indias, Cartagena",,15833333,9.04,4750000,53
+ingreso-para-arrendar/cartagena/casas,ciudad,cartagena,Cartagena,casas,23333333,13.33,7000000,638
+ingreso-para-arrendar/cartagena/castillo-grande,barrio,cartagena/castillo-grande,"Castillo Grande, Cartagena",,26666667,15.23,8000000,35
+ingreso-para-arrendar/cartagena/castillogrande,barrio,cartagena/castillogrande,"Castillogrande, Cartagena",,26666667,15.23,8000000,185
+ingreso-para-arrendar/cartagena/cielo-mar,barrio,cartagena/cielo-mar,"Cielo Mar, Cartagena",,15733333,8.99,4720000,134
+ingreso-para-arrendar/cartagena/corregimiento-la-boquilla,barrio,cartagena/corregimiento-la-boquilla,"Corregimiento la Boquilla, Cartagena",,17413333,9.95,5224000,33
+ingreso-para-arrendar/cartagena/crespo,barrio,cartagena/crespo,"Crespo, Cartagena",,13333333,7.62,4000000,315
+ingreso-para-arrendar/cartagena/daniel-lemaitre,barrio,cartagena/daniel-lemaitre,"Daniel Lemaitre, Cartagena",,7433333,4.25,2230000,34
+ingreso-para-arrendar/cartagena/el-bosque,barrio,cartagena/el-bosque,"El Bosque, Cartagena",,11833333,6.76,3550000,34
+ingreso-para-arrendar/cartagena/el-cabrero,barrio,cartagena/el-cabrero,"El Cabrero, Cartagena",,14000000,8.00,4200000,196
+ingreso-para-arrendar/cartagena/el-campestre,barrio,cartagena/el-campestre,"El Campestre, Cartagena",,5333333,3.05,1600000,49
+ingreso-para-arrendar/cartagena/el-centro,barrio,cartagena/el-centro,"El Centro, Cartagena",,12666667,7.23,3800000,139
+ingreso-para-arrendar/cartagena/el-laguito,barrio,cartagena/el-laguito,"El Laguito, Cartagena",,14523333,8.29,4357000,96
+ingreso-para-arrendar/cartagena/estrato-3,ciudad,cartagena,Cartagena,estrato-3,7333333,4.19,2200000,537
+ingreso-para-arrendar/cartagena/estrato-4,ciudad,cartagena,Cartagena,estrato-4,9603667,5.48,2881100,830
+ingreso-para-arrendar/cartagena/estrato-5,ciudad,cartagena,Cartagena,estrato-5,14433333,8.24,4330000,1570
+ingreso-para-arrendar/cartagena/estrato-6,ciudad,cartagena,Cartagena,estrato-6,19000000,10.85,5700000,1234
+ingreso-para-arrendar/cartagena/getsemani,barrio,cartagena/getsemani,"Getsemani, Cartagena",,53333333,30.46,16000000,26
+ingreso-para-arrendar/cartagena/la-boquilla,barrio,cartagena/la-boquilla,"La Boquilla, Cartagena",,15000000,8.57,4500000,296
+ingreso-para-arrendar/cartagena/la-providencia,barrio,cartagena/la-providencia,"La Providencia, Cartagena",,9500000,5.43,2850000,166
+ingreso-para-arrendar/cartagena/manga,barrio,cartagena/manga,"Manga, Cartagena",,19666667,11.23,5900000,555
+ingreso-para-arrendar/cartagena/manzanillo,barrio,cartagena/manzanillo,"Manzanillo, Cartagena",,10000000,5.71,3000000,94
+ingreso-para-arrendar/cartagena/manzanillo-del-mar,barrio,cartagena/manzanillo-del-mar,"Manzanillo del Mar, Cartagena",,9333333,5.33,2800000,55
+ingreso-para-arrendar/cartagena/marbella,barrio,cartagena/marbella,"Marbella, Cartagena",,13842667,7.91,4152800,249
+ingreso-para-arrendar/cartagena/pie-de-la-popa,barrio,cartagena/pie-de-la-popa,"Pie de la Popa, Cartagena",,12916667,7.38,3875000,126
+ingreso-para-arrendar/cartagena/santa-lucia,barrio,cartagena/santa-lucia,"Santa Lucia, Cartagena",,10000000,5.71,3000000,32
+ingreso-para-arrendar/cartagena/serena-del-mar,barrio,cartagena/serena-del-mar,"Serena del Mar, Cartagena",,10333333,5.90,3100000,633
+ingreso-para-arrendar/cartagena/sin-datos,barrio,cartagena/sin-datos,"Sin Datos, Cartagena",,8666667,4.95,2600000,43
+ingreso-para-arrendar/cartagena/ternera,barrio,cartagena/ternera,"Ternera, Cartagena",,5333333,3.05,1600000,65
+ingreso-para-arrendar/cartagena/torices,barrio,cartagena/torices,"Torices, Cartagena",,9316667,5.32,2795000,146
+ingreso-para-arrendar/cartagena/zona-norte,barrio,cartagena/zona-norte,"Zona Norte, Cartagena",,14333333,8.19,4300000,76
+ingreso-para-arrendar/chia,ciudad,chia,Chía,,13333333,7.62,4000000,1724
+ingreso-para-arrendar/chia/1-habitacion,ciudad,chia,Chía,1-habitacion,6000000,3.43,1800000,178
+ingreso-para-arrendar/chia/2-habitaciones,ciudad,chia,Chía,2-habitaciones,5333333,3.05,1600000,335
+ingreso-para-arrendar/chia/3-habitaciones,ciudad,chia,Chía,3-habitaciones,9333333,5.33,2800000,187
+ingreso-para-arrendar/chia/aleros-de-la-sabana,barrio,chia/aleros-de-la-sabana,"Aleros de la Sabana, Chía",,8333333,4.76,2500000,32
+ingreso-para-arrendar/chia/apartaestudios,ciudad,chia,Chía,apartaestudios,5866667,3.35,1760000,108
+ingreso-para-arrendar/chia/apartamentos,ciudad,chia,Chía,apartamentos,5963500,3.41,1789050,718
+ingreso-para-arrendar/chia/bojaca,barrio,chia/bojaca,"Bojaca, Chía",,10166667,5.81,3050000,44
+ingreso-para-arrendar/chia/casas,ciudad,chia,Chía,casas,28583333,16.32,8575000,898
+ingreso-para-arrendar/chia/centro-historico,barrio,chia/centro-historico,"Centro Historico, Chía",,6283333,3.59,1885000,26
+ingreso-para-arrendar/chia/chia-centro,barrio,chia/chia-centro,"Chía Centro, Chía",,5250000,3.00,1575000,26
+ingreso-para-arrendar/chia/delicias-norte,barrio,chia/delicias-norte,"Delicias Norte, Chía",,8300000,4.74,2490000,51
+ingreso-para-arrendar/chia/el-cairo,barrio,chia/el-cairo,"El Cairo, Chía",,5666667,3.24,1700000,41
+ingreso-para-arrendar/chia/estrato-3,ciudad,chia,Chía,estrato-3,5333333,3.05,1600000,438
+ingreso-para-arrendar/chia/estrato-4,ciudad,chia,Chía,estrato-4,11633333,6.64,3490000,434
+ingreso-para-arrendar/chia/estrato-5,ciudad,chia,Chía,estrato-5,23333333,13.33,7000000,231
+ingreso-para-arrendar/chia/estrato-6,ciudad,chia,Chía,estrato-6,44333333,25.32,13300000,308
+ingreso-para-arrendar/chia/fonqueta,barrio,chia/fonqueta,"Fonquetá, Chía",,20333333,11.61,6100000,25
+ingreso-para-arrendar/chia/fusca,barrio,chia/fusca,"Fusca, Chía",,53333333,30.46,16000000,29
+ingreso-para-arrendar/chia/guaymaral,barrio,chia/guaymaral,"Guaymaral, Chía",,40000000,22.85,12000000,30
+ingreso-para-arrendar/chia/hacienda-fontanar,barrio,chia/hacienda-fontanar,"Hacienda Fontanar, Chía",,36333333,20.75,10900000,95
+ingreso-para-arrendar/chia/la-balsa,barrio,chia/la-balsa,"La Balsa, Chía",,9333333,5.33,2800000,31
+ingreso-para-arrendar/chia/sin-datos,barrio,chia/sin-datos,"Sin Datos, Chía",,6500000,3.71,1950000,32
+ingreso-para-arrendar/chia/vereda-la-balsa,barrio,chia/vereda-la-balsa,"Vereda la Balsa, Chía",,12693333,7.25,3808000,102
+ingreso-para-arrendar/chia/yerbabuena,barrio,chia/yerbabuena,"Yerbabuena, Chía",,40000000,22.85,12000000,69
+ingreso-para-arrendar/colombia,pais,colombia,Colombia,,12500000,7.14,3750000,187757
+ingreso-para-arrendar/colombia/1-habitacion,pais,colombia,Colombia,1-habitacion,9333333,5.33,2800000,15972
+ingreso-para-arrendar/colombia/2-habitaciones,pais,colombia,Colombia,2-habitaciones,10000000,5.71,3000000,52077
+ingreso-para-arrendar/colombia/3-habitaciones,pais,colombia,Colombia,3-habitaciones,13166667,7.52,3950000,68616
+ingreso-para-arrendar/colombia/apartaestudios,pais,colombia,Colombia,apartaestudios,6666667,3.81,2000000,13312
+ingreso-para-arrendar/colombia/apartamentos,pais,colombia,Colombia,apartamentos,11666667,6.66,3500000,143832
+ingreso-para-arrendar/colombia/casas,pais,colombia,Colombia,casas,26666667,15.23,8000000,30613
+ingreso-para-arrendar/colombia/estrato-2,pais,colombia,Colombia,estrato-2,4333333,2.47,1300000,2964
+ingreso-para-arrendar/colombia/estrato-3,pais,colombia,Colombia,estrato-3,6000000,3.43,1800000,22170
+ingreso-para-arrendar/colombia/estrato-4,pais,colombia,Colombia,estrato-4,9666667,5.52,2900000,38043
+ingreso-para-arrendar/colombia/estrato-5,pais,colombia,Colombia,estrato-5,14833333,8.47,4450000,40229
+ingreso-para-arrendar/colombia/estrato-6,pais,colombia,Colombia,estrato-6,22333333,12.76,6700000,42487
+ingreso-para-arrendar/copacabana,ciudad,copacabana,Copacabana,,6166667,3.52,1850000,264
+ingreso-para-arrendar/copacabana/2-habitaciones,ciudad,copacabana,Copacabana,2-habitaciones,6000000,3.43,1800000,87
+ingreso-para-arrendar/copacabana/3-habitaciones,ciudad,copacabana,Copacabana,3-habitaciones,6333333,3.62,1900000,110
+ingreso-para-arrendar/copacabana/apartamentos,ciudad,copacabana,Copacabana,apartamentos,6000000,3.43,1800000,217
+ingreso-para-arrendar/copacabana/estrato-3,ciudad,copacabana,Copacabana,estrato-3,6166667,3.52,1850000,118
+ingreso-para-arrendar/copacabana/machado,barrio,copacabana/machado,"Machado, Copacabana",,5833333,3.33,1750000,73
+ingreso-para-arrendar/cota,ciudad,cota,Cota,,25709167,14.68,7712750,220
+ingreso-para-arrendar/cota/casas,ciudad,cota,Cota,casas,28333333,16.18,8500000,185
+ingreso-para-arrendar/cota/estrato-5,ciudad,cota,Cota,estrato-5,30000000,17.13,9000000,43
+ingreso-para-arrendar/cota/pueblo-viejo,barrio,cota/pueblo-viejo,"Pueblo Viejo, Cota",,33416667,19.09,10025000,36
+ingreso-para-arrendar/cucuta,ciudad,cucuta,Cúcuta,,5000000,2.86,1500000,1603
+ingreso-para-arrendar/cucuta/1-habitacion,ciudad,cucuta,Cúcuta,1-habitacion,3333333,1.90,1000000,71
+ingreso-para-arrendar/cucuta/2-habitaciones,ciudad,cucuta,Cúcuta,2-habitaciones,3833333,2.19,1150000,331
+ingreso-para-arrendar/cucuta/3-habitaciones,ciudad,cucuta,Cúcuta,3-habitaciones,4745000,2.71,1423500,666
+ingreso-para-arrendar/cucuta/apartaestudios,ciudad,cucuta,Cúcuta,apartaestudios,3000000,1.71,900000,57
+ingreso-para-arrendar/cucuta/apartamentos,ciudad,cucuta,Cúcuta,apartamentos,4466667,2.55,1340000,1137
+ingreso-para-arrendar/cucuta/bellavista,barrio,cucuta/bellavista,"Bellavista, Cúcuta",,5833333,3.33,1750000,65
+ingreso-para-arrendar/cucuta/bocono,barrio,cucuta/bocono,"Boconó, Cúcuta",,4166667,2.38,1250000,203
+ingreso-para-arrendar/cucuta/caobos,barrio,cucuta/caobos,"Caobos, Cúcuta",,8221667,4.70,2466500,58
+ingreso-para-arrendar/cucuta/casas,ciudad,cucuta,Cúcuta,casas,9000000,5.14,2700000,409
+ingreso-para-arrendar/cucuta/colsag,barrio,cucuta/colsag,"Colsag, Cúcuta",,6750000,3.86,2025000,36
+ingreso-para-arrendar/cucuta/el-centro,barrio,cucuta/el-centro,"El Centro, Cúcuta",,5000000,2.86,1500000,554
+ingreso-para-arrendar/cucuta/el-contento,barrio,cucuta/el-contento,"El Contento, Cúcuta",,4333333,2.47,1300000,29
+ingreso-para-arrendar/cucuta/el-llano,barrio,cucuta/el-llano,"El Llano, Cúcuta",,3333333,1.90,1000000,35
+ingreso-para-arrendar/cucuta/estrato-2,ciudad,cucuta,Cúcuta,estrato-2,2500000,1.43,750000,45
+ingreso-para-arrendar/cucuta/estrato-3,ciudad,cucuta,Cúcuta,estrato-3,4022500,2.30,1206750,312
+ingreso-para-arrendar/cucuta/estrato-4,ciudad,cucuta,Cúcuta,estrato-4,6666667,3.81,2000000,226
+ingreso-para-arrendar/cucuta/estrato-5,ciudad,cucuta,Cúcuta,estrato-5,8483333,4.85,2545000,106
+ingreso-para-arrendar/cucuta/la-playa,barrio,cucuta/la-playa,"La Playa, Cúcuta",,4000000,2.28,1200000,40
+ingreso-para-arrendar/cucuta/la-riviera,barrio,cucuta/la-riviera,"La Riviera, Cúcuta",,9666667,5.52,2900000,27
+ingreso-para-arrendar/cucuta/prados-del-este,barrio,cucuta/prados-del-este,"Prados del Este, Cúcuta",,4760333,2.72,1428100,79
+ingreso-para-arrendar/cundinamarca,ciudad,cundinamarca,Cundinamarca,,4333333,2.47,1300000,130
+ingreso-para-arrendar/cundinamarca/3-habitaciones,ciudad,cundinamarca,Cundinamarca,3-habitaciones,4000000,2.28,1200000,72
+ingreso-para-arrendar/cundinamarca/apartamentos,ciudad,cundinamarca,Cundinamarca,apartamentos,4000000,2.28,1200000,110
+ingreso-para-arrendar/cundinamarca/ciudadela-la-prosperidad,barrio,cundinamarca/ciudadela-la-prosperidad,"Ciudadela la Prosperidad, Cundinamarca",,4000000,2.28,1200000,24
+ingreso-para-arrendar/dosquebradas,ciudad,dosquebradas,Dosquebradas,,6333333,3.62,1900000,415
+ingreso-para-arrendar/dosquebradas/2-habitaciones,ciudad,dosquebradas,Dosquebradas,2-habitaciones,6416667,3.66,1925000,72
+ingreso-para-arrendar/dosquebradas/3-habitaciones,ciudad,dosquebradas,Dosquebradas,3-habitaciones,6000000,3.43,1800000,198
+ingreso-para-arrendar/dosquebradas/apartamentos,ciudad,dosquebradas,Dosquebradas,apartamentos,6000000,3.43,1800000,303
+ingreso-para-arrendar/dosquebradas/casas,ciudad,dosquebradas,Dosquebradas,casas,11166667,6.38,3350000,75
+ingreso-para-arrendar/dosquebradas/estrato-3,ciudad,dosquebradas,Dosquebradas,estrato-3,5500000,3.14,1650000,58
+ingreso-para-arrendar/dosquebradas/estrato-4,ciudad,dosquebradas,Dosquebradas,estrato-4,6166667,3.52,1850000,131
+ingreso-para-arrendar/dosquebradas/la-macarena,barrio,dosquebradas/la-macarena,"La Macarena, Dosquebradas",,7133333,4.07,2140000,53
+ingreso-para-arrendar/dosquebradas/la-pradera,barrio,dosquebradas/la-pradera,"La Pradera, Dosquebradas",,5666667,3.24,1700000,92
+ingreso-para-arrendar/dosquebradas/santa-monica-santa-monica,barrio,dosquebradas/santa-monica-santa-monica,"Santa Mónica Santa Mónica, Dosquebradas",,7333333,4.19,2200000,49
+ingreso-para-arrendar/el-carmen-de-viboral,ciudad,el-carmen-de-viboral,El Carmen de Viboral,,6333333,3.62,1900000,377
+ingreso-para-arrendar/el-carmen-de-viboral/2-habitaciones,ciudad,el-carmen-de-viboral,El Carmen de Viboral,2-habitaciones,4666667,2.67,1400000,102
+ingreso-para-arrendar/el-carmen-de-viboral/3-habitaciones,ciudad,el-carmen-de-viboral,El Carmen de Viboral,3-habitaciones,5333333,3.05,1600000,84
+ingreso-para-arrendar/el-carmen-de-viboral/apartamentos,ciudad,el-carmen-de-viboral,El Carmen de Viboral,apartamentos,4750000,2.71,1425000,192
+ingreso-para-arrendar/el-carmen-de-viboral/casas,ciudad,el-carmen-de-viboral,El Carmen de Viboral,casas,33333333,19.04,10000000,183
+ingreso-para-arrendar/el-carmen-de-viboral/estrato-3,ciudad,el-carmen-de-viboral,El Carmen de Viboral,estrato-3,4833333,2.76,1450000,108
+ingreso-para-arrendar/el-carmen-de-viboral/estrato-4,ciudad,el-carmen-de-viboral,El Carmen de Viboral,estrato-4,15833333,9.04,4750000,48
+ingreso-para-arrendar/el-carmen-de-viboral/estrato-5,ciudad,el-carmen-de-viboral,El Carmen de Viboral,estrato-5,40000000,22.85,12000000,50
+ingreso-para-arrendar/el-retiro,ciudad,el-retiro,El Retiro,,18333333,10.47,5500000,2172
+ingreso-para-arrendar/el-retiro/1-habitacion,ciudad,el-retiro,El Retiro,1-habitacion,12333333,7.04,3700000,259
+ingreso-para-arrendar/el-retiro/2-habitaciones,ciudad,el-retiro,El Retiro,2-habitaciones,14000000,8.00,4200000,702
+ingreso-para-arrendar/el-retiro/3-habitaciones,ciudad,el-retiro,El Retiro,3-habitaciones,13666667,7.81,4100000,161
+ingreso-para-arrendar/el-retiro/apartaestudios,ciudad,el-retiro,El Retiro,apartaestudios,11666667,6.66,3500000,73
+ingreso-para-arrendar/el-retiro/apartamentos,ciudad,el-retiro,El Retiro,apartamentos,13333333,7.62,4000000,1134
+ingreso-para-arrendar/el-retiro/casas,ciudad,el-retiro,El Retiro,casas,38333333,21.89,11500000,965
+ingreso-para-arrendar/el-retiro/don-diego,barrio,el-retiro/don-diego,"Don Diego, El Retiro",,26333333,15.04,7900000,67
+ingreso-para-arrendar/el-retiro/el-carmen,barrio,el-retiro/el-carmen,"El Carmen, El Retiro",,12500000,7.14,3750000,52
+ingreso-para-arrendar/el-retiro/estrato-4,ciudad,el-retiro,El Retiro,estrato-4,14833333,8.47,4450000,166
+ingreso-para-arrendar/el-retiro/estrato-5,ciudad,el-retiro,El Retiro,estrato-5,19000000,10.85,5700000,998
+ingreso-para-arrendar/el-retiro/estrato-6,ciudad,el-retiro,El Retiro,estrato-6,40833333,23.32,12250000,104
+ingreso-para-arrendar/el-retiro/la-fe,barrio,el-retiro/la-fe,"La Fe, El Retiro",,17333333,9.90,5200000,34
+ingreso-para-arrendar/el-retiro/los-salados,barrio,el-retiro/los-salados,"Los Salados, El Retiro",,19333333,11.04,5800000,279
+ingreso-para-arrendar/el-retiro/pantanillo,barrio,el-retiro/pantanillo,"Pantanillo, El Retiro",,21666667,12.37,6500000,153
+ingreso-para-arrendar/el-retiro/santa-elena,barrio,el-retiro/santa-elena,"Santa Elena, El Retiro",,15000000,8.57,4500000,160
+ingreso-para-arrendar/envigado,ciudad,envigado,Envigado,,15000000,8.57,4500000,19032
+ingreso-para-arrendar/envigado/1-habitacion,ciudad,envigado,Envigado,1-habitacion,14000000,8.00,4200000,451
+ingreso-para-arrendar/envigado/2-habitaciones,ciudad,envigado,Envigado,2-habitaciones,14000000,8.00,4200000,5342
+ingreso-para-arrendar/envigado/3-habitaciones,ciudad,envigado,Envigado,3-habitaciones,15000000,8.57,4500000,8903
+ingreso-para-arrendar/envigado/a-s-d,barrio,envigado/a-s-d,"A.s.d, Envigado",,18666667,10.66,5600000,33
+ingreso-para-arrendar/envigado/alcala,barrio,envigado/alcala,"Alcala, Envigado",,9833333,5.62,2950000,139
+ingreso-para-arrendar/envigado/alto-de-las-palmas,barrio,envigado/alto-de-las-palmas,"Alto de las Palmas, Envigado",,49666667,28.37,14900000,104
+ingreso-para-arrendar/envigado/alto-de-misael,barrio,envigado/alto-de-misael,"Alto de Misael, Envigado",,14000000,8.00,4200000,57
+ingreso-para-arrendar/envigado/alto-de-palmas,barrio,envigado/alto-de-palmas,"Alto de Palmas, Envigado",,45000000,25.70,13500000,69
+ingreso-para-arrendar/envigado/alto-palmas,barrio,envigado/alto-palmas,"Alto Palmas, Envigado",,60833333,34.74,18250000,24
+ingreso-para-arrendar/envigado/altos-del-escobero,barrio,envigado/altos-del-escobero,"Altos del Escobero, Envigado",,13333333,7.62,4000000,26
+ingreso-para-arrendar/envigado/apartaestudios,ciudad,envigado,Envigado,apartaestudios,5666667,3.24,1700000,570
+ingreso-para-arrendar/envigado/apartamentos,ciudad,envigado,Envigado,apartamentos,14666667,8.38,4400000,15208
+ingreso-para-arrendar/envigado/bosques-de-zuniga,barrio,envigado/bosques-de-zuniga,"Bosques de Zuñiga, Envigado",,16666667,9.52,5000000,115
+ingreso-para-arrendar/envigado/camino-verde,barrio,envigado/camino-verde,"Camino Verde, Envigado",,12666667,7.23,3800000,520
+ingreso-para-arrendar/envigado/casas,ciudad,envigado,Envigado,casas,40000000,22.85,12000000,3254
+ingreso-para-arrendar/envigado/centro,barrio,envigado/centro,"Centro, Envigado",,11666667,6.66,3500000,29
+ingreso-para-arrendar/envigado/cumbres,barrio,envigado/cumbres,"Cumbres, Envigado",,15000000,8.57,4500000,936
+ingreso-para-arrendar/envigado/el-chingui,barrio,envigado/el-chingui,"El Chingui, Envigado",,11666667,6.66,3500000,179
+ingreso-para-arrendar/envigado/el-chocho,barrio,envigado/el-chocho,"El Chocho, Envigado",,22666667,12.95,6800000,80
+ingreso-para-arrendar/envigado/el-dorado,barrio,envigado/el-dorado,"El Dorado, Envigado",,5666667,3.24,1700000,305
+ingreso-para-arrendar/envigado/el-escobero,barrio,envigado/el-escobero,"El Escobero, Envigado",,15500000,8.85,4650000,84
+ingreso-para-arrendar/envigado/el-esmeraldal,barrio,envigado/el-esmeraldal,"El Esmeraldal, Envigado",,14916667,8.52,4475000,392
+ingreso-para-arrendar/envigado/el-poblado,barrio,envigado/el-poblado,"El Poblado, Envigado",,21000000,11.99,6300000,62
+ingreso-para-arrendar/envigado/el-portal,barrio,envigado/el-portal,"El Portal, Envigado",,13333333,7.62,4000000,217
+ingreso-para-arrendar/envigado/el-salado,barrio,envigado/el-salado,"El Salado, Envigado",,10666667,6.09,3200000,151
+ingreso-para-arrendar/envigado/el-trianon,barrio,envigado/el-trianon,"El Trianon, Envigado",,12000000,6.85,3600000,187
+ingreso-para-arrendar/envigado/escobero,barrio,envigado/escobero,"Escobero, Envigado",,18333333,10.47,5500000,325
+ingreso-para-arrendar/envigado/esmeraldal,barrio,envigado/esmeraldal,"Esmeraldal, Envigado",,14500000,8.28,4350000,28
+ingreso-para-arrendar/envigado/estrato-2,ciudad,envigado,Envigado,estrato-2,8333333,4.76,2500000,157
+ingreso-para-arrendar/envigado/estrato-3,ciudad,envigado,Envigado,estrato-3,9833333,5.62,2950000,1402
+ingreso-para-arrendar/envigado/estrato-4,ciudad,envigado,Envigado,estrato-4,13000000,7.42,3900000,3734
+ingreso-para-arrendar/envigado/estrato-5,ciudad,envigado,Envigado,estrato-5,16000000,9.14,4800000,8813
+ingreso-para-arrendar/envigado/estrato-6,ciudad,envigado,Envigado,estrato-6,28333333,16.18,8500000,1966
+ingreso-para-arrendar/envigado/intermedia,barrio,envigado/intermedia,"Intermedia, Envigado",,16750000,9.57,5025000,26
+ingreso-para-arrendar/envigado/jardines,barrio,envigado/jardines,"Jardines, Envigado",,15000000,8.57,4500000,222
+ingreso-para-arrendar/envigado/la-abadia,barrio,envigado/la-abadia,"La Abadia, Envigado",,15000000,8.57,4500000,257
+ingreso-para-arrendar/envigado/la-cuenca,barrio,envigado/la-cuenca,"La Cuenca, Envigado",,10000000,5.71,3000000,231
+ingreso-para-arrendar/envigado/la-frontera,barrio,envigado/la-frontera,"La Frontera, Envigado",,17500000,9.99,5250000,66
+ingreso-para-arrendar/envigado/la-inmaculada,barrio,envigado/la-inmaculada,"La Inmaculada, Envigado",,15000000,8.57,4500000,171
+ingreso-para-arrendar/envigado/la-magnolia,barrio,envigado/la-magnolia,"La Magnolia, Envigado",,12333333,7.04,3700000,115
+ingreso-para-arrendar/envigado/la-mesa,barrio,envigado/la-mesa,"La Mesa, Envigado",,15000000,8.57,4500000,86
+ingreso-para-arrendar/envigado/la-mina,barrio,envigado/la-mina,"La Mina, Envigado",,10000000,5.71,3000000,210
+ingreso-para-arrendar/envigado/la-paz,barrio,envigado/la-paz,"La Paz, Envigado",,11666667,6.66,3500000,69
+ingreso-para-arrendar/envigado/la-pradera,barrio,envigado/la-pradera,"La Pradera, Envigado",,17250000,9.85,5175000,136
+ingreso-para-arrendar/envigado/la-sebastiana,barrio,envigado/la-sebastiana,"La Sebastiana, Envigado",,31666667,18.09,9500000,88
+ingreso-para-arrendar/envigado/las-antillas,barrio,envigado/las-antillas,"Las Antillas, Envigado",,11666667,6.66,3500000,235
+ingreso-para-arrendar/envigado/las-brujas,barrio,envigado/las-brujas,"Las Brujas, Envigado",,20000000,11.42,6000000,148
+ingreso-para-arrendar/envigado/las-casitas,barrio,envigado/las-casitas,"Las Casitas, Envigado",,12333333,7.04,3700000,73
+ingreso-para-arrendar/envigado/las-cometas,barrio,envigado/las-cometas,"Las Cometas, Envigado",,12166667,6.95,3650000,43
+ingreso-para-arrendar/envigado/las-flores,barrio,envigado/las-flores,"Las Flores, Envigado",,9666667,5.52,2900000,34
+ingreso-para-arrendar/envigado/las-palmas,barrio,envigado/las-palmas,"Las Palmas, Envigado",,36666667,20.94,11000000,183
+ingreso-para-arrendar/envigado/las-vegas,barrio,envigado/las-vegas,"Las Vegas, Envigado",,14333333,8.19,4300000,507
+ingreso-para-arrendar/envigado/loma-benedictinos,barrio,envigado/loma-benedictinos,"Loma Benedictinos, Envigado",,17833333,10.19,5350000,278
+ingreso-para-arrendar/envigado/loma-de-las-brujas,barrio,envigado/loma-de-las-brujas,"Loma de las Brujas, Envigado",,18333333,10.47,5500000,814
+ingreso-para-arrendar/envigado/loma-de-los-benedictinos,barrio,envigado/loma-de-los-benedictinos,"Loma de los Benedictinos, Envigado",,22250000,12.71,6675000,72
+ingreso-para-arrendar/envigado/loma-del-atravesado,barrio,envigado/loma-del-atravesado,"Loma del Atravesado, Envigado",,27166667,15.52,8150000,99
+ingreso-para-arrendar/envigado/loma-del-barro,barrio,envigado/loma-del-barro,"Loma del Barro, Envigado",,10166667,5.81,3050000,129
+ingreso-para-arrendar/envigado/loma-del-chocho,barrio,envigado/loma-del-chocho,"Loma del Chocho, Envigado",,19666667,11.23,5900000,531
+ingreso-para-arrendar/envigado/loma-del-escobero,barrio,envigado/loma-del-escobero,"Loma del Escobero, Envigado",,16666667,9.52,5000000,881
+ingreso-para-arrendar/envigado/loma-del-escobero-envigado,barrio,envigado/loma-del-escobero-envigado,"Loma del Escobero Envigado, Envigado",,15666667,8.95,4700000,31
+ingreso-para-arrendar/envigado/loma-del-esmeraldal,barrio,envigado/loma-del-esmeraldal,"Loma del Esmeraldal, Envigado",,15000000,8.57,4500000,807
+ingreso-para-arrendar/envigado/loma-el-atravesado,barrio,envigado/loma-el-atravesado,"Loma el Atravesado, Envigado",,34000000,19.42,10200000,160
+ingreso-para-arrendar/envigado/loma-el-chocho,barrio,envigado/loma-el-chocho,"Loma el Chocho, Envigado",,34333333,19.61,10300000,26
+ingreso-para-arrendar/envigado/los-almendros,barrio,envigado/los-almendros,"Los Almendros, Envigado",,10166667,5.81,3050000,39
+ingreso-para-arrendar/envigado/los-naranjos,barrio,envigado/los-naranjos,"Los Naranjos, Envigado",,11666667,6.66,3500000,47
+ingreso-para-arrendar/envigado/mayorca,barrio,envigado/mayorca,"Mayorca, Envigado",,11666667,6.66,3500000,33
+ingreso-para-arrendar/envigado/mesa,barrio,envigado/mesa,"Mesa, Envigado",,15000000,8.57,4500000,330
+ingreso-para-arrendar/envigado/montessori,barrio,envigado/montessori,"Montessori, Envigado",,42000000,23.99,12600000,30
+ingreso-para-arrendar/envigado/muga,barrio,envigado/muga,"Mugá, Envigado",,14750000,8.42,4425000,42
+ingreso-para-arrendar/envigado/obrero,barrio,envigado/obrero,"Obrero, Envigado",,11666667,6.66,3500000,32
+ingreso-para-arrendar/envigado/otra-parte,barrio,envigado/otra-parte,"Otra Parte, Envigado",,17666667,10.09,5300000,73
+ingreso-para-arrendar/envigado/otraparte,barrio,envigado/otraparte,"Otraparte, Envigado",,15000000,8.57,4500000,226
+ingreso-para-arrendar/envigado/pantanillo,barrio,envigado/pantanillo,"Pantanillo, Envigado",,15000000,8.57,4500000,34
+ingreso-para-arrendar/envigado/pontevedra,barrio,envigado/pontevedra,"Pontevedra, Envigado",,15166667,8.66,4550000,97
+ingreso-para-arrendar/envigado/primavera,barrio,envigado/primavera,"Primavera, Envigado",,12500000,7.14,3750000,87
+ingreso-para-arrendar/envigado/san-jose,barrio,envigado/san-jose,"San Jose, Envigado",,9333333,5.33,2800000,25
+ingreso-para-arrendar/envigado/san-lucas,barrio,envigado/san-lucas,"San Lucas, Envigado",,40000000,22.85,12000000,57
+ingreso-para-arrendar/envigado/san-marcos,barrio,envigado/san-marcos,"San Marcos, Envigado",,15000000,8.57,4500000,72
+ingreso-para-arrendar/envigado/san-rafael,barrio,envigado/san-rafael,"San Rafael, Envigado",,10000000,5.71,3000000,49
+ingreso-para-arrendar/envigado/santa-catalina,barrio,envigado/santa-catalina,"Santa Catalina, Envigado",,50000000,28.56,15000000,33
+ingreso-para-arrendar/envigado/senorial,barrio,envigado/senorial,"Señorial, Envigado",,11666667,6.66,3500000,131
+ingreso-para-arrendar/envigado/transversal-intermedia,barrio,envigado/transversal-intermedia,"Transversal Intermedia, Envigado",,18416667,10.52,5525000,42
+ingreso-para-arrendar/envigado/trianon,barrio,envigado/trianon,"Trianon, Envigado",,12416667,7.09,3725000,34
+ingreso-para-arrendar/envigado/uribe-angel,barrio,envigado/uribe-angel,"Uribe Angel, Envigado",,12666667,7.23,3800000,38
+ingreso-para-arrendar/envigado/vereda-pantanillo,barrio,envigado/vereda-pantanillo,"Vereda Pantanillo, Envigado",,22166667,12.66,6650000,26
+ingreso-para-arrendar/envigado/via-las-palmas,barrio,envigado/via-las-palmas,"Vía las Palmas, Envigado",,45000000,25.70,13500000,65
+ingreso-para-arrendar/envigado/villa-grande,barrio,envigado/villa-grande,"Villa Grande, Envigado",,12666667,7.23,3800000,25
+ingreso-para-arrendar/envigado/villagrande,barrio,envigado/villagrande,"Villagrande, Envigado",,15000000,8.57,4500000,96
+ingreso-para-arrendar/envigado/zona-centro,barrio,envigado/zona-centro,"Zona Centro, Envigado",,12666667,7.23,3800000,186
+ingreso-para-arrendar/envigado/zuniga,barrio,envigado/zuniga,"Zuñiga, Envigado",,16666667,9.52,5000000,479
+ingreso-para-arrendar/floridablanca,ciudad,floridablanca,Floridablanca,,9333333,5.33,2800000,768
+ingreso-para-arrendar/floridablanca/2-habitaciones,ciudad,floridablanca,Floridablanca,2-habitaciones,8664333,4.95,2599300,134
+ingreso-para-arrendar/floridablanca/3-habitaciones,ciudad,floridablanca,Floridablanca,3-habitaciones,9333333,5.33,2800000,447
+ingreso-para-arrendar/floridablanca/anillo-vial,barrio,floridablanca/anillo-vial,"Anillo Vial, Floridablanca",,10533333,6.02,3160000,43
+ingreso-para-arrendar/floridablanca/apartamentos,ciudad,floridablanca,Floridablanca,apartamentos,9150000,5.23,2745000,639
+ingreso-para-arrendar/floridablanca/canaveral,barrio,floridablanca/canaveral,"Cañaveral, Floridablanca",,9833333,5.62,2950000,312
+ingreso-para-arrendar/floridablanca/casas,ciudad,floridablanca,Floridablanca,casas,15000000,8.57,4500000,116
+ingreso-para-arrendar/floridablanca/el-bosque,barrio,floridablanca/el-bosque,"El Bosque, Floridablanca",,9533333,5.44,2860000,28
+ingreso-para-arrendar/floridablanca/estrato-3,ciudad,floridablanca,Floridablanca,estrato-3,5833333,3.33,1750000,79
+ingreso-para-arrendar/floridablanca/estrato-4,ciudad,floridablanca,Floridablanca,estrato-4,8751667,5.00,2625500,154
+ingreso-para-arrendar/floridablanca/estrato-5,ciudad,floridablanca,Floridablanca,estrato-5,10586667,6.05,3176000,187
+ingreso-para-arrendar/floridablanca/rio-frio,barrio,floridablanca/rio-frio,"Rio Frio, Floridablanca",,9506667,5.43,2852000,29
+ingreso-para-arrendar/floridablanca/ruitoque,barrio,floridablanca/ruitoque,"Ruitoque, Floridablanca",,8333333,4.76,2500000,26
+ingreso-para-arrendar/floridablanca/sin-datos,barrio,floridablanca/sin-datos,"Sin Datos, Floridablanca",,8666667,4.95,2600000,29
+ingreso-para-arrendar/fusagasuga,ciudad,fusagasuga,Fusagasugá,,5166667,2.95,1550000,50
+ingreso-para-arrendar/girardot,ciudad,girardot,Girardot,,4000000,2.28,1200000,149
+ingreso-para-arrendar/girardot/2-habitaciones,ciudad,girardot,Girardot,2-habitaciones,3166667,1.81,950000,43
+ingreso-para-arrendar/girardot/apartamentos,ciudad,girardot,Girardot,apartamentos,3166667,1.81,950000,86
+ingreso-para-arrendar/girardot/casas,ciudad,girardot,Girardot,casas,7166667,4.09,2150000,57
+ingreso-para-arrendar/girardota,ciudad,girardota,Girardota,,4333333,2.47,1300000,45
+ingreso-para-arrendar/giron,ciudad,giron,Girón,,3765000,2.15,1129500,106
+ingreso-para-arrendar/giron/3-habitaciones,ciudad,giron,Girón,3-habitaciones,4000000,2.28,1200000,67
+ingreso-para-arrendar/giron/apartamentos,ciudad,giron,Girón,apartamentos,3906667,2.23,1172000,90
+ingreso-para-arrendar/giron/estrato-3,ciudad,giron,Girón,estrato-3,4033333,2.30,1210000,40
+ingreso-para-arrendar/guarne,ciudad,guarne,Guarne,,20000000,11.42,6000000,229
+ingreso-para-arrendar/guarne/casas,ciudad,guarne,Guarne,casas,23333333,13.33,7000000,180
+ingreso-para-arrendar/guarne/estrato-3,ciudad,guarne,Guarne,estrato-3,10000000,5.71,3000000,67
+ingreso-para-arrendar/ibague,ciudad,ibague,Ibagué,,4666667,2.67,1400000,616
+ingreso-para-arrendar/ibague/2-habitaciones,ciudad,ibague,Ibagué,2-habitaciones,4000000,2.28,1200000,177
+ingreso-para-arrendar/ibague/3-habitaciones,ciudad,ibague,Ibagué,3-habitaciones,4666667,2.67,1400000,327
+ingreso-para-arrendar/ibague/apartamentos,ciudad,ibague,Ibagué,apartamentos,4576000,2.61,1372800,530
+ingreso-para-arrendar/ibague/casas,ciudad,ibague,Ibagué,casas,15000000,8.57,4500000,57
+ingreso-para-arrendar/ibague/estrato-2,ciudad,ibague,Ibagué,estrato-2,2833333,1.62,850000,62
+ingreso-para-arrendar/ibague/estrato-3,ciudad,ibague,Ibagué,estrato-3,4166667,2.38,1250000,230
+ingreso-para-arrendar/ibague/estrato-4,ciudad,ibague,Ibagué,estrato-4,7250000,4.14,2175000,150
+ingreso-para-arrendar/ibague/hacienda-santa-cruz,barrio,ibague/hacienda-santa-cruz,"Hacienda Santa Cruz, Ibagué",,4333333,2.47,1300000,27
+ingreso-para-arrendar/ibague/la-samaria,barrio,ibague/la-samaria,"La Samaria, Ibagué",,4666667,2.67,1400000,36
+ingreso-para-arrendar/ibague/picalena-y-mirolindo,barrio,ibague/picalena-y-mirolindo,"Picaleña y Mirolindo, Ibagué",,4333333,2.47,1300000,36
+ingreso-para-arrendar/itagui,ciudad,itagui,Itagüí,,9000000,5.14,2700000,2003
+ingreso-para-arrendar/itagui/2-habitaciones,ciudad,itagui,Itagüí,2-habitaciones,8666667,4.95,2600000,563
+ingreso-para-arrendar/itagui/3-habitaciones,ciudad,itagui,Itagüí,3-habitaciones,9333333,5.33,2800000,1140
+ingreso-para-arrendar/itagui/apartaestudios,ciudad,itagui,Itagüí,apartaestudios,4333333,2.47,1300000,51
+ingreso-para-arrendar/itagui/apartamentos,ciudad,itagui,Itagüí,apartamentos,9000000,5.14,2700000,1802
+ingreso-para-arrendar/itagui/casas,ciudad,itagui,Itagüí,casas,12333333,7.04,3700000,150
+ingreso-para-arrendar/itagui/centro,barrio,itagui/centro,"Centro, Itagüí",,9333333,5.33,2800000,79
+ingreso-para-arrendar/itagui/centro-de-la-moda,barrio,itagui/centro-de-la-moda,"Centro de la Moda, Itagüí",,7666667,4.38,2300000,28
+ingreso-para-arrendar/itagui/ditaires,barrio,itagui/ditaires,"Ditaires, Itagüí",,9000000,5.14,2700000,154
+ingreso-para-arrendar/itagui/estrato-2,ciudad,itagui,Itagüí,estrato-2,5333333,3.05,1600000,47
+ingreso-para-arrendar/itagui/estrato-3,ciudad,itagui,Itagüí,estrato-3,8333333,4.76,2500000,662
+ingreso-para-arrendar/itagui/estrato-4,ciudad,itagui,Itagüí,estrato-4,9666667,5.52,2900000,744
+ingreso-para-arrendar/itagui/estrato-5,ciudad,itagui,Itagüí,estrato-5,13333333,7.62,4000000,70
+ingreso-para-arrendar/itagui/fatima,barrio,itagui/fatima,"Fatima, Itagüí",,9333333,5.33,2800000,88
+ingreso-para-arrendar/itagui/glorieta-pilsen,barrio,itagui/glorieta-pilsen,"Glorieta Pilsen, Itagüí",,9416667,5.38,2825000,26
+ingreso-para-arrendar/itagui/santa-catalina,barrio,itagui/santa-catalina,"Santa Catalina, Itagüí",,9666667,5.52,2900000,45
+ingreso-para-arrendar/itagui/santa-maria,barrio,itagui/santa-maria,"Santa Maria, Itagüí",,7833333,4.47,2350000,32
+ingreso-para-arrendar/itagui/simon-bolivar,barrio,itagui/simon-bolivar,"Simon Bolivar, Itagüí",,10333333,5.90,3100000,73
+ingreso-para-arrendar/itagui/suramerica,barrio,itagui/suramerica,"Suramerica, Itagüí",,9333333,5.33,2800000,284
+ingreso-para-arrendar/itagui/viviendas-del-sur,barrio,itagui/viviendas-del-sur,"Viviendas del Sur, Itagüí",,8250000,4.71,2475000,90
+ingreso-para-arrendar/jamundi,ciudad,jamundi,Jamundí,,4000000,2.28,1200000,553
+ingreso-para-arrendar/jamundi/2-habitaciones,ciudad,jamundi,Jamundí,2-habitaciones,4000000,2.28,1200000,299
+ingreso-para-arrendar/jamundi/3-habitaciones,ciudad,jamundi,Jamundí,3-habitaciones,3900000,2.23,1170000,86
+ingreso-para-arrendar/jamundi/apartamentos,ciudad,jamundi,Jamundí,apartamentos,4000000,2.28,1200000,390
+ingreso-para-arrendar/jamundi/casas,ciudad,jamundi,Jamundí,casas,7666667,4.38,2300000,157
+ingreso-para-arrendar/jamundi/estrato-2,ciudad,jamundi,Jamundí,estrato-2,1916667,1.09,575000,50
+ingreso-para-arrendar/jamundi/estrato-3,ciudad,jamundi,Jamundí,estrato-3,3666667,2.09,1100000,76
+ingreso-para-arrendar/jamundi/estrato-4,ciudad,jamundi,Jamundí,estrato-4,4333333,2.47,1300000,159
+ingreso-para-arrendar/jamundi/estrato-5,ciudad,jamundi,Jamundí,estrato-5,15000000,8.57,4500000,42
+ingreso-para-arrendar/jamundi/la-pradera,barrio,jamundi/la-pradera,"La Pradera, Jamundí",,4400000,2.51,1320000,49
+ingreso-para-arrendar/jamundi/miravalle,barrio,jamundi/miravalle,"Miravalle, Jamundí",,3666667,2.09,1100000,82
+ingreso-para-arrendar/jamundi/parque-natura,barrio,jamundi/parque-natura,"Parque Natura, Jamundí",,4333333,2.47,1300000,51
+ingreso-para-arrendar/jamundi/sin-datos,barrio,jamundi/sin-datos,"Sin Datos, Jamundí",,3666667,2.09,1100000,143
+ingreso-para-arrendar/la-calera,ciudad,la-calera,La Calera,,40000000,22.85,12000000,498
+ingreso-para-arrendar/la-calera/3-habitaciones,ciudad,la-calera,La Calera,3-habitaciones,10000000,5.71,3000000,41
+ingreso-para-arrendar/la-calera/apartamentos,ciudad,la-calera,La Calera,apartamentos,10000000,5.71,3000000,77
+ingreso-para-arrendar/la-calera/arboretto,barrio,la-calera/arboretto,"Arboretto, La Calera",,50000000,28.56,15000000,39
+ingreso-para-arrendar/la-calera/casas,ciudad,la-calera,La Calera,casas,43333333,24.75,13000000,411
+ingreso-para-arrendar/la-calera/centro,barrio,la-calera/centro,"Centro, La Calera",,40000000,22.85,12000000,26
+ingreso-para-arrendar/la-calera/estrato-3,ciudad,la-calera,La Calera,estrato-3,11666667,6.66,3500000,51
+ingreso-para-arrendar/la-calera/estrato-4,ciudad,la-calera,La Calera,estrato-4,11500000,6.57,3450000,58
+ingreso-para-arrendar/la-calera/estrato-6,ciudad,la-calera,La Calera,estrato-6,49943333,28.52,14983000,205
+ingreso-para-arrendar/la-calera/vereda-el-salitre,barrio,la-calera/vereda-el-salitre,"Vereda el Salitre, La Calera",,29000000,16.56,8700000,29
+ingreso-para-arrendar/la-ceja,ciudad,la-ceja,La Ceja,,9166667,5.24,2750000,1125
+ingreso-para-arrendar/la-ceja/2-habitaciones,ciudad,la-ceja,La Ceja,2-habitaciones,8000000,4.57,2400000,302
+ingreso-para-arrendar/la-ceja/3-habitaciones,ciudad,la-ceja,La Ceja,3-habitaciones,8666667,4.95,2600000,313
+ingreso-para-arrendar/la-ceja/apartamentos,ciudad,la-ceja,La Ceja,apartamentos,8333333,4.76,2500000,664
+ingreso-para-arrendar/la-ceja/casas,ciudad,la-ceja,La Ceja,casas,20000000,11.42,6000000,425
+ingreso-para-arrendar/la-ceja/el-tambo,barrio,la-ceja/el-tambo,"El Tambo, La Ceja",,9500000,5.43,2850000,62
+ingreso-para-arrendar/la-ceja/estrato-3,ciudad,la-ceja,La Ceja,estrato-3,6000000,3.43,1800000,138
+ingreso-para-arrendar/la-ceja/estrato-4,ciudad,la-ceja,La Ceja,estrato-4,9333333,5.33,2800000,322
+ingreso-para-arrendar/la-ceja/estrato-5,ciudad,la-ceja,La Ceja,estrato-5,13333333,7.62,4000000,200
+ingreso-para-arrendar/la-ceja/guamito,barrio,la-ceja/guamito,"Guamito, La Ceja",,37333333,21.32,11200000,25
+ingreso-para-arrendar/la-ceja/la-milagrosa,barrio,la-ceja/la-milagrosa,"La Milagrosa, La Ceja",,8333333,4.76,2500000,33
+ingreso-para-arrendar/la-ceja/lomitas,barrio,la-ceja/lomitas,"Lomitas, La Ceja",,13333333,7.62,4000000,35
+ingreso-para-arrendar/la-ceja/san-nicolas,barrio,la-ceja/san-nicolas,"San Nicolas, La Ceja",,8666667,4.95,2600000,95
+ingreso-para-arrendar/la-estrella,ciudad,la-estrella,La Estrella,,8333333,4.76,2500000,1378
+ingreso-para-arrendar/la-estrella/2-habitaciones,ciudad,la-estrella,La Estrella,2-habitaciones,8000000,4.57,2400000,599
+ingreso-para-arrendar/la-estrella/3-habitaciones,ciudad,la-estrella,La Estrella,3-habitaciones,9000000,5.14,2700000,663
+ingreso-para-arrendar/la-estrella/apartamentos,ciudad,la-estrella,La Estrella,apartamentos,8333333,4.76,2500000,1289
+ingreso-para-arrendar/la-estrella/casas,ciudad,la-estrella,La Estrella,casas,15166667,8.66,4550000,78
+ingreso-para-arrendar/la-estrella/centro,barrio,la-estrella/centro,"Centro, La Estrella",,8666667,4.95,2600000,27
+ingreso-para-arrendar/la-estrella/estrato-3,ciudad,la-estrella,La Estrella,estrato-3,7000000,4.00,2100000,299
+ingreso-para-arrendar/la-estrella/estrato-4,ciudad,la-estrella,La Estrella,estrato-4,9000000,5.14,2700000,600
+ingreso-para-arrendar/la-estrella/la-aldea,barrio,la-estrella/la-aldea,"La Aldea, La Estrella",,8666667,4.95,2600000,308
+ingreso-para-arrendar/la-estrella/la-ferreira,barrio,la-estrella/la-ferreira,"La Ferreira, La Estrella",,8333333,4.76,2500000,24
+ingreso-para-arrendar/la-estrella/la-ferreria,barrio,la-estrella/la-ferreria,"La Ferreria, La Estrella",,8333333,4.76,2500000,115
+ingreso-para-arrendar/la-estrella/la-tablaza,barrio,la-estrella/la-tablaza,"La Tablaza, La Estrella",,6000000,3.43,1800000,61
+ingreso-para-arrendar/la-estrella/las-brisas,barrio,la-estrella/las-brisas,"Las Brisas, La Estrella",,8333333,4.76,2500000,24
+ingreso-para-arrendar/la-estrella/poblado-del-sur,barrio,la-estrella/poblado-del-sur,"Poblado del Sur, La Estrella",,9333333,5.33,2800000,42
+ingreso-para-arrendar/la-estrella/san-agustin-suramerica,barrio,la-estrella/san-agustin-suramerica,"San Agustín Suramerica, La Estrella",,10583333,6.04,3175000,30
+ingreso-para-arrendar/la-estrella/suramerica,barrio,la-estrella/suramerica,"Suramérica, La Estrella",,9000000,5.14,2700000,53
+ingreso-para-arrendar/la-estrella/toledo,barrio,la-estrella/toledo,"Toledo, La Estrella",,9333333,5.33,2800000,71
+ingreso-para-arrendar/los-patios,ciudad,los-patios,Los Patios,,6666667,3.81,2000000,249
+ingreso-para-arrendar/los-patios/3-habitaciones,ciudad,los-patios,Los Patios,3-habitaciones,6133333,3.50,1840000,126
+ingreso-para-arrendar/los-patios/apartamentos,ciudad,los-patios,Los Patios,apartamentos,6133333,3.50,1840000,178
+ingreso-para-arrendar/los-patios/casas,ciudad,los-patios,Los Patios,casas,8333333,4.76,2500000,69
+ingreso-para-arrendar/madrid,ciudad,madrid,Madrid,,4000000,2.28,1200000,585
+ingreso-para-arrendar/madrid/2-habitaciones,ciudad,madrid,Madrid,2-habitaciones,4000000,2.28,1200000,111
+ingreso-para-arrendar/madrid/3-habitaciones,ciudad,madrid,Madrid,3-habitaciones,4000000,2.28,1200000,465
+ingreso-para-arrendar/madrid/apartamentos,ciudad,madrid,Madrid,apartamentos,4000000,2.28,1200000,577
+ingreso-para-arrendar/madrid/estrato-3,ciudad,madrid,Madrid,estrato-3,4000000,2.28,1200000,152
+ingreso-para-arrendar/madrid/estrato-4,ciudad,madrid,Madrid,estrato-4,4100000,2.34,1230000,185
+ingreso-para-arrendar/madrid/fac,barrio,madrid/fac,"Fac, Madrid",,4250000,2.43,1275000,26
+ingreso-para-arrendar/madrid/la-prosperidad,barrio,madrid/la-prosperidad,"La Prosperidad, Madrid",,4000000,2.28,1200000,181
+ingreso-para-arrendar/madrid/san-pedro,barrio,madrid/san-pedro,"San Pedro, Madrid",,4166667,2.38,1250000,40
+ingreso-para-arrendar/madrid/sosiego,barrio,madrid/sosiego,"Sosiego, Madrid",,3666667,2.09,1100000,125
+ingreso-para-arrendar/madrid/urbanizacion-el-pinar,barrio,madrid/urbanizacion-el-pinar,"Urbanización el Pinar, Madrid",,3666667,2.09,1100000,25
+ingreso-para-arrendar/manizales,ciudad,manizales,Manizales,,6000000,3.43,1800000,1541
+ingreso-para-arrendar/manizales/1-habitacion,ciudad,manizales,Manizales,1-habitacion,4436667,2.53,1331000,81
+ingreso-para-arrendar/manizales/2-habitaciones,ciudad,manizales,Manizales,2-habitaciones,5000000,2.86,1500000,374
+ingreso-para-arrendar/manizales/3-habitaciones,ciudad,manizales,Manizales,3-habitaciones,6666667,3.81,2000000,342
+ingreso-para-arrendar/manizales/alta-suiza,barrio,manizales/alta-suiza,"Alta Suiza, Manizales",,5000000,2.86,1500000,49
+ingreso-para-arrendar/manizales/apartaestudios,ciudad,manizales,Manizales,apartaestudios,4000000,2.28,1200000,304
+ingreso-para-arrendar/manizales/apartamentos,ciudad,manizales,Manizales,apartamentos,5666667,3.24,1700000,865
+ingreso-para-arrendar/manizales/avenida-santander,barrio,manizales/avenida-santander,"Avenida Santander, Manizales",,8000000,4.57,2400000,49
+ingreso-para-arrendar/manizales/baja-suiza,barrio,manizales/baja-suiza,"Baja Suiza, Manizales",,7333333,4.19,2200000,26
+ingreso-para-arrendar/manizales/casas,ciudad,manizales,Manizales,casas,20000000,11.42,6000000,372
+ingreso-para-arrendar/manizales/centro,barrio,manizales/centro,"Centro, Manizales",,7666667,4.38,2300000,92
+ingreso-para-arrendar/manizales/chipre,barrio,manizales/chipre,"Chipre, Manizales",,4000000,2.28,1200000,59
+ingreso-para-arrendar/manizales/el-centro,barrio,manizales/el-centro,"El Centro, Manizales",,6500000,3.71,1950000,27
+ingreso-para-arrendar/manizales/estrato-3,ciudad,manizales,Manizales,estrato-3,4333333,2.47,1300000,153
+ingreso-para-arrendar/manizales/estrato-4,ciudad,manizales,Manizales,estrato-4,5666667,3.24,1700000,214
+ingreso-para-arrendar/manizales/estrato-5,ciudad,manizales,Manizales,estrato-5,5666667,3.24,1700000,141
+ingreso-para-arrendar/manizales/estrato-6,ciudad,manizales,Manizales,estrato-6,12666667,7.23,3800000,297
+ingreso-para-arrendar/manizales/guayacanes,barrio,manizales/guayacanes,"Guayacanes, Manizales",,8333333,4.76,2500000,34
+ingreso-para-arrendar/manizales/la-enea,barrio,manizales/la-enea,"La Enea, Manizales",,5666667,3.24,1700000,28
+ingreso-para-arrendar/manizales/la-francia,barrio,manizales/la-francia,"La Francia, Manizales",,7333333,4.19,2200000,77
+ingreso-para-arrendar/manizales/la-rambla,barrio,manizales/la-rambla,"La Rambla, Manizales",,8600000,4.91,2580000,26
+ingreso-para-arrendar/manizales/la-sultana,barrio,manizales/la-sultana,"La Sultana, Manizales",,5833333,3.33,1750000,34
+ingreso-para-arrendar/manizales/laureles,barrio,manizales/laureles,"Laureles, Manizales",,13716667,7.83,4115000,32
+ingreso-para-arrendar/manizales/los-alcazares,barrio,manizales/los-alcazares,"Los Alcazares, Manizales",,4833333,2.76,1450000,29
+ingreso-para-arrendar/manizales/milan,barrio,manizales/milan,"Milan, Manizales",,10000000,5.71,3000000,58
+ingreso-para-arrendar/manizales/palermo,barrio,manizales/palermo,"Palermo, Manizales",,10333333,5.90,3100000,127
+ingreso-para-arrendar/manizales/palogrande,barrio,manizales/palogrande,"Palogrande, Manizales",,9583333,5.47,2875000,26
+ingreso-para-arrendar/manizales/santa-helena,barrio,manizales/santa-helena,"Santa Helena, Manizales",,6666667,3.81,2000000,32
+ingreso-para-arrendar/marinilla,ciudad,marinilla,Marinilla,,6000000,3.43,1800000,416
+ingreso-para-arrendar/marinilla/2-habitaciones,ciudad,marinilla,Marinilla,2-habitaciones,5833333,3.33,1750000,180
+ingreso-para-arrendar/marinilla/3-habitaciones,ciudad,marinilla,Marinilla,3-habitaciones,5833333,3.33,1750000,141
+ingreso-para-arrendar/marinilla/alcaravanes,barrio,marinilla/alcaravanes,"Alcaravanes, Marinilla",,5833333,3.33,1750000,30
+ingreso-para-arrendar/marinilla/apartamentos,ciudad,marinilla,Marinilla,apartamentos,5833333,3.33,1750000,340
+ingreso-para-arrendar/marinilla/casas,ciudad,marinilla,Marinilla,casas,22333333,12.76,6700000,63
+ingreso-para-arrendar/marinilla/el-hato,barrio,marinilla/el-hato,"El Hato, Marinilla",,9583333,5.47,2875000,24
+ingreso-para-arrendar/marinilla/estrato-3,ciudad,marinilla,Marinilla,estrato-3,5616667,3.21,1685000,140
+ingreso-para-arrendar/marinilla/estrato-4,ciudad,marinilla,Marinilla,estrato-4,6666667,3.81,2000000,159
+ingreso-para-arrendar/marinilla/la-industrial,barrio,marinilla/la-industrial,"La Industrial, Marinilla",,7333333,4.19,2200000,84
+ingreso-para-arrendar/medellin,ciudad,medellin,Medellín,,15666667,8.95,4700000,57765
+ingreso-para-arrendar/medellin/1-habitacion,ciudad,medellin,Medellín,1-habitacion,13000000,7.42,3900000,4545
+ingreso-para-arrendar/medellin/2-habitaciones,ciudad,medellin,Medellín,2-habitaciones,14000000,8.00,4200000,15175
+ingreso-para-arrendar/medellin/3-habitaciones,ciudad,medellin,Medellín,3-habitaciones,17166667,9.80,5150000,23924
+ingreso-para-arrendar/medellin/aguacatala,barrio,medellin/aguacatala,"Aguacatala, Medellín",,13333333,7.62,4000000,133
+ingreso-para-arrendar/medellin/alameda,barrio,medellin/alameda,"Alameda, Medellín",,13333333,7.62,4000000,29
+ingreso-para-arrendar/medellin/alejandria,barrio,medellin/alejandria,"Alejandría, Medellín",,21625000,12.35,6487500,882
+ingreso-para-arrendar/medellin/almeria,barrio,medellin/almeria,"Almeria, Medellín",,10500000,6.00,3150000,50
+ingreso-para-arrendar/medellin/alto-de-las-palmas,barrio,medellin/alto-de-las-palmas,"Alto de las Palmas, Medellín",,54413333,31.08,16324000,46
+ingreso-para-arrendar/medellin/altos-del-poblado,barrio,medellin/altos-del-poblado,"Altos del Poblado, Medellín",,19666667,11.23,5900000,1011
+ingreso-para-arrendar/medellin/altos-del-poblado-cola-del-zorro,barrio,medellin/altos-del-poblado-cola-del-zorro,"Altos del Poblado Cola del Zorro, Medellín",,20833333,11.90,6250000,26
+ingreso-para-arrendar/medellin/apartaestudios,ciudad,medellin,Medellín,apartaestudios,8333333,4.76,2500000,4221
+ingreso-para-arrendar/medellin/apartamentos,ciudad,medellin,Medellín,apartamentos,15666667,8.95,4700000,46709
+ingreso-para-arrendar/medellin/aranjuez,barrio,medellin/aranjuez,"Aranjuez, Medellín",,6000000,3.43,1800000,49
+ingreso-para-arrendar/medellin/asomadera-no-2,barrio,medellin/asomadera-no-2,"Asomadera No.2, Medellín",,14000000,8.00,4200000,74
+ingreso-para-arrendar/medellin/astorga,barrio,medellin/astorga,"Astorga, Medellín",,21666667,12.37,6500000,187
+ingreso-para-arrendar/medellin/av-las-palmas,barrio,medellin/av-las-palmas,"Av las Palmas, Medellín",,15000000,8.57,4500000,30
+ingreso-para-arrendar/medellin/barrio-colombia,barrio,medellin/barrio-colombia,"Barrio Colombia, Medellín",,15166667,8.66,4550000,34
+ingreso-para-arrendar/medellin/barrio-cristobal,barrio,medellin/barrio-cristobal,"Barrio Cristobal, Medellín",,6333333,3.62,1900000,253
+ingreso-para-arrendar/medellin/belen,barrio,medellin/belen,"Belén, Medellín",,11000000,6.28,3300000,787
+ingreso-para-arrendar/medellin/belen-alameda,barrio,medellin/belen-alameda,"Belen Alameda, Medellín",,16666667,9.52,5000000,36
+ingreso-para-arrendar/medellin/belen-fatima,barrio,medellin/belen-fatima,"Belen Fatima, Medellín",,10000000,5.71,3000000,43
+ingreso-para-arrendar/medellin/belen-granada,barrio,medellin/belen-granada,"Belen Granada, Medellín",,9333333,5.33,2800000,36
+ingreso-para-arrendar/medellin/belen-la-gloria,barrio,medellin/belen-la-gloria,"Belen la Gloria, Medellín",,8333333,4.76,2500000,73
+ingreso-para-arrendar/medellin/belen-la-nubia,barrio,medellin/belen-la-nubia,"Belen la Nubia, Medellín",,9666667,5.52,2900000,35
+ingreso-para-arrendar/medellin/belen-la-palma,barrio,medellin/belen-la-palma,"Belen la Palma, Medellín",,10333333,5.90,3100000,175
+ingreso-para-arrendar/medellin/belen-las-mercedes,barrio,medellin/belen-las-mercedes,"Belen las Mercedes, Medellín",,4300000,2.46,1290000,60
+ingreso-para-arrendar/medellin/belen-las-playas,barrio,medellin/belen-las-playas,"Belen las Playas, Medellín",,7000000,4.00,2100000,58
+ingreso-para-arrendar/medellin/belen-loma-de-los-bernal,barrio,medellin/belen-loma-de-los-bernal,"Belen Loma de los Bernal, Medellín",,11666667,6.66,3500000,47
+ingreso-para-arrendar/medellin/belen-los-alpes,barrio,medellin/belen-los-alpes,"Belén los Alpes, Medellín",,8250000,4.71,2475000,50
+ingreso-para-arrendar/medellin/belen-malibu,barrio,medellin/belen-malibu,"Belen Malibu, Medellín",,16666667,9.52,5000000,33
+ingreso-para-arrendar/medellin/belen-parque,barrio,medellin/belen-parque,"Belen Parque, Medellín",,7000000,4.00,2100000,102
+ingreso-para-arrendar/medellin/belen-rincon,barrio,medellin/belen-rincon,"Belén Rincón, Medellín",,5666667,3.24,1700000,49
+ingreso-para-arrendar/medellin/belen-rosales,barrio,medellin/belen-rosales,"Belen Rosales, Medellín",,11666667,6.66,3500000,123
+ingreso-para-arrendar/medellin/belen-san-bernardo,barrio,medellin/belen-san-bernardo,"Belén San Bernardo, Medellín",,8333333,4.76,2500000,182
+ingreso-para-arrendar/medellin/bolivariana,barrio,medellin/bolivariana,"Bolivariana, Medellín",,12666667,7.23,3800000,167
+ingreso-para-arrendar/medellin/bombona,barrio,medellin/bombona,"Bombona, Medellín",,7666667,4.38,2300000,26
+ingreso-para-arrendar/medellin/bombona-no-1,barrio,medellin/bombona-no-1,"Bombona No.1, Medellín",,6250000,3.57,1875000,60
+ingreso-para-arrendar/medellin/boston,barrio,medellin/boston,"Boston, Medellín",,6416668,3.66,1925001,384
+ingreso-para-arrendar/medellin/buenos-aires,barrio,medellin/buenos-aires,"Buenos Aires, Medellín",,8333333,4.76,2500000,347
+ingreso-para-arrendar/medellin/cabecera-san-antonio-de-prado,barrio,medellin/cabecera-san-antonio-de-prado,"Cabecera San Antonio de Prado, Medellín",,5000000,2.86,1500000,99
+ingreso-para-arrendar/medellin/caicedo,barrio,medellin/caicedo,"Caicedo, Medellín",,5333333,3.05,1600000,41
+ingreso-para-arrendar/medellin/calasanz,barrio,medellin/calasanz,"Calasanz, Medellín",,9333333,5.33,2800000,1296
+ingreso-para-arrendar/medellin/calasanz-parte-alta,barrio,medellin/calasanz-parte-alta,"Calasanz Parte Alta, Medellín",,13000000,7.42,3900000,318
+ingreso-para-arrendar/medellin/campo-amor,barrio,medellin/campo-amor,"Campo Amor, Medellín",,8623333,4.93,2587000,47
+ingreso-para-arrendar/medellin/campo-valdes,barrio,medellin/campo-valdes,"Campo Valdes, Medellín",,4666667,2.67,1400000,29
+ingreso-para-arrendar/medellin/candelaria-centro,barrio,medellin/candelaria-centro,"Candelaria Centro, Medellín",,18333333,10.47,5500000,89
+ingreso-para-arrendar/medellin/casas,ciudad,medellin,Medellín,casas,28000000,15.99,8400000,6835
+ingreso-para-arrendar/medellin/castilla,barrio,medellin/castilla,"Castilla, Medellín",,4666667,2.67,1400000,28
+ingreso-para-arrendar/medellin/castropol,barrio,medellin/castropol,"Castropol, Medellín",,18000000,10.28,5400000,1901
+ingreso-para-arrendar/medellin/centro,barrio,medellin/centro,"Centro, Medellín",,6916667,3.95,2075000,76
+ingreso-para-arrendar/medellin/ciudad-del-rio,barrio,medellin/ciudad-del-rio,"Ciudad del Rio, Medellín",,15000000,8.57,4500000,1021
+ingreso-para-arrendar/medellin/cola-del-zorro,barrio,medellin/cola-del-zorro,"Cola del Zorro, Medellín",,25000000,14.28,7500000,126
+ingreso-para-arrendar/medellin/colon,barrio,medellin/colon,"Colon, Medellín",,5666667,3.24,1700000,33
+ingreso-para-arrendar/medellin/conquistadores,barrio,medellin/conquistadores,"Conquistadores, Medellín",,14000000,8.00,4200000,538
+ingreso-para-arrendar/medellin/cristo-rey,barrio,medellin/cristo-rey,"Cristo Rey, Medellín",,8666667,4.95,2600000,70
+ingreso-para-arrendar/medellin/cuarta-brigada,barrio,medellin/cuarta-brigada,"Cuarta Brigada, Medellín",,13000000,7.42,3900000,32
+ingreso-para-arrendar/medellin/cucaracho,barrio,medellin/cucaracho,"Cucaracho, Medellín",,5333333,3.05,1600000,35
+ingreso-para-arrendar/medellin/el-campestre,barrio,medellin/el-campestre,"El Campestre, Medellín",,26000000,14.85,7800000,211
+ingreso-para-arrendar/medellin/el-castillo,barrio,medellin/el-castillo,"El Castillo, Medellín",,20000000,11.42,6000000,214
+ingreso-para-arrendar/medellin/el-chagualo,barrio,medellin/el-chagualo,"El Chagualo, Medellín",,6000000,3.43,1800000,32
+ingreso-para-arrendar/medellin/el-danubio,barrio,medellin/el-danubio,"El Danubio, Medellín",,8333333,4.76,2500000,48
+ingreso-para-arrendar/medellin/el-diamante,barrio,medellin/el-diamante,"El Diamante, Medellín",,7666667,4.38,2300000,24
+ingreso-para-arrendar/medellin/el-diamante-2,barrio,medellin/el-diamante-2,"El Diamante 2, Medellín",,20333333,11.61,6100000,54
+ingreso-para-arrendar/medellin/el-diamante-no-2,barrio,medellin/el-diamante-no-2,"El Diamante No. 2, Medellín",,18916667,10.80,5675000,376
+ingreso-para-arrendar/medellin/el-estadio,barrio,medellin/el-estadio,"El Estadio, Medellín",,11666667,6.66,3500000,67
+ingreso-para-arrendar/medellin/el-nogal,barrio,medellin/el-nogal,"El Nogal, Medellín",,13166667,7.52,3950000,28
+ingreso-para-arrendar/medellin/el-nogal-los-almendros,barrio,medellin/el-nogal-los-almendros,"El Nogal-los Almendros, Medellín",,13833333,7.90,4150000,93
+ingreso-para-arrendar/medellin/el-poblado,barrio,medellin/el-poblado,"El Poblado, Medellín",,19333333,11.04,5800000,7506
+ingreso-para-arrendar/medellin/el-rincon,barrio,medellin/el-rincon,"El Rincón, Medellín",,9333333,5.33,2800000,153
+ingreso-para-arrendar/medellin/el-salvador,barrio,medellin/el-salvador,"El Salvador, Medellín",,5666667,3.24,1700000,84
+ingreso-para-arrendar/medellin/el-tesoro,barrio,medellin/el-tesoro,"El Tesoro, Medellín",,27333333,15.61,8200000,2041
+ingreso-para-arrendar/medellin/el-velodromo,barrio,medellin/el-velodromo,"El Velodromo, Medellín",,12666667,7.23,3800000,136
+ingreso-para-arrendar/medellin/enciso,barrio,medellin/enciso,"Enciso, Medellín",,6333333,3.62,1900000,31
+ingreso-para-arrendar/medellin/envigado,barrio,medellin/envigado,"Envigado, Medellín",,22583333,12.90,6775000,66
+ingreso-para-arrendar/medellin/estadio,barrio,medellin/estadio,"Estadio, Medellín",,10000000,5.71,3000000,381
+ingreso-para-arrendar/medellin/estrato-2,ciudad,medellin,Medellín,estrato-2,5000000,2.86,1500000,436
+ingreso-para-arrendar/medellin/estrato-3,ciudad,medellin,Medellín,estrato-3,6666667,3.81,2000000,3950
+ingreso-para-arrendar/medellin/estrato-4,ciudad,medellin,Medellín,estrato-4,10333333,5.90,3100000,7652
+ingreso-para-arrendar/medellin/estrato-5,ciudad,medellin,Medellín,estrato-5,15000000,8.57,4500000,13445
+ingreso-para-arrendar/medellin/estrato-6,ciudad,medellin,Medellín,estrato-6,21666667,12.37,6500000,22407
+ingreso-para-arrendar/medellin/fatima,barrio,medellin/fatima,"Fátima, Medellín",,9333333,5.33,2800000,88
+ingreso-para-arrendar/medellin/floresta,barrio,medellin/floresta,"Floresta, Medellín",,10000000,5.71,3000000,99
+ingreso-para-arrendar/medellin/florida-nueva,barrio,medellin/florida-nueva,"Florida Nueva, Medellín",,15000000,8.57,4500000,377
+ingreso-para-arrendar/medellin/granada,barrio,medellin/granada,"Granada, Medellín",,9333333,5.33,2800000,25
+ingreso-para-arrendar/medellin/guayabal,barrio,medellin/guayabal,"Guayabal, Medellín",,11000000,6.28,3300000,216
+ingreso-para-arrendar/medellin/la-aguacatala,barrio,medellin/la-aguacatala,"La Aguacatala, Medellín",,15500000,8.85,4650000,384
+ingreso-para-arrendar/medellin/la-almeria,barrio,medellin/la-almeria,"La Almeria, Medellín",,10666667,6.09,3200000,35
+ingreso-para-arrendar/medellin/la-america,barrio,medellin/la-america,"La América, Medellín",,8833333,5.05,2650000,306
+ingreso-para-arrendar/medellin/la-calera,barrio,medellin/la-calera,"La Calera, Medellín",,41000000,23.42,12300000,287
+ingreso-para-arrendar/medellin/la-candelaria,barrio,medellin/la-candelaria,"La Candelaria, Medellín",,9166667,5.24,2750000,184
+ingreso-para-arrendar/medellin/la-castellana,barrio,medellin/la-castellana,"La Castellana, Medellín",,13333333,7.62,4000000,632
+ingreso-para-arrendar/medellin/la-colina,barrio,medellin/la-colina,"La Colina, Medellín",,7750000,4.43,2325000,34
+ingreso-para-arrendar/medellin/la-concha,barrio,medellin/la-concha,"La Concha, Medellín",,22833333,13.04,6850000,44
+ingreso-para-arrendar/medellin/la-floresta,barrio,medellin/la-floresta,"La Floresta, Medellín",,10000000,5.71,3000000,249
+ingreso-para-arrendar/medellin/la-florida,barrio,medellin/la-florida,"La Florida, Medellín",,23333333,13.33,7000000,725
+ingreso-para-arrendar/medellin/la-frontera,barrio,medellin/la-frontera,"La Frontera, Medellín",,16666667,9.52,5000000,145
+ingreso-para-arrendar/medellin/la-gloria,barrio,medellin/la-gloria,"La Gloria, Medellín",,8666667,4.95,2600000,61
+ingreso-para-arrendar/medellin/la-hondonada,barrio,medellin/la-hondonada,"La Hondonada, Medellín",,8500000,4.85,2550000,33
+ingreso-para-arrendar/medellin/la-linde,barrio,medellin/la-linde,"La Linde, Medellín",,20666667,11.80,6200000,86
+ingreso-para-arrendar/medellin/la-loma-del-indio,barrio,medellin/la-loma-del-indio,"La Loma del Indio, Medellín",,11500000,6.57,3450000,56
+ingreso-para-arrendar/medellin/la-milagrosa,barrio,medellin/la-milagrosa,"La Milagrosa, Medellín",,5583333,3.19,1675000,80
+ingreso-para-arrendar/medellin/la-mota,barrio,medellin/la-mota,"La Mota, Medellín",,11000000,6.28,3300000,146
+ingreso-para-arrendar/medellin/la-palma,barrio,medellin/la-palma,"La Palma, Medellín",,9833333,5.62,2950000,218
+ingreso-para-arrendar/medellin/la-pilarica,barrio,medellin/la-pilarica,"La Pilarica, Medellín",,8833333,5.05,2650000,110
+ingreso-para-arrendar/medellin/la-tomatera,barrio,medellin/la-tomatera,"La Tomatera, Medellín",,26666667,15.23,8000000,76
+ingreso-para-arrendar/medellin/la-visitacion,barrio,medellin/la-visitacion,"La Visitación, Medellín",,16666667,9.52,5000000,41
+ingreso-para-arrendar/medellin/lalinde,barrio,medellin/lalinde,"Lalinde, Medellín",,20666667,11.80,6200000,664
+ingreso-para-arrendar/medellin/las-acacias,barrio,medellin/las-acacias,"Las Acacias, Medellín",,15000000,8.57,4500000,337
+ingreso-para-arrendar/medellin/las-lomas,barrio,medellin/las-lomas,"Las Lomas, Medellín",,20666667,11.80,6200000,491
+ingreso-para-arrendar/medellin/las-lomas-no-1,barrio,medellin/las-lomas-no-1,"Las Lomas No.1, Medellín",,21666667,12.37,6500000,57
+ingreso-para-arrendar/medellin/las-lomas-no-2,barrio,medellin/las-lomas-no-2,"Las Lomas No.2, Medellín",,23666667,13.52,7100000,33
+ingreso-para-arrendar/medellin/las-palmas,barrio,medellin/las-palmas,"Las Palmas, Medellín",,15666667,8.95,4700000,1027
+ingreso-para-arrendar/medellin/las-palmas-m,barrio,medellin/las-palmas-m,"Las Palmas M, Medellín",,14666667,8.38,4400000,41
+ingreso-para-arrendar/medellin/las-playas,barrio,medellin/las-playas,"Las Playas, Medellín",,8333333,4.76,2500000,33
+ingreso-para-arrendar/medellin/laureles,barrio,medellin/laureles,"Laureles, Medellín",,15000000,8.57,4500000,3102
+ingreso-para-arrendar/medellin/laureles-1er-parque,barrio,medellin/laureles-1er-parque,"Laureles 1er Parque, Medellín",,15000000,8.57,4500000,27
+ingreso-para-arrendar/medellin/laureles-2do-parque,barrio,medellin/laureles-2do-parque,"Laureles 2do Parque, Medellín",,15000000,8.57,4500000,25
+ingreso-para-arrendar/medellin/laureles-medellin,barrio,medellin/laureles-medellin,"Laureles Medellin, Medellín",,16000000,9.14,4800000,81
+ingreso-para-arrendar/medellin/laureles-nogal,barrio,medellin/laureles-nogal,"Laureles Nogal, Medellín",,11333333,6.47,3400000,33
+ingreso-para-arrendar/medellin/loma-benedictinos,barrio,medellin/loma-benedictinos,"Loma Benedictinos, Medellín",,24333333,13.90,7300000,24
+ingreso-para-arrendar/medellin/loma-de-los-bernal,barrio,medellin/loma-de-los-bernal,"Loma de los Bernal, Medellín",,11000000,6.28,3300000,756
+ingreso-para-arrendar/medellin/loma-de-los-gonzalez,barrio,medellin/loma-de-los-gonzalez,"Loma de los Gonzalez, Medellín",,18666667,10.66,5600000,515
+ingreso-para-arrendar/medellin/loma-de-los-parra,barrio,medellin/loma-de-los-parra,"Loma de los Parra, Medellín",,23333333,13.33,7000000,123
+ingreso-para-arrendar/medellin/loma-de-san-julian,barrio,medellin/loma-de-san-julian,"Loma de San Julian, Medellín",,13000000,7.42,3900000,133
+ingreso-para-arrendar/medellin/loma-del-campestre,barrio,medellin/loma-del-campestre,"Loma del Campestre, Medellín",,26666667,15.23,8000000,59
+ingreso-para-arrendar/medellin/loma-del-indio,barrio,medellin/loma-del-indio,"Loma del Indio, Medellín",,12333333,7.04,3700000,376
+ingreso-para-arrendar/medellin/loma-los-gonzalez,barrio,medellin/loma-los-gonzalez,"Loma los Gonzalez, Medellín",,17166667,9.80,5150000,202
+ingreso-para-arrendar/medellin/loma-san-julian,barrio,medellin/loma-san-julian,"Loma San Julian, Medellín",,11333333,6.47,3400000,36
+ingreso-para-arrendar/medellin/lorena,barrio,medellin/lorena,"Lorena, Medellín",,15000000,8.57,4500000,367
+ingreso-para-arrendar/medellin/loreto,barrio,medellin/loreto,"Loreto, Medellín",,6000000,3.43,1800000,33
+ingreso-para-arrendar/medellin/los-alpes,barrio,medellin/los-alpes,"Los Alpes, Medellín",,9333333,5.33,2800000,81
+ingreso-para-arrendar/medellin/los-angeles,barrio,medellin/los-angeles,"Los Angeles, Medellín",,7300000,4.17,2190000,24
+ingreso-para-arrendar/medellin/los-balsos,barrio,medellin/los-balsos,"Los Balsos, Medellín",,21833333,12.47,6550000,2531
+ingreso-para-arrendar/medellin/los-balsos-1,barrio,medellin/los-balsos-1,"Los Balsos 1, Medellín",,20666667,11.80,6200000,54
+ingreso-para-arrendar/medellin/los-balsos-2,barrio,medellin/los-balsos-2,"Los Balsos 2, Medellín",,24000000,13.71,7200000,27
+ingreso-para-arrendar/medellin/los-balsos-no-1,barrio,medellin/los-balsos-no-1,"Los Balsos No.1, Medellín",,18666667,10.66,5600000,76
+ingreso-para-arrendar/medellin/los-balsos-no-2,barrio,medellin/los-balsos-no-2,"Los Balsos No.2, Medellín",,24000000,13.71,7200000,78
+ingreso-para-arrendar/medellin/los-colores,barrio,medellin/los-colores,"Los Colores, Medellín",,12000000,6.85,3600000,430
+ingreso-para-arrendar/medellin/los-conquistadores,barrio,medellin/los-conquistadores,"Los Conquistadores, Medellín",,13166667,7.52,3950000,222
+ingreso-para-arrendar/medellin/los-naranjos,barrio,medellin/los-naranjos,"Los Naranjos, Medellín",,21333333,12.18,6400000,411
+ingreso-para-arrendar/medellin/los-parra,barrio,medellin/los-parra,"Los Parra, Medellín",,23333333,13.33,7000000,185
+ingreso-para-arrendar/medellin/los-pinos,barrio,medellin/los-pinos,"Los Pinos, Medellín",,8666667,4.95,2600000,49
+ingreso-para-arrendar/medellin/malibu,barrio,medellin/malibu,"Malibu, Medellín",,15233333,8.70,4570000,39
+ingreso-para-arrendar/medellin/manila,barrio,medellin/manila,"Manila, Medellín",,18333333,10.47,5500000,243
+ingreso-para-arrendar/medellin/milla-de-oro,barrio,medellin/milla-de-oro,"Milla de Oro, Medellín",,22000000,12.56,6600000,231
+ingreso-para-arrendar/medellin/miraflores,barrio,medellin/miraflores,"Miraflores, Medellín",,6000000,3.43,1800000,31
+ingreso-para-arrendar/medellin/miravalle,barrio,medellin/miravalle,"Miravalle, Medellín",,10666667,6.09,3200000,61
+ingreso-para-arrendar/medellin/noroccidente,barrio,medellin/noroccidente,"Noroccidente, Medellín",,6000000,3.43,1800000,135
+ingreso-para-arrendar/medellin/oriente,barrio,medellin/oriente,"Oriente, Medellín",,12333333,7.04,3700000,97
+ingreso-para-arrendar/medellin/oviedo,barrio,medellin/oviedo,"Oviedo, Medellín",,17000000,9.71,5100000,73
+ingreso-para-arrendar/medellin/pajarito,barrio,medellin/pajarito,"Pajarito, Medellín",,6000000,3.43,1800000,86
+ingreso-para-arrendar/medellin/palmas,barrio,medellin/palmas,"Palmas, Medellín",,25250000,14.42,7575000,40
+ingreso-para-arrendar/medellin/patio-bonito,barrio,medellin/patio-bonito,"Patio Bonito, Medellín",,15000000,8.57,4500000,683
+ingreso-para-arrendar/medellin/pilarica,barrio,medellin/pilarica,"Pilarica, Medellín",,9333333,5.33,2800000,58
+ingreso-para-arrendar/medellin/poblado,barrio,medellin/poblado,"Poblado, Medellín",,20333333,11.61,6100000,2394
+ingreso-para-arrendar/medellin/poblado-san-lucas,barrio,medellin/poblado-san-lucas,"Poblado San Lucas, Medellín",,43333333,24.75,13000000,25
+ingreso-para-arrendar/medellin/prado,barrio,medellin/prado,"Prado, Medellín",,7000000,4.00,2100000,152
+ingreso-para-arrendar/medellin/prado-centro,barrio,medellin/prado-centro,"Prado Centro, Medellín",,8333333,4.76,2500000,27
+ingreso-para-arrendar/medellin/provenza,barrio,medellin/provenza,"Provenza, Medellín",,23500000,13.42,7050000,234
+ingreso-para-arrendar/medellin/robledo,barrio,medellin/robledo,"Robledo, Medellín",,6000000,3.43,1800000,440
+ingreso-para-arrendar/medellin/rodeo-alto,barrio,medellin/rodeo-alto,"Rodeo Alto, Medellín",,8166667,4.66,2450000,332
+ingreso-para-arrendar/medellin/rosales,barrio,medellin/rosales,"Rosales, Medellín",,11333333,6.47,3400000,265
+ingreso-para-arrendar/medellin/sabaneta,barrio,medellin/sabaneta,"Sabaneta, Medellín",,11000000,6.28,3300000,31
+ingreso-para-arrendar/medellin/san-antonio-de-prado,barrio,medellin/san-antonio-de-prado,"San Antonio de Prado, Medellín",,5000000,2.86,1500000,83
+ingreso-para-arrendar/medellin/san-bernardo,barrio,medellin/san-bernardo,"San Bernardo, Medellín",,8666667,4.95,2600000,94
+ingreso-para-arrendar/medellin/san-cristobal,barrio,medellin/san-cristobal,"San Cristobal, Medellín",,5833333,3.33,1750000,28
+ingreso-para-arrendar/medellin/san-diego,barrio,medellin/san-diego,"San Diego, Medellín",,12083333,6.90,3625000,394
+ingreso-para-arrendar/medellin/san-german,barrio,medellin/san-german,"San German, Medellín",,11000000,6.28,3300000,314
+ingreso-para-arrendar/medellin/san-javier,barrio,medellin/san-javier,"San Javier, Medellín",,7000000,4.00,2100000,96
+ingreso-para-arrendar/medellin/san-joaquin,barrio,medellin/san-joaquin,"San Joaquín, Medellín",,10333333,5.90,3100000,336
+ingreso-para-arrendar/medellin/san-lucas,barrio,medellin/san-lucas,"San Lucas, Medellín",,26666667,15.23,8000000,1315
+ingreso-para-arrendar/medellin/san-miguel,barrio,medellin/san-miguel,"San Miguel, Medellín",,6666667,3.81,2000000,33
+ingreso-para-arrendar/medellin/santa-elena,barrio,medellin/santa-elena,"Santa Elena, Medellín",,12000000,6.85,3600000,29
+ingreso-para-arrendar/medellin/santa-fe,barrio,medellin/santa-fe,"Santa Fé, Medellín",,12333333,7.04,3700000,191
+ingreso-para-arrendar/medellin/santa-lucia,barrio,medellin/santa-lucia,"Santa Lucia, Medellín",,7650000,4.37,2295000,86
+ingreso-para-arrendar/medellin/santa-maria-de-los-angeles,barrio,medellin/santa-maria-de-los-angeles,"Santa María de los Ángeles, Medellín",,18333333,10.47,5500000,1387
+ingreso-para-arrendar/medellin/santa-monica,barrio,medellin/santa-monica,"Santa Mónica, Medellín",,7666667,4.38,2300000,283
+ingreso-para-arrendar/medellin/santa-teresita,barrio,medellin/santa-teresita,"Santa Teresita, Medellín",,12000000,6.85,3600000,112
+ingreso-para-arrendar/medellin/simesa,barrio,medellin/simesa,"Simesa, Medellín",,14000000,8.00,4200000,63
+ingreso-para-arrendar/medellin/simon-bolivar,barrio,medellin/simon-bolivar,"Simon Bolivar, Medellín",,12000000,6.85,3600000,440
+ingreso-para-arrendar/medellin/suramericana,barrio,medellin/suramericana,"Suramericana, Medellín",,14416667,8.23,4325000,174
+ingreso-para-arrendar/medellin/transversal-inferior,barrio,medellin/transversal-inferior,"Transversal Inferior, Medellín",,19750000,11.28,5925000,78
+ingreso-para-arrendar/medellin/transversal-superior,barrio,medellin/transversal-superior,"Transversal Superior, Medellín",,16333333,9.33,4900000,48
+ingreso-para-arrendar/medellin/velodromo,barrio,medellin/velodromo,"Velodromo, Medellín",,12666667,7.23,3800000,204
+ingreso-para-arrendar/medellin/via-las-palmas,barrio,medellin/via-las-palmas,"Vía las Palmas, Medellín",,17333333,9.90,5200000,359
+ingreso-para-arrendar/medellin/villa-carlota,barrio,medellin/villa-carlota,"Villa Carlota, Medellín",,15333333,8.76,4600000,345
+ingreso-para-arrendar/medellin/villa-hermosa,barrio,medellin/villa-hermosa,"Villa Hermosa, Medellín",,5666667,3.24,1700000,65
+ingreso-para-arrendar/medellin/villa-nueva,barrio,medellin/villa-nueva,"Villa Nueva, Medellín",,8666667,4.95,2600000,28
+ingreso-para-arrendar/medellin/vizcaya,barrio,medellin/vizcaya,"Vizcaya, Medellín",,22666667,12.95,6800000,96
+ingreso-para-arrendar/medellin/zuniga,barrio,medellin/zuniga,"Zuñiga, Medellín",,18333333,10.47,5500000,27
+ingreso-para-arrendar/monteria,ciudad,monteria,Montería,,9333333,5.33,2800000,479
+ingreso-para-arrendar/monteria/2-habitaciones,ciudad,monteria,Montería,2-habitaciones,4500000,2.57,1350000,73
+ingreso-para-arrendar/monteria/3-habitaciones,ciudad,monteria,Montería,3-habitaciones,7000000,4.00,2100000,87
+ingreso-para-arrendar/monteria/apartamentos,ciudad,monteria,Montería,apartamentos,6000000,3.43,1800000,221
+ingreso-para-arrendar/monteria/casas,ciudad,monteria,Montería,casas,13333333,7.62,4000000,241
+ingreso-para-arrendar/monteria/centro,barrio,monteria/centro,"Centro, Montería",,11666667,6.66,3500000,52
+ingreso-para-arrendar/monteria/el-centro,barrio,monteria/el-centro,"El Centro, Montería",,4833333,2.76,1450000,24
+ingreso-para-arrendar/monteria/el-recreo,barrio,monteria/el-recreo,"El Recreo, Montería",,9000000,5.14,2700000,64
+ingreso-para-arrendar/monteria/estrato-3,ciudad,monteria,Montería,estrato-3,11666667,6.66,3500000,53
+ingreso-para-arrendar/monteria/estrato-4,ciudad,monteria,Montería,estrato-4,11000000,6.28,3300000,42
+ingreso-para-arrendar/monteria/estrato-5,ciudad,monteria,Montería,estrato-5,10000000,5.71,3000000,64
+ingreso-para-arrendar/monteria/la-castellana,barrio,monteria/la-castellana,"La Castellana, Montería",,9333333,5.33,2800000,210
+ingreso-para-arrendar/mosquera,ciudad,mosquera,Mosquera,,5000000,2.86,1500000,266
+ingreso-para-arrendar/mosquera/2-habitaciones,ciudad,mosquera,Mosquera,2-habitaciones,4500000,2.57,1350000,76
+ingreso-para-arrendar/mosquera/3-habitaciones,ciudad,mosquera,Mosquera,3-habitaciones,5666667,3.24,1700000,161
+ingreso-para-arrendar/mosquera/apartamentos,ciudad,mosquera,Mosquera,apartamentos,5000000,2.86,1500000,244
+ingreso-para-arrendar/mosquera/estrato-3,ciudad,mosquera,Mosquera,estrato-3,4514250,2.58,1354275,70
+ingreso-para-arrendar/mosquera/estrato-4,ciudad,mosquera,Mosquera,estrato-4,6000000,3.43,1800000,130
+ingreso-para-arrendar/mosquera/novaterra,barrio,mosquera/novaterra,"Novaterra, Mosquera",,5666667,3.24,1700000,25
+ingreso-para-arrendar/mosquera/san-jorge,barrio,mosquera/san-jorge,"San Jorge, Mosquera",,4500000,2.57,1350000,26
+ingreso-para-arrendar/neiva,ciudad,neiva,Neiva,,8000000,4.57,2400000,179
+ingreso-para-arrendar/neiva/3-habitaciones,ciudad,neiva,Neiva,3-habitaciones,5000000,2.86,1500000,61
+ingreso-para-arrendar/neiva/apartamentos,ciudad,neiva,Neiva,apartamentos,5786667,3.30,1736000,98
+ingreso-para-arrendar/neiva/casas,ciudad,neiva,Neiva,casas,11333333,6.47,3400000,74
+ingreso-para-arrendar/neiva/el-vergel,barrio,neiva/el-vergel,"El Vergel, Neiva",,9333333,5.33,2800000,34
+ingreso-para-arrendar/palmira,ciudad,palmira,Palmira,,3333333,1.90,1000000,238
+ingreso-para-arrendar/palmira/2-habitaciones,ciudad,palmira,Palmira,2-habitaciones,3375000,1.93,1012500,80
+ingreso-para-arrendar/palmira/apartamentos,ciudad,palmira,Palmira,apartamentos,3333333,1.90,1000000,147
+ingreso-para-arrendar/palmira/casas,ciudad,palmira,Palmira,casas,5333333,3.05,1600000,53
+ingreso-para-arrendar/palmira/estrato-3,ciudad,palmira,Palmira,estrato-3,3666667,2.09,1100000,67
+ingreso-para-arrendar/palmira/estrato-4,ciudad,palmira,Palmira,estrato-4,2533333,1.45,760000,60
+ingreso-para-arrendar/palmira/las-americas,barrio,palmira/las-americas,"Las Americas, Palmira",,2533333,1.45,760000,29
+ingreso-para-arrendar/palmira/sin-datos,barrio,palmira/sin-datos,"Sin Datos, Palmira",,3333333,1.90,1000000,36
+ingreso-para-arrendar/pasto,ciudad,pasto,Pasto,,5666667,3.24,1700000,98
+ingreso-para-arrendar/pasto/apartamentos,ciudad,pasto,Pasto,apartamentos,5000000,2.86,1500000,55
+ingreso-para-arrendar/pereira,ciudad,pereira,Pereira,,11333333,6.47,3400000,6512
+ingreso-para-arrendar/pereira/1-habitacion,ciudad,pereira,Pereira,1-habitacion,7000000,4.00,2100000,308
+ingreso-para-arrendar/pereira/2-habitaciones,ciudad,pereira,Pereira,2-habitaciones,9000000,5.14,2700000,1316
+ingreso-para-arrendar/pereira/3-habitaciones,ciudad,pereira,Pereira,3-habitaciones,10666667,6.09,3200000,2271
+ingreso-para-arrendar/pereira/alamos,barrio,pereira/alamos,"Alamos, Pereira",,11000000,6.28,3300000,345
+ingreso-para-arrendar/pereira/alpes,barrio,pereira/alpes,"Alpes, Pereira",,11750000,6.71,3525000,24
+ingreso-para-arrendar/pereira/apartaestudios,ciudad,pereira,Pereira,apartaestudios,7000000,4.00,2100000,385
+ingreso-para-arrendar/pereira/apartamentos,ciudad,pereira,Pereira,apartamentos,9666667,5.52,2900000,4097
+ingreso-para-arrendar/pereira/avenida-30-de-agosto,barrio,pereira/avenida-30-de-agosto,"Avenida 30 de Agosto, Pereira",,14833333,8.47,4450000,29
+ingreso-para-arrendar/pereira/belmonte,barrio,pereira/belmonte,"Belmonte, Pereira",,10500000,6.00,3150000,101
+ingreso-para-arrendar/pereira/br-san-fernando,barrio,pereira/br-san-fernando,"Br San Fernando, Pereira",,6500000,3.71,1950000,27
+ingreso-para-arrendar/pereira/casas,ciudad,pereira,Pereira,casas,20000000,11.42,6000000,2030
+ingreso-para-arrendar/pereira/centro,barrio,pereira/centro,"Centro, Pereira",,9500000,5.43,2850000,551
+ingreso-para-arrendar/pereira/cerritos,barrio,pereira/cerritos,"Cerritos, Pereira",,16333333,9.33,4900000,1133
+ingreso-para-arrendar/pereira/circunvalar,barrio,pereira/circunvalar,"Circunvalar, Pereira",,11216667,6.41,3365000,66
+ingreso-para-arrendar/pereira/ciudad-jardin,barrio,pereira/ciudad-jardin,"Ciudad Jardin, Pereira",,6666667,3.81,2000000,33
+ingreso-para-arrendar/pereira/combia,barrio,pereira/combia,"Combia, Pereira",,26775000,15.29,8032500,52
+ingreso-para-arrendar/pereira/condina,barrio,pereira/condina,"Condina, Pereira",,6283333,3.59,1885000,140
+ingreso-para-arrendar/pereira/cuba-cuba,barrio,pereira/cuba-cuba,"Cuba Cuba, Pereira",,7000000,4.00,2100000,87
+ingreso-para-arrendar/pereira/el-dorado,barrio,pereira/el-dorado,"El Dorado, Pereira",,9666667,5.52,2900000,25
+ingreso-para-arrendar/pereira/el-jardin,barrio,pereira/el-jardin,"El Jardin, Pereira",,10438333,5.96,3131500,38
+ingreso-para-arrendar/pereira/el-tigre,barrio,pereira/el-tigre,"El Tigre, Pereira",,27233333,15.55,8170000,25
+ingreso-para-arrendar/pereira/estrato-3,ciudad,pereira,Pereira,estrato-3,6966667,3.98,2090000,123
+ingreso-para-arrendar/pereira/estrato-4,ciudad,pereira,Pereira,estrato-4,6666667,3.81,2000000,595
+ingreso-para-arrendar/pereira/estrato-5,ciudad,pereira,Pereira,estrato-5,10000000,5.71,3000000,1401
+ingreso-para-arrendar/pereira/estrato-6,ciudad,pereira,Pereira,estrato-6,13525000,7.72,4057500,2358
+ingreso-para-arrendar/pereira/galicia,barrio,pereira/galicia,"Galicia, Pereira",,8200000,4.68,2460000,239
+ingreso-para-arrendar/pereira/homcenter,barrio,pereira/homcenter,"Homcenter, Pereira",,10333333,5.90,3100000,25
+ingreso-para-arrendar/pereira/jardin-de-velez-y-velez,barrio,pereira/jardin-de-velez-y-velez,"Jardin de Velez y Velez, Pereira",,9500000,5.43,2850000,85
+ingreso-para-arrendar/pereira/jardin-ii,barrio,pereira/jardin-ii,"Jardín Ii, Pereira",,9500000,5.43,2850000,63
+ingreso-para-arrendar/pereira/la-villa,barrio,pereira/la-villa,"La Villa, Pereira",,7833333,4.47,2350000,47
+ingreso-para-arrendar/pereira/los-alamos,barrio,pereira/los-alamos,"Los Alamos, Pereira",,10500000,6.00,3150000,547
+ingreso-para-arrendar/pereira/los-alpes,barrio,pereira/los-alpes,"Los Alpes, Pereira",,10750000,6.14,3225000,250
+ingreso-para-arrendar/pereira/los-angeles,barrio,pereira/los-angeles,"Los Angeles, Pereira",,11666667,6.66,3500000,56
+ingreso-para-arrendar/pereira/los-corales,barrio,pereira/los-corales,"Los Corales, Pereira",,6566667,3.75,1970000,50
+ingreso-para-arrendar/pereira/maraya,barrio,pereira/maraya,"Maraya, Pereira",,11866667,6.78,3560000,154
+ingreso-para-arrendar/pereira/morelia,barrio,pereira/morelia,"Morelia, Pereira",,23333333,13.33,7000000,26
+ingreso-para-arrendar/pereira/pinares,barrio,pereira/pinares,"Pinares, Pereira",,12333333,7.04,3700000,698
+ingreso-para-arrendar/pereira/pinares-alto,barrio,pereira/pinares-alto,"Pinares Alto, Pereira",,14933333,8.53,4480000,159
+ingreso-para-arrendar/pereira/pinares-de-san-martin,barrio,pereira/pinares-de-san-martin,"Pinares de San Martin, Pereira",,12000000,6.85,3600000,222
+ingreso-para-arrendar/pereira/providencia,barrio,pereira/providencia,"Providencia, Pereira",,5833333,3.33,1750000,26
+ingreso-para-arrendar/pereira/pueblito-cafetero,barrio,pereira/pueblito-cafetero,"Pueblito Cafetero, Pereira",,19333333,11.04,5800000,113
+ingreso-para-arrendar/pereira/san-jose-sur,barrio,pereira/san-jose-sur,"San Jose Sur, Pereira",,8833333,5.05,2650000,26
+ingreso-para-arrendar/pereira/sin-datos,barrio,pereira/sin-datos,"Sin Datos, Pereira",,9666667,5.52,2900000,52
+ingreso-para-arrendar/pereira/unicentro,barrio,pereira/unicentro,"Unicentro, Pereira",,11483333,6.56,3445000,42
+ingreso-para-arrendar/piedecuesta,ciudad,piedecuesta,Piedecuesta,,5013333,2.86,1504000,195
+ingreso-para-arrendar/piedecuesta/3-habitaciones,ciudad,piedecuesta,Piedecuesta,3-habitaciones,4000000,2.28,1200000,103
+ingreso-para-arrendar/piedecuesta/apartamentos,ciudad,piedecuesta,Piedecuesta,apartamentos,4166667,2.38,1250000,146
+ingreso-para-arrendar/piedecuesta/casas,ciudad,piedecuesta,Piedecuesta,casas,20000000,11.42,6000000,42
+ingreso-para-arrendar/piedecuesta/estrato-3,ciudad,piedecuesta,Piedecuesta,estrato-3,4000000,2.28,1200000,54
+ingreso-para-arrendar/popayan,ciudad,popayan,Popayán,,7000000,4.00,2100000,58
+ingreso-para-arrendar/puerto-colombia,ciudad,puerto-colombia,Puerto Colombia,,8883333,5.07,2665000,665
+ingreso-para-arrendar/puerto-colombia/2-habitaciones,ciudad,puerto-colombia,Puerto Colombia,2-habitaciones,6000000,3.43,1800000,322
+ingreso-para-arrendar/puerto-colombia/3-habitaciones,ciudad,puerto-colombia,Puerto Colombia,3-habitaciones,11333333,6.47,3400000,195
+ingreso-para-arrendar/puerto-colombia/apartamentos,ciudad,puerto-colombia,Puerto Colombia,apartamentos,8166667,4.66,2450000,547
+ingreso-para-arrendar/puerto-colombia/casas,ciudad,puerto-colombia,Puerto Colombia,casas,30000000,17.13,9000000,112
+ingreso-para-arrendar/puerto-colombia/estrato-3,ciudad,puerto-colombia,Puerto Colombia,estrato-3,6000000,3.43,1800000,80
+ingreso-para-arrendar/puerto-colombia/estrato-4,ciudad,puerto-colombia,Puerto Colombia,estrato-4,9833333,5.62,2950000,54
+ingreso-para-arrendar/puerto-colombia/salgar,barrio,puerto-colombia/salgar,"Salgar, Puerto Colombia",,9666667,5.52,2900000,36
+ingreso-para-arrendar/puerto-colombia/sin-datos,barrio,puerto-colombia/sin-datos,"Sin Datos, Puerto Colombia",,8333333,4.76,2500000,49
+ingreso-para-arrendar/retiro,ciudad,retiro,Retiro,,15000000,8.57,4500000,117
+ingreso-para-arrendar/retiro/2-habitaciones,ciudad,retiro,Retiro,2-habitaciones,15000000,8.57,4500000,49
+ingreso-para-arrendar/retiro/apartamentos,ciudad,retiro,Retiro,apartamentos,14666667,8.38,4400000,73
+ingreso-para-arrendar/ricaurte,ciudad,ricaurte,Ricaurte,,4000000,2.28,1200000,121
+ingreso-para-arrendar/ricaurte/2-habitaciones,ciudad,ricaurte,Ricaurte,2-habitaciones,3750000,2.14,1125000,84
+ingreso-para-arrendar/ricaurte/apartamentos,ciudad,ricaurte,Ricaurte,apartamentos,4000000,2.28,1200000,106
+ingreso-para-arrendar/ricaurte/estrato-4,ciudad,ricaurte,Ricaurte,estrato-4,4333333,2.47,1300000,59
+ingreso-para-arrendar/ricaurte/las-palmas,barrio,ricaurte/las-palmas,"Las Palmas, Ricaurte",,4000000,2.28,1200000,30
+ingreso-para-arrendar/rionegro,ciudad,rionegro,Rionegro,,9666667,5.52,2900000,10343
+ingreso-para-arrendar/rionegro/1-habitacion,ciudad,rionegro,Rionegro,1-habitacion,9166667,5.24,2750000,461
+ingreso-para-arrendar/rionegro/2-habitaciones,ciudad,rionegro,Rionegro,2-habitaciones,8500000,4.85,2550000,4330
+ingreso-para-arrendar/rionegro/3-habitaciones,ciudad,rionegro,Rionegro,3-habitaciones,9000000,5.14,2700000,2579
+ingreso-para-arrendar/rionegro/aeropuerto,barrio,rionegro/aeropuerto,"Aeropuerto, Rionegro",,21666667,12.37,6500000,53
+ingreso-para-arrendar/rionegro/alto-del-medio,barrio,rionegro/alto-del-medio,"Alto del Medio, Rionegro",,6666667,3.81,2000000,25
+ingreso-para-arrendar/rionegro/apartaestudios,ciudad,rionegro,Rionegro,apartaestudios,7333333,4.19,2200000,299
+ingreso-para-arrendar/rionegro/apartamentos,ciudad,rionegro,Rionegro,apartamentos,8666667,4.95,2600000,7427
+ingreso-para-arrendar/rionegro/barro-blanco,barrio,rionegro/barro-blanco,"Barro Blanco, Rionegro",,9333333,5.33,2800000,544
+ingreso-para-arrendar/rionegro/cabeceras-de-llanogrande,barrio,rionegro/cabeceras-de-llanogrande,"Cabeceras de Llanogrande, Rionegro",,33333333,19.04,10000000,29
+ingreso-para-arrendar/rionegro/casas,ciudad,rionegro,Rionegro,casas,33333333,19.04,10000000,2617
+ingreso-para-arrendar/rionegro/centro,barrio,rionegro/centro,"Centro, Rionegro",,8666667,4.95,2600000,297
+ingreso-para-arrendar/rionegro/chipre,barrio,rionegro/chipre,"Chipre, Rionegro",,11000000,6.28,3300000,37
+ingreso-para-arrendar/rionegro/cimarrona,barrio,rionegro/cimarrona,"Cimarrona, Rionegro",,5333333,3.05,1600000,30
+ingreso-para-arrendar/rionegro/cimarronas,barrio,rionegro/cimarronas,"Cimarronas, Rionegro",,5333333,3.05,1600000,240
+ingreso-para-arrendar/rionegro/cuatro-esquinas,barrio,rionegro/cuatro-esquinas,"Cuatro Esquinas, Rionegro",,5666667,3.24,1700000,105
+ingreso-para-arrendar/rionegro/cuchillas-de-san-jose,barrio,rionegro/cuchillas-de-san-jose,"Cuchillas de San Jose, Rionegro",,8333333,4.76,2500000,30
+ingreso-para-arrendar/rionegro/el-faro,barrio,rionegro/el-faro,"El Faro, Rionegro",,8333333,4.76,2500000,71
+ingreso-para-arrendar/rionegro/el-porvenir,barrio,rionegro/el-porvenir,"El Porvenir, Rionegro",,8333333,4.76,2500000,1253
+ingreso-para-arrendar/rionegro/el-tablazo,barrio,rionegro/el-tablazo,"El Tablazo, Rionegro",,45833333,26.18,13750000,82
+ingreso-para-arrendar/rionegro/estrato-2,ciudad,rionegro,Rionegro,estrato-2,8333333,4.76,2500000,50
+ingreso-para-arrendar/rionegro/estrato-3,ciudad,rionegro,Rionegro,estrato-3,6000000,3.43,1800000,728
+ingreso-para-arrendar/rionegro/estrato-4,ciudad,rionegro,Rionegro,estrato-4,8000000,4.57,2400000,2823
+ingreso-para-arrendar/rionegro/estrato-5,ciudad,rionegro,Rionegro,estrato-5,10333333,5.90,3100000,3957
+ingreso-para-arrendar/rionegro/estrato-6,ciudad,rionegro,Rionegro,estrato-6,39333333,22.46,11800000,759
+ingreso-para-arrendar/rionegro/fontibon,barrio,rionegro/fontibon,"Fontibon, Rionegro",,5666667,3.24,1700000,267
+ingreso-para-arrendar/rionegro/gualanday,barrio,rionegro/gualanday,"Gualanday, Rionegro",,22000000,12.56,6600000,114
+ingreso-para-arrendar/rionegro/guayabito,barrio,rionegro/guayabito,"Guayabito, Rionegro",,31500000,17.99,9450000,42
+ingreso-para-arrendar/rionegro/la-macarena,barrio,rionegro/la-macarena,"La Macarena, Rionegro",,5500000,3.14,1650000,31
+ingreso-para-arrendar/rionegro/llano-grande,barrio,rionegro/llano-grande,"Llano Grande, Rionegro",,32666667,18.66,9800000,604
+ingreso-para-arrendar/rionegro/llanogrande,barrio,rionegro/llanogrande,"Llanogrande, Rionegro",,40000000,22.85,12000000,437
+ingreso-para-arrendar/rionegro/los-colegios,barrio,rionegro/los-colegios,"Los Colegios, Rionegro",,9000000,5.14,2700000,387
+ingreso-para-arrendar/rionegro/ojo-de-agua,barrio,rionegro/ojo-de-agua,"Ojo de Agua, Rionegro",,9666667,5.52,2900000,111
+ingreso-para-arrendar/rionegro/pontezuela,barrio,rionegro/pontezuela,"Pontezuela, Rionegro",,23333333,13.33,7000000,43
+ingreso-para-arrendar/rionegro/porvenir,barrio,rionegro/porvenir,"Porvenir, Rionegro",,7333333,4.19,2200000,57
+ingreso-para-arrendar/rionegro/sajonia,barrio,rionegro/sajonia,"Sajonia, Rionegro",,21666667,12.37,6500000,195
+ingreso-para-arrendar/rionegro/san-antonio,barrio,rionegro/san-antonio,"San Antonio, Rionegro",,8833333,5.05,2650000,411
+ingreso-para-arrendar/rionegro/san-antonio-de-pereira,barrio,rionegro/san-antonio-de-pereira,"San Antonio de Pereira, Rionegro",,9000000,5.14,2700000,450
+ingreso-para-arrendar/rionegro/san-nicolas,barrio,rionegro/san-nicolas,"San Nicolas, Rionegro",,9333333,5.33,2800000,101
+ingreso-para-arrendar/rionegro/santa-ana,barrio,rionegro/santa-ana,"Santa Ana, Rionegro",,8666667,4.95,2600000,251
+ingreso-para-arrendar/sabaneta,ciudad,sabaneta,Sabaneta,,10333333,5.90,3100000,8763
+ingreso-para-arrendar/sabaneta/1-habitacion,ciudad,sabaneta,Sabaneta,1-habitacion,8666667,4.95,2600000,248
+ingreso-para-arrendar/sabaneta/2-habitaciones,ciudad,sabaneta,Sabaneta,2-habitaciones,9500000,5.43,2850000,2595
+ingreso-para-arrendar/sabaneta/3-habitaciones,ciudad,sabaneta,Sabaneta,3-habitaciones,10666667,6.09,3200000,5384
+ingreso-para-arrendar/sabaneta/alto-de-las-flores,barrio,sabaneta/alto-de-las-flores,"Alto de las Flores, Sabaneta",,10666667,6.09,3200000,26
+ingreso-para-arrendar/sabaneta/alto-las-flores,barrio,sabaneta/alto-las-flores,"Alto las Flores, Sabaneta",,10333333,5.90,3100000,47
+ingreso-para-arrendar/sabaneta/ancon-sur,barrio,sabaneta/ancon-sur,"Ancon Sur, Sabaneta",,10000000,5.71,3000000,52
+ingreso-para-arrendar/sabaneta/apartaestudios,ciudad,sabaneta,Sabaneta,apartaestudios,7000000,4.00,2100000,211
+ingreso-para-arrendar/sabaneta/apartamentos,ciudad,sabaneta,Sabaneta,apartamentos,10333333,5.90,3100000,8327
+ingreso-para-arrendar/sabaneta/asdesillas,barrio,sabaneta/asdesillas,"Asdesillas, Sabaneta",,10666667,6.09,3200000,90
+ingreso-para-arrendar/sabaneta/aves-maria,barrio,sabaneta/aves-maria,"Aves Maria, Sabaneta",,11633333,6.64,3490000,612
+ingreso-para-arrendar/sabaneta/barrio-san-jose,barrio,sabaneta/barrio-san-jose,"Barrio San Jose, Sabaneta",,11000000,6.28,3300000,73
+ingreso-para-arrendar/sabaneta/betania,barrio,sabaneta/betania,"Betania, Sabaneta",,9666667,5.52,2900000,42
+ingreso-para-arrendar/sabaneta/calle-larga,barrio,sabaneta/calle-larga,"Calle Larga, Sabaneta",,8666667,4.95,2600000,232
+ingreso-para-arrendar/sabaneta/canaveralejo,barrio,sabaneta/canaveralejo,"Cañaveralejo, Sabaneta",,10000000,5.71,3000000,181
+ingreso-para-arrendar/sabaneta/casas,ciudad,sabaneta,Sabaneta,casas,22166667,12.66,6650000,225
+ingreso-para-arrendar/sabaneta/el-carmelo,barrio,sabaneta/el-carmelo,"El Carmelo, Sabaneta",,10333333,5.90,3100000,128
+ingreso-para-arrendar/sabaneta/el-carmelo-ii,barrio,sabaneta/el-carmelo-ii,"El Carmelo Ii, Sabaneta",,10666667,6.09,3200000,29
+ingreso-para-arrendar/sabaneta/entre-amigos,barrio,sabaneta/entre-amigos,"Entre Amigos, Sabaneta",,9833333,5.62,2950000,40
+ingreso-para-arrendar/sabaneta/entreamigos,barrio,sabaneta/entreamigos,"Entreamigos, Sabaneta",,9666667,5.52,2900000,150
+ingreso-para-arrendar/sabaneta/estrato-2,ciudad,sabaneta,Sabaneta,estrato-2,6666667,3.81,2000000,252
+ingreso-para-arrendar/sabaneta/estrato-3,ciudad,sabaneta,Sabaneta,estrato-3,8166667,4.66,2450000,1098
+ingreso-para-arrendar/sabaneta/estrato-4,ciudad,sabaneta,Sabaneta,estrato-4,10666667,6.09,3200000,5179
+ingreso-para-arrendar/sabaneta/estrato-5,ciudad,sabaneta,Sabaneta,estrato-5,12000000,6.85,3600000,267
+ingreso-para-arrendar/sabaneta/holanda,barrio,sabaneta/holanda,"Holanda, Sabaneta",,9833333,5.62,2950000,62
+ingreso-para-arrendar/sabaneta/la-barquerena,barrio,sabaneta/la-barquerena,"La Barquereña, Sabaneta",,12000000,6.85,3600000,33
+ingreso-para-arrendar/sabaneta/la-doctora,barrio,sabaneta/la-doctora,"La Doctora, Sabaneta",,10333333,5.90,3100000,391
+ingreso-para-arrendar/sabaneta/la-florida,barrio,sabaneta/la-florida,"La Florida, Sabaneta",,9333333,5.33,2800000,163
+ingreso-para-arrendar/sabaneta/lagos-de-la-doctora,barrio,sabaneta/lagos-de-la-doctora,"Lagos de la Doctora, Sabaneta",,11500000,6.57,3450000,27
+ingreso-para-arrendar/sabaneta/las-casitas,barrio,sabaneta/las-casitas,"Las Casitas, Sabaneta",,11666667,6.66,3500000,25
+ingreso-para-arrendar/sabaneta/las-lomitas,barrio,sabaneta/las-lomitas,"Las Lomitas, Sabaneta",,11000000,6.28,3300000,669
+ingreso-para-arrendar/sabaneta/las-vegas,barrio,sabaneta/las-vegas,"Las Vegas, Sabaneta",,9333333,5.33,2800000,58
+ingreso-para-arrendar/sabaneta/loma-de-la-doctora,barrio,sabaneta/loma-de-la-doctora,"Loma de la Doctora, Sabaneta",,11666667,6.66,3500000,67
+ingreso-para-arrendar/sabaneta/loma-de-san-jose,barrio,sabaneta/loma-de-san-jose,"Loma de San Jose, Sabaneta",,10333333,5.90,3100000,99
+ingreso-para-arrendar/sabaneta/loma-san-jose,barrio,sabaneta/loma-san-jose,"Loma San Jose, Sabaneta",,10833333,6.19,3250000,34
+ingreso-para-arrendar/sabaneta/los-alcazares,barrio,sabaneta/los-alcazares,"Los Alcazares, Sabaneta",,10000000,5.71,3000000,75
+ingreso-para-arrendar/sabaneta/maria-auxiliadora,barrio,sabaneta/maria-auxiliadora,"Maria Auxiliadora, Sabaneta",,6666667,3.81,2000000,280
+ingreso-para-arrendar/sabaneta/mayorca,barrio,sabaneta/mayorca,"Mayorca, Sabaneta",,10333333,5.90,3100000,260
+ingreso-para-arrendar/sabaneta/monteazul,barrio,sabaneta/monteazul,"Monteazul, Sabaneta",,10000000,5.71,3000000,173
+ingreso-para-arrendar/sabaneta/pan-de-azucar,barrio,sabaneta/pan-de-azucar,"Pan de Azucar, Sabaneta",,10333333,5.90,3100000,304
+ingreso-para-arrendar/sabaneta/parque-principal,barrio,sabaneta/parque-principal,"Parque Principal, Sabaneta",,10000000,5.71,3000000,33
+ingreso-para-arrendar/sabaneta/prados-de-sabaneta,barrio,sabaneta/prados-de-sabaneta,"Prados de Sabaneta, Sabaneta",,10000000,5.71,3000000,296
+ingreso-para-arrendar/sabaneta/restrepo-naranjo,barrio,sabaneta/restrepo-naranjo,"Restrepo Naranjo, Sabaneta",,9333333,5.33,2800000,66
+ingreso-para-arrendar/sabaneta/sabaneta-real,barrio,sabaneta/sabaneta-real,"Sabaneta Real, Sabaneta",,10333333,5.90,3100000,65
+ingreso-para-arrendar/sabaneta/san-joaquin,barrio,sabaneta/san-joaquin,"San Joaquin, Sabaneta",,8666667,4.95,2600000,39
+ingreso-para-arrendar/sabaneta/san-jose,barrio,sabaneta/san-jose,"San Jose, Sabaneta",,10666667,6.09,3200000,424
+ingreso-para-arrendar/sabaneta/san-rafael,barrio,sabaneta/san-rafael,"San Rafael, Sabaneta",,10333333,5.90,3100000,29
+ingreso-para-arrendar/sabaneta/san-remo,barrio,sabaneta/san-remo,"San Remo, Sabaneta",,11000000,6.28,3300000,95
+ingreso-para-arrendar/sabaneta/santa-ana,barrio,sabaneta/santa-ana,"Santa Ana, Sabaneta",,8000000,4.57,2400000,59
+ingreso-para-arrendar/sabaneta/tres-esquinas,barrio,sabaneta/tres-esquinas,"Tres Esquinas, Sabaneta",,10000000,5.71,3000000,133
+ingreso-para-arrendar/sabaneta/vegas-de-la-doctora,barrio,sabaneta/vegas-de-la-doctora,"Vegas de la Doctora, Sabaneta",,12000000,6.85,3600000,111
+ingreso-para-arrendar/sabaneta/vegas-de-san-jose,barrio,sabaneta/vegas-de-san-jose,"Vegas de San Jose, Sabaneta",,11000000,6.28,3300000,88
+ingreso-para-arrendar/sabaneta/vereda-la-doctora,barrio,sabaneta/vereda-la-doctora,"Vereda la Doctora, Sabaneta",,10000000,5.71,3000000,37
+ingreso-para-arrendar/sabaneta/vereda-las-lomitas,barrio,sabaneta/vereda-las-lomitas,"Vereda las Lomitas, Sabaneta",,10666667,6.09,3200000,31
+ingreso-para-arrendar/sabaneta/vereda-pan-de-azucar,barrio,sabaneta/vereda-pan-de-azucar,"Vereda Pan de Azucar, Sabaneta",,10666667,6.09,3200000,37
+ingreso-para-arrendar/sabaneta/vereda-san-jose,barrio,sabaneta/vereda-san-jose,"Vereda San Jose, Sabaneta",,10666667,6.09,3200000,167
+ingreso-para-arrendar/sabaneta/villas-del-carmen,barrio,sabaneta/villas-del-carmen,"Villas del Carmen, Sabaneta",,8500000,4.85,2550000,32
+ingreso-para-arrendar/san-jeronimo,ciudad,san-jeronimo,San Jerónimo,,4333333,2.47,1300000,114
+ingreso-para-arrendar/san-jeronimo/apartamentos,ciudad,san-jeronimo,San Jerónimo,apartamentos,4333333,2.47,1300000,100
+ingreso-para-arrendar/santa-fe-de-antioquia,ciudad,santa-fe-de-antioquia,Santa Fe de Antioquia,,4333333,2.47,1300000,44
+ingreso-para-arrendar/santa-fe-de-antioquia/apartamentos,ciudad,santa-fe-de-antioquia,Santa Fe de Antioquia,apartamentos,4333333,2.47,1300000,41
+ingreso-para-arrendar/santa-marta,ciudad,santa-marta,Santa Marta,,10000000,5.71,3000000,1523
+ingreso-para-arrendar/santa-marta/1-habitacion,ciudad,santa-marta,Santa Marta,1-habitacion,8860000,5.06,2658000,386
+ingreso-para-arrendar/santa-marta/2-habitaciones,ciudad,santa-marta,Santa Marta,2-habitaciones,11116667,6.35,3335000,494
+ingreso-para-arrendar/santa-marta/3-habitaciones,ciudad,santa-marta,Santa Marta,3-habitaciones,11333333,6.47,3400000,349
+ingreso-para-arrendar/santa-marta/acodis,barrio,santa-marta/acodis,"Acodis, Santa Marta",,11666667,6.66,3500000,66
+ingreso-para-arrendar/santa-marta/apartaestudios,ciudad,santa-marta,Santa Marta,apartaestudios,7333333,4.19,2200000,81
+ingreso-para-arrendar/santa-marta/apartamentos,ciudad,santa-marta,Santa Marta,apartamentos,10000000,5.71,3000000,1260
+ingreso-para-arrendar/santa-marta/bavaria,barrio,santa-marta/bavaria,"Bavaria, Santa Marta",,10948333,6.25,3284500,52
+ingreso-para-arrendar/santa-marta/bellavista,barrio,santa-marta/bellavista,"Bellavista, Santa Marta",,18333333,10.47,5500000,39
+ingreso-para-arrendar/santa-marta/bello-horizonte,barrio,santa-marta/bello-horizonte,"Bello Horizonte, Santa Marta",,15333333,8.76,4600000,102
+ingreso-para-arrendar/santa-marta/casas,ciudad,santa-marta,Santa Marta,casas,13408333,7.66,4022500,182
+ingreso-para-arrendar/santa-marta/centro,barrio,santa-marta/centro,"Centro, Santa Marta",,9343333,5.34,2803000,32
+ingreso-para-arrendar/santa-marta/don-jaca,barrio,santa-marta/don-jaca,"Don Jaca, Santa Marta",,8333333,4.76,2500000,35
+ingreso-para-arrendar/santa-marta/el-rodadero,barrio,santa-marta/el-rodadero,"El Rodadero, Santa Marta",,8333333,4.76,2500000,26
+ingreso-para-arrendar/santa-marta/estrato-3,ciudad,santa-marta,Santa Marta,estrato-3,5700667,3.26,1710200,177
+ingreso-para-arrendar/santa-marta/estrato-4,ciudad,santa-marta,Santa Marta,estrato-4,8333333,4.76,2500000,187
+ingreso-para-arrendar/santa-marta/estrato-5,ciudad,santa-marta,Santa Marta,estrato-5,11556667,6.60,3467000,183
+ingreso-para-arrendar/santa-marta/estrato-6,ciudad,santa-marta,Santa Marta,estrato-6,13333333,7.62,4000000,539
+ingreso-para-arrendar/santa-marta/playa-salguero,barrio,santa-marta/playa-salguero,"Playa Salguero, Santa Marta",,12666667,7.23,3800000,58
+ingreso-para-arrendar/santa-marta/pozos-colorados,barrio,santa-marta/pozos-colorados,"Pozos Colorados, Santa Marta",,11395000,6.51,3418500,126
+ingreso-para-arrendar/santa-marta/rodadero,barrio,santa-marta/rodadero,"Rodadero, Santa Marta",,9188333,5.25,2756500,72
+ingreso-para-arrendar/santa-marta/rodadero-sur,barrio,santa-marta/rodadero-sur,"Rodadero Sur, Santa Marta",,10666667,6.09,3200000,81
+ingreso-para-arrendar/santa-marta/rodadero-tradicional,barrio,santa-marta/rodadero-tradicional,"Rodadero Tradicional, Santa Marta",,8333333,4.76,2500000,196
+ingreso-para-arrendar/santa-marta/urbanizacion-salguero,barrio,santa-marta/urbanizacion-salguero,"Urbanizacion Salguero, Santa Marta",,11666667,6.66,3500000,52
+ingreso-para-arrendar/santa-marta/vista-hermosa,barrio,santa-marta/vista-hermosa,"Vista Hermosa, Santa Marta",,11666667,6.66,3500000,27
+ingreso-para-arrendar/santa-rosa-de-cabal,ciudad,santa-rosa-de-cabal,Santa Rosa de Cabal,,7166667,4.09,2150000,46
+ingreso-para-arrendar/sincelejo,ciudad,sincelejo,Sincelejo,,8333333,4.76,2500000,45
+ingreso-para-arrendar/sincelejo/venecia-i,barrio,sincelejo/venecia-i,"Venecia I, Sincelejo",,8333333,4.76,2500000,32
+ingreso-para-arrendar/soacha,ciudad,soacha,Soacha,,2875000,1.64,862500,636
+ingreso-para-arrendar/soacha/2-habitaciones,ciudad,soacha,Soacha,2-habitaciones,2666667,1.52,800000,301
+ingreso-para-arrendar/soacha/3-habitaciones,ciudad,soacha,Soacha,3-habitaciones,3000000,1.71,900000,286
+ingreso-para-arrendar/soacha/apartamentos,ciudad,soacha,Soacha,apartamentos,2833333,1.62,850000,594
+ingreso-para-arrendar/soacha/ciudad-verde,barrio,soacha/ciudad-verde,"Ciudad Verde, Soacha",,2833333,1.62,850000,159
+ingreso-para-arrendar/soacha/compartir,barrio,soacha/compartir,"Compartir, Soacha",,2500000,1.43,750000,34
+ingreso-para-arrendar/soacha/estrato-2,ciudad,soacha,Soacha,estrato-2,3000000,1.71,900000,113
+ingreso-para-arrendar/soacha/estrato-3,ciudad,soacha,Soacha,estrato-3,3000000,1.71,900000,310
+ingreso-para-arrendar/soacha/san-mateo,barrio,soacha/san-mateo,"San Mateo, Soacha",,3000000,1.71,900000,30
+ingreso-para-arrendar/soacha/uaecd-007,barrio,soacha/uaecd-007,"Uaecd 007, Soacha",,2666667,1.52,800000,32
+ingreso-para-arrendar/soledad,ciudad,soledad,Soledad,,3000000,1.71,900000,138
+ingreso-para-arrendar/soledad/2-habitaciones,ciudad,soledad,Soledad,2-habitaciones,2666667,1.52,800000,40
+ingreso-para-arrendar/soledad/3-habitaciones,ciudad,soledad,Soledad,3-habitaciones,2999998,1.71,900000,46
+ingreso-para-arrendar/soledad/apartamentos,ciudad,soledad,Soledad,apartamentos,2833333,1.62,850000,89
+ingreso-para-arrendar/soledad/casas,ciudad,soledad,Soledad,casas,4333333,2.47,1300000,47
+ingreso-para-arrendar/sopo,ciudad,sopo,Sopó,,43166667,24.65,12950000,112
+ingreso-para-arrendar/sopo/aposentos,barrio,sopo/aposentos,"Aposentos, Sopó",,51916667,29.65,15575000,26
+ingreso-para-arrendar/sopo/casas,ciudad,sopo,Sopó,casas,46166667,26.37,13850000,94
+ingreso-para-arrendar/sopo/estrato-6,ciudad,sopo,Sopó,estrato-6,51833333,29.60,15550000,46
+ingreso-para-arrendar/tocancipa,ciudad,tocancipa,Tocancipá,,3941000,2.25,1182300,216
+ingreso-para-arrendar/tocancipa/2-habitaciones,ciudad,tocancipa,Tocancipá,2-habitaciones,3833333,2.19,1150000,55
+ingreso-para-arrendar/tocancipa/3-habitaciones,ciudad,tocancipa,Tocancipá,3-habitaciones,3833333,2.19,1150000,149
+ingreso-para-arrendar/tocancipa/apartamentos,ciudad,tocancipa,Tocancipá,apartamentos,3833333,2.19,1150000,205
+ingreso-para-arrendar/tocancipa/estrato-3,ciudad,tocancipa,Tocancipá,estrato-3,4000000,2.28,1200000,78
+ingreso-para-arrendar/tocancipa/estrato-4,ciudad,tocancipa,Tocancipá,estrato-4,4126667,2.36,1238000,53
+ingreso-para-arrendar/tocancipa/verganzo,barrio,tocancipa/verganzo,"Verganzo, Tocancipá",,4000000,2.28,1200000,57
+ingreso-para-arrendar/tubara,ciudad,tubara,Tubará,,16666667,9.52,5000000,43
+ingreso-para-arrendar/tunja,ciudad,tunja,Tunja,,4933333,2.82,1480000,171
+ingreso-para-arrendar/tunja/2-habitaciones,ciudad,tunja,Tunja,2-habitaciones,4966667,2.84,1490000,58
+ingreso-para-arrendar/tunja/apartamentos,ciudad,tunja,Tunja,apartamentos,5000000,2.86,1500000,117
+ingreso-para-arrendar/tunja/estrato-3,ciudad,tunja,Tunja,estrato-3,3833333,2.19,1150000,49
+ingreso-para-arrendar/tunja/estrato-4,ciudad,tunja,Tunja,estrato-4,5333333,3.05,1600000,64
+ingreso-para-arrendar/turbo,ciudad,turbo,Turbo,,2833333,1.62,850000,49
+ingreso-para-arrendar/turbo/apartamentos,ciudad,turbo,Turbo,apartamentos,2800000,1.60,840000,43
+ingreso-para-arrendar/valledupar,ciudad,valledupar,Valledupar,,8063333,4.61,2419000,61
+ingreso-para-arrendar/villa-de-leyva,ciudad,villa-de-leyva,Villa de Leyva,,16000000,9.14,4800000,48
+ingreso-para-arrendar/villa-de-leyva/casas,ciudad,villa-de-leyva,Villa de Leyva,casas,16333333,9.33,4900000,44
+ingreso-para-arrendar/villa-del-rosario,ciudad,villa-del-rosario,Villa del Rosario,,3333333,1.90,1000000,221
+ingreso-para-arrendar/villa-del-rosario/apartamentos,ciudad,villa-del-rosario,Villa del Rosario,apartamentos,2700000,1.54,810000,62
+ingreso-para-arrendar/villa-del-rosario/casas,ciudad,villa-del-rosario,Villa del Rosario,casas,4093333,2.34,1228000,158
+ingreso-para-arrendar/villa-del-rosario/estrato-3,ciudad,villa-del-rosario,Villa del Rosario,estrato-3,3226667,1.84,968000,57
+ingreso-para-arrendar/villamaria,ciudad,villamaria,Villamaria,,16666667,9.52,5000000,59
+ingreso-para-arrendar/villavicencio,ciudad,villavicencio,Villavicencio,,6180000,3.53,1854000,170
+ingreso-para-arrendar/villavicencio/2-habitaciones,ciudad,villavicencio,Villavicencio,2-habitaciones,4333333,2.47,1300000,47
+ingreso-para-arrendar/villavicencio/3-habitaciones,ciudad,villavicencio,Villavicencio,3-habitaciones,5686667,3.25,1706000,49
+ingreso-para-arrendar/villavicencio/apartamentos,ciudad,villavicencio,Villavicencio,apartamentos,4666667,2.67,1400000,107
+ingreso-para-arrendar/villavicencio/casas,ciudad,villavicencio,Villavicencio,casas,13333333,7.62,4000000,57
+ingreso-para-arrendar/villavicencio/estrato-3,ciudad,villavicencio,Villavicencio,estrato-3,4800000,2.74,1440000,74
+ingreso-para-arrendar/villeta,ciudad,villeta,Villeta,,7333333,4.19,2200000,57
+ingreso-para-arrendar/villeta/apartamentos,ciudad,villeta,Villeta,apartamentos,6833333,3.90,2050000,44
+ingreso-para-arrendar/yopal,ciudad,yopal,Yopal,,4333333,2.47,1300000,63
+ingreso-para-arrendar/yopal/apartamentos,ciudad,yopal,Yopal,apartamentos,4000000,2.28,1200000,46
+ingreso-para-arrendar/yumbo,ciudad,yumbo,Yumbo,,4333333,2.47,1300000,148
+ingreso-para-arrendar/yumbo/2-habitaciones,ciudad,yumbo,Yumbo,2-habitaciones,4000000,2.28,1200000,95
+ingreso-para-arrendar/yumbo/apartamentos,ciudad,yumbo,Yumbo,apartamentos,4083333,2.33,1225000,126
+ingreso-para-arrendar/yumbo/arroyohondo,barrio,yumbo/arroyohondo,"Arroyohondo, Yumbo",,4456667,2.55,1337000,41
+ingreso-para-arrendar/yumbo/estrato-4,ciudad,yumbo,Yumbo,estrato-4,4216667,2.41,1265000,42
+ingreso-para-arrendar/yumbo/sin-datos,barrio,yumbo/sin-datos,"Sin Datos, Yumbo",,4000000,2.28,1200000,25
+ingreso-para-arrendar/zipaquira,ciudad,zipaquira,Zipaquirá,,4766667,2.72,1430000,569
+ingreso-para-arrendar/zipaquira/2-habitaciones,ciudad,zipaquira,Zipaquirá,2-habitaciones,5374000,3.07,1612200,72
+ingreso-para-arrendar/zipaquira/3-habitaciones,ciudad,zipaquira,Zipaquirá,3-habitaciones,4500000,2.57,1350000,436
+ingreso-para-arrendar/zipaquira/algarra,barrio,zipaquira/algarra,"Algarra, Zipaquirá",,5000000,2.86,1500000,31
+ingreso-para-arrendar/zipaquira/algarra-iii,barrio,zipaquira/algarra-iii,"Algarra Iii, Zipaquirá",,22500000,12.85,6750000,120
+ingreso-para-arrendar/zipaquira/apartamentos,ciudad,zipaquira,Zipaquirá,apartamentos,4666667,2.67,1400000,529
+ingreso-para-arrendar/zipaquira/estrato-3,ciudad,zipaquira,Zipaquirá,estrato-3,4000000,2.28,1200000,233
+ingreso-para-arrendar/zipaquira/estrato-4,ciudad,zipaquira,Zipaquirá,estrato-4,5000000,2.86,1500000,118
+ingreso-para-arrendar/zipaquira/las-villas,barrio,zipaquira/las-villas,"Las Villas, Zipaquirá",,4750000,2.71,1425000,66
+ingreso-para-arrendar/zipaquira/san-rafael,barrio,zipaquira/san-rafael,"San Rafael, Zipaquirá",,3716667,2.12,1115000,74
+ingreso-para-arrendar/zipaquira/villa-maria,barrio,zipaquira/villa-maria,"Villa Maria, Zipaquirá",,3640000,2.08,1092000,45

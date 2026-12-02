@@ -1,0 +1,343 @@
+﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos
+Santa Marta,,casa,,3,2414000,3182000,4000000,225
+Santa Marta,,casa,,,2462000,3375000,4348000,1887
+Santa Marta,11 de Noviembre,apartamento,,,4267000,4667000,4936000,11
+Santa Marta,11 de Noviembre,apartamento,2,,4267000,4667000,4936000,11
+Santa Marta,,apartamento,,3,3508000,4523000,6622000,260
+Santa Marta,,apartamento,,,5588000,8718000,11000000,6588
+Santa Marta,,casa,,2,1892000,2610000,4175000,71
+Santa Marta,,apartamento,,5,5469000,8413000,10679000,672
+Santa Marta,Acodis,apartamento,,,8417000,10062000,12077000,344
+Santa Marta,Acodis,apartamento,3,,7659000,9174000,11561000,98
+Santa Marta,Acodis,apartamento,2,,8306000,9714000,11429000,117
+Santa Marta,Acodis,apartamento,1,,9896000,11393000,12684000,117
+Santa Marta,Acodis,apartamento,4 o más,,5234000,6851000,8092000,10
+Santa Marta,Acodis,casa,,,2759000,4290000,6798000,60
+Santa Marta,Acodis,casa,3,,2758000,3467000,6591000,23
+Santa Marta,Acodis,casa,4 o más,,3421000,4696000,7055000,32
+Santa Marta,,apartaestudio,,6,10000000,11212000,12500000,219
+Santa Marta,,apartaestudio,,,8718000,10545000,12188000,555
+Santa Marta,Aeromar,apartamento,,,8920000,11769000,14291000,10
+Santa Marta,,apartamento,,6,7080000,9677000,11765000,2363
+Santa Marta,Aeromar,casa,,,1966000,3500000,6329000,9
+Santa Marta,Aeromar,casa,4 o más,,1966000,3833000,7504000,8
+Santa Marta,,casa,,4,2662000,3341000,4191000,258
+Santa Marta,,casa,,1,2317000,4167000,5397000,15
+Santa Marta,,apartaestudio,,5,9355000,10833000,12500000,71
+Santa Marta,Aeropuerto,apartamento,,,9558000,12220000,13488000,10
+Santa Marta,,apartamento,,4,4401000,6066000,9160000,515
+Santa Marta,Alcázares,apartamento,,,3394000,5109000,7914000,11
+Santa Marta,Alcázares,apartamento,3,,3727000,6286000,8560000,8
+Santa Marta,Alcázares,casa,,,2444000,2984000,3619000,19
+Santa Marta,Alcázares,casa,4 o más,,2388000,2980000,3366000,15
+Santa Marta,Almendros,casa,,,1996000,2143000,3328000,11
+Santa Marta,,casa,,6,3133000,4153000,5377000,256
+Santa Marta,,apartaestudio,,3,4286000,5167000,6667000,25
+Santa Marta,Andrea Carolina,apartamento,,,3351000,3722000,3840000,16
+Santa Marta,Andrea Carolina,apartamento,3,,3615000,3750000,3830000,13
+Santa Marta,Andrea Carolina,casa,,,2442000,2547000,3123000,16
+Santa Marta,Andrea Carolina,casa,3,,2464000,2528000,2805000,10
+Santa Marta,,casa,,5,2917000,3974000,4615000,133
+Santa Marta,,apartaestudio,,4,7395000,9564000,10668000,51
+Santa Marta,Av Libertador,apartamento,,,2856000,2982000,3079000,8
+Santa Marta,Avenida del Libertador,casa,,,2410000,3004000,4418000,10
+Santa Marta,Bahia Pozos Colorados,apartamento,,,10303000,11607000,12813000,17
+Santa Marta,Bahia Pozos Colorados,apartamento,1,,11276000,12541000,12905000,8
+Santa Marta,,apartamento,,2,3471000,4032000,5769000,29
+Santa Marta,Bavaria,apartamento,,,3393000,4391000,5500000,258
+Santa Marta,Bavaria,apartamento,1,,6456000,9675000,11101000,20
+Santa Marta,Bavaria,apartamento,2,,3731000,5046000,6123000,55
+Santa Marta,Bavaria,apartamento,3,,3286000,4380000,5054000,137
+Santa Marta,,apartamento,,1,3209000,5508000,10572000,16
+Santa Marta,Bavaria,apartamento,4 o más,,2849000,3545000,4634000,45
+Santa Marta,Bavaria,casa,,,2473000,3383000,4106000,103
+Santa Marta,Bavaria,casa,3,,2450000,3429000,4089000,60
+Santa Marta,Bavaria,casa,4 o más,,2488000,3387000,4048000,38
+Santa Marta,Bella Vista,apartamento,,,5370000,6740000,11104000,58
+Santa Marta,Bella Vista,apartamento,2,,5336000,6740000,8946000,12
+Santa Marta,Bella Vista,apartamento,1,,11005000,11897000,13150000,19
+Santa Marta,Bella Vista,apartamento,3,,4818000,5525000,6484000,22
+Santa Marta,Bellavista,apartaestudio,,,10029000,12000000,12498000,15
+Santa Marta,Bellavista,apartaestudio,1,,10235000,11909000,12554000,12
+Santa Marta,Bellavista,apartamento,,,5974000,6915000,10633000,147
+Santa Marta,Bellavista,apartamento,2,,6395000,6858000,9722000,25
+Santa Marta,Bellavista,apartamento,1,,10547000,11555000,12863000,38
+Santa Marta,Bellavista,apartamento,3,,5465000,6075000,7481000,62
+Santa Marta,Bellavista,apartamento,4 o más,,5495000,6207000,6494000,21
+Santa Marta,Bellavista los Cocos,apartamento,,,5263000,6224000,8603000,18
+Santa Marta,Bellavista los Cocos,apartamento,3,,5018000,5366000,6078000,10
+Santa Marta,Bello Horizonte,apartaestudio,,,10489000,11875000,13015000,106
+Santa Marta,Bello Horizonte,apartaestudio,1,,10859000,12156000,13061000,96
+Santa Marta,Bello Horizonte,apartamento,,,8760000,10938000,12821000,616
+Santa Marta,Bello Horizonte,apartamento,1,,10537000,11860000,13071000,223
+Santa Marta,Bello Horizonte,apartamento,2,,8375000,10738000,13205000,211
+Santa Marta,Bello Horizonte,apartamento,4 o más,,5085000,6667000,11858000,13
+Santa Marta,Bello Horizonte,apartamento,3,,7867000,9175000,11016000,162
+Santa Marta,Bello Horizonte,casa,,,3800000,4762000,6364000,45
+Santa Marta,Bello Horizonte,casa,3,,3719000,4481000,6034000,22
+Santa Marta,Bello Horizonte,casa,4 o más,,3758000,4762000,5556000,19
+Santa Marta,Bello Horizonte Aeropuerto,apartamento,,,8829000,10396000,11931000,24
+Santa Marta,Bello Horizonte Aeropuerto,apartamento,1,,11143000,11900000,12041000,9
+Santa Marta,Bello Horizonte Aeropuerto,apartamento,2,,8317000,9706000,11235000,9
+Santa Marta,Bello Sol,apartamento,,,8488000,11395000,13408000,67
+Santa Marta,Bello Sol,apartamento,1,,10291000,12013000,12954000,36
+Santa Marta,Bello Sol,apartamento,2,,8249000,12188000,14723000,19
+Santa Marta,Bello Sol,apartamento,3,,7951000,8561000,10012000,11
+Santa Marta,Bello Sol,casa,,,3554000,4153000,4712000,16
+Santa Marta,Bello Sol,casa,3,,3471000,4113000,4773000,11
+Santa Marta,Bellohorizonte,apartamento,,,8650000,10071000,11315000,39
+Santa Marta,Bellohorizonte,apartamento,1,,11088000,11392000,12910000,11
+Santa Marta,Bellohorizonte,apartamento,2,,8307000,8950000,10807000,14
+Santa Marta,Bellohorizonte,apartamento,3,,8550000,8904000,10919000,14
+Santa Marta,Bonda,casa,,,2297000,2878000,3375000,14
+Santa Marta,Bonda,casa,4 o más,,2353000,2896000,3508000,8
+Santa Marta,Cantamar,apartamento,,,8855000,9917000,11029000,31
+Santa Marta,Cantamar,apartamento,2,,8658000,9585000,10146000,16
+Santa Marta,Centro,apartaestudio,,,6956000,8782000,10039000,8
+Santa Marta,Centro,apartaestudio,1,,6956000,8782000,10039000,8
+Santa Marta,Centro,apartamento,,,4769000,6062000,8994000,72
+Santa Marta,Centro,apartamento,1,,6146000,8077000,11970000,21
+Santa Marta,Centro,apartamento,2,,5355000,6897000,9000000,25
+Santa Marta,Centro,apartamento,3,,3866000,4801000,5563000,20
+Santa Marta,Centro,casa,,,2887000,4113000,5038000,75
+Santa Marta,Centro,casa,3,,3295000,3704000,5605000,13
+Santa Marta,Centro,casa,4 o más,,2975000,4209000,5000000,52
+Santa Marta,Centro Centro,apartamento,,,5628000,6742000,8531000,32
+Santa Marta,Centro Centro,apartamento,2,,5629000,8380000,9783000,13
+Santa Marta,Centro Centro,apartamento,1,,6477000,7668000,8176000,10
+Santa Marta,Centro Centro,casa,,,2240000,3566000,5096000,28
+Santa Marta,Centro Centro,casa,4 o más,,2262000,3901000,4951000,18
+Santa Marta,Centro Centro,casa,3,,2732000,3566000,5440000,8
+Santa Marta,Centro Historico,apartamento,,,3207000,6594000,8176000,46
+Santa Marta,Centro Historico,apartamento,2,,4270000,6255000,9267000,16
+Santa Marta,Centro Historico,apartamento,3,,2902000,3093000,6312000,10
+Santa Marta,Centro Historico,apartamento,1,,6630000,7558000,8555000,16
+Santa Marta,Centro Historico,casa,,,2904000,3941000,5455000,76
+Santa Marta,Centro Historico,casa,4 o más,,2904000,3886000,5066000,52
+Santa Marta,Centro Historico,casa,3,,3656000,5048000,6019000,14
+Santa Marta,Ciudadela 29 de Julio,casa,,,2600000,2683000,3415000,9
+Santa Marta,Concepción,apartamento,,,4268000,4803000,6529000,12
+Santa Marta,Cr Guanenete,apartamento,,,11950000,13300000,13590000,9
+Santa Marta,Cr Guanenete,apartamento,1,,12025000,13420000,13603000,8
+Santa Marta,Curinca,apartamento,,,3314000,3860000,5544000,28
+Santa Marta,Curinca,apartamento,2,,3177000,4808000,7449000,9
+Santa Marta,Curinca,apartamento,3,,3731000,3870000,5501000,13
+Santa Marta,Decameron,apartamento,,,9236000,9643000,10594000,15
+Santa Marta,Decameron,apartamento,1,,9253000,9737000,11477000,8
+Santa Marta,Don Jaca,apartaestudio,,,9063000,10000000,10833000,33
+Santa Marta,Don Jaca,apartaestudio,1,,9050000,9886000,10614000,32
+Santa Marta,Don Jaca,apartamento,,,8482000,9330000,10000000,109
+Santa Marta,Don Jaca,apartamento,1,,9000000,9650000,10500000,53
+Santa Marta,Don Jaca,apartamento,2,,8919000,9538000,9853000,29
+Santa Marta,Don Jaca,apartamento,3,,7257000,7798000,8850000,25
+Santa Marta,Don Jaca,casa,,,4320000,6154000,7576000,9
+Santa Marta,Don Jaca,casa,4 o más,,4830000,6442000,7727000,8
+Santa Marta,El Cisne,apartamento,,,2416000,2673000,2972000,26
+Santa Marta,El Cisne,apartamento,2,,2270000,2797000,3076000,10
+Santa Marta,El Cisne,apartamento,3,,2482000,2669000,2870000,16
+Santa Marta,El Jardin,apartamento,,,2740000,3706000,5364000,18
+Santa Marta,El Jardin,apartamento,3,,2723000,2984000,4225000,10
+Santa Marta,El Jardin,casa,,,2273000,2579000,3402000,38
+Santa Marta,El Jardin,casa,3,,2271000,2875000,3393000,8
+Santa Marta,El Jardin,casa,4 o más,,2237000,2533000,3195000,28
+Santa Marta,El Mayor,apartamento,,,4197000,5177000,5789000,20
+Santa Marta,El Mayor,apartamento,3,,3823000,4905000,5448000,10
+Santa Marta,El Prado,apartamento,,,4606000,5528000,6500000,45
+Santa Marta,El Prado,apartamento,2,,5073000,6176000,7877000,11
+Santa Marta,El Prado,apartamento,3,,3964000,5153000,5697000,24
+Santa Marta,El Prado,casa,,,3134000,3495000,4082000,20
+Santa Marta,El Prado,casa,3,,3214000,3583000,4082000,9
+Santa Marta,El Prado,casa,4 o más,,3002000,3407000,3970000,11
+Santa Marta,El Rodadero,apartamento,,,5089000,6034000,9233000,71
+Santa Marta,El Rodadero,apartamento,1,,6111000,9279000,10652000,11
+Santa Marta,El Rodadero,apartamento,2,,5173000,6268000,9093000,31
+Santa Marta,El Rodadero,apartamento,4 o más,,3591000,4149000,5446000,8
+Santa Marta,El Rodadero,apartamento,3,,5067000,5612000,6667000,21
+Santa Marta,El Rodadero,casa,,,2655000,3926000,4264000,10
+Santa Marta,El Rodadero Sur,apartamento,,,6986000,9145000,10708000,43
+Santa Marta,El Rodadero Sur,apartamento,2,,6817000,7587000,10343000,24
+Santa Marta,El Rodadero Sur,apartamento,1,,10658000,10789000,11818000,9
+Santa Marta,El Rodadero Tradicional,apartamento,,,6222000,7647000,9859000,8
+Santa Marta,Gaira,apartaestudio,,,5043000,7917000,10320000,14
+Santa Marta,Gaira,apartaestudio,1,,5762000,8000000,10589000,11
+Santa Marta,Gaira,apartamento,,,6234000,7552000,8709000,25
+Santa Marta,Gaira,apartamento,2,,5950000,7803000,8995000,14
+Santa Marta,Gaira,apartamento,3,,6751000,7293000,8131000,8
+Santa Marta,Gaira,casa,,,2616000,3252000,3768000,30
+Santa Marta,Gaira,casa,3,,2566000,3441000,3867000,11
+Santa Marta,Gaira,casa,4 o más,,2615000,3430000,3774000,17
+Santa Marta,Gaira – Centro,apartamento,,,5833000,5955000,7451000,17
+Santa Marta,Gaira – Centro,apartamento,2,,6036000,6900000,7946000,8
+Santa Marta,Gaira Mar,apartamento,,,4718000,5556000,6638000,19
+Santa Marta,Gaira Mar,apartamento,2,,5284000,5891000,7618000,10
+Santa Marta,Galicia,apartamento,,,2897000,3866000,4777000,8
+Santa Marta,Galicia,casa,,,2857000,3500000,3780000,21
+Santa Marta,Galicia,casa,3,,2857000,3667000,3909000,17
+Santa Marta,Irotama,apartaestudio,,,11714000,12083000,12349000,9
+Santa Marta,Irotama,apartaestudio,1,,11835000,12135000,12869000,8
+Santa Marta,Irotama,apartamento,,,8961000,11515000,13007000,23
+Santa Marta,Irotama,apartamento,1,,10379000,11849000,13010000,10
+Santa Marta,Irotama,apartamento,2,,8750000,11979000,13710000,9
+Santa Marta,Jardin,apartamento,,,2780000,4264000,5410000,52
+Santa Marta,Jardin,apartamento,2,,4493000,5351000,5488000,10
+Santa Marta,Jardin,apartamento,3,,2576000,2947000,4615000,25
+Santa Marta,Jardin,apartamento,4 o más,,3693000,4286000,5788000,12
+Santa Marta,Jardin,casa,,,2221000,2692000,3595000,88
+Santa Marta,Jardin,casa,4 o más,,2204000,2490000,3436000,52
+Santa Marta,Jardin,casa,3,,2276000,2870000,3603000,32
+Santa Marta,La Esperanza,apartamento,,,3879000,6021000,6356000,13
+Santa Marta,La Esperanza,casa,,,2584000,2855000,4347000,16
+Santa Marta,La Esperanza,casa,4 o más,,2480000,2855000,4347000,12
+Santa Marta,La Paz,casa,,,2317000,2778000,3838000,21
+Santa Marta,La Paz,casa,4 o más,,2775000,3809000,4029000,12
+Santa Marta,Lago del Dulzina,apartamento,,,10299000,11741000,13174000,17
+Santa Marta,Lago del Dulzina,apartamento,1,,10224000,11303000,12733000,8
+Santa Marta,Libano,apartamento,,,4766000,4873000,4978000,12
+Santa Marta,Libano,apartamento,3,,4759000,4865000,4953000,11
+Santa Marta,Libertador,casa,,,2500000,2861000,4046000,12
+Santa Marta,Los Alcazares,casa,,,2389000,2764000,3056000,21
+Santa Marta,Los Alcazares,casa,4 o más,,2371000,2667000,2909000,17
+Santa Marta,Los Cardonales,apartamento,,,6923000,7656000,8386000,9
+Santa Marta,Los Cardonales,casa,,,3514000,4216000,4647000,8
+Santa Marta,Los Cocos,apartamento,,,5527000,6273000,8276000,42
+Santa Marta,Los Cocos,apartamento,2,,6436000,6852000,8730000,9
+Santa Marta,Los Cocos,apartamento,3,,5495000,6023000,6723000,25
+Santa Marta,Mamatoco,apartamento,,,3788000,4267000,4648000,25
+Santa Marta,Mamatoco,apartamento,2,,3693000,4293000,4729000,8
+Santa Marta,Mamatoco,apartamento,3,,3903000,4264000,4570000,14
+Santa Marta,Mamatoco,casa,,,2223000,2753000,3803000,14
+Santa Marta,Montpelier,apartamento,,,4836000,4881000,5012000,11
+Santa Marta,Montpelier,apartamento,3,,4823000,4873000,5000000,10
+Santa Marta,Murujuy,apartamento,,,6853000,7333000,8854000,18
+Santa Marta,Murujuy,apartamento,3,,7366000,8385000,9258000,8
+Santa Marta,Norte,apartamento,,,5556000,6561000,7963000,13
+Santa Marta,Olivo,apartamento,,,3385000,3650000,3968000,13
+Santa Marta,Olivo,apartamento,2,,3325000,3415000,5257000,8
+Santa Marta,Olivo,casa,,,2041000,2565000,2942000,10
+Santa Marta,Olivo,casa,3,,1894000,2466000,3133000,8
+Santa Marta,Pescaito,casa,,,1417000,1952000,3891000,10
+Santa Marta,Playa Dormida,apartaestudio,,,10166000,13636000,14372000,11
+Santa Marta,Playa Dormida,apartaestudio,1,,10135000,13542000,14224000,10
+Santa Marta,Playa Dormida,apartamento,,,11636000,13280000,14318000,31
+Santa Marta,Playa Dormida,apartamento,1,,11127000,11954000,12949000,15
+Santa Marta,Playa Dormida,apartamento,2,,12857000,14434000,15267000,13
+Santa Marta,Playa Salguero,apartaestudio,,,9867000,10968000,11607000,41
+Santa Marta,Playa Salguero,apartaestudio,1,,9868000,11121000,11609000,36
+Santa Marta,Playa Salguero,apartamento,,,8747000,9731000,10959000,352
+Santa Marta,Playa Salguero,apartamento,1,,9309000,10748000,11946000,108
+Santa Marta,Playa Salguero,apartamento,2,,8465000,9462000,10327000,159
+Santa Marta,Playa Salguero,apartamento,3,,8880000,9591000,10419000,70
+Santa Marta,Playa Salguero,apartamento,4 o más,,6107000,8507000,9517000,14
+Santa Marta,Playa Salguero,casa,,,4278000,4511000,6007000,9
+Santa Marta,Porvenir,casa,,,2910000,3343000,4286000,8
+Santa Marta,Postobon,casa,,,2419000,2509000,3119000,10
+Santa Marta,Pozos Colorado,apartamento,,,10567000,12270000,13433000,53
+Santa Marta,Pozos Colorado,apartamento,1,,11663000,12384000,13476000,35
+Santa Marta,Pozos Colorado,apartamento,2,,8884000,10122000,12791000,12
+Santa Marta,Pozos Colorados,apartaestudio,,,9521000,10697000,12194000,94
+Santa Marta,Pozos Colorados,apartaestudio,1,,9541000,10769000,12550000,87
+Santa Marta,Pozos Colorados,apartamento,,,9263000,10896000,12887000,641
+Santa Marta,Pozos Colorados,apartamento,3,,9097000,11065000,13492000,140
+Santa Marta,Pozos Colorados,apartamento,1,,10000000,11373000,13034000,240
+Santa Marta,Pozos Colorados,apartamento,2,,8733000,10107000,12310000,250
+Santa Marta,Pozos Colorados,casa,,,4219000,5091000,7222000,41
+Santa Marta,Pozos Colorados,casa,2,,4023000,4297000,4661000,8
+Santa Marta,Pozos Colorados,casa,3,,4800000,5155000,7670000,19
+Santa Marta,Pozos Colorados,casa,4 o más,,4185000,5470000,7222000,13
+Santa Marta,Prado,apartamento,,,5195000,5758000,6307000,16
+Santa Marta,Prado,apartamento,3,,4595000,5725000,6307000,8
+Santa Marta,Primera Linea de Playa,apartamento,,,12213000,12534000,12908000,8
+Santa Marta,Puerto Mosquito,apartamento,,,3116000,3750000,4271000,19
+Santa Marta,Puerto Mosquito,apartamento,3,,3214000,3750000,3866000,10
+Santa Marta,Puerto Mosquito,casa,,,1899000,2500000,2893000,15
+Santa Marta,Riascos,apartamento,,,2859000,3404000,4189000,38
+Santa Marta,Riascos,apartamento,3,,3042000,3478000,4021000,30
+Santa Marta,Riascos,casa,,,2365000,3009000,3922000,32
+Santa Marta,Riascos,casa,3,,2364000,3009000,4051000,14
+Santa Marta,Riascos,casa,4 o más,,2375000,2582000,3488000,17
+Santa Marta,Rodadero,apartaestudio,,,5814000,8205000,10099000,37
+Santa Marta,Rodadero,apartaestudio,1,,6000000,8594000,10179000,33
+Santa Marta,Rodadero,apartamento,,,4713000,5924000,8547000,482
+Santa Marta,Rodadero,apartamento,1,,5932000,7619000,10545000,85
+Santa Marta,Rodadero,apartamento,2,,5083000,6381000,8718000,214
+Santa Marta,Rodadero,apartamento,4 o más,,3965000,4923000,6245000,51
+Santa Marta,Rodadero,apartamento,3,,4145000,4876000,5908000,126
+Santa Marta,Rodadero,casa,,,3280000,3981000,4655000,95
+Santa Marta,Rodadero,casa,3,,3291000,3982000,4423000,49
+Santa Marta,Rodadero,casa,4 o más,,2943000,3803000,5263000,41
+Santa Marta,"Rodadero, Playa Salguero",apartamento,,,9422000,10510000,11375000,11
+Santa Marta,Rodadero Reservado,apartaestudio,,,6884000,8529000,10443000,8
+Santa Marta,Rodadero Reservado,apartamento,,,4819000,5950000,6693000,60
+Santa Marta,Rodadero Reservado,apartamento,2,,5267000,6007000,6822000,30
+Santa Marta,Rodadero Reservado,apartamento,1,,6157000,6548000,7026000,8
+Santa Marta,Rodadero Reservado,apartamento,3,,4248000,5178000,6430000,14
+Santa Marta,Rodadero Reservado,apartamento,4 o más,,3473000,3864000,4458000,8
+Santa Marta,Rodadero Reservado,casa,,,3820000,4212000,4603000,32
+Santa Marta,Rodadero Reservado,casa,3,,4051000,4264000,4663000,26
+Santa Marta,Rodadero Sur,apartaestudio,,,9583000,10313000,11389000,25
+Santa Marta,Rodadero Sur,apartaestudio,1,,9479000,10365000,11568000,24
+Santa Marta,Rodadero Sur,apartamento,,,6156000,7679000,10230000,294
+Santa Marta,Rodadero Sur,apartamento,1,,8000000,10967000,12052000,61
+Santa Marta,Rodadero Sur,apartamento,2,,6399000,7571000,9897000,139
+Santa Marta,Rodadero Sur,apartamento,3,,5414000,6700000,9065000,67
+Santa Marta,Rodadero Sur,apartamento,4 o más,,6117000,6591000,7394000,27
+Santa Marta,Rodadero Sur,casa,,,2937000,3643000,4526000,46
+Santa Marta,Rodadero Sur,casa,3,,3323000,4085000,4627000,23
+Santa Marta,Rodadero Sur,casa,4 o más,,2597000,3430000,4188000,21
+Santa Marta,Rodadero Tradicional,apartamento,,,6058000,8526000,10407000,835
+Santa Marta,Rodadero Tradicional,apartamento,2,,6057000,8325000,9854000,338
+Santa Marta,Rodadero Tradicional,apartamento,3,,5340000,7596000,9747000,220
+Santa Marta,Rodadero Tradicional,apartamento,1,,8478000,10357000,11667000,213
+Santa Marta,Rodadero Tradicional,apartamento,4 o más,,4690000,6105000,8397000,58
+Santa Marta,Rodadero Tradicional,casa,,,2928000,3721000,4436000,143
+Santa Marta,Rodadero Tradicional,casa,2,,3099000,4297000,4587000,14
+Santa Marta,Rodadero Tradicional,casa,3,,3200000,3774000,4331000,63
+Santa Marta,Rodadero Tradicional,casa,4 o más,,2551000,3478000,4459000,65
+Santa Marta,Salguero,apartamento,,,8418000,9452000,11688000,38
+Santa Marta,Salguero,apartamento,2,,8594000,9025000,10500000,16
+Santa Marta,Salguero,apartamento,3,,8365000,9936000,11533000,15
+Santa Marta,San Francisco,apartamento,,,3766000,4091000,4370000,15
+Santa Marta,San Francisco,casa,,,1845000,2245000,2851000,16
+Santa Marta,San Francisco,casa,4 o más,,1717000,2459000,2785000,11
+Santa Marta,San Jose de Bavaria,apartamento,,,3917000,5000000,5324000,11
+Santa Marta,San Pablo,apartamento,,,3825000,3957000,4416000,8
+Santa Marta,San Pablo,apartamento,3,,3825000,3957000,4416000,8
+Santa Marta,San Pedro Alejandrino,apartamento,,,3997000,4274000,4746000,32
+Santa Marta,San Pedro Alejandrino,apartamento,3,,4002000,4143000,4424000,18
+Santa Marta,Santa Catalina,casa,,,2333000,3209000,3556000,13
+Santa Marta,Santa Cruz,apartamento,,,3331000,3692000,4323000,10
+Santa Marta,Santa Cruz,apartamento,3,,3331000,3692000,4323000,10
+Santa Marta,Santa Marta,apartamento,,,6786000,10236000,11883000,46
+Santa Marta,Santa Marta,apartamento,2,,7143000,10128000,11905000,21
+Santa Marta,Santa Marta,apartamento,3,,4614000,10507000,12156000,11
+Santa Marta,Santa Marta,apartamento,1,,8838000,11515000,13871000,9
+Santa Marta,Santa Marta,casa,,,1406000,2187000,3321000,10
+Santa Marta,Santa Marta Pozos Colorados,apartamento,,,10588000,11965000,14000000,17
+Santa Marta,Santa Marta Pozos Colorados,apartamento,1,,10889000,12644000,15471000,10
+Santa Marta,Santa Martha,apartamento,,,2975000,5200000,10172000,19
+Santa Marta,Santa Martha,apartamento,3,,2664000,3534000,4783000,10
+Santa Marta,Santa Martha,casa,,,2568000,3286000,4598000,9
+Santa Marta,Sur,apartamento,,,6854000,8429000,10554000,36
+Santa Marta,Sur,apartamento,1,,7717000,9457000,10455000,9
+Santa Marta,Sur,apartamento,2,,6774000,8190000,10962000,17
+Santa Marta,Sur,apartamento,3,,6717000,7600000,10811000,8
+Santa Marta,Taganga,casa,,,1204000,1750000,2692000,19
+Santa Marta,Taganga,casa,4 o más,,1608000,2427000,3229000,10
+Santa Marta,Ub Salguero,apartamento,,,9200000,10625000,10870000,21
+Santa Marta,Ub Salguero,apartamento,1,,10419000,10774000,11823000,10
+Santa Marta,Ub Salguero,apartamento,2,,8861000,9688000,10625000,9
+Santa Marta,Urbanizacion Salguero,apartaestudio,,,9655000,10000000,11389000,9
+Santa Marta,Urbanizacion Salguero,apartaestudio,1,,9544000,9934000,11483000,8
+Santa Marta,Urbanizacion Salguero,apartamento,,,8596000,9598000,10714000,213
+Santa Marta,Urbanizacion Salguero,apartamento,1,,9286000,10417000,11633000,77
+Santa Marta,Urbanizacion Salguero,apartamento,2,,8752000,9404000,10279000,88
+Santa Marta,Urbanizacion Salguero,apartamento,3,,8292000,9091000,9975000,42
+Santa Marta,Vista Hermosa,apartaestudio,,,11495000,13735000,14212000,12
+Santa Marta,Vista Hermosa,apartaestudio,1,,11451000,13636000,14160000,11
+Santa Marta,Vista Hermosa,apartamento,,,8331000,9910000,11675000,104
+Santa Marta,Vista Hermosa,apartamento,1,,9181000,10341000,11253000,36
+Santa Marta,Vista Hermosa,apartamento,2,,8333000,9500000,12685000,41
+Santa Marta,Vista Hermosa,apartamento,3,,7937000,9961000,12952000,24
+Santa Marta,Vista Hermosa,casa,,,2722000,3730000,4368000,20
+Santa Marta,Vista Hermosa,casa,4 o más,,2986000,3814000,4105000,10
+Santa Marta,Zuana,apartamento,,,10338000,11713000,13672000,10

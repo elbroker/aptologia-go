@@ -1,0 +1,74 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+dueno-directo/barranquilla,ciudad,barranquilla,Barranquilla,,-0.0017,0.0194,2300000,3000000,6791,132,6659
+dueno-directo/barranquilla/2-habitaciones,ciudad,barranquilla,Barranquilla,2-habitaciones,0.0000,0.0270,2200000,2100000,2003,54,1949
+dueno-directo/barranquilla/3-habitaciones,ciudad,barranquilla,Barranquilla,3-habitaciones,-0.0017,0.0152,2725000,3300000,2494,38,2456
+dueno-directo/barranquilla/apartamentos,ciudad,barranquilla,Barranquilla,apartamentos,-0.0017,0.0221,2400000,2794000,5121,113,5008
+dueno-directo/barranquilla/estrato-4,ciudad,barranquilla,Barranquilla,estrato-4,0.0217,0.0262,2200000,2600000,2020,53,1967
+dueno-directo/bogota,ciudad,bogota,Bogotá,,-0.0303,0.1063,2300000,3600000,23370,2485,20885
+dueno-directo/bogota/1-habitacion,ciudad,bogota,Bogotá,1-habitacion,-0.0449,0.1525,2100000,2500000,4683,714,3969
+dueno-directo/bogota/2-habitaciones,ciudad,bogota,Bogotá,2-habitaciones,0.0112,0.1210,2400000,2600000,5753,696,5057
+dueno-directo/bogota/3-habitaciones,ciudad,bogota,Bogotá,3-habitaciones,-0.0526,0.0821,3600000,8300000,5309,436,4873
+dueno-directo/bogota/apartaestudios,ciudad,bogota,Bogotá,apartaestudios,-0.0833,0.1280,1800000,1990000,3711,475,3236
+dueno-directo/bogota/apartamentos,ciudad,bogota,Bogotá,apartamentos,-0.0256,0.1122,2500000,3721005,16903,1897,15006
+dueno-directo/bogota/barrios-unidos,barrio,bogota/barrios-unidos,"Barrios Unidos, Bogotá",,-0.0423,0.1773,2000000,1796900,220,39,181
+dueno-directo/bogota/casas,ciudad,bogota,Bogotá,casas,-0.2265,0.0410,5970000,11000000,2756,113,2643
+dueno-directo/bogota/cedritos,barrio,bogota/cedritos,"Cedritos, Bogotá",,0.0508,0.1411,2800000,2600000,638,90,548
+dueno-directo/bogota/centro-internacional,barrio,bogota/centro-internacional,"Centro Internacional, Bogotá",,-0.0449,0.1303,2675000,2300000,261,34,227
+dueno-directo/bogota/chapinero,barrio,bogota/chapinero,"Chapinero, Bogotá",,-0.1361,0.1490,1900000,2600000,725,108,617
+dueno-directo/bogota/chapinero-alto,barrio,bogota/chapinero-alto,"Chapinero Alto, Bogotá",,-0.1052,0.1224,3150000,3000000,343,42,301
+dueno-directo/bogota/chapinero-central,barrio,bogota/chapinero-central,"Chapinero Central, Bogotá",,0.1111,0.0935,1975000,1800000,214,20,194
+dueno-directo/bogota/chico,barrio,bogota/chico,"Chico, Bogotá",,-0.1902,0.0547,4196838,7500000,494,27,467
+dueno-directo/bogota/chico-navarra,barrio,bogota/chico-navarra,"Chicó Navarra, Bogotá",,0.2857,0.0950,5500000,6500000,242,23,219
+dueno-directo/bogota/chico-norte,barrio,bogota/chico-norte,"Chico Norte, Bogotá",,-0.1795,0.0590,3850000,5500000,1152,68,1084
+dueno-directo/bogota/ciudad-salitre,barrio,bogota/ciudad-salitre,"Ciudad Salitre, Bogotá",,-0.0222,0.2516,3035000,2956000,159,40,119
+dueno-directo/bogota/colina-campestre,barrio,bogota/colina-campestre,"Colina Campestre, Bogotá",,0.0526,0.1749,2325000,2433000,263,46,217
+dueno-directo/bogota/el-redil,barrio,bogota/el-redil,"El Redil, Bogotá",,0.1959,0.0928,1555000,1262500,194,18,176
+dueno-directo/bogota/engativa,barrio,bogota/engativa,"Engativá, Bogotá",,-0.1176,0.3410,1585000,1875000,173,59,114
+dueno-directo/bogota/estrato-3,ciudad,bogota,Bogotá,estrato-3,0.0052,0.1449,1680000,1600000,5140,745,4395
+dueno-directo/bogota/estrato-4,ciudad,bogota,Bogotá,estrato-4,0.0274,0.1533,2400000,2500000,6104,936,5168
+dueno-directo/bogota/estrato-5,ciudad,bogota,Bogotá,estrato-5,-0.0857,0.1088,3340000,4900000,3255,354,2901
+dueno-directo/bogota/estrato-6,ciudad,bogota,Bogotá,estrato-6,-0.1111,0.0462,4500000,9800000,7930,366,7564
+dueno-directo/bogota/fontibon,barrio,bogota/fontibon,"Fontibon, Bogotá",,0.1747,0.1086,2200000,1500000,304,33,271
+dueno-directo/bogota/la-candelaria,barrio,bogota/la-candelaria,"La Candelaria, Bogotá",,-0.0452,0.2209,1800000,1990000,86,19,67
+dueno-directo/bogota/lagos-de-torca,barrio,bogota/lagos-de-torca,"Lagos de Torca, Bogotá",,0.0313,0.1641,1655000,1600000,256,42,214
+dueno-directo/bogota/las-nieves,barrio,bogota/las-nieves,"Las Nieves, Bogotá",,0.1000,0.1250,2025000,1753000,208,26,182
+dueno-directo/bogota/montevideo,barrio,bogota/montevideo,"Montevideo, Bogotá",,-0.0256,0.2899,1900000,2000000,69,20,49
+dueno-directo/bogota/pasadena,barrio,bogota/pasadena,"Pasadena, Bogotá",,-0.2593,0.1600,2260000,3670000,150,24,126
+dueno-directo/bogota/san-jose-de-bavaria,barrio,bogota/san-jose-de-bavaria,"San Jose de Bavaria, Bogotá",,0.0000,0.0870,1800000,9000000,253,22,231
+dueno-directo/bogota/santa-barbara,barrio,bogota/santa-barbara,"Santa Barbara, Bogotá",,-0.0625,0.0687,3500000,4800000,568,39,529
+dueno-directo/bogota/teusaquillo,barrio,bogota/teusaquillo,"Teusaquillo, Bogotá",,0.1351,0.1463,2349950,2375000,164,24,140
+dueno-directo/cajica,ciudad,cajica,Cajicá,,-0.0061,0.0869,2300000,5360000,1001,87,914
+dueno-directo/cajica/2-habitaciones,ciudad,cajica,Cajicá,2-habitaciones,0.0781,0.1511,1800000,1800000,225,34,191
+dueno-directo/cajica/apartamentos,ciudad,cajica,Cajicá,apartamentos,0.0083,0.1351,1900000,2200000,422,57,365
+dueno-directo/cajica/estrato-4,ciudad,cajica,Cajicá,estrato-4,-0.0363,0.1285,2100000,2800000,397,51,346
+dueno-directo/cali,ciudad,cali,Cali,,-0.0137,0.0751,1600000,2200000,3371,253,3118
+dueno-directo/cali/2-habitaciones,ciudad,cali,Cali,2-habitaciones,0.0000,0.0828,1600000,1500000,809,67,742
+dueno-directo/cali/3-habitaciones,ciudad,cali,Cali,3-habitaciones,-0.0071,0.0690,2150000,2700000,869,60,809
+dueno-directo/cali/apartaestudios,ciudad,cali,Cali,apartaestudios,-0.0800,0.0934,1190000,1500000,696,65,631
+dueno-directo/cali/apartamentos,ciudad,cali,Cali,apartamentos,-0.0137,0.0830,1795000,1850000,2048,170,1878
+dueno-directo/cali/estrato-4,ciudad,cali,Cali,estrato-4,0.0000,0.0825,1600000,1600000,970,80,890
+dueno-directo/cali/estrato-5,ciudad,cali,Cali,estrato-5,-0.0833,0.1125,1800000,3200000,800,90,710
+dueno-directo/cartagena,ciudad,cartagena,Cartagena,,0.0333,0.0531,3500000,3800000,2616,139,2477
+dueno-directo/cartagena/2-habitaciones,ciudad,cartagena,Cartagena,2-habitaciones,0.0333,0.0652,3400000,3300000,1119,73,1046
+dueno-directo/cartagena/apartamentos,ciudad,cartagena,Cartagena,apartamentos,0.0333,0.0564,3500000,3600000,2286,129,2157
+dueno-directo/cartagena/estrato-5,ciudad,cartagena,Cartagena,estrato-5,-0.0296,0.0584,3600000,4000000,1010,59,951
+dueno-directo/cartagena/estrato-6,ciudad,cartagena,Cartagena,estrato-6,-0.2079,0.0525,4400000,5500000,800,42,758
+dueno-directo/cartagena/serena-del-mar,barrio,cartagena/serena-del-mar,"Serena del Mar, Cartagena",,0.0333,0.0629,2800000,3000000,493,31,462
+dueno-directo/chia,ciudad,chia,Chía,,0.0000,0.0731,2375000,4900000,1313,96,1217
+dueno-directo/chia/apartamentos,ciudad,chia,Chía,apartamentos,0.0474,0.1023,1750000,1700000,518,53,465
+dueno-directo/colombia,pais,colombia,Colombia,,-0.0274,0.0346,2300000,4000000,116292,4021,112271
+dueno-directo/colombia/2-habitaciones,pais,colombia,Colombia,2-habitaciones,0.0000,0.0372,2300000,3200000,31439,1169,30270
+dueno-directo/colombia/3-habitaciones,pais,colombia,Colombia,3-habitaciones,-0.0455,0.0228,2850000,4200000,41568,946,40622
+dueno-directo/colombia/apartamentos,pais,colombia,Colombia,apartamentos,-0.0222,0.0353,2400000,3800000,87458,3086,84372
+dueno-directo/colombia/estrato-4,pais,colombia,Colombia,estrato-4,0.0244,0.0502,2280000,2900000,29243,1469,27774
+dueno-directo/colombia/estrato-5,pais,colombia,Colombia,estrato-5,-0.0833,0.0248,3000000,4500000,31063,770,30293
+dueno-directo/colombia/estrato-6,pais,colombia,Colombia,estrato-6,-0.1016,0.0168,4500000,6800000,35684,598,35086
+dueno-directo/medellin,ciudad,medellin,Medellín,,-0.0952,0.0052,3800000,4950000,37031,194,36837
+dueno-directo/medellin/2-habitaciones,ciudad,medellin,Medellín,2-habitaciones,-0.1346,0.0065,3995000,4400000,9587,62,9525
+dueno-directo/medellin/3-habitaciones,ciudad,medellin,Medellín,3-habitaciones,-0.1613,0.0040,4000000,5400000,15400,61,15339
+dueno-directo/medellin/apartamentos,ciudad,medellin,Medellín,apartamentos,-0.1033,0.0053,3990000,4900000,29786,157,29629
+dueno-directo/medellin/el-poblado,barrio,medellin/el-poblado,"El Poblado, Medellín",,-0.1346,0.0038,4500000,5850000,6620,25,6595
+dueno-directo/medellin/estrato-5,ciudad,medellin,Medellín,estrato-5,-0.1220,0.0078,3600000,4500000,10136,79,10057
+dueno-directo/medellin/estrato-6,ciudad,medellin,Medellín,estrato-6,-0.0182,0.0033,5100000,6500000,18463,61,18402
+dueno-directo/santa-marta,ciudad,santa-marta,Santa Marta,,-0.4107,0.0610,2150000,3100000,951,58,893
+dueno-directo/santa-marta/apartamentos,ciudad,santa-marta,Santa Marta,apartamentos,-0.4107,0.0652,2100000,3000000,767,50,717

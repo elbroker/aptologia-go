@@ -1,0 +1,217 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-arriendo/armenia,ciudad,armenia,Armenia,,0.1002,0.0722,0.0091,439,44
+bajas-precio-arriendo/armenia/2-habitaciones,ciudad,armenia,Armenia,2-habitaciones,0.0930,0.0578,0.0078,129,12
+bajas-precio-arriendo/armenia/3-habitaciones,ciudad,armenia,Armenia,3-habitaciones,0.0982,0.0800,0.0000,112,11
+bajas-precio-arriendo/armenia/apartaestudios,ciudad,armenia,Armenia,apartaestudios,0.1700,0.0667,0.0200,100,17
+bajas-precio-arriendo/armenia/apartamentos,ciudad,armenia,Armenia,apartamentos,0.0969,0.0741,0.0039,258,25
+bajas-precio-arriendo/armenia/estrato-5,ciudad,armenia,Armenia,estrato-5,0.1039,0.0755,0.0087,231,24
+bajas-precio-arriendo/barranquilla,ciudad,barranquilla,Barranquilla,,0.0304,0.0729,0.0115,5629,171
+bajas-precio-arriendo/barranquilla/1-habitacion,ciudad,barranquilla,Barranquilla,1-habitacion,0.0455,0.0873,0.0051,396,18
+bajas-precio-arriendo/barranquilla/2-habitaciones,ciudad,barranquilla,Barranquilla,2-habitaciones,0.0433,0.0800,0.0085,1638,71
+bajas-precio-arriendo/barranquilla/3-habitaciones,ciudad,barranquilla,Barranquilla,3-habitaciones,0.0221,0.0547,0.0162,2037,45
+bajas-precio-arriendo/barranquilla/alameda-del-rio,barrio,barranquilla/alameda-del-rio,"Alameda del Rio, Barranquilla",,0.0273,0.0714,0.0000,293,8
+bajas-precio-arriendo/barranquilla/altos-de-riomar,barrio,barranquilla/altos-de-riomar,"Altos de Riomar, Barranquilla",,0.0274,0.0694,0.0068,292,8
+bajas-precio-arriendo/barranquilla/apartaestudios,ciudad,barranquilla,Barranquilla,apartaestudios,0.0314,0.0968,0.0126,477,15
+bajas-precio-arriendo/barranquilla/apartamentos,ciudad,barranquilla,Barranquilla,apartamentos,0.0335,0.0714,0.0119,4203,141
+bajas-precio-arriendo/barranquilla/casas,ciudad,barranquilla,Barranquilla,casas,0.0158,0.0833,0.0095,949,15
+bajas-precio-arriendo/barranquilla/ciudad-mallorquin,barrio,barranquilla/ciudad-mallorquin,"Ciudad Mallorquin, Barranquilla",,0.0765,0.0675,0.0164,183,14
+bajas-precio-arriendo/barranquilla/estrato-3,ciudad,barranquilla,Barranquilla,estrato-3,0.0424,0.0682,0.0040,755,32
+bajas-precio-arriendo/barranquilla/estrato-4,ciudad,barranquilla,Barranquilla,estrato-4,0.0304,0.0585,0.0074,1611,49
+bajas-precio-arriendo/barranquilla/estrato-5,ciudad,barranquilla,Barranquilla,estrato-5,0.0313,0.0976,0.0129,1788,56
+bajas-precio-arriendo/barranquilla/estrato-6,ciudad,barranquilla,Barranquilla,estrato-6,0.0225,0.0714,0.0196,1376,31
+bajas-precio-arriendo/barranquilla/miramar,barrio,barranquilla/miramar,"Miramar, Barranquilla",,0.0725,0.0585,0.0155,193,14
+bajas-precio-arriendo/barranquilla/villa-santos,barrio,barranquilla/villa-santos,"Villa Santos, Barranquilla",,0.0327,0.0774,0.0136,367,12
+bajas-precio-arriendo/bello,ciudad,bello,Bello,,0.0703,0.0556,0.0130,924,65
+bajas-precio-arriendo/bello/2-habitaciones,ciudad,bello,Bello,2-habitaciones,0.0538,0.0539,0.0000,223,12
+bajas-precio-arriendo/bello/3-habitaciones,ciudad,bello,Bello,3-habitaciones,0.0746,0.0556,0.0166,603,45
+bajas-precio-arriendo/bello/apartamentos,ciudad,bello,Bello,apartamentos,0.0692,0.0556,0.0117,852,59
+bajas-precio-arriendo/bello/estrato-3,ciudad,bello,Bello,estrato-3,0.0823,0.0548,0.0103,486,40
+bajas-precio-arriendo/bello/estrato-4,ciudad,bello,Bello,estrato-4,0.0524,0.0523,0.0175,401,21
+bajas-precio-arriendo/bello/santa-ana,barrio,bello/santa-ana,"Santa Ana, Bello",,0.1100,0.0263,0.0200,100,11
+bajas-precio-arriendo/bucaramanga,ciudad,bucaramanga,Bucaramanga,,0.1157,0.1000,0.0328,458,53
+bajas-precio-arriendo/bucaramanga/3-habitaciones,ciudad,bucaramanga,Bucaramanga,3-habitaciones,0.0933,0.0646,0.0467,150,14
+bajas-precio-arriendo/bucaramanga/apartamentos,ciudad,bucaramanga,Bucaramanga,apartamentos,0.1250,0.0667,0.0469,256,32
+bajas-precio-arriendo/bucaramanga/casas,ciudad,bucaramanga,Bucaramanga,casas,0.0949,0.1111,0.0127,158,15
+bajas-precio-arriendo/bucaramanga/estrato-4,ciudad,bucaramanga,Bucaramanga,estrato-4,0.1667,0.0714,0.0370,162,27
+bajas-precio-arriendo/cajica,ciudad,cajica,Cajicá,,0.0666,0.0588,0.0261,766,51
+bajas-precio-arriendo/cajica/2-habitaciones,ciudad,cajica,Cajicá,2-habitaciones,0.1039,0.0572,0.0519,154,16
+bajas-precio-arriendo/cajica/3-habitaciones,ciudad,cajica,Cajicá,3-habitaciones,0.0804,0.0625,0.0089,112,9
+bajas-precio-arriendo/cajica/apartamentos,ciudad,cajica,Cajicá,apartamentos,0.0868,0.0602,0.0313,288,25
+bajas-precio-arriendo/cajica/casas,ciudad,cajica,Cajicá,casas,0.0565,0.0521,0.0239,460,26
+bajas-precio-arriendo/cajica/chuntame,barrio,cajica/chuntame,"Chuntame, Cajicá",,0.1139,0.0429,0.0253,79,9
+bajas-precio-arriendo/cajica/estrato-4,ciudad,cajica,Cajicá,estrato-4,0.1049,0.0556,0.0350,286,30
+bajas-precio-arriendo/cajica/estrato-5,ciudad,cajica,Cajicá,estrato-5,0.0403,0.0455,0.0293,273,11
+bajas-precio-arriendo/cali,ciudad,cali,Cali,,0.0779,0.0781,0.0185,2222,173
+bajas-precio-arriendo/cali/2-habitaciones,ciudad,cali,Cali,2-habitaciones,0.1275,0.0625,0.0224,447,57
+bajas-precio-arriendo/cali/3-habitaciones,ciudad,cali,Cali,3-habitaciones,0.0771,0.1000,0.0173,519,40
+bajas-precio-arriendo/cali/apartaestudios,ciudad,cali,Cali,apartaestudios,0.0855,0.0826,0.0159,503,43
+bajas-precio-arriendo/cali/apartamentos,ciudad,cali,Cali,apartamentos,0.0898,0.0714,0.0194,1236,111
+bajas-precio-arriendo/cali/casas,ciudad,cali,Cali,casas,0.0393,0.1111,0.0186,483,19
+bajas-precio-arriendo/cali/estrato-3,ciudad,cali,Cali,estrato-3,0.0706,0.0625,0.0276,326,23
+bajas-precio-arriendo/cali/estrato-4,ciudad,cali,Cali,estrato-4,0.1217,0.0667,0.0209,575,70
+bajas-precio-arriendo/cali/estrato-5,ciudad,cali,Cali,estrato-5,0.0814,0.0882,0.0095,528,43
+bajas-precio-arriendo/cali/estrato-6,ciudad,cali,Cali,estrato-6,0.0389,0.0990,0.0194,720,28
+bajas-precio-arriendo/cali/pance,barrio,cali/pance,"Pance, Cali",,0.0412,0.0909,0.0075,267,11
+bajas-precio-arriendo/cali/valle-del-lili,barrio,cali/valle-del-lili,"Valle del Lili, Cali",,0.1515,0.0625,0.0202,99,15
+bajas-precio-arriendo/cartagena,ciudad,cartagena,Cartagena,,0.0389,0.0909,0.0127,2285,89
+bajas-precio-arriendo/cartagena/1-habitacion,ciudad,cartagena,Cartagena,1-habitacion,0.0511,0.0685,0.0120,333,17
+bajas-precio-arriendo/cartagena/2-habitaciones,ciudad,cartagena,Cartagena,2-habitaciones,0.0393,0.0938,0.0083,966,38
+bajas-precio-arriendo/cartagena/3-habitaciones,ciudad,cartagena,Cartagena,3-habitaciones,0.0388,0.1069,0.0129,619,24
+bajas-precio-arriendo/cartagena/apartamentos,ciudad,cartagena,Cartagena,apartamentos,0.0414,0.0909,0.0106,1983,82
+bajas-precio-arriendo/cartagena/bocagrande,barrio,cartagena/bocagrande,"Bocagrande, Cartagena",,0.0362,0.0685,0.0090,221,8
+bajas-precio-arriendo/cartagena/crespo,barrio,cartagena/crespo,"Crespo, Cartagena",,0.0678,0.0705,0.0169,118,8
+bajas-precio-arriendo/cartagena/estrato-4,ciudad,cartagena,Cartagena,estrato-4,0.0347,0.0985,0.0223,403,14
+bajas-precio-arriendo/cartagena/estrato-5,ciudad,cartagena,Cartagena,estrato-5,0.0421,0.1000,0.0114,878,37
+bajas-precio-arriendo/cartagena/estrato-6,ciudad,cartagena,Cartagena,estrato-6,0.0416,0.0797,0.0125,722,30
+bajas-precio-arriendo/cartagena/manga,barrio,cartagena/manga,"Manga, Cartagena",,0.0404,0.1296,0.0179,223,9
+bajas-precio-arriendo/cartagena/serena-del-mar,barrio,cartagena/serena-del-mar,"Serena del Mar, Cartagena",,0.0478,0.0553,0.0191,418,20
+bajas-precio-arriendo/chia,ciudad,chia,Chía,,0.0643,0.0857,0.0287,1011,65
+bajas-precio-arriendo/chia/2-habitaciones,ciudad,chia,Chía,2-habitaciones,0.1243,0.0961,0.0282,177,22
+bajas-precio-arriendo/chia/apartamentos,ciudad,chia,Chía,apartamentos,0.0822,0.1000,0.0239,377,31
+bajas-precio-arriendo/chia/casas,ciudad,chia,Chía,casas,0.0439,0.0857,0.0334,569,25
+bajas-precio-arriendo/chia/estrato-3,ciudad,chia,Chía,estrato-3,0.1098,0.1026,0.0227,264,29
+bajas-precio-arriendo/chia/estrato-4,ciudad,chia,Chía,estrato-4,0.0648,0.0857,0.0341,293,19
+bajas-precio-arriendo/colombia,pais,colombia,Colombia,,0.0375,0.0693,0.0091,72290,2711
+bajas-precio-arriendo/colombia/1-habitacion,pais,colombia,Colombia,1-habitacion,0.0318,0.0769,0.0115,4429,141
+bajas-precio-arriendo/colombia/2-habitaciones,pais,colombia,Colombia,2-habitaciones,0.0447,0.0667,0.0076,19615,876
+bajas-precio-arriendo/colombia/3-habitaciones,pais,colombia,Colombia,3-habitaciones,0.0374,0.0647,0.0088,27536,1031
+bajas-precio-arriendo/colombia/apartaestudios,pais,colombia,Colombia,apartaestudios,0.0477,0.0769,0.0093,4512,215
+bajas-precio-arriendo/colombia/apartamentos,pais,colombia,Colombia,apartamentos,0.0394,0.0667,0.0085,54150,2132
+bajas-precio-arriendo/colombia/casas,pais,colombia,Colombia,casas,0.0267,0.0938,0.0114,13628,364
+bajas-precio-arriendo/colombia/estrato-3,pais,colombia,Colombia,estrato-3,0.0614,0.0698,0.0113,7818,480
+bajas-precio-arriendo/colombia/estrato-4,pais,colombia,Colombia,estrato-4,0.0431,0.0625,0.0097,16598,715
+bajas-precio-arriendo/colombia/estrato-5,pais,colombia,Colombia,estrato-5,0.0341,0.0741,0.0076,22192,757
+bajas-precio-arriendo/colombia/estrato-6,pais,colombia,Colombia,estrato-6,0.0274,0.0708,0.0089,24046,660
+bajas-precio-arriendo/cucuta,ciudad,cucuta,Cúcuta,,0.0327,0.0998,0.0201,398,13
+bajas-precio-arriendo/cucuta/estrato-3,ciudad,cucuta,Cúcuta,estrato-3,0.0577,0.0900,0.0321,156,9
+bajas-precio-arriendo/el-retiro,ciudad,el-retiro,El Retiro,,0.0170,0.1250,0.0090,999,17
+bajas-precio-arriendo/el-retiro/casas,ciudad,el-retiro,El Retiro,casas,0.0253,0.1250,0.0084,474,12
+bajas-precio-arriendo/el-retiro/estrato-5,ciudad,el-retiro,El Retiro,estrato-5,0.0118,0.1077,0.0066,763,9
+bajas-precio-arriendo/envigado,ciudad,envigado,Envigado,,0.0272,0.0541,0.0051,9578,261
+bajas-precio-arriendo/envigado/2-habitaciones,ciudad,envigado,Envigado,2-habitaciones,0.0354,0.0500,0.0052,2516,89
+bajas-precio-arriendo/envigado/3-habitaciones,ciudad,envigado,Envigado,3-habitaciones,0.0266,0.0536,0.0057,4180,111
+bajas-precio-arriendo/envigado/apartaestudios,ciudad,envigado,Envigado,apartaestudios,0.0293,0.0600,0.0033,307,9
+bajas-precio-arriendo/envigado/apartamentos,ciudad,envigado,Envigado,apartamentos,0.0292,0.0526,0.0054,7185,210
+bajas-precio-arriendo/envigado/casas,ciudad,envigado,Envigado,casas,0.0201,0.0787,0.0043,2086,42
+bajas-precio-arriendo/envigado/cumbres,barrio,envigado/cumbres,"Cumbres, Envigado",,0.0267,0.0789,0.0018,562,15
+bajas-precio-arriendo/envigado/el-esmeraldal,barrio,envigado/el-esmeraldal,"El Esmeraldal, Envigado",,0.0645,0.0667,0.0092,217,14
+bajas-precio-arriendo/envigado/estrato-3,ciudad,envigado,Envigado,estrato-3,0.0502,0.0538,0.0031,637,32
+bajas-precio-arriendo/envigado/estrato-4,ciudad,envigado,Envigado,estrato-4,0.0302,0.0533,0.0028,1788,54
+bajas-precio-arriendo/envigado/estrato-5,ciudad,envigado,Envigado,estrato-5,0.0261,0.0517,0.0056,5514,144
+bajas-precio-arriendo/envigado/estrato-6,ciudad,envigado,Envigado,estrato-6,0.0165,0.0667,0.0059,1513,25
+bajas-precio-arriendo/envigado/la-inmaculada,barrio,envigado/la-inmaculada,"La Inmaculada, Envigado",,0.0920,0.0370,0.0115,87,8
+bajas-precio-arriendo/envigado/la-mina,barrio,envigado/la-mina,"La Mina, Envigado",,0.1139,0.0476,0.0000,79,9
+bajas-precio-arriendo/envigado/loma-de-las-brujas,barrio,envigado/loma-de-las-brujas,"Loma de las Brujas, Envigado",,0.0526,0.0522,0.0000,418,22
+bajas-precio-arriendo/envigado/loma-del-escobero,barrio,envigado/loma-del-escobero,"Loma del Escobero, Envigado",,0.0498,0.0476,0.0022,462,23
+bajas-precio-arriendo/envigado/loma-del-esmeraldal,barrio,envigado/loma-del-esmeraldal,"Loma del Esmeraldal, Envigado",,0.0253,0.0400,0.0046,434,11
+bajas-precio-arriendo/envigado/zuniga,barrio,envigado/zuniga,"Zuñiga, Envigado",,0.0843,0.0816,0.0120,249,21
+bajas-precio-arriendo/floridablanca,ciudad,floridablanca,Floridablanca,,0.1296,0.0769,0.0121,247,32
+bajas-precio-arriendo/floridablanca/3-habitaciones,ciudad,floridablanca,Floridablanca,3-habitaciones,0.1074,0.0817,0.0134,149,16
+bajas-precio-arriendo/floridablanca/apartamentos,ciudad,floridablanca,Floridablanca,apartamentos,0.1444,0.0769,0.0160,187,27
+bajas-precio-arriendo/floridablanca/canaveral,barrio,floridablanca/canaveral,"Cañaveral, Floridablanca",,0.1075,0.0812,0.0215,93,10
+bajas-precio-arriendo/floridablanca/estrato-5,ciudad,floridablanca,Floridablanca,estrato-5,0.1518,0.0909,0.0000,112,17
+bajas-precio-arriendo/ibague,ciudad,ibague,Ibagué,,0.0618,0.0909,0.0145,275,17
+bajas-precio-arriendo/ibague/3-habitaciones,ciudad,ibague,Ibagué,3-habitaciones,0.0638,0.1114,0.0213,141,9
+bajas-precio-arriendo/ibague/apartamentos,ciudad,ibague,Ibagué,apartamentos,0.0565,0.0909,0.0174,230,13
+bajas-precio-arriendo/itagui,ciudad,itagui,Itagüí,,0.0342,0.0444,0.0123,732,25
+bajas-precio-arriendo/itagui/3-habitaciones,ciudad,itagui,Itagüí,3-habitaciones,0.0381,0.0556,0.0167,420,16
+bajas-precio-arriendo/itagui/apartamentos,ciudad,itagui,Itagüí,apartamentos,0.0348,0.0444,0.0136,661,23
+bajas-precio-arriendo/itagui/estrato-3,ciudad,itagui,Itagüí,estrato-3,0.0337,0.0563,0.0135,297,10
+bajas-precio-arriendo/itagui/estrato-4,ciudad,itagui,Itagüí,estrato-4,0.0394,0.0556,0.0141,355,14
+bajas-precio-arriendo/la-calera,ciudad,la-calera,La Calera,,0.0462,0.0702,0.0066,303,14
+bajas-precio-arriendo/la-calera/casas,ciudad,la-calera,La Calera,casas,0.0469,0.0690,0.0078,256,12
+bajas-precio-arriendo/la-ceja,ciudad,la-ceja,La Ceja,,0.0234,0.0817,0.0164,428,10
+bajas-precio-arriendo/la-estrella,ciudad,la-estrella,La Estrella,,0.0367,0.0800,0.0196,409,15
+bajas-precio-arriendo/la-estrella/3-habitaciones,ciudad,la-estrella,La Estrella,3-habitaciones,0.0452,0.0909,0.0101,199,9
+bajas-precio-arriendo/la-estrella/apartamentos,ciudad,la-estrella,La Estrella,apartamentos,0.0361,0.0829,0.0180,388,14
+bajas-precio-arriendo/la-estrella/estrato-4,ciudad,la-estrella,La Estrella,estrato-4,0.0319,0.0909,0.0248,282,9
+bajas-precio-arriendo/madrid,ciudad,madrid,Madrid,,0.1467,0.0769,0.0222,225,33
+bajas-precio-arriendo/madrid/3-habitaciones,ciudad,madrid,Madrid,3-habitaciones,0.1214,0.0769,0.0231,173,21
+bajas-precio-arriendo/madrid/apartamentos,ciudad,madrid,Madrid,apartamentos,0.1480,0.0769,0.0224,223,33
+bajas-precio-arriendo/madrid/estrato-3,ciudad,madrid,Madrid,estrato-3,0.1739,0.0801,0.0109,92,16
+bajas-precio-arriendo/madrid/estrato-4,ciudad,madrid,Madrid,estrato-4,0.1176,0.0839,0.0168,119,14
+bajas-precio-arriendo/madrid/la-prosperidad,barrio,madrid/la-prosperidad,"La Prosperidad, Madrid",,0.1148,0.0821,0.0082,122,14
+bajas-precio-arriendo/manizales,ciudad,manizales,Manizales,,0.0268,0.1071,0.0366,410,11
+bajas-precio-arriendo/medellin,ciudad,medellin,Medellín,,0.0378,0.0667,0.0074,29521,1117
+bajas-precio-arriendo/medellin/1-habitacion,ciudad,medellin,Medellín,1-habitacion,0.0286,0.0690,0.0132,2270,65
+bajas-precio-arriendo/medellin/2-habitaciones,ciudad,medellin,Medellín,2-habitaciones,0.0491,0.0604,0.0057,7520,369
+bajas-precio-arriendo/medellin/3-habitaciones,ciudad,medellin,Medellín,3-habitaciones,0.0370,0.0645,0.0073,12317,456
+bajas-precio-arriendo/medellin/alejandria,barrio,medellin/alejandria,"Alejandría, Medellín",,0.0277,0.0678,0.0098,614,17
+bajas-precio-arriendo/medellin/altos-del-poblado,barrio,medellin/altos-del-poblado,"Altos del Poblado, Medellín",,0.0178,0.0388,0.0036,561,10
+bajas-precio-arriendo/medellin/apartaestudios,ciudad,medellin,Medellín,apartaestudios,0.0398,0.0833,0.0069,2036,81
+bajas-precio-arriendo/medellin/apartamentos,ciudad,medellin,Medellín,apartamentos,0.0391,0.0627,0.0072,23785,931
+bajas-precio-arriendo/medellin/belen,barrio,medellin/belen,"Belén, Medellín",,0.0392,0.0532,0.0039,510,20
+bajas-precio-arriendo/medellin/boston,barrio,medellin/boston,"Boston, Medellín",,0.0662,0.0588,0.0000,151,10
+bajas-precio-arriendo/medellin/calasanz,barrio,medellin/calasanz,"Calasanz, Medellín",,0.0399,0.0789,0.0063,476,19
+bajas-precio-arriendo/medellin/casas,ciudad,medellin,Medellín,casas,0.0284,0.0938,0.0086,3700,105
+bajas-precio-arriendo/medellin/castropol,barrio,medellin/castropol,"Castropol, Medellín",,0.0319,0.0667,0.0077,1036,33
+bajas-precio-arriendo/medellin/ciudad-del-rio,barrio,medellin/ciudad-del-rio,"Ciudad del Rio, Medellín",,0.0587,0.0816,0.0081,494,29
+bajas-precio-arriendo/medellin/conquistadores,barrio,medellin/conquistadores,"Conquistadores, Medellín",,0.0657,0.0833,0.0069,289,19
+bajas-precio-arriendo/medellin/el-poblado,barrio,medellin/el-poblado,"El Poblado, Medellín",,0.0218,0.0625,0.0072,5729,125
+bajas-precio-arriendo/medellin/el-tesoro,barrio,medellin/el-tesoro,"El Tesoro, Medellín",,0.0310,0.0774,0.0054,1292,40
+bajas-precio-arriendo/medellin/estadio,barrio,medellin/estadio,"Estadio, Medellín",,0.0794,0.0909,0.0000,189,15
+bajas-precio-arriendo/medellin/estrato-2,ciudad,medellin,Medellín,estrato-2,0.0745,0.1012,0.0311,161,12
+bajas-precio-arriendo/medellin/estrato-3,ciudad,medellin,Medellín,estrato-3,0.0741,0.0741,0.0085,1646,122
+bajas-precio-arriendo/medellin/estrato-4,ciudad,medellin,Medellín,estrato-4,0.0469,0.0625,0.0080,3857,181
+bajas-precio-arriendo/medellin/estrato-5,ciudad,medellin,Medellín,estrato-5,0.0411,0.0698,0.0057,7756,319
+bajas-precio-arriendo/medellin/estrato-6,ciudad,medellin,Medellín,estrato-6,0.0296,0.0638,0.0075,15926,472
+bajas-precio-arriendo/medellin/florida-nueva,barrio,medellin/florida-nueva,"Florida Nueva, Medellín",,0.0625,0.0909,0.0391,128,8
+bajas-precio-arriendo/medellin/la-aguacatala,barrio,medellin/la-aguacatala,"La Aguacatala, Medellín",,0.0351,0.1209,0.0044,228,8
+bajas-precio-arriendo/medellin/la-america,barrio,medellin/la-america,"La América, Medellín",,0.0909,0.0705,0.0273,110,10
+bajas-precio-arriendo/medellin/la-castellana,barrio,medellin/la-castellana,"La Castellana, Medellín",,0.0483,0.0822,0.0151,331,16
+bajas-precio-arriendo/medellin/la-florida,barrio,medellin/la-florida,"La Florida, Medellín",,0.0388,0.0588,0.0111,541,21
+bajas-precio-arriendo/medellin/lalinde,barrio,medellin/lalinde,"Lalinde, Medellín",,0.0773,0.0930,0.0083,362,28
+bajas-precio-arriendo/medellin/las-acacias,barrio,medellin/las-acacias,"Las Acacias, Medellín",,0.0435,0.1250,0.0193,207,9
+bajas-precio-arriendo/medellin/las-lomas,barrio,medellin/las-lomas,"Las Lomas, Medellín",,0.0311,0.0462,0.0031,322,10
+bajas-precio-arriendo/medellin/las-palmas,barrio,medellin/las-palmas,"Las Palmas, Medellín",,0.0213,0.1071,0.0071,564,12
+bajas-precio-arriendo/medellin/laureles,barrio,medellin/laureles,"Laureles, Medellín",,0.0373,0.0760,0.0081,1609,60
+bajas-precio-arriendo/medellin/loma-de-los-bernal,barrio,medellin/loma-de-los-bernal,"Loma de los Bernal, Medellín",,0.0417,0.0402,0.0083,240,10
+bajas-precio-arriendo/medellin/lorena,barrio,medellin/lorena,"Lorena, Medellín",,0.0841,0.0625,0.0047,214,18
+bajas-precio-arriendo/medellin/los-balsos,barrio,medellin/los-balsos,"Los Balsos, Medellín",,0.0329,0.0517,0.0055,1643,54
+bajas-precio-arriendo/medellin/los-colores,barrio,medellin/los-colores,"Los Colores, Medellín",,0.0391,0.0366,0.0000,230,9
+bajas-precio-arriendo/medellin/patio-bonito,barrio,medellin/patio-bonito,"Patio Bonito, Medellín",,0.0369,0.0460,0.0074,406,15
+bajas-precio-arriendo/medellin/poblado,barrio,medellin/poblado,"Poblado, Medellín",,0.0367,0.0500,0.0102,491,18
+bajas-precio-arriendo/medellin/robledo,barrio,medellin/robledo,"Robledo, Medellín",,0.0533,0.0778,0.0267,150,8
+bajas-precio-arriendo/medellin/san-german,barrio,medellin/san-german,"San German, Medellín",,0.0684,0.0588,0.0085,117,8
+bajas-precio-arriendo/medellin/san-joaquin,barrio,medellin/san-joaquin,"San Joaquín, Medellín",,0.0886,0.0520,0.0127,158,14
+bajas-precio-arriendo/medellin/san-lucas,barrio,medellin/san-lucas,"San Lucas, Medellín",,0.0277,0.0571,0.0108,830,23
+bajas-precio-arriendo/medellin/santa-maria-de-los-angeles,barrio,medellin/santa-maria-de-los-angeles,"Santa María de los Ángeles, Medellín",,0.0419,0.0667,0.0054,739,31
+bajas-precio-arriendo/medellin/suramericana,barrio,medellin/suramericana,"Suramericana, Medellín",,0.0941,0.0667,0.0118,85,8
+bajas-precio-arriendo/mosquera,ciudad,mosquera,Mosquera,,0.0909,0.0759,0.0182,110,10
+bajas-precio-arriendo/mosquera/apartamentos,ciudad,mosquera,Mosquera,apartamentos,0.0900,0.0852,0.0200,100,9
+bajas-precio-arriendo/pereira,ciudad,pereira,Pereira,,0.0045,0.1489,0.0067,2693,12
+bajas-precio-arriendo/rionegro,ciudad,rionegro,Rionegro,,0.0188,0.0741,0.0073,4794,90
+bajas-precio-arriendo/rionegro/2-habitaciones,ciudad,rionegro,Rionegro,2-habitaciones,0.0217,0.0667,0.0026,1892,41
+bajas-precio-arriendo/rionegro/3-habitaciones,ciudad,rionegro,Rionegro,3-habitaciones,0.0226,0.0714,0.0145,1107,25
+bajas-precio-arriendo/rionegro/apartamentos,ciudad,rionegro,Rionegro,apartamentos,0.0218,0.0733,0.0064,3256,71
+bajas-precio-arriendo/rionegro/casas,ciudad,rionegro,Rionegro,casas,0.0128,0.1167,0.0100,1404,18
+bajas-precio-arriendo/rionegro/el-porvenir,barrio,rionegro/el-porvenir,"El Porvenir, Rionegro",,0.0182,0.0704,0.0013,769,14
+bajas-precio-arriendo/rionegro/estrato-4,ciudad,rionegro,Rionegro,estrato-4,0.0217,0.0741,0.0059,1518,33
+bajas-precio-arriendo/rionegro/estrato-5,ciudad,rionegro,Rionegro,estrato-5,0.0184,0.0741,0.0077,2341,43
+bajas-precio-arriendo/rionegro/san-antonio-de-pereira,barrio,rionegro/san-antonio-de-pereira,"San Antonio de Pereira, Rionegro",,0.0402,0.0741,0.0134,224,9
+bajas-precio-arriendo/sabaneta,ciudad,sabaneta,Sabaneta,,0.0305,0.0571,0.0035,3667,112
+bajas-precio-arriendo/sabaneta/2-habitaciones,ciudad,sabaneta,Sabaneta,2-habitaciones,0.0192,0.0619,0.0086,1042,20
+bajas-precio-arriendo/sabaneta/3-habitaciones,ciudad,sabaneta,Sabaneta,3-habitaciones,0.0378,0.0571,0.0018,2275,86
+bajas-precio-arriendo/sabaneta/apartamentos,ciudad,sabaneta,Sabaneta,apartamentos,0.0312,0.0571,0.0038,3466,108
+bajas-precio-arriendo/sabaneta/aves-maria,barrio,sabaneta/aves-maria,"Aves Maria, Sabaneta",,0.0424,0.0714,0.0000,283,12
+bajas-precio-arriendo/sabaneta/estrato-3,ciudad,sabaneta,Sabaneta,estrato-3,0.0356,0.0636,0.0020,506,18
+bajas-precio-arriendo/sabaneta/estrato-4,ciudad,sabaneta,Sabaneta,estrato-4,0.0303,0.0556,0.0031,2868,87
+bajas-precio-arriendo/sabaneta/las-lomitas,barrio,sabaneta/las-lomitas,"Las Lomitas, Sabaneta",,0.0299,0.0782,0.0090,334,10
+bajas-precio-arriendo/sabaneta/prados-de-sabaneta,barrio,sabaneta/prados-de-sabaneta,"Prados de Sabaneta, Sabaneta",,0.0530,0.0513,0.0066,151,8
+bajas-precio-arriendo/sabaneta/san-jose,barrio,sabaneta/san-jose,"San Jose, Sabaneta",,0.0483,0.0381,0.0000,290,14
+bajas-precio-arriendo/santa-marta,ciudad,santa-marta,Santa Marta,,0.0380,0.1036,0.0089,790,30
+bajas-precio-arriendo/santa-marta/1-habitacion,ciudad,santa-marta,Santa Marta,1-habitacion,0.0569,0.1111,0.0000,211,12
+bajas-precio-arriendo/santa-marta/3-habitaciones,ciudad,santa-marta,Santa Marta,3-habitaciones,0.0724,0.2143,0.0132,152,11
+bajas-precio-arriendo/santa-marta/apartamentos,ciudad,santa-marta,Santa Marta,apartamentos,0.0423,0.1111,0.0063,639,27
+bajas-precio-arriendo/santa-marta/estrato-4,ciudad,santa-marta,Santa Marta,estrato-4,0.0593,0.0931,0.0074,135,8
+bajas-precio-arriendo/santa-marta/estrato-6,ciudad,santa-marta,Santa Marta,estrato-6,0.0291,0.1111,0.0048,413,12
+bajas-precio-arriendo/santa-marta/pozos-colorados,barrio,santa-marta/pozos-colorados,"Pozos Colorados, Santa Marta",,0.1100,0.1000,0.0000,100,11
+bajas-precio-arriendo/soacha,ciudad,soacha,Soacha,,0.1370,0.0731,0.0000,219,30
+bajas-precio-arriendo/soacha/2-habitaciones,ciudad,soacha,Soacha,2-habitaciones,0.1636,0.0731,0.0000,110,18
+bajas-precio-arriendo/soacha/3-habitaciones,ciudad,soacha,Soacha,3-habitaciones,0.1111,0.0661,0.0000,90,10
+bajas-precio-arriendo/soacha/apartamentos,ciudad,soacha,Soacha,apartamentos,0.1393,0.0703,0.0000,201,28
+bajas-precio-arriendo/soacha/estrato-3,ciudad,soacha,Soacha,estrato-3,0.1437,0.0695,0.0000,167,24
+bajas-precio-arriendo/villavicencio,ciudad,villavicencio,Villavicencio,,0.0860,0.0911,0.0215,93,8
+bajas-precio-arriendo/zipaquira,ciudad,zipaquira,Zipaquirá,,0.0833,0.0714,0.0076,132,11
+bajas-precio-arriendo/zipaquira/3-habitaciones,ciudad,zipaquira,Zipaquirá,3-habitaciones,0.1019,0.0714,0.0093,108,11
+bajas-precio-arriendo/zipaquira/apartamentos,ciudad,zipaquira,Zipaquirá,apartamentos,0.0917,0.0714,0.0083,120,11

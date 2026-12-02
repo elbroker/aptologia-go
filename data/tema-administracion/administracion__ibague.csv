@@ -1,0 +1,8 @@
+estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos
+administracion/ibague,ciudad,ibague,Ibagué,,211000,0.2066,1128000,259
+administracion/ibague/apartamentos,ciudad,ibague,Ibagué,apartamentos,206500,0.2066,1093589,239
+administracion/ibague/2-habitaciones,ciudad,ibague,Ibagué,2-habitaciones,175000,0.2067,959300,75
+administracion/ibague/3-habitaciones,ciudad,ibague,Ibagué,3-habitaciones,241000,0.2065,1220000,155
+administracion/ibague/estrato-3,ciudad,ibague,Ibagué,estrato-3,204000,0.2079,993589,120
+administracion/ibague/estrato-4,ciudad,ibague,Ibagué,estrato-4,331275,0.1924,1643386,76
+administracion/ibague/la-samaria,barrio,ibague/la-samaria,La Samaria,,215950,0.1897,1246547,32

@@ -1,0 +1,8 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,Pereira,Maraya,2150000,2150000,28800,5600000,6.2,1450000,2430000,74,0.8,5,96,179,69
+2,Pereira,La Villa,2180000,2180000,32300,5370000,7.2,,2540000,62,1.4,5,64,116,54
+3,Pereira,Galicia,2200000,2200000,28600,5850000,5.9,1400000,2300000,84,2.9,5,193,314,82
+4,Pereira,Los Corales,2300000,2300000,34100,5070000,8.1,1550000,3400000,79,0,5,93,121,53
+5,Pereira,Ciudad Jardín,2300000,2300000,34600,4890000,8.5,,2450000,70,0,5,63,60,46
+6,Pereira,Belmonte,2330000,2330000,34100,5830000,7,1580000,2900000,82,0,5,76,153,45
+7,Pereira,Unicentro,2360000,2360000,30700,4670000,7.9,1200000,2750000,63,0,5,50,54,49

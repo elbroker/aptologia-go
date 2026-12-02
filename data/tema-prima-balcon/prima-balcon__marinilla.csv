@@ -1,0 +1,6 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/marinilla,ciudad,marinilla,Marinilla,,0.0294,0.5577,1925000,1715000,416,232,184
+prima-balcon/marinilla/apartamentos,ciudad,marinilla,Marinilla,apartamentos,0.0294,0.5912,1800000,1700000,340,201,139
+prima-balcon/marinilla/2-habitaciones,ciudad,marinilla,Marinilla,2-habitaciones,0.0690,0.6167,1900000,1700000,180,111,69
+prima-balcon/marinilla/3-habitaciones,ciudad,marinilla,Marinilla,3-habitaciones,-0.0429,0.6099,1800000,1700000,141,86,55
+prima-balcon/marinilla/estrato-4,ciudad,marinilla,Marinilla,estrato-4,-0.0725,0.7547,2000000,2000000,159,120,39

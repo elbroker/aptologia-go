@@ -1,0 +1,10 @@
+estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos
+administracion/zipaquira,ciudad,zipaquira,Zipaquirá,,177472,0.1600,1120000,246
+administracion/zipaquira/apartamentos,ciudad,zipaquira,Zipaquirá,apartamentos,175000,0.1579,1100000,237
+administracion/zipaquira/3-habitaciones,ciudad,zipaquira,Zipaquirá,3-habitaciones,175000,0.1571,1120000,212
+administracion/zipaquira/estrato-3,ciudad,zipaquira,Zipaquirá,estrato-3,170000,0.1579,1000000,154
+administracion/zipaquira/estrato-4,ciudad,zipaquira,Zipaquirá,estrato-4,210000,0.1600,1300000,77
+administracion/zipaquira/las-villas,barrio,zipaquira/las-villas,Las Villas,,200000,0.1758,1200000,40
+administracion/zipaquira/algarra,barrio,zipaquira/algarra,Algarra,,195000,0.1503,1300000,26
+administracion/zipaquira/san-rafael,barrio,zipaquira/san-rafael,San Rafael,,150000,0.1500,1000000,42
+administracion/zipaquira/villa-maria,barrio,zipaquira/villa-maria,Villa Maria,,144000,0.1505,950000,30

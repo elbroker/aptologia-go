@@ -1,0 +1,4 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-arriendo/el-retiro,ciudad,el-retiro,El Retiro,,0.0170,0.1250,0.0090,999,17
+bajas-precio-arriendo/el-retiro/casas,ciudad,el-retiro,El Retiro,casas,0.0253,0.1250,0.0084,474,12
+bajas-precio-arriendo/el-retiro/estrato-5,ciudad,el-retiro,El Retiro,estrato-5,0.0118,0.1077,0.0066,763,9

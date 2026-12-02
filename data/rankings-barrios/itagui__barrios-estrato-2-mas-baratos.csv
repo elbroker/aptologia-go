@@ -1,0 +1,6 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,Itagüí,Los Gómez,2020000,2020000,29900,7070000,5.1,1240000,,37,1.7,2,44,31,41
+2,Itagüí,San José,2230000,2230000,30700,,,1280000,2910000,36,1.4,2,55,12,50
+3,Itagüí,San Pablo,2260000,2260000,30300,5080000,7.2,1450000,3000000,37,0,2,44,26,45
+4,Itagüí,Los Naranjos,2300000,2300000,32100,5950000,6.5,1470000,3100000,36,0,2,48,35,38
+5,Itagüí,Pilsen,2340000,2340000,30100,6320000,5.7,1450000,3510000,49,1.5,2,53,51,51

@@ -1,0 +1,22 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/cucuta,ciudad,cucuta,Cúcuta,,5000000,2.86,1500000,1603
+ingreso-para-arrendar/cucuta/apartamentos,ciudad,cucuta,Cúcuta,apartamentos,4466667,2.55,1340000,1137
+ingreso-para-arrendar/cucuta/apartaestudios,ciudad,cucuta,Cúcuta,apartaestudios,3000000,1.71,900000,57
+ingreso-para-arrendar/cucuta/casas,ciudad,cucuta,Cúcuta,casas,9000000,5.14,2700000,409
+ingreso-para-arrendar/cucuta/1-habitacion,ciudad,cucuta,Cúcuta,1-habitacion,3333333,1.90,1000000,71
+ingreso-para-arrendar/cucuta/2-habitaciones,ciudad,cucuta,Cúcuta,2-habitaciones,3833333,2.19,1150000,331
+ingreso-para-arrendar/cucuta/3-habitaciones,ciudad,cucuta,Cúcuta,3-habitaciones,4745000,2.71,1423500,666
+ingreso-para-arrendar/cucuta/estrato-2,ciudad,cucuta,Cúcuta,estrato-2,2500000,1.43,750000,45
+ingreso-para-arrendar/cucuta/estrato-3,ciudad,cucuta,Cúcuta,estrato-3,4022500,2.30,1206750,312
+ingreso-para-arrendar/cucuta/estrato-4,ciudad,cucuta,Cúcuta,estrato-4,6666667,3.81,2000000,226
+ingreso-para-arrendar/cucuta/estrato-5,ciudad,cucuta,Cúcuta,estrato-5,8483333,4.85,2545000,106
+ingreso-para-arrendar/cucuta/la-riviera,barrio,cucuta/la-riviera,La Riviera,,9666667,5.52,2900000,27
+ingreso-para-arrendar/cucuta/caobos,barrio,cucuta/caobos,Caobos,,8221667,4.70,2466500,58
+ingreso-para-arrendar/cucuta/colsag,barrio,cucuta/colsag,Colsag,,6750000,3.86,2025000,36
+ingreso-para-arrendar/cucuta/bellavista,barrio,cucuta/bellavista,Bellavista,,5833333,3.33,1750000,65
+ingreso-para-arrendar/cucuta/el-centro,barrio,cucuta/el-centro,El Centro,,5000000,2.86,1500000,554
+ingreso-para-arrendar/cucuta/prados-del-este,barrio,cucuta/prados-del-este,Prados del Este,,4760333,2.72,1428100,79
+ingreso-para-arrendar/cucuta/el-contento,barrio,cucuta/el-contento,El Contento,,4333333,2.47,1300000,29
+ingreso-para-arrendar/cucuta/bocono,barrio,cucuta/bocono,Boconó,,4166667,2.38,1250000,203
+ingreso-para-arrendar/cucuta/la-playa,barrio,cucuta/la-playa,La Playa,,4000000,2.28,1200000,40
+ingreso-para-arrendar/cucuta/el-llano,barrio,cucuta/el-llano,El Llano,,3333333,1.90,1000000,35

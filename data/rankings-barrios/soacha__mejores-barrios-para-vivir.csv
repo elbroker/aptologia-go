@@ -1,0 +1,10 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,Soacha,Ciudad Verde,73,850000,16700,3330000,6,700000,870000,48,2.5,3,249,675,73
+2,Soacha,Hogares Soacha,64,920000,16900,2980000,6.8,780000,1490000,52,0,1,112,95,64
+3,Soacha,Hogares,54,1100000,16300,3000000,6.5,700000,1690000,45,0,1,95,45,54
+4,Soacha,San Mateo,53,1770000,26700,3450000,9.3,1060000,2730000,56,2.5,3,92,101,53
+5,Soacha,Parque Campestre,52,2580000,37900,2940000,15.5,1730000,4790000,66,0.8,5,99,151,52
+6,Soacha,Compartir,46,900000,17200,3060000,6.7,720000,1840000,51,0,1,107,39,46
+7,Soacha,Uaecd 007,39,900000,16700,3290000,6.1,,1350000,32,14.1,1,57,23,39
+8,Soacha,San Humberto,28,2390000,33900,,,1600000,3910000,65,0,4,89,16,28
+9,Soacha,San Nicolás,26,1530000,22400,,,1050000,2600000,50,0,2,86,4,26

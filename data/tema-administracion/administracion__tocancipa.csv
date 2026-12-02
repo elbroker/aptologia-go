@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos
+administracion/tocancipa,ciudad,tocancipa,Tocancipá,,174000,0.1595,1000000,69
+administracion/tocancipa/apartamentos,ciudad,tocancipa,Tocancipá,apartamentos,171950,0.1643,1000000,66
+administracion/tocancipa/3-habitaciones,ciudad,tocancipa,Tocancipá,3-habitaciones,170566,0.1631,1000000,52
+administracion/tocancipa/verganzo,barrio,tocancipa/verganzo,Verganzo,,160000,0.1583,949658,27

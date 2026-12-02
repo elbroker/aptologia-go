@@ -1,0 +1,25 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/cartagena,ciudad,cartagena,Cartagena,,0.6162,42582,5491,Menos de 40 m²:60606:45|40 a 60 m²:44000:1141|60 a 80 m²:43056:1184|80 a 120 m²:43750:1572|Más de 120 m²:37500:1549
+arriendo-m2-tamano/cartagena/apartamentos,ciudad,cartagena,Cartagena,apartamentos,0.4842,43333,4853,Menos de 40 m²:60606:24|40 a 60 m²:43607:1082|60 a 80 m²:43056:1164|80 a 120 m²:44037:1499|Más de 120 m²:40835:1084
+arriendo-m2-tamano/cartagena/1-habitacion,ciudad,cartagena,Cartagena,1-habitacion,0.3209,52727,747,Menos de 40 m²:60606:23|40 a 60 m²:52231:375|60 a 80 m²:53333:301|80 a 120 m²:45882:47
+arriendo-m2-tamano/cartagena/2-habitaciones,ciudad,cartagena,Cartagena,2-habitaciones,0.0224,43269,2354,40 a 60 m²:41379:589|60 a 80 m²:41558:727|80 a 120 m²:47500:907|Más de 120 m²:40472:130
+arriendo-m2-tamano/cartagena/3-habitaciones,ciudad,cartagena,Cartagena,3-habitaciones,-0.1024,39583,1585,40 a 60 m²:37255:116|60 a 80 m²:28375:135|80 a 120 m²:39344:532|Más de 120 m²:41507:802
+arriendo-m2-tamano/cartagena/estrato-3,ciudad,cartagena,Cartagena,estrato-3,0.5144,31429,533,40 a 60 m²:37037:275|60 a 80 m²:26667:158|80 a 120 m²:20625:52|Más de 120 m²:24457:46
+arriendo-m2-tamano/cartagena/estrato-4,ciudad,cartagena,Cartagena,estrato-4,0.5517,39286,823,40 a 60 m²:43103:301|60 a 80 m²:38998:208|80 a 120 m²:32727:160|Más de 120 m²:27778:147
+arriendo-m2-tamano/cartagena/estrato-5,ciudad,cartagena,Cartagena,estrato-5,0.3835,44597,1548,40 a 60 m²:52083:223|60 a 80 m²:48684:348|80 a 120 m²:43692:511|Más de 120 m²:37645:448
+arriendo-m2-tamano/cartagena/estrato-6,ciudad,cartagena,Cartagena,estrato-6,0.2535,50000,1214,40 a 60 m²:57761:93|60 a 80 m²:53333:201|80 a 120 m²:51875:449|Más de 120 m²:46079:467
+arriendo-m2-tamano/cartagena/crespo,barrio,cartagena/crespo,Crespo,,1.2326,41586,304,40 a 60 m²:69767:37|60 a 80 m²:41333:62|80 a 120 m²:45000:118|Más de 120 m²:31250:85
+arriendo-m2-tamano/cartagena/boca-grande,barrio,cartagena/boca-grande,Boca Grande,,1.0455,47000,117,40 a 60 m²:68182:13|60 a 80 m²:65823:17|80 a 120 m²:44784:34|Más de 120 m²:33333:51
+arriendo-m2-tamano/cartagena/bocagrande,barrio,cartagena/bocagrande,Bocagrande,,0.6190,47897,454,40 a 60 m²:63909:41|60 a 80 m²:66667:65|80 a 120 m²:46833:148|Más de 120 m²:39474:195
+arriendo-m2-tamano/cartagena/el-laguito,barrio,cartagena/el-laguito,El Laguito,,0.5345,47619,95,40 a 60 m²:49087:23|60 a 80 m²:54667:22|80 a 120 m²:47932:22|Más de 120 m²:31989:24
+arriendo-m2-tamano/cartagena/cielo-mar,barrio,cartagena/cielo-mar,Cielo Mar,,0.5214,47788,124,60 a 80 m²:48684:34|80 a 120 m²:48664:68|Más de 120 m²:32000:17
+arriendo-m2-tamano/cartagena/manga,barrio,cartagena/manga,Manga,,0.4840,42202,529,40 a 60 m²:57447:20|60 a 80 m²:49342:29|80 a 120 m²:45588:157|Más de 120 m²:38710:317
+arriendo-m2-tamano/cartagena/la-boquilla,barrio,cartagena/la-boquilla,La Boquilla,,0.4408,45200,288,40 a 60 m²:57692:27|60 a 80 m²:49200:54|80 a 120 m²:45349:145|Más de 120 m²:40041:62
+arriendo-m2-tamano/cartagena/zona-norte,barrio,cartagena/zona-norte,Zona Norte,,0.4129,40541,73,60 a 80 m²:41145:20|80 a 120 m²:44357:26|Más de 120 m²:29121:17
+arriendo-m2-tamano/cartagena/el-cabrero,barrio,cartagena/el-cabrero,El Cabrero,,0.4054,44330,191,40 a 60 m²:55769:14|60 a 80 m²:53333:45|80 a 120 m²:40816:63|Más de 120 m²:39683:69
+arriendo-m2-tamano/cartagena/marbella,barrio,cartagena/marbella,Marbella,,0.3315,45455,242,40 a 60 m²:46091:29|60 a 80 m²:50000:44|80 a 120 m²:45455:124|Más de 120 m²:34615:45
+arriendo-m2-tamano/cartagena/la-providencia,barrio,cartagena/la-providencia,La Providencia,,0.1619,41053,145,40 a 60 m²:42593:47|60 a 80 m²:40424:42|80 a 120 m²:40473:32|Más de 120 m²:36658:24
+arriendo-m2-tamano/cartagena/sin-datos,barrio,cartagena/sin-datos,Sin Datos,,0.1495,37358,43,40 a 60 m²:37358:13|60 a 80 m²:39960:14|80 a 120 m²:32500:13
+arriendo-m2-tamano/cartagena/pie-de-la-popa,barrio,cartagena/pie-de-la-popa,Pie de la Popa,,0.1314,31111,120,60 a 80 m²:31429:21|80 a 120 m²:25122:24|Más de 120 m²:27778:67
+arriendo-m2-tamano/cartagena/el-centro,barrio,cartagena/el-centro,El Centro,,0.1306,48649,123,40 a 60 m²:53912:32|60 a 80 m²:45714:33|80 a 120 m²:44792:33|Más de 120 m²:47682:18
+arriendo-m2-tamano/cartagena/serena-del-mar,barrio,cartagena/serena-del-mar,Serena del Mar,,0.1121,43902,633,Menos de 40 m²:55606:12|40 a 60 m²:44828:236|60 a 80 m²:43569:220|80 a 120 m²:42553:126|Más de 120 m²:50000:39

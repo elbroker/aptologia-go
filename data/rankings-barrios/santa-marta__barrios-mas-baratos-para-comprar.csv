@@ -1,0 +1,26 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,Santa Marta,El Cisne,2700000,,,2700000,,,,,,3,4,40,
+2,Santa Marta,Puerto Mosquito,3750000,,,3750000,,,,,,,3,20,
+3,Santa Marta,Andrea Carolina,3790000,1530000,23500,3790000,7.4,,,91,61.9,3,20,20,71
+4,Santa Marta,Urbanización Riascos,3800000,,,3800000,,,,,,5,4,53,
+5,Santa Marta,Curinca,3870000,,,3870000,,,,,,3,4,34,
+6,Santa Marta,San Francisco,4090000,,,4090000,,,,,,3,2,34,
+7,Santa Marta,Mamatoco,4270000,,,4270000,,,,,,4,10,31,
+8,Santa Marta,Jardín,4380000,,,4380000,,,,,,6,5,101,
+9,Santa Marta,San Pedro Alejandrino,4410000,,,4410000,,,,,,4,3,47,
+10,Santa Marta,Bavaria,4420000,2800000,34200,4420000,9.3,1940000,3360000,67,6.7,6,89,438,77
+11,Santa Marta,Líbano,4880000,,,4880000,,,,,,3,8,21,
+12,Santa Marta,El Mayor,5290000,,,5290000,,,,,,4,1,23,
+13,Santa Marta,El Prado,5480000,3750000,46900,5480000,10.3,2370000,5050000,69,14.8,4,70,102,59
+14,Santa Marta,Gaira mar,5680000,,,5680000,,,,,,6,1,24,
+15,Santa Marta,Rodadero,5910000,2800000,41500,5910000,8.4,2460000,4500000,77,17,6,166,892,78
+16,Santa Marta,Rodadero Reservado,6000000,3930000,51900,6000000,10.4,1980000,5000000,61,0,6,56,103,30
+17,Santa Marta,Gaira – Centro,6040000,,,6040000,,,,,,,1,22,
+18,Santa Marta,Bellavista los Cocos,6220000,,,6220000,,,,,,6,14,31,
+19,Santa Marta,Los Cocos,6310000,,,6310000,,,,,,6,6,54,
+20,Santa Marta,Centro Histórico,6490000,3600000,47700,6490000,8.8,2270000,5190000,44,7.6,4,50,54,33
+21,Santa Marta,Bella Vista,6670000,3830000,46100,6670000,8.3,1840000,4990000,52,1.3,3,56,61,44
+22,Santa Marta,Bellavista,7550000,3850000,41100,7550000,6.5,1870000,5120000,63,7.7,6,95,260,67
+23,Santa Marta,Rodadero Sur,7750000,3600000,48400,7750000,7.5,2340000,6000000,71,20.7,6,145,602,59
+24,Santa Marta,Gaira,7830000,3280000,42800,7830000,6.6,1860000,4410000,63,2.5,3,60,49,57
+25,Santa Marta,Rodadero Tradicional,8550000,3000000,46600,8550000,6.5,2200000,4680000,73,0,5,186,967,59

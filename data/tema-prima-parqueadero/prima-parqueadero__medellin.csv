@@ -1,0 +1,69 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-parqueadero/medellin,ciudad,medellin,Medellín,,0.1631,0.8538,5350000,2600000,44302,37824,6478
+prima-parqueadero/medellin/apartamentos,ciudad,medellin,Medellín,apartamentos,0.1600,0.8821,5200000,2600000,36515,32209,4306
+prima-parqueadero/medellin/apartaestudios,ciudad,medellin,Medellín,apartaestudios,0.1429,0.5460,3800000,1800000,2837,1549,1288
+prima-parqueadero/medellin/casas,ciudad,medellin,Medellín,casas,0.2449,0.8214,10000000,4500000,4950,4066,884
+prima-parqueadero/medellin/1-habitacion,ciudad,medellin,Medellín,1-habitacion,0.1000,0.8011,4200000,2400000,3378,2706,672
+prima-parqueadero/medellin/2-habitaciones,ciudad,medellin,Medellín,2-habitaciones,0.1818,0.8400,4700000,2265000,11537,9691,1846
+prima-parqueadero/medellin/3-habitaciones,ciudad,medellin,Medellín,3-habitaciones,0.1667,0.9196,5500000,3000000,19232,17686,1546
+prima-parqueadero/medellin/estrato-3,ciudad,medellin,Medellín,estrato-3,0.0652,0.3270,2600000,1900000,2664,871,1793
+prima-parqueadero/medellin/estrato-4,ciudad,medellin,Medellín,estrato-4,0.1875,0.6882,3500000,2500000,6315,4346,1969
+prima-parqueadero/medellin/estrato-5,ciudad,medellin,Medellín,estrato-5,0.1169,0.8727,4500000,3340000,12343,10772,1571
+prima-parqueadero/medellin/estrato-6,ciudad,medellin,Medellín,estrato-6,0.1149,0.9677,6500000,5500000,21979,21268,711
+prima-parqueadero/medellin/santa-fe,barrio,medellin/santa-fe,Santa Fé,,0.4634,0.8344,3725000,3400000,163,136,27
+prima-parqueadero/medellin/san-diego,barrio,medellin/san-diego,San Diego,,0.4468,0.8594,3800000,3200000,249,214,35
+prima-parqueadero/medellin/manila,barrio,medellin/manila,Manila,,0.4400,0.6667,4650000,11500000,141,94,47
+prima-parqueadero/medellin/san-joaquin,barrio,medellin/san-joaquin,San Joaquín,,0.3519,0.6327,3400000,2700000,226,143,83
+prima-parqueadero/medellin/suramericana,barrio,medellin/suramericana,Suramericana,,0.3516,0.6019,4300000,3340000,108,65,43
+prima-parqueadero/medellin/guayabal,barrio,medellin/guayabal,Guayabal,,0.3462,0.6017,3600000,2600000,118,71,47
+prima-parqueadero/medellin/poblado,barrio,medellin/poblado,Poblado,,0.3043,0.9259,6000000,5400000,904,837,67
+prima-parqueadero/medellin/belen,barrio,medellin/belen,Belén,,0.3036,0.6966,4000000,2725000,534,372,162
+prima-parqueadero/medellin/estadio,barrio,medellin/estadio,Estadio,,0.2778,0.4901,4500000,2450000,304,149,155
+prima-parqueadero/medellin/boston,barrio,medellin/boston,Boston,,0.2766,0.1991,3250000,1850000,221,44,177
+prima-parqueadero/medellin/la-aguacatala,barrio,medellin/la-aguacatala,La Aguacatala,,0.2698,0.8293,5200000,3150000,334,277,57
+prima-parqueadero/medellin/loma-de-los-bernal,barrio,medellin/loma-de-los-bernal,Loma de los Bernal,,0.2661,0.9308,3450000,2500000,621,578,43
+prima-parqueadero/medellin/altos-del-poblado,barrio,medellin/altos-del-poblado,Altos del Poblado,,0.2530,0.9785,6400000,5500000,839,821,18
+prima-parqueadero/medellin/laureles,barrio,medellin/laureles,Laureles,,0.2281,0.8642,4700000,3200000,2275,1966,309
+prima-parqueadero/medellin/simon-bolivar,barrio,medellin/simon-bolivar,Simon Bolivar,,0.2258,0.5687,4200000,3000000,320,182,138
+prima-parqueadero/medellin/belen-rosales,barrio,medellin/belen-rosales,Belen Rosales,,0.2188,0.6591,4675000,2575000,88,58,30
+prima-parqueadero/medellin/velodromo,barrio,medellin/velodromo,Velodromo,,0.2182,0.4959,4200000,2900000,121,60,61
+prima-parqueadero/medellin/los-colores,barrio,medellin/los-colores,Los Colores,,0.2093,0.8432,3800000,3200000,389,328,61
+prima-parqueadero/medellin/los-conquistadores,barrio,medellin/los-conquistadores,Los Conquistadores,,0.2000,0.8782,4200000,3350000,197,173,24
+prima-parqueadero/medellin/lorena,barrio,medellin/lorena,Lorena,,0.1964,0.7729,4700000,2450000,273,211,62
+prima-parqueadero/medellin/calasanz,barrio,medellin/calasanz,Calasanz,,0.1818,0.7159,3200000,2400000,866,620,246
+prima-parqueadero/medellin/rosales,barrio,medellin/rosales,Rosales,,0.1661,0.5650,4100000,2800000,177,100,77
+prima-parqueadero/medellin/la-castellana,barrio,medellin/la-castellana,La Castellana,,0.1631,0.7886,4200000,2875000,492,388,104
+prima-parqueadero/medellin/la-america,barrio,medellin/la-america,La América,,0.1500,0.6219,2800000,2500000,201,125,76
+prima-parqueadero/medellin/patio-bonito,barrio,medellin/patio-bonito,Patio Bonito,,0.1333,0.9595,4525000,4850000,592,568,24
+prima-parqueadero/medellin/el-poblado,barrio,medellin/el-poblado,El Poblado,,0.1304,0.9452,5900000,5000000,7279,6880,399
+prima-parqueadero/medellin/florida-nueva,barrio,medellin/florida-nueva,Florida Nueva,,0.1304,0.5780,4200000,3050000,173,100,73
+prima-parqueadero/medellin/la-palma,barrio,medellin/la-palma,La Palma,,0.1250,0.5412,3500000,2200000,170,92,78
+prima-parqueadero/medellin/castropol,barrio,medellin/castropol,Castropol,,0.1238,0.9725,5500000,5300000,1602,1558,44
+prima-parqueadero/medellin/conquistadores,barrio,medellin/conquistadores,Conquistadores,,0.1173,0.8446,4300000,3200000,386,326,60
+prima-parqueadero/medellin/los-balsos,barrio,medellin/los-balsos,Los Balsos,,0.1111,0.9838,6575000,6750000,2102,2068,34
+prima-parqueadero/medellin/san-german,barrio,medellin/san-german,San German,,0.1111,0.9098,3300000,2950000,266,242,24
+prima-parqueadero/medellin/loma-del-indio,barrio,medellin/loma-del-indio,Loma del Indio,,0.1034,0.9220,3700000,3050000,359,331,28
+prima-parqueadero/medellin/santa-monica,barrio,medellin/santa-monica,Santa Mónica,,0.1000,0.3580,4500000,2150000,176,63,113
+prima-parqueadero/medellin/el-tesoro,barrio,medellin/el-tesoro,El Tesoro,,0.0976,0.9730,8500000,5750000,1813,1764,49
+prima-parqueadero/medellin/villa-carlota,barrio,medellin/villa-carlota,Villa Carlota,,0.0870,0.9080,4600000,4250000,326,296,30
+prima-parqueadero/medellin/la-florida,barrio,medellin/la-florida,La Florida,,0.0769,0.9670,7100000,5500000,698,675,23
+prima-parqueadero/medellin/santa-maria-de-los-angeles,barrio,medellin/santa-maria-de-los-angeles,Santa María de los Ángeles,,0.0764,0.9787,5500000,4050000,1127,1103,24
+prima-parqueadero/medellin/robledo,barrio,medellin/robledo,Robledo,,0.0714,0.3687,2000000,1700000,339,125,214
+prima-parqueadero/medellin/bolivariana,barrio,medellin/bolivariana,Bolivariana,,0.0714,0.7213,4050000,2700000,122,88,34
+prima-parqueadero/medellin/el-diamante-no-2,barrio,medellin/el-diamante-no-2,El Diamante No. 2,,0.0667,0.9469,5700000,5000000,358,339,19
+prima-parqueadero/medellin/rodeo-alto,barrio,medellin/rodeo-alto,Rodeo Alto,,0.0638,0.7835,2500000,2400000,194,152,42
+prima-parqueadero/medellin/la-floresta,barrio,medellin/la-floresta,La Floresta,,0.0417,0.5297,3900000,2550000,185,98,87
+prima-parqueadero/medellin/las-acacias,barrio,medellin/las-acacias,Las Acacias,,0.0400,0.8566,4500000,3450000,265,227,38
+prima-parqueadero/medellin/las-palmas,barrio,medellin/las-palmas,Las Palmas,,0.0357,0.9606,4600000,4200000,736,707,29
+prima-parqueadero/medellin/san-bernardo,barrio,medellin/san-bernardo,San Bernardo,,0.0192,0.5102,3400000,2600000,49,25,24
+prima-parqueadero/medellin/el-nogal-los-almendros,barrio,medellin/el-nogal-los-almendros,El Nogal-los Almendros,,0.0179,0.7229,4550000,2900000,83,60,23
+prima-parqueadero/medellin/belen-san-bernardo,barrio,medellin/belen-san-bernardo,Belén San Bernardo,,0.0015,0.2338,3150000,2300000,154,36,118
+prima-parqueadero/medellin/belen-la-palma,barrio,medellin/belen-la-palma,Belen la Palma,,0.0000,0.6929,3600000,2800000,127,88,39
+prima-parqueadero/medellin/barrio-cristobal,barrio,medellin/barrio-cristobal,Barrio Cristobal,,0.0000,0.4725,1900000,1900000,182,86,96
+prima-parqueadero/medellin/san-lucas,barrio,medellin/san-lucas,San Lucas,,-0.0044,0.9739,8000000,6000000,1151,1121,30
+prima-parqueadero/medellin/los-naranjos,barrio,medellin/los-naranjos,Los Naranjos,,-0.0372,0.9509,6450000,8000000,387,368,19
+prima-parqueadero/medellin/pajarito,barrio,medellin/pajarito,Pajarito,,-0.0526,0.4727,1800000,1850000,55,26,29
+prima-parqueadero/medellin/buenos-aires,barrio,medellin/buenos-aires,Buenos Aires,,-0.0526,0.1545,1750000,1800000,123,19,104
+prima-parqueadero/medellin/las-lomas,barrio,medellin/las-lomas,Las Lomas,,-0.0580,0.9499,6500000,7200000,399,379,20
+prima-parqueadero/medellin/ciudad-del-rio,barrio,medellin/ciudad-del-rio,Ciudad del Rio,,-0.1000,0.9286,4500000,4500000,980,910,70
+prima-parqueadero/medellin/santa-teresita,barrio,medellin/santa-teresita,Santa Teresita,,-0.3271,0.7475,3600000,3700000,99,74,25

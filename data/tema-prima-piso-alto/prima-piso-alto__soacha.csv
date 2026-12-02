@@ -1,0 +1,4 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-piso-alto/soacha,ciudad,soacha,Soacha,,0.0588,0.4787,950000,880000,94,45,49
+prima-piso-alto/soacha/apartamentos,ciudad,soacha,Soacha,apartamentos,0.0588,0.4787,950000,880000,94,45,49
+prima-piso-alto/soacha/estrato-3,ciudad,soacha,Soacha,estrato-3,0.0588,0.4815,900000,865000,81,39,42

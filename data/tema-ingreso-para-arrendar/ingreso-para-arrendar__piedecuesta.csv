@@ -1,0 +1,6 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/piedecuesta,ciudad,piedecuesta,Piedecuesta,,5013333,2.86,1504000,195
+ingreso-para-arrendar/piedecuesta/apartamentos,ciudad,piedecuesta,Piedecuesta,apartamentos,4166667,2.38,1250000,146
+ingreso-para-arrendar/piedecuesta/casas,ciudad,piedecuesta,Piedecuesta,casas,20000000,11.42,6000000,42
+ingreso-para-arrendar/piedecuesta/3-habitaciones,ciudad,piedecuesta,Piedecuesta,3-habitaciones,4000000,2.28,1200000,103
+ingreso-para-arrendar/piedecuesta/estrato-3,ciudad,piedecuesta,Piedecuesta,estrato-3,4000000,2.28,1200000,54

@@ -1,0 +1,13 @@
+estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos
+administracion/cajica,ciudad,cajica,Cajicá,,900000,0.1458,6000000,511
+administracion/cajica/apartamentos,ciudad,cajica,Cajicá,apartamentos,300000,0.1429,1900000,171
+administracion/cajica/casas,ciudad,cajica,Cajicá,casas,1100000,0.1512,7100000,326
+administracion/cajica/2-habitaciones,ciudad,cajica,Cajicá,2-habitaciones,262100,0.1429,1800000,95
+administracion/cajica/3-habitaciones,ciudad,cajica,Cajicá,3-habitaciones,350000,0.1429,2500000,61
+administracion/cajica/estrato-3,ciudad,cajica,Cajicá,estrato-3,200000,0.1429,1500000,47
+administracion/cajica/estrato-4,ciudad,cajica,Cajicá,estrato-4,350000,0.1455,2700000,169
+administracion/cajica/estrato-5,ciudad,cajica,Cajicá,estrato-5,1000000,0.1512,6500000,186
+administracion/cajica/estrato-6,ciudad,cajica,Cajicá,estrato-6,1500000,0.1456,11100000,91
+administracion/cajica/canelon,barrio,cajica/canelon,Canelon,,1000000,0.1594,6900000,27
+administracion/cajica/chuntame,barrio,cajica/chuntame,Chuntame,,750000,0.1512,5500000,43
+administracion/cajica/calahorra,barrio,cajica/calahorra,Calahorra,,450000,0.1341,5300000,43

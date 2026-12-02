@@ -1,0 +1,9 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,Rionegro,La Macarena,1700000,1700000,34000,6200000,6.6,,2910000,49,6.6,2,66,51,57
+2,Rionegro,Tranvía,1750000,1750000,32900,5520000,7.2,1490000,,41,1.4,2,57,48,50
+3,Rionegro,Alto del Medio,2400000,2400000,34800,5100000,8.2,,3300000,46,3,2,57,26,57
+4,Rionegro,Zona Oriental,2620000,2620000,36800,,,1630000,3760000,65,0,2,77,0,58
+5,Rionegro,Zona Sur,2710000,2710000,35800,,,1590000,3840000,65,0,2,75,0,62
+6,Rionegro,El Porvenir Rio Negro,2780000,2780000,35600,,,,3400000,48,0,2,50,0,44
+7,Rionegro,Zona Norte,2870000,2870000,38900,,,1670000,4150000,61,0,2,89,0,53
+8,Rionegro,Zona Occidental,2970000,2970000,37500,,,1490000,4180000,67,0,2,84,0,59

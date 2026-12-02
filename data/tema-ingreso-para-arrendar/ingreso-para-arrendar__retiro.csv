@@ -1,0 +1,4 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/retiro,ciudad,retiro,Retiro,,15000000,8.57,4500000,117
+ingreso-para-arrendar/retiro/apartamentos,ciudad,retiro,Retiro,apartamentos,14666667,8.38,4400000,73
+ingreso-para-arrendar/retiro/2-habitaciones,ciudad,retiro,Retiro,2-habitaciones,15000000,8.57,4500000,49

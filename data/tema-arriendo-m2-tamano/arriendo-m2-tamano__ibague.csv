@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/ibague,ciudad,ibague,Ibagué,,0.4512,20530,605,Menos de 40 m²:26121:26|40 a 60 m²:18625:247|60 a 80 m²:20968:171|80 a 120 m²:22680:99|Más de 120 m²:18000:62
+arriendo-m2-tamano/ibague/apartamentos,ciudad,ibague,Ibagué,apartamentos,-0.1796,20530,520,40 a 60 m²:18606:226|60 a 80 m²:20968:170|80 a 120 m²:22680:95
+arriendo-m2-tamano/ibague/3-habitaciones,ciudad,ibague,Ibagué,3-habitaciones,-0.2061,20683,322,40 a 60 m²:18007:101|60 a 80 m²:20896:125|80 a 120 m²:22680:91
+arriendo-m2-tamano/ibague/estrato-4,ciudad,ibague,Ibagué,estrato-4,0.0802,23433,150,40 a 60 m²:26271:27|60 a 80 m²:23182:44|80 a 120 m²:24321:58

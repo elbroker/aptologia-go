@@ -1,0 +1,6 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/atlantico,ciudad,atlantico,Atlantico,,8031667,4.59,2409500,146
+ingreso-para-arrendar/atlantico/apartamentos,ciudad,atlantico,Atlantico,apartamentos,6311667,3.60,1893500,114
+ingreso-para-arrendar/atlantico/2-habitaciones,ciudad,atlantico,Atlantico,2-habitaciones,6000000,3.43,1800000,83
+ingreso-para-arrendar/atlantico/estrato-3,ciudad,atlantico,Atlantico,estrato-3,5666667,3.24,1700000,77
+ingreso-para-arrendar/atlantico/salgar,barrio,atlantico/salgar,Salgar,,9000000,5.14,2700000,25

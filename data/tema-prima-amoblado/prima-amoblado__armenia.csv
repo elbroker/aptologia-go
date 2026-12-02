@@ -1,0 +1,9 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-amoblado/armenia,ciudad,armenia,Armenia,,0.4444,0.1603,2600000,2220000,1123,180,943
+prima-amoblado/armenia/apartamentos,ciudad,armenia,Armenia,apartamentos,0.3815,0.1494,2790000,2200000,783,117,666
+prima-amoblado/armenia/apartaestudios,ciudad,armenia,Armenia,apartaestudios,0.5488,0.2390,2100000,1400000,159,38,121
+prima-amoblado/armenia/2-habitaciones,ciudad,armenia,Armenia,2-habitaciones,0.5175,0.1460,2900000,2090485,315,46,269
+prima-amoblado/armenia/3-habitaciones,ciudad,armenia,Armenia,3-habitaciones,0.2579,0.1291,3000000,2320000,364,47,317
+prima-amoblado/armenia/estrato-5,ciudad,armenia,Armenia,estrato-5,0.5625,0.1707,2500000,2500000,369,63,306
+prima-amoblado/armenia/avenida-19-norte,barrio,armenia/avenida-19-norte,Avenida 19 Norte,,0.5488,0.4884,2500000,1675000,43,21,22
+prima-amoblado/armenia/conjunto-residencial-coinca,barrio,armenia/conjunto-residencial-coinca,Conjunto Residencial Coinca,,0.5175,0.2442,2970000,2200000,86,21,65

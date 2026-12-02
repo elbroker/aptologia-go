@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/soacha,ciudad,soacha,Soacha,,0.0211,0.0406,0.0153,1044,22
+bajas-precio-venta/soacha/apartamentos,ciudad,soacha,Soacha,apartamentos,0.0226,0.0323,0.0200,751,17
+bajas-precio-venta/soacha/3-habitaciones,ciudad,soacha,Soacha,3-habitaciones,0.0221,0.0309,0.0161,497,11
+bajas-precio-venta/soacha/estrato-3,ciudad,soacha,Soacha,estrato-3,0.0254,0.0345,0.0194,670,17

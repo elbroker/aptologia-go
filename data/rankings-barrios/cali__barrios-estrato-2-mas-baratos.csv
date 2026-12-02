@@ -1,0 +1,9 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,Cali,Villa Colombia,1410000,1410000,28300,,,1060000,,28,1.8,2,43,10,49
+2,Cali,Ciudad Córdoba,1520000,1520000,26800,,,1360000,2240000,43,0,2,56,13,58
+3,Cali,Cañaverales,1610000,1610000,29200,3530000,9.9,,,32,0,2,36,98,39
+4,Cali,El Trébol,1750000,1750000,29600,,,1160000,,31,0,2,43,8,37
+5,Cali,Ciudad Modelo,1760000,1760000,28100,,,990000,,36,0,2,40,1,39
+6,Cali,Prados del Limonar,2040000,2040000,29100,4360000,8,1160000,,31,0,2,34,21,36
+7,Cali,La Campiña,2330000,2330000,30600,5340000,6.9,1220000,,33,0,2,43,29,35
+8,Cali,Santa Teresita Oeste,2740000,2740000,29500,5580000,6.3,1220000,3990000,45,0,2,52,139,50

@@ -1,0 +1,15 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/chia,ciudad,chia,Chía,,0.0909,0.3376,5000000,3060000,1724,582,1142
+prima-balcon/chia/apartamentos,ciudad,chia,Chía,apartamentos,0.2000,0.3148,2400000,1500000,718,226,492
+prima-balcon/chia/casas,ciudad,chia,Chía,casas,0.0145,0.3641,7700000,8500000,898,327,571
+prima-balcon/chia/1-habitacion,ciudad,chia,Chía,1-habitacion,0.0857,0.2865,1900000,1600000,178,51,127
+prima-balcon/chia/2-habitaciones,ciudad,chia,Chía,2-habitaciones,0.1707,0.2746,2000000,1500000,335,92,243
+prima-balcon/chia/3-habitaciones,ciudad,chia,Chía,3-habitaciones,1.2143,0.4171,3000000,1860000,187,78,109
+prima-balcon/chia/estrato-3,ciudad,chia,Chía,estrato-3,0.0517,0.2306,1950000,1500000,438,101,337
+prima-balcon/chia/estrato-4,ciudad,chia,Chía,estrato-4,0.0106,0.5092,3300000,3030000,434,221,213
+prima-balcon/chia/estrato-5,ciudad,chia,Chía,estrato-5,-0.1612,0.5325,6050000,6850000,231,123,108
+prima-balcon/chia/estrato-6,ciudad,chia,Chía,estrato-6,0.0000,0.3766,11000000,12000000,308,116,192
+prima-balcon/chia/hacienda-fontanar,barrio,chia/hacienda-fontanar,Hacienda Fontanar,,0.2309,0.4842,9500000,10500000,95,46,49
+prima-balcon/chia/vereda-la-balsa,barrio,chia/vereda-la-balsa,Vereda la Balsa,,0.0909,0.3824,3200000,3030000,102,39,63
+prima-balcon/chia/yerbabuena,barrio,chia/yerbabuena,Yerbabuena,,0.0000,0.2754,12000000,12000000,69,19,50
+prima-balcon/chia/bojaca,barrio,chia/bojaca,Bojaca,,-0.0833,0.4318,4200000,1700000,44,19,25

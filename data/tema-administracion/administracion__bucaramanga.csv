@@ -1,0 +1,13 @@
+estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos
+administracion/bucaramanga,ciudad,bucaramanga,Bucaramanga,,405000,0.1750,2350000,415
+administracion/bucaramanga/apartamentos,ciudad,bucaramanga,Bucaramanga,apartamentos,433125,0.1785,2500000,346
+administracion/bucaramanga/apartaestudios,ciudad,bucaramanga,Bucaramanga,apartaestudios,195000,0.1594,1229300,57
+administracion/bucaramanga/2-habitaciones,ciudad,bucaramanga,Bucaramanga,2-habitaciones,310000,0.1712,1930000,91
+administracion/bucaramanga/3-habitaciones,ciudad,bucaramanga,Bucaramanga,3-habitaciones,507500,0.1750,2825000,212
+administracion/bucaramanga/estrato-3,ciudad,bucaramanga,Bucaramanga,estrato-3,220900,0.1652,1400000,64
+administracion/bucaramanga/estrato-4,ciudad,bucaramanga,Bucaramanga,estrato-4,352000,0.1750,1959000,163
+administracion/bucaramanga/estrato-5,ciudad,bucaramanga,Bucaramanga,estrato-5,535000,0.1575,3170000,69
+administracion/bucaramanga/estrato-6,ciudad,bucaramanga,Bucaramanga,estrato-6,711000,0.2031,3800000,91
+administracion/bucaramanga/cabecera-del-llano,barrio,bucaramanga/cabecera-del-llano,Cabecera del Llano,,854000,0.2264,3900000,69
+administracion/bucaramanga/sotomayor,barrio,bucaramanga/sotomayor,Sotomayor,,498700,0.1531,3000000,24
+administracion/bucaramanga/mejoras-publicas,barrio,bucaramanga/mejoras-publicas,Mejoras Publicas,,407000,0.1526,3000000,26

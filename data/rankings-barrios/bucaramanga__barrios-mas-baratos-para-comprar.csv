@@ -1,0 +1,26 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,Bucaramanga,Girardot,3660000,,,3660000,,,,,,3,12,26,
+2,Bucaramanga,Los pinos,3830000,,,3830000,,,,,,4,0,24,
+3,Bucaramanga,García Rovira,3840000,,,3840000,,,,,,3,7,28,
+4,Bucaramanga,Conucos,3870000,,,3870000,,,,,,5,7,24,
+5,Bucaramanga,Diamante 2,3880000,,,3880000,,,,,,4,3,27,
+6,Bucaramanga,Universidad,3950000,3190000,41000,3950000,12.5,1620000,4720000,62,0,4,52,32,37
+7,Bucaramanga,Diamante II,3950000,,,3950000,,,,,,4,5,41,
+8,Bucaramanga,Antonia Santos Sur,4020000,2790000,39900,4020000,11.9,1790000,4000000,51,0,4,51,49,31
+9,Bucaramanga,La Floresta,4040000,2600000,29300,4040000,8.7,1440000,2830000,56,0,2,75,77,66
+10,Bucaramanga,Alarcón,4120000,2170000,33200,4120000,9.7,1430000,3200000,48,0,3,46,112,33
+11,Bucaramanga,Provenza,4170000,3080000,46900,4170000,13.5,,2720000,79,2.2,4,83,132,60
+12,Bucaramanga,Antiguo Campestre,4170000,,,4170000,,,,,,6,7,28,
+13,Bucaramanga,Antonia Santos,4180000,2220000,26500,4180000,7.6,1340000,3030000,45,0,2,51,65,44
+14,Bucaramanga,Ciudadela Real de Minas,4200000,2000000,32200,4200000,9.2,1330000,3350000,45,0,4,51,137,35
+15,Bucaramanga,Bolarquí,4320000,,,4320000,,,,,,5,14,48,
+16,Bucaramanga,La Concordia,4320000,,,4320000,,,,,,4,4,66,
+17,Bucaramanga,San Francisco,4350000,1700000,30600,4350000,8.4,1350000,1750000,56,0.8,4,91,265,74
+18,Bucaramanga,Real de Minas,4430000,,,4430000,,,,,,3,2,26,
+19,Bucaramanga,Antonia santos centro,4440000,2090000,30200,4440000,8.2,1250000,2830000,61,0,4,65,79,56
+20,Bucaramanga,Nuevo Sotomayor,4440000,3340000,38600,4440000,10.4,1630000,4170000,47,0,4,49,91,25
+21,Bucaramanga,Jardines de Coaviconsa,4470000,2400000,33200,4470000,8.9,1490000,3170000,54,0,3,49,62,37
+22,Bucaramanga,San Alonso,4480000,2750000,33800,4480000,9.1,1410000,3200000,68,0,4,78,155,57
+23,Bucaramanga,Comuneros,4500000,2630000,41500,4500000,11.1,2090000,4630000,66,0,4,57,64,35
+24,Bucaramanga,Granjas de provenza,4570000,,,4570000,,,,,,4,7,30,
+25,Bucaramanga,Bolívar,4610000,2170000,31100,4610000,8.1,1310000,3290000,48,0,4,56,82,40

@@ -1,0 +1,175 @@
+estudio,nivel,lugar,nombre,segmento,ahorro_apartaestudio,mediana_apartaestudio,mediana_apartamento_1_2,m2_apartaestudio,m2_apartamento,avisos_apartaestudio,avisos_apartamento
+apartaestudio-vs-apartamento/armenia,ciudad,armenia,Armenia,,0.3182,1500000,2200000,40000,35714,159,379
+apartaestudio-vs-apartamento/barranquilla,ciudad,barranquilla,Barranquilla,,0.1059,1967000,2200000,42500,34868,769,4282
+apartaestudio-vs-apartamento/barranquilla/abajo,barrio,barranquilla/abajo,"Abajo, Barranquilla",,0.0556,850000,900000,34000,39502,20,30
+apartaestudio-vs-apartamento/barranquilla/altamira,barrio,barranquilla/altamira,"Altamira, Barranquilla",,0.0833,2475000,2700000,44416,45000,22,68
+apartaestudio-vs-apartamento/barranquilla/alto-prado,barrio,barranquilla/alto-prado,"Alto Prado, Barranquilla",,0.1409,2500000,2910000,53061,41905,45,214
+apartaestudio-vs-apartamento/barranquilla/altos-de-riomar,barrio,barranquilla/altos-de-riomar,"Altos de Riomar, Barranquilla",,0.1864,2400000,2950000,56000,41176,36,166
+apartaestudio-vs-apartamento/barranquilla/altos-del-limon,barrio,barranquilla/altos-del-limon,"Altos del Limon, Barranquilla",,-0.0715,2786000,2600000,51690,35556,18,35
+apartaestudio-vs-apartamento/barranquilla/altos-del-prado,barrio,barranquilla/altos-del-prado,"Altos del Prado, Barranquilla",,0.1667,2500000,3000000,55025,40722,39,117
+apartaestudio-vs-apartamento/barranquilla/ciudad-jardin,barrio,barranquilla/ciudad-jardin,"Ciudad Jardin, Barranquilla",,0.1517,1650000,1945000,40816,35811,61,130
+apartaestudio-vs-apartamento/barranquilla/el-poblado,barrio,barranquilla/el-poblado,"El Poblado, Barranquilla",,0.1790,2503988,3050000,49510,43571,28,55
+apartaestudio-vs-apartamento/barranquilla/el-porvenir,barrio,barranquilla/el-porvenir,"El Porvenir, Barranquilla",,0.1765,1400000,1700000,31111,33333,40,71
+apartaestudio-vs-apartamento/barranquilla/granadillo,barrio,barranquilla/granadillo,"Granadillo, Barranquilla",,0.1818,1800000,2200000,29667,33333,18,80
+apartaestudio-vs-apartamento/barranquilla/la-campina,barrio,barranquilla/la-campina,"La Campiña, Barranquilla",,0.0222,2608890,2668000,51414,35000,23,42
+apartaestudio-vs-apartamento/barranquilla/la-concepcion,barrio,barranquilla/la-concepcion,"La Concepcion, Barranquilla",,0.2941,1200000,1700000,26667,30000,17,60
+apartaestudio-vs-apartamento/barranquilla/los-alpes,barrio,barranquilla/los-alpes,"Los Alpes, Barranquilla",,0.2283,1775000,2300000,34348,37143,30,61
+apartaestudio-vs-apartamento/barranquilla/riomar,barrio,barranquilla/riomar,"Riomar, Barranquilla",,0.1709,2425000,2925000,43250,41304,24,132
+apartaestudio-vs-apartamento/barranquilla/san-vicente,barrio,barranquilla/san-vicente,"San Vicente, Barranquilla",,0.0243,2146600,2200000,47308,37179,57,143
+apartaestudio-vs-apartamento/barranquilla/sin-datos,barrio,barranquilla/sin-datos,"Sin Datos, Barranquilla",,-0.2763,2425000,1900000,56873,30780,22,91
+apartaestudio-vs-apartamento/barranquilla/villa-santos,barrio,barranquilla/villa-santos,"Villa Santos, Barranquilla",,0.3500,1950000,3000000,47561,40607,36,384
+apartaestudio-vs-apartamento/bello,ciudad,bello,Bello,,0.2778,1300000,1800000,35068,33333,88,756
+apartaestudio-vs-apartamento/bogota,ciudad,bogota,Bogotá,,0.2083,1900000,2400000,63793,52778,4236,13305
+apartaestudio-vs-apartamento/bogota/antiguo-country,barrio,bogota/antiguo-country,"Antiguo Country, Bogotá",,0.4137,2785000,4750000,86269,67368,18,96
+apartaestudio-vs-apartamento/bogota/barrios-unidos,barrio,bogota/barrios-unidos,"Barrios Unidos, Bogotá",,-0.0367,1750000,1688000,61667,56267,39,139
+apartaestudio-vs-apartamento/bogota/bella-suiza,barrio,bogota/bella-suiza,"Bella Suiza, Bogotá",,0.2143,2750000,3500000,63953,56436,19,111
+apartaestudio-vs-apartamento/bogota/cedritos,barrio,bogota/cedritos,"Cedritos, Bogotá",,0.0800,2300000,2500000,63109,46552,129,358
+apartaestudio-vs-apartamento/bogota/centro-internacional,barrio,bogota/centro-internacional,"Centro Internacional, Bogotá",,0.2115,2050000,2600000,65608,63333,100,151
+apartaestudio-vs-apartamento/bogota/chapinero,barrio,bogota/chapinero,"Chapinero, Bogotá",,0.2174,1800000,2300000,61667,58333,216,361
+apartaestudio-vs-apartamento/bogota/chapinero-alto,barrio,bogota/chapinero-alto,"Chapinero Alto, Bogotá",,0.3220,2000000,2950000,62963,59667,112,265
+apartaestudio-vs-apartamento/bogota/chapinero-central,barrio,bogota/chapinero-central,"Chapinero Central, Bogotá",,0.0956,1628000,1800000,58800,56410,105,202
+apartaestudio-vs-apartamento/bogota/chico,barrio,bogota/chico,"Chico, Bogotá",,0.4126,3230500,5500000,97561,75871,68,316
+apartaestudio-vs-apartamento/bogota/chico-navarra,barrio,bogota/chico-navarra,"Chicó Navarra, Bogotá",,0.3100,3170000,4594000,68627,64407,23,142
+apartaestudio-vs-apartamento/bogota/chico-norte,barrio,bogota/chico-norte,"Chico Norte, Bogotá",,0.3708,3020000,4800000,95778,78500,218,747
+apartaestudio-vs-apartamento/bogota/chico-reservado,barrio,bogota/chico-reservado,"Chicó Reservado, Bogotá",,0.2647,5000000,6800000,97561,80208,27,186
+apartaestudio-vs-apartamento/bogota/ciudad-salitre,barrio,bogota/ciudad-salitre,"Ciudad Salitre, Bogotá",,0.2613,2120000,2870000,69483,66667,30,87
+apartaestudio-vs-apartamento/bogota/colina-campestre,barrio,bogota/colina-campestre,"Colina Campestre, Bogotá",,0.0409,1800000,1876800,50724,50000,17,149
+apartaestudio-vs-apartamento/bogota/el-chico,barrio,bogota/el-chico,"El Chico, Bogotá",,0.3067,3500000,5048000,118063,82029,26,217
+apartaestudio-vs-apartamento/bogota/el-contador,barrio,bogota/el-contador,"El Contador, Bogotá",,0.1333,2600000,3000000,62500,54124,17,32
+apartaestudio-vs-apartamento/bogota/el-nogal,barrio,bogota/el-nogal,"El Nogal, Bogotá",,0.5789,2800000,6650000,84783,80000,27,150
+apartaestudio-vs-apartamento/bogota/el-redil,barrio,bogota/el-redil,"El Redil, Bogotá",,-0.2766,1500000,1175000,43080,30000,37,144
+apartaestudio-vs-apartamento/bogota/el-salitre,barrio,bogota/el-salitre,"El Salitre, Bogotá",,0.2790,2956000,4100000,100000,77500,15,31
+apartaestudio-vs-apartamento/bogota/engativa,barrio,bogota/engativa,"Engativá, Bogotá",,-0.0313,1650000,1600000,55086,50000,56,63
+apartaestudio-vs-apartamento/bogota/fontibon,barrio,bogota/fontibon,"Fontibon, Bogotá",,-0.3627,1950000,1431000,64286,35714,34,235
+apartaestudio-vs-apartamento/bogota/galerias,barrio,bogota/galerias,"Galerias, Bogotá",,0.3000,1400000,2000000,59091,49545,34,58
+apartaestudio-vs-apartamento/bogota/gran-america,barrio,bogota/gran-america,"Gran America, Bogotá",,0.0000,1800000,1800000,75000,62500,39,29
+apartaestudio-vs-apartamento/bogota/jose-joaquin-vargas,barrio,bogota/jose-joaquin-vargas,"Jose Joaquin Vargas, Bogotá",,0.0476,1800000,1890000,57667,63795,18,24
+apartaestudio-vs-apartamento/bogota/la-candelaria,barrio,bogota/la-candelaria,"La Candelaria, Bogotá",,0.0526,1800000,1900000,64286,49290,33,59
+apartaestudio-vs-apartamento/bogota/la-castellana,barrio,bogota/la-castellana,"La Castellana, Bogotá",,0.1591,1850000,2200000,75186,72500,38,50
+apartaestudio-vs-apartamento/bogota/la-felicidad,barrio,bogota/la-felicidad,"La Felicidad, Bogotá",,0.1945,1933100,2400000,53407,46868,19,57
+apartaestudio-vs-apartamento/bogota/la-macarena,barrio,bogota/la-macarena,"La Macarena, Bogotá",,0.1200,2200000,2500000,64496,58333,34,74
+apartaestudio-vs-apartamento/bogota/la-veracruz,barrio,bogota/la-veracruz,"La Veracruz, Bogotá",,0.0286,1700000,1750000,61034,58125,32,26
+apartaestudio-vs-apartamento/bogota/las-aguas,barrio,bogota/las-aguas,"Las Aguas, Bogotá",,0.0000,1800000,1800000,62057,48518,46,36
+apartaestudio-vs-apartamento/bogota/las-nieves,barrio,bogota/las-nieves,"Las Nieves, Bogotá",,0.0556,1700000,1800000,67500,62033,105,144
+apartaestudio-vs-apartamento/bogota/marly,barrio,bogota/marly,"Marly, Bogotá",,0.1736,1650000,1996500,59405,44898,21,34
+apartaestudio-vs-apartamento/bogota/modelia,barrio,bogota/modelia,"Modelia, Bogotá",,0.0526,1800000,1900000,66667,58333,59,53
+apartaestudio-vs-apartamento/bogota/paloquemao,barrio,bogota/paloquemao,"Paloquemao, Bogotá",,0.1092,1550000,1740000,64516,50844,17,43
+apartaestudio-vs-apartamento/bogota/pardo-rubio,barrio,bogota/pardo-rubio,"Pardo Rubio, Bogotá",,0.0391,2210000,2300000,68750,58929,26,33
+apartaestudio-vs-apartamento/bogota/pasadena,barrio,bogota/pasadena,"Pasadena, Bogotá",,0.0917,2725000,3000000,66667,60000,40,101
+apartaestudio-vs-apartamento/bogota/polo-club,barrio,bogota/polo-club,"Polo Club, Bogotá",,0.0000,2000000,2000000,68306,74205,39,30
+apartaestudio-vs-apartamento/bogota/prado-veraniego,barrio,bogota/prado-veraniego,"Prado Veraniego, Bogotá",,0.2381,1600000,2100000,57692,46774,15,33
+apartaestudio-vs-apartamento/bogota/quinta-paredes,barrio,bogota/quinta-paredes,"Quinta Paredes, Bogotá",,0.1771,2100000,2552000,67442,49180,51,34
+apartaestudio-vs-apartamento/bogota/rincon-del-chico,barrio,bogota/rincon-del-chico,"Rincon del Chico, Bogotá",,0.1857,2850000,3500000,100000,62899,15,46
+apartaestudio-vs-apartamento/bogota/san-felipe,barrio,bogota/san-felipe,"San Felipe, Bogotá",,0.1000,1800000,2000000,90000,51944,31,31
+apartaestudio-vs-apartamento/bogota/san-patricio,barrio,bogota/san-patricio,"San Patricio, Bogotá",,0.2098,3450000,4366000,62295,66852,20,166
+apartaestudio-vs-apartamento/bogota/santa-barbara,barrio,bogota/santa-barbara,"Santa Barbara, Bogotá",,0.2821,2800000,3900000,72732,62899,102,260
+apartaestudio-vs-apartamento/bogota/santa-paula,barrio,bogota/santa-paula,"Santa Paula, Bogotá",,0.1429,3000000,3500000,65277,64594,34,126
+apartaestudio-vs-apartamento/bogota/sin-datos,barrio,bogota/sin-datos,"Sin Datos, Bogotá",,-0.1471,1950000,1700000,61667,40000,97,99
+apartaestudio-vs-apartamento/bogota/teusaquillo,barrio,bogota/teusaquillo,"Teusaquillo, Bogotá",,0.0655,1869000,2000000,73913,61538,50,102
+apartaestudio-vs-apartamento/bucaramanga,ciudad,bucaramanga,Bucaramanga,,0.2647,1250000,1700000,36158,30955,112,271
+apartaestudio-vs-apartamento/cajica,ciudad,cajica,Cajicá,,0.0972,1625000,1800000,40656,34305,30,349
+apartaestudio-vs-apartamento/cali,ciudad,cali,Cali,,0.1613,1300000,1550000,36000,26667,1016,2032
+apartaestudio-vs-apartamento/cali/ciudad-jardin,barrio,cali/ciudad-jardin,"Ciudad Jardin, Cali",,0.4286,2000000,3500000,56818,60465,47,42
+apartaestudio-vs-apartamento/cali/el-jardin,barrio,cali/el-jardin,"El Jardin, Cali",,0.1075,830000,930000,25000,18600,20,32
+apartaestudio-vs-apartamento/cali/la-flora,barrio,cali/la-flora,"La Flora, Cali",,-0.0735,1825000,1700000,48684,40000,32,41
+apartaestudio-vs-apartamento/cali/pance,barrio,cali/pance,"Pance, Cali",,0.3590,2500000,3900000,83333,61176,142,64
+apartaestudio-vs-apartamento/cartagena,ciudad,cartagena,Cartagena,,0.2097,2450000,3100000,54212,45161,88,3149
+apartaestudio-vs-apartamento/cartagena/serena-del-mar,barrio,cartagena/serena-del-mar,"Serena del Mar, Cartagena",,0.1786,2300000,2800000,54545,43836,23,530
+apartaestudio-vs-apartamento/chia,ciudad,chia,Chía,,-0.0863,1700000,1565000,44737,35170,108,513
+apartaestudio-vs-apartamento/colombia,pais,colombia,Colombia,,0.3155,1985000,2900000,55556,46667,13312,68049
+apartaestudio-vs-apartamento/cucuta,ciudad,cucuta,Cúcuta,,0.2273,850000,1100000,22500,20794,57,402
+apartaestudio-vs-apartamento/dosquebradas,ciudad,dosquebradas,Dosquebradas,,0.1389,1550000,1800000,41892,33211,37,101
+apartaestudio-vs-apartamento/el-retiro,ciudad,el-retiro,El Retiro,,0.1250,3500000,4000000,56579,51563,73,961
+apartaestudio-vs-apartamento/el-retiro/los-salados,barrio,el-retiro/los-salados,"Los Salados, El Retiro",,0.1346,4500000,5200000,61227,58140,20,157
+apartaestudio-vs-apartamento/envigado,ciudad,envigado,Envigado,,0.5952,1700000,4200000,75000,52830,570,5793
+apartaestudio-vs-apartamento/envigado/alcala,barrio,envigado/alcala,"Alcala, Envigado",,0.4188,1700000,2925000,113333,45000,19,24
+apartaestudio-vs-apartamento/envigado/loma-del-escobero,barrio,envigado/loma-del-escobero,"Loma del Escobero, Envigado",,0.1395,3700000,4300000,58462,54762,58,282
+apartaestudio-vs-apartamento/envigado/zona-centro,barrio,envigado/zona-centro,"Zona Centro, Envigado",,0.5143,1700000,3500000,51429,49412,21,46
+apartaestudio-vs-apartamento/ibague,ciudad,ibague,Ibagué,,-0.0168,1100000,1081839,27500,20252,29,192
+apartaestudio-vs-apartamento/itagui,ciudad,itagui,Itagüí,,0.4902,1300000,2550000,40000,40000,51,600
+apartaestudio-vs-apartamento/la-ceja,ciudad,la-ceja,La Ceja,,0.1304,2000000,2300000,40000,35938,36,338
+apartaestudio-vs-apartamento/manizales,ciudad,manizales,Manizales,,0.1786,1150000,1400000,35455,29019,304,455
+apartaestudio-vs-apartamento/medellin,ciudad,medellin,Medellín,,0.3902,2500000,4100000,60000,55978,4221,19720
+apartaestudio-vs-apartamento/medellin/alejandria,barrio,medellin/alejandria,"Alejandría, Medellín",,0.1743,4500000,5450000,68031,66055,32,356
+apartaestudio-vs-apartamento/medellin/altos-del-poblado,barrio,medellin/altos-del-poblado,"Altos del Poblado, Medellín",,0.1600,4200000,5000000,69729,63208,27,421
+apartaestudio-vs-apartamento/medellin/astorga,barrio,medellin/astorga,"Astorga, Medellín",,-0.0256,5000000,4875000,72414,64500,26,88
+apartaestudio-vs-apartamento/medellin/barrio-cristobal,barrio,medellin/barrio-cristobal,"Barrio Cristobal, Medellín",,0.0789,1750000,1900000,46410,45180,68,154
+apartaestudio-vs-apartamento/medellin/belen,barrio,medellin/belen,"Belén, Medellín",,0.3214,1900000,2800000,53333,44681,105,224
+apartaestudio-vs-apartamento/medellin/belen-la-palma,barrio,medellin/belen-la-palma,"Belen la Palma, Medellín",,0.3448,1900000,2900000,50000,44615,31,72
+apartaestudio-vs-apartamento/medellin/belen-parque,barrio,medellin/belen-parque,"Belen Parque, Medellín",,0.0476,2000000,2100000,53500,45000,39,36
+apartaestudio-vs-apartamento/medellin/belen-rosales,barrio,medellin/belen-rosales,"Belen Rosales, Medellín",,0.2000,2000000,2500000,53333,44008,15,36
+apartaestudio-vs-apartamento/medellin/belen-san-bernardo,barrio,medellin/belen-san-bernardo,"Belén San Bernardo, Medellín",,0.4000,1200000,2000000,48529,35145,28,49
+apartaestudio-vs-apartamento/medellin/bolivariana,barrio,medellin/bolivariana,"Bolivariana, Medellín",,0.4375,1800000,3200000,56250,50000,17,55
+apartaestudio-vs-apartamento/medellin/boston,barrio,medellin/boston,"Boston, Medellín",,0.2432,1400000,1850000,40000,39167,79,147
+apartaestudio-vs-apartamento/medellin/buenos-aires,barrio,medellin/buenos-aires,"Buenos Aires, Medellín",,0.4082,1450000,2450000,48077,42683,38,164
+apartaestudio-vs-apartamento/medellin/calasanz,barrio,medellin/calasanz,"Calasanz, Medellín",,0.2174,1800000,2300000,47273,40909,81,410
+apartaestudio-vs-apartamento/medellin/centro,barrio,medellin/centro,"Centro, Medellín",,0.0588,1600000,1700000,47170,33722,19,26
+apartaestudio-vs-apartamento/medellin/ciudad-del-rio,barrio,medellin/ciudad-del-rio,"Ciudad del Rio, Medellín",,0.1705,3600000,4340000,72917,64615,125,401
+apartaestudio-vs-apartamento/medellin/conquistadores,barrio,medellin/conquistadores,"Conquistadores, Medellín",,0.1212,2900000,3300000,70000,43614,58,130
+apartaestudio-vs-apartamento/medellin/el-poblado,barrio,medellin/el-poblado,"El Poblado, Medellín",,0.1667,4000000,4800000,70551,62500,284,2946
+apartaestudio-vs-apartamento/medellin/el-tesoro,barrio,medellin/el-tesoro,"El Tesoro, Medellín",,0.2696,4200000,5750000,68703,63218,130,561
+apartaestudio-vs-apartamento/medellin/estadio,barrio,medellin/estadio,"Estadio, Medellín",,0.1200,2200000,2500000,64286,43333,95,91
+apartaestudio-vs-apartamento/medellin/floresta,barrio,medellin/floresta,"Floresta, Medellín",,0.3571,1800000,2800000,53488,40000,15,35
+apartaestudio-vs-apartamento/medellin/florida-nueva,barrio,medellin/florida-nueva,"Florida Nueva, Medellín",,0.3000,2100000,3000000,66429,50000,18,95
+apartaestudio-vs-apartamento/medellin/guayabal,barrio,medellin/guayabal,"Guayabal, Medellín",,0.1034,2600000,2900000,65766,44277,24,66
+apartaestudio-vs-apartamento/medellin/la-aguacatala,barrio,medellin/la-aguacatala,"La Aguacatala, Medellín",,0.4048,2500000,4200000,55556,64103,74,173
+apartaestudio-vs-apartamento/medellin/la-america,barrio,medellin/la-america,"La América, Medellín",,0.2174,1800000,2300000,53125,43714,41,117
+apartaestudio-vs-apartamento/medellin/la-candelaria,barrio,medellin/la-candelaria,"La Candelaria, Medellín",,0.3729,1850000,2950000,74000,47525,61,48
+apartaestudio-vs-apartamento/medellin/la-castellana,barrio,medellin/la-castellana,"La Castellana, Medellín",,0.1339,2425000,2800000,62222,43056,54,125
+apartaestudio-vs-apartamento/medellin/la-floresta,barrio,medellin/la-floresta,"La Floresta, Medellín",,0.2000,2000000,2500000,55705,37010,36,67
+apartaestudio-vs-apartamento/medellin/la-milagrosa,barrio,medellin/la-milagrosa,"La Milagrosa, Medellín",,0.1000,1350000,1500000,35135,30909,18,27
+apartaestudio-vs-apartamento/medellin/la-palma,barrio,medellin/la-palma,"La Palma, Medellín",,0.3571,1800000,2800000,52286,41944,29,94
+apartaestudio-vs-apartamento/medellin/la-pilarica,barrio,medellin/la-pilarica,"La Pilarica, Medellín",,-0.0233,2200000,2150000,52381,39237,23,41
+apartaestudio-vs-apartamento/medellin/lalinde,barrio,medellin/lalinde,"Lalinde, Medellín",,0.3448,3800000,5800000,72727,65263,37,388
+apartaestudio-vs-apartamento/medellin/las-acacias,barrio,medellin/las-acacias,"Las Acacias, Medellín",,0.2353,2600000,3400000,56000,49993,35,75
+apartaestudio-vs-apartamento/medellin/las-lomas,barrio,medellin/las-lomas,"Las Lomas, Medellín",,0.1111,4000000,4500000,80000,62500,15,133
+apartaestudio-vs-apartamento/medellin/las-palmas,barrio,medellin/las-palmas,"Las Palmas, Medellín",,0.0289,4200000,4325000,66970,59155,36,460
+apartaestudio-vs-apartamento/medellin/laureles,barrio,medellin/laureles,"Laureles, Medellín",,0.2145,2592000,3300000,60000,48550,273,734
+apartaestudio-vs-apartamento/medellin/loma-de-los-bernal,barrio,medellin/loma-de-los-bernal,"Loma de los Bernal, Medellín",,0.0982,2525000,2800000,50500,44355,16,170
+apartaestudio-vs-apartamento/medellin/loma-de-los-gonzalez,barrio,medellin/loma-de-los-gonzalez,"Loma de los Gonzalez, Medellín",,0.0323,4500000,4650000,68657,60801,39,220
+apartaestudio-vs-apartamento/medellin/loma-del-indio,barrio,medellin/loma-del-indio,"Loma del Indio, Medellín",,0.1736,2975000,3600000,53226,54286,28,159
+apartaestudio-vs-apartamento/medellin/loma-los-gonzalez,barrio,medellin/loma-los-gonzalez,"Loma los Gonzalez, Medellín",,0.0316,4600000,4750000,68657,67143,18,105
+apartaestudio-vs-apartamento/medellin/lorena,barrio,medellin/lorena,"Lorena, Medellín",,0.2593,2000000,2700000,47619,50000,44,63
+apartaestudio-vs-apartamento/medellin/los-alpes,barrio,medellin/los-alpes,"Los Alpes, Medellín",,0.0870,2100000,2300000,54286,39872,15,26
+apartaestudio-vs-apartamento/medellin/los-balsos,barrio,medellin/los-balsos,"Los Balsos, Medellín",,0.1923,4200000,5200000,62162,64615,97,889
+apartaestudio-vs-apartamento/medellin/los-colores,barrio,medellin/los-colores,"Los Colores, Medellín",,0.4286,2000000,3500000,66667,54286,19,75
+apartaestudio-vs-apartamento/medellin/los-naranjos,barrio,medellin/los-naranjos,"Los Naranjos, Medellín",,0.1538,4400000,5200000,70513,63145,29,154
+apartaestudio-vs-apartamento/medellin/milla-de-oro,barrio,medellin/milla-de-oro,"Milla de Oro, Medellín",,0.1818,4500000,5500000,71282,60440,22,85
+apartaestudio-vs-apartamento/medellin/patio-bonito,barrio,medellin/patio-bonito,"Patio Bonito, Medellín",,0.0380,3800000,3950000,65109,53846,24,296
+apartaestudio-vs-apartamento/medellin/poblado,barrio,medellin/poblado,"Poblado, Medellín",,0.2364,4200000,5500000,71111,65278,100,904
+apartaestudio-vs-apartamento/medellin/prado,barrio,medellin/prado,"Prado, Medellín",,0.2353,1300000,1700000,39063,30769,30,37
+apartaestudio-vs-apartamento/medellin/robledo,barrio,medellin/robledo,"Robledo, Medellín",,0.3714,1100000,1750000,35714,36364,31,161
+apartaestudio-vs-apartamento/medellin/rosales,barrio,medellin/rosales,"Rosales, Medellín",,0.2400,1900000,2500000,45000,45049,18,90
+apartaestudio-vs-apartamento/medellin/san-diego,barrio,medellin/san-diego,"San Diego, Medellín",,-0.2879,4250000,3300000,59779,50000,20,161
+apartaestudio-vs-apartamento/medellin/san-german,barrio,medellin/san-german,"San German, Medellín",,0.0635,2800000,2990000,56846,51429,26,118
+apartaestudio-vs-apartamento/medellin/san-javier,barrio,medellin/san-javier,"San Javier, Medellín",,0.5360,1450000,3125000,51667,51161,23,40
+apartaestudio-vs-apartamento/medellin/san-joaquin,barrio,medellin/san-joaquin,"San Joaquín, Medellín",,0.2793,2000000,2775000,60000,42857,44,126
+apartaestudio-vs-apartamento/medellin/san-lucas,barrio,medellin/san-lucas,"San Lucas, Medellín",,0.1388,5770000,6700000,97321,68235,40,460
+apartaestudio-vs-apartamento/medellin/santa-fe,barrio,medellin/santa-fe,"Santa Fé, Medellín",,0.0909,3000000,3300000,70821,56452,27,64
+apartaestudio-vs-apartamento/medellin/santa-maria-de-los-angeles,barrio,medellin/santa-maria-de-los-angeles,"Santa María de los Ángeles, Medellín",,0.2222,3500000,4500000,53846,53403,33,578
+apartaestudio-vs-apartamento/medellin/santa-monica,barrio,medellin/santa-monica,"Santa Mónica, Medellín",,0.1625,1675000,2000000,48485,38462,38,111
+apartaestudio-vs-apartamento/medellin/simon-bolivar,barrio,medellin/simon-bolivar,"Simon Bolivar, Medellín",,0.2549,1900000,2550000,50000,43333,57,91
+apartaestudio-vs-apartamento/medellin/suramericana,barrio,medellin/suramericana,"Suramericana, Medellín",,0.2857,2000000,2800000,60000,43982,19,32
+apartaestudio-vs-apartamento/medellin/velodromo,barrio,medellin/velodromo,"Velodromo, Medellín",,-0.1183,2600000,2325000,65000,53750,30,48
+apartaestudio-vs-apartamento/medellin/villa-carlota,barrio,medellin/villa-carlota,"Villa Carlota, Medellín",,0.2114,3450000,4375000,70000,63348,22,172
+apartaestudio-vs-apartamento/palmira,ciudad,palmira,Palmira,,0.2000,760000,950000,38000,20000,38,108
+apartaestudio-vs-apartamento/pereira,ciudad,pereira,Pereira,,0.2000,2000000,2500000,41833,36765,385,1624
+apartaestudio-vs-apartamento/pereira/alamos,barrio,pereira/alamos,"Alamos, Pereira",,0.1600,2100000,2500000,44000,36667,39,84
+apartaestudio-vs-apartamento/pereira/centro,barrio,pereira/centro,"Centro, Pereira",,0.5106,1125000,2298750,28571,37313,20,202
+apartaestudio-vs-apartamento/pereira/cerritos,barrio,pereira/cerritos,"Cerritos, Pereira",,0.0645,2900000,3100000,54412,38667,19,245
+apartaestudio-vs-apartamento/pereira/los-alamos,barrio,pereira/los-alamos,"Los Alamos, Pereira",,0.1923,2100000,2600000,47386,39619,22,146
+apartaestudio-vs-apartamento/pereira/los-alpes,barrio,pereira/los-alpes,"Los Alpes, Pereira",,0.2596,1925000,2600000,37800,37000,24,104
+apartaestudio-vs-apartamento/pereira/pinares,barrio,pereira/pinares,"Pinares, Pereira",,0.2500,2100000,2800000,42857,40872,115,199
+apartaestudio-vs-apartamento/pereira/pinares-alto,barrio,pereira/pinares-alto,"Pinares Alto, Pereira",,0.1071,2500000,2800000,56667,43846,22,31
+apartaestudio-vs-apartamento/rionegro,ciudad,rionegro,Rionegro,,0.1538,2200000,2600000,45455,38462,299,4791
+apartaestudio-vs-apartamento/rionegro/centro,barrio,rionegro/centro,"Centro, Rionegro",,0.1020,2200000,2450000,42647,38721,27,138
+apartaestudio-vs-apartamento/rionegro/el-porvenir,barrio,rionegro/el-porvenir,"El Porvenir, Rionegro",,0.0435,2200000,2300000,40741,36458,65,716
+apartaestudio-vs-apartamento/rionegro/llano-grande,barrio,rionegro/llano-grande,"Llano Grande, Rionegro",,0.1163,3800000,4300000,65854,58889,17,156
+apartaestudio-vs-apartamento/rionegro/llanogrande,barrio,rionegro/llanogrande,"Llanogrande, Rionegro",,0.2170,4150000,5300000,75000,69343,16,95
+apartaestudio-vs-apartamento/rionegro/san-antonio,barrio,rionegro/san-antonio,"San Antonio, Rionegro",,0.2941,1800000,2550000,36667,39394,16,214
+apartaestudio-vs-apartamento/sabaneta,ciudad,sabaneta,Sabaneta,,0.2632,2100000,2850000,44444,41667,211,2843
+apartaestudio-vs-apartamento/sabaneta/calle-larga,barrio,sabaneta/calle-larga,"Calle Larga, Sabaneta",,0.2000,2000000,2500000,44000,43243,21,113
+apartaestudio-vs-apartamento/sabaneta/pan-de-azucar,barrio,sabaneta/pan-de-azucar,"Pan de Azucar, Sabaneta",,0.2000,2400000,3000000,45833,42000,19,162
+apartaestudio-vs-apartamento/sabaneta/prados-de-sabaneta,barrio,sabaneta/prados-de-sabaneta,"Prados de Sabaneta, Sabaneta",,0.2271,2280000,2950000,50000,46212,16,97
+apartaestudio-vs-apartamento/santa-marta,ciudad,santa-marta,Santa Marta,,0.2000,2200000,2750000,55552,48387,81,880
+apartaestudio-vs-apartamento/tunja,ciudad,tunja,Tunja,,0.1154,1150000,1300000,32500,29059,38,71

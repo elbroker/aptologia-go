@@ -1,0 +1,11 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/cajica,ciudad,cajica,Cajicá,,0.4153,33333,1257,Menos de 40 m²:44658:26|40 a 60 m²:32692:227|60 a 80 m²:35000:249|80 a 120 m²:38120:126|Más de 120 m²:31553:629
+arriendo-m2-tamano/cajica/apartamentos,ciudad,cajica,Cajicá,apartamentos,-0.1342,33929,555,40 a 60 m²:32143:206|60 a 80 m²:35000:248|80 a 120 m²:37123:80
+arriendo-m2-tamano/cajica/3-habitaciones,ciudad,cajica,Cajicá,3-habitaciones,-0.2727,33333,209,40 a 60 m²:27273:24|60 a 80 m²:31333:104|80 a 120 m²:37500:75
+arriendo-m2-tamano/cajica/estrato-3,ciudad,cajica,Cajicá,estrato-3,0.3793,26902,123,40 a 60 m²:28571:55|60 a 80 m²:24497:32|Más de 120 m²:20714:21
+arriendo-m2-tamano/cajica/estrato-4,ciudad,cajica,Cajicá,estrato-4,0.1624,33333,449,40 a 60 m²:33648:124|60 a 80 m²:34399:135|80 a 120 m²:37500:58|Más de 120 m²:28947:119
+arriendo-m2-tamano/cajica/estrato-5,ciudad,cajica,Cajicá,estrato-5,0.1750,37037,380,60 a 80 m²:39744:43|80 a 120 m²:43216:40|Más de 120 m²:33824:277
+arriendo-m2-tamano/cajica/centro,barrio,cajica/centro,Centro,,0.2499,31111,63,40 a 60 m²:34821:21|60 a 80 m²:26911:12|Más de 120 m²:27860:26
+arriendo-m2-tamano/cajica/canelon,barrio,cajica/canelon,Canelon,,0.0799,32857,120,60 a 80 m²:35484:19|80 a 120 m²:35417:12|Más de 120 m²:32857:79
+arriendo-m2-tamano/cajica/calahorra,barrio,cajica/calahorra,Calahorra,,0.0640,36842,195,40 a 60 m²:35000:33|60 a 80 m²:38571:47|80 a 120 m²:38095:31|Más de 120 m²:32895:79
+arriendo-m2-tamano/cajica/chuntame,barrio,cajica/chuntame,Chuntame,,-0.0164,29796,117,40 a 60 m²:28889:23|60 a 80 m²:29147:16|Más de 120 m²:29372:68

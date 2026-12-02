@@ -1,0 +1,19 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,Dosquebradas,La Macarena,5990000,1960000,25200,5990000,5,1130000,2370000,68,1.1,2,133,212,73
+2,Dosquebradas,La Badea,5680000,,,5680000,,,,,,4,6,143,
+3,Dosquebradas,Santa Mónica Santa Mónica,5250000,2230000,28900,5250000,6.6,1180000,2650000,58,0,3,137,92,42
+4,Dosquebradas,Valher,5140000,,,5140000,,,,,,4,2,31,
+5,Dosquebradas,Campestre a,5090000,,,5090000,,,,,,4,3,26,
+6,Dosquebradas,Milán,4770000,,,4770000,,,,,,4,6,41,
+7,Dosquebradas,La Pradera,4670000,1800000,30800,4670000,7.9,1500000,2140000,70,0.5,4,159,465,60
+8,Dosquebradas,Playa Rica,4630000,1910000,28800,4630000,7.5,1210000,2830000,63,0,3,106,98,34
+9,Dosquebradas,Molivento,4610000,,,4610000,,,,,,4,0,22,
+10,Dosquebradas,Frailes,4590000,1760000,27400,4590000,7.2,1170000,2760000,56,0.7,3,109,224,47
+11,Dosquebradas,El Japón,4580000,,,4580000,,,,,,3,6,40,
+12,Dosquebradas,Guadalupe,4570000,,,4570000,,,,,,3,5,44,
+13,Dosquebradas,Santa Isabel,4500000,,,4500000,,,,,,3,1,32,
+14,Dosquebradas,Las Violetas,4300000,1930000,25600,4300000,7.1,1150000,2670000,51,0,3,95,202,38
+15,Dosquebradas,La Sultana,4300000,,,4300000,,,,,,,0,52,
+16,Dosquebradas,Los Molinos,4250000,,,4250000,,,,,,4,9,135,
+17,Dosquebradas,La Romelia Alta y Baja,4160000,,,4160000,,,,,,,4,31,
+18,Dosquebradas,La Graciela,3970000,,,3970000,,,,,,4,2,21,

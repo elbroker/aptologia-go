@@ -1,0 +1,56 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/envigado,ciudad,envigado,Envigado,,0.0556,0.6704,4500000,4500000,19032,12760,6272
+prima-balcon/envigado/apartamentos,ciudad,envigado,Envigado,apartamentos,0.0556,0.7100,4400000,4300000,15208,10797,4411
+prima-balcon/envigado/apartaestudios,ciudad,envigado,Envigado,apartaestudios,0.0000,0.3053,3600000,1700000,570,174,396
+prima-balcon/envigado/casas,ciudad,envigado,Envigado,casas,-0.0353,0.5498,12000000,11500000,3254,1789,1465
+prima-balcon/envigado/1-habitacion,ciudad,envigado,Envigado,1-habitacion,0.0222,0.5942,4300000,4100000,451,268,183
+prima-balcon/envigado/2-habitaciones,ciudad,envigado,Envigado,2-habitaciones,0.0723,0.7125,4250000,4150000,5342,3806,1536
+prima-balcon/envigado/3-habitaciones,ciudad,envigado,Envigado,3-habitaciones,0.0556,0.7158,4500000,4400000,8903,6373,2530
+prima-balcon/envigado/estrato-2,ciudad,envigado,Envigado,estrato-2,-0.1494,0.5924,3300000,1850000,157,93,64
+prima-balcon/envigado/estrato-3,ciudad,envigado,Envigado,estrato-3,0.0000,0.5314,3200000,2500000,1402,745,657
+prima-balcon/envigado/estrato-4,ciudad,envigado,Envigado,estrato-4,0.0147,0.7638,3900000,3900000,3734,2852,882
+prima-balcon/envigado/estrato-5,ciudad,envigado,Envigado,estrato-5,0.0000,0.8194,4700000,5500000,8813,7221,1592
+prima-balcon/envigado/estrato-6,ciudad,envigado,Envigado,estrato-6,0.0058,0.7569,7500000,11850000,1966,1488,478
+prima-balcon/envigado/zona-centro,barrio,envigado/zona-centro,Zona Centro,,0.3115,0.7419,4000000,2675000,186,138,48
+prima-balcon/envigado/primavera,barrio,envigado/primavera,Primavera,,0.2800,0.7701,3800000,2800000,87,67,20
+prima-balcon/envigado/la-mina,barrio,envigado/la-mina,La Mina,,0.2632,0.6762,2700000,7750000,210,142,68
+prima-balcon/envigado/la-mesa,barrio,envigado/la-mesa,La Mesa,,0.2230,0.4767,5200000,4400000,86,41,45
+prima-balcon/envigado/senorial,barrio,envigado/senorial,Señorial,,0.2000,0.8168,3600000,3300000,131,107,24
+prima-balcon/envigado/alto-de-las-palmas,barrio,envigado/alto-de-las-palmas,Alto de las Palmas,,0.1526,0.6346,15850000,13150000,104,66,38
+prima-balcon/envigado/el-salado,barrio,envigado/el-salado,El Salado,,0.1250,0.5629,3900000,1200000,151,85,66
+prima-balcon/envigado/el-portal,barrio,envigado/el-portal,El Portal,,0.1250,0.6912,4175000,3900000,217,150,67
+prima-balcon/envigado/escobero,barrio,envigado/escobero,Escobero,,0.1026,0.8308,5150000,7300000,325,270,55
+prima-balcon/envigado/zuniga,barrio,envigado/zuniga,Zuñiga,,0.0989,0.8267,5000000,5000000,479,396,83
+prima-balcon/envigado/el-dorado,barrio,envigado/el-dorado,El Dorado,,0.0926,0.2393,3100000,1700000,305,73,232
+prima-balcon/envigado/el-trianon,barrio,envigado/el-trianon,El Trianon,,0.0588,0.7647,3600000,3500000,187,143,44
+prima-balcon/envigado/las-palmas,barrio,envigado/las-palmas,Las Palmas,,0.0382,0.5683,8400000,15700000,183,104,79
+prima-balcon/envigado/camino-verde,barrio,envigado/camino-verde,Camino Verde,,0.0263,0.8269,3825000,3750000,520,430,90
+prima-balcon/envigado/loma-del-esmeraldal,barrio,envigado/loma-del-esmeraldal,Loma del Esmeraldal,,0.0238,0.8947,4500000,4400000,807,722,85
+prima-balcon/envigado/otraparte,barrio,envigado/otraparte,Otraparte,,0.0222,0.8717,4500000,4400000,226,197,29
+prima-balcon/envigado/la-abadia,barrio,envigado/la-abadia,La Abadia,,0.0111,0.8794,4500000,4500000,257,226,31
+prima-balcon/envigado/las-vegas,barrio,envigado/las-vegas,Las Vegas,,0.0000,0.8363,4300000,4200000,507,424,83
+prima-balcon/envigado/el-esmeraldal,barrio,envigado/el-esmeraldal,El Esmeraldal,,0.0000,0.8214,4500000,4300000,392,322,70
+prima-balcon/envigado/las-antillas,barrio,envigado/las-antillas,Las Antillas,,0.0000,0.7745,3500000,4200000,235,182,53
+prima-balcon/envigado/loma-del-barro,barrio,envigado/loma-del-barro,Loma del Barro,,0.0000,0.8295,3050000,3000000,129,107,22
+prima-balcon/envigado/la-inmaculada,barrio,envigado/la-inmaculada,La Inmaculada,,0.0000,0.8187,4500000,4500000,171,140,31
+prima-balcon/envigado/cumbres,barrio,envigado/cumbres,Cumbres,,0.0000,0.8686,4500000,4500000,936,813,123
+prima-balcon/envigado/la-cuenca,barrio,envigado/la-cuenca,La Cuenca,,0.0000,0.8485,3000000,3000000,231,196,35
+prima-balcon/envigado/alcala,barrio,envigado/alcala,Alcala,,0.0000,0.5180,2950000,2900000,139,72,67
+prima-balcon/envigado/bosques-de-zuniga,barrio,envigado/bosques-de-zuniga,Bosques de Zuñiga,,0.0000,0.6870,5000000,4800000,115,79,36
+prima-balcon/envigado/loma-el-atravesado,barrio,envigado/loma-el-atravesado,Loma el Atravesado,,-0.0089,0.7312,9500000,11000000,160,117,43
+prima-balcon/envigado/la-pradera,barrio,envigado/la-pradera,La Pradera,,-0.0105,0.8603,5150000,6800000,136,117,19
+prima-balcon/envigado/loma-benedictinos,barrio,envigado/loma-benedictinos,Loma Benedictinos,,-0.0106,0.8957,5350000,6800000,278,249,29
+prima-balcon/envigado/mesa,barrio,envigado/mesa,Mesa,,-0.0233,0.6152,4500000,4400000,330,203,127
+prima-balcon/envigado/el-chingui,barrio,envigado/el-chingui,El Chingui,,-0.0270,0.8659,3500000,3600000,179,155,24
+prima-balcon/envigado/loma-del-escobero,barrio,envigado/loma-del-escobero,Loma del Escobero,,-0.0337,0.7764,4800000,6900000,881,684,197
+prima-balcon/envigado/loma-del-chocho,barrio,envigado/loma-del-chocho,Loma del Chocho,,-0.0353,0.7778,5200000,11300000,531,413,118
+prima-balcon/envigado/jardines,barrio,envigado/jardines,Jardines,,-0.0426,0.7523,4500000,4400000,222,167,55
+prima-balcon/envigado/loma-del-atravesado,barrio,envigado/loma-del-atravesado,Loma del Atravesado,,-0.0600,0.6667,5550000,12500000,99,66,33
+prima-balcon/envigado/loma-de-las-brujas,barrio,envigado/loma-de-las-brujas,Loma de las Brujas,,-0.0625,0.8157,5500000,6200000,814,664,150
+prima-balcon/envigado/villagrande,barrio,envigado/villagrande,Villagrande,,-0.0625,0.7292,4500000,4750000,96,70,26
+prima-balcon/envigado/la-magnolia,barrio,envigado/la-magnolia,La Magnolia,,-0.0778,0.4000,3150000,4000000,115,46,69
+prima-balcon/envigado/via-las-palmas,barrio,envigado/via-las-palmas,Vía las Palmas,,-0.1286,0.6154,9250000,15600000,65,40,25
+prima-balcon/envigado/alto-de-palmas,barrio,envigado/alto-de-palmas,Alto de Palmas,,-0.1480,0.3623,15000000,13000000,69,25,44
+prima-balcon/envigado/pontevedra,barrio,envigado/pontevedra,Pontevedra,,-0.1579,0.7216,4300000,4800000,97,70,27
+prima-balcon/envigado/el-chocho,barrio,envigado/el-chocho,El Chocho,,-0.1937,0.6875,5600000,14500000,80,55,25
+prima-balcon/envigado/san-marcos,barrio,envigado/san-marcos,San Marcos,,-0.2400,0.5833,3950000,4700000,72,42,30

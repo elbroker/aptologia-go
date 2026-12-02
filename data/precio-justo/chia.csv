@@ -1,0 +1,331 @@
+﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos
+Chia,,apartaestudio,,5,6000000,7244000,7489000,10
+Chia,,apartaestudio,,,6275000,7250000,8158000,139
+Chia,20 de Julio,apartamento,,,4901000,5388000,5864000,38
+Chia,20 de Julio,apartamento,3,,4982000,5268000,5829000,23
+Chia,,apartamento,,,4885000,5552000,6380000,2120
+Chia,20 de Julio,apartamento,2,,4816000,5471000,6013000,14
+Chia,,apartamento,,3,4727000,5268000,5957000,741
+Chia,,apartamento,,4,5192000,5800000,6554000,653
+Chia,,apartamento,,1,5342000,6000000,6141000,15
+Chia,,apartamento,,5,5163000,6018000,7444000,109
+Chia,20 de Julio,casa,,,3880000,4371000,4848000,43
+Chia,20 de Julio,casa,3,,4049000,4436000,4813000,30
+Chia,,casa,,,4171000,5122000,6593000,5016
+Chia,,casa,,4,4074000,4829000,5893000,1500
+Chia,,casa,,3,3800000,4600000,5544000,564
+Chia,20 de Julio,casa,4 o más,,3333000,4167000,5231000,13
+Chia,,casa,,5,4310000,5028000,6389000,865
+Chia,20 de Julio Sector I,apartamento,,,4574000,4840000,5022000,27
+Chia,20 de Julio Sector I,apartamento,3,,4482000,4773000,4885000,12
+Chia,20 de Julio Sector I,apartamento,2,,4760000,4880000,5100000,13
+Chia,,apartamento,,2,4500000,5000000,5268000,55
+Chia,20 de Julio Sector I,casa,,,3403000,4310000,4939000,15
+Chia,20 de Julio Sector I,casa,3,,3813000,4310000,4792000,9
+Chia,,casa,,6,5769000,7202000,8521000,835
+Chia,20 Julio,apartamento,,,4773000,4980000,5649000,10
+Chia,Aleros de la Sabana,apartamento,,,4633000,5123000,6020000,42
+Chia,Aleros de la Sabana,apartamento,2,,4532000,4800000,5000000,10
+Chia,Aleros de la Sabana,apartamento,3,,4371000,5123000,5440000,26
+Chia,Aleros de la Sabana,casa,,,3913000,4609000,6053000,73
+Chia,Aleros de la Sabana,casa,3,,4042000,4667000,5995000,39
+Chia,Aleros de la Sabana,casa,4 o más,,3876000,4591000,6091000,32
+Chia,Altos de Yerbabuena,casa,,,4538000,5754000,6348000,38
+Chia,Altos de Yerbabuena,casa,4 o más,,4455000,5173000,5919000,24
+Chia,,casa,,2,3872000,4688000,5829000,124
+Chia,Altos de Yerbabuena,casa,3,,5547000,6296000,7799000,12
+Chia,,casa,,1,4274000,5651000,7244000,36
+Chia,Avenida Chilacos,casa,,,4200000,5191000,5962000,11
+Chia,Avenida Pradilla,casa,,,3987000,4341000,4647000,8
+Chia,,apartaestudio,,3,7100000,7609000,8333000,45
+Chia,Bachue,apartamento,,,5302000,5639000,5809000,42
+Chia,Bachue,apartamento,2,,5375000,5653000,5854000,33
+Chia,Bachue,apartamento,3,,5082000,5469000,5660000,9
+Chia,Bachue,casa,,,3708000,3865000,4845000,22
+Chia,Bachue,casa,3,,3765000,4500000,4773000,11
+Chia,Bachue,casa,4 o más,,3705000,3750000,4882000,11
+Chia,Bochica Sector Bojaca,casa,,,4392000,4511000,4856000,11
+Chia,Bochica Sector Bojaca,casa,4 o más,,4303000,4442000,4524000,8
+Chia,,apartaestudio,,4,6222000,6934000,7880000,68
+Chia,Bojaca,apartamento,,,4595000,5160000,5556000,70
+Chia,Bojaca,apartamento,2,,4554000,4942000,5461000,34
+Chia,Bojaca,apartamento,3,,4688000,5288000,5591000,33
+Chia,Bojaca,casa,,,4397000,5086000,6003000,167
+Chia,Bojaca,casa,3,,4690000,5500000,6192000,101
+Chia,Bojaca,casa,4 o más,,4250000,4585000,5556000,61
+Chia,Br San Francisco,apartamento,,,4800000,5128000,5921000,25
+Chia,Br San Francisco,apartamento,3,,4576000,4745000,5000000,9
+Chia,Br San Francisco,apartamento,2,,4979000,5217000,5438000,11
+Chia,Br Santa Rita,apartamento,,,4918000,5000000,6383000,25
+Chia,Br Santa Rita,apartamento,2,,4701000,5000000,5870000,13
+Chia,,apartamento,,6,7918000,9926000,11093000,47
+Chia,Br Santa Rita,casa,,,3691000,4124000,4735000,18
+Chia,Br Santa Rita,casa,4 o más,,3598000,4170000,5139000,12
+Chia,Calahorra,casa,,,7308000,8567000,9002000,16
+Chia,Calahorra,casa,3,,7625000,8569000,9036000,14
+Chia,Camino la Floresta,casa,,,4236000,4858000,5775000,31
+Chia,Camino la Floresta,casa,4 o más,,4064000,4405000,4858000,13
+Chia,Camino la Floresta,casa,3,,4492000,5493000,6000000,18
+Chia,Centro,apartamento,,,4808000,5147000,5978000,29
+Chia,Centro,apartamento,2,,4834000,5500000,6293000,15
+Chia,Centro,apartamento,3,,4827000,5074000,5706000,14
+Chia,Centro,casa,,,3750000,4808000,6147000,33
+Chia,Centro,casa,3,,4405000,5682000,7332000,10
+Chia,Centro,casa,4 o más,,3511000,4786000,5325000,22
+Chia,Centro Historico,apartamento,,,5035000,5469000,6197000,22
+Chia,Centro Historico,apartamento,3,,5000000,5426000,5914000,9
+Chia,Centro Historico,apartamento,2,,5354000,5867000,6326000,11
+Chia,Centro Historico,casa,,,4000000,4937000,6301000,56
+Chia,Centro Historico,casa,3,,4375000,4973000,6667000,21
+Chia,Centro Historico,casa,4 o más,,3624000,4930000,6030000,35
+Chia,Cerca de Piedra,apartamento,,,4920000,5452000,6252000,15
+Chia,Cerca de Piedra,apartamento,3,,4905000,5226000,5799000,10
+Chia,Cerca de Piedra,casa,,,4299000,4729000,5631000,92
+Chia,Cerca de Piedra,casa,3,,4488000,5176000,5842000,52
+Chia,Cerca de Piedra,casa,4 o más,,4200000,4527000,5040000,40
+Chia,Chia,apartaestudio,,,6438000,6976000,7745000,23
+Chia,Chia,apartaestudio,1,,6486000,6976000,7656000,21
+Chia,Chia,apartamento,,,4897000,5586000,6493000,246
+Chia,Chia,apartamento,1,,6088000,7250000,7952000,31
+Chia,Chia,apartamento,2,,5158000,5646000,6500000,93
+Chia,Chia,apartamento,3,,4569000,5244000,5997000,115
+Chia,Chia,casa,,,4100000,5075000,6555000,712
+Chia,Chia,casa,3,,4300000,5284000,6748000,325
+Chia,Chia,casa,2,,5577000,5906000,6000000,9
+Chia,Chia,casa,4 o más,,3836000,4784000,6300000,370
+Chia,Chía Centro,apartamento,,,5140000,5867000,6923000,49
+Chia,Chía Centro,apartamento,1,,6667000,7375000,8450000,13
+Chia,Chía Centro,apartamento,2,,5699000,6343000,7431000,12
+Chia,Chía Centro,apartamento,3,,4841000,5160000,5810000,23
+Chia,Chía Centro,casa,,,3768000,4774000,6220000,69
+Chia,Chía Centro,casa,3,,3822000,4898000,6788000,44
+Chia,Chía Centro,casa,4 o más,,3768000,4774000,5366000,25
+Chia,Chia Cundinamarca,casa,,,4056000,4762000,5281000,11
+Chia,Chilacos,apartamento,,,4967000,5481000,5617000,16
+Chia,Chilacos,apartamento,2,,5425000,5551000,5637000,10
+Chia,Chilacos,casa,,,3962000,4710000,5062000,12
+Chia,Chilacos,casa,3,,4105000,4732000,5098000,11
+Chia,Club Campestre Río Frío,apartamento,,,5742000,5946000,6790000,13
+Chia,Club Campestre Río Frío,casa,,,4167000,5147000,5240000,10
+Chia,Club Campestre Río Frío,casa,3,,4054000,4702000,5193000,8
+Chia,Conjunto Lunaria,apartamento,,,4760000,4880000,4968000,15
+Chia,Conjunto Lunaria,apartamento,2,,4825000,4870000,4976000,8
+Chia,Cr el Bosque,casa,,,6217000,7277000,7471000,12
+Chia,Cr el Retorno,casa,,,4721000,5899000,6302000,11
+Chia,Cr la Luna,casa,,,4435000,4773000,5011000,10
+Chia,Cundinamarca,casa,,,3394000,4052000,4758000,13
+Chia,Cundinamarca,casa,3,,3506000,4069000,4959000,10
+Chia,Delicias,apartamento,,,5775000,5977000,6312000,10
+Chia,Delicias Norte,apartaestudio,,,6923000,7250000,9120000,13
+Chia,Delicias Norte,apartaestudio,1,,6692000,7206000,8104000,12
+Chia,Delicias Norte,apartamento,,,5182000,5895000,6805000,55
+Chia,Delicias Norte,apartamento,1,,6094000,6805000,7630000,16
+Chia,Delicias Norte,apartamento,2,,5250000,5938000,6484000,17
+Chia,Delicias Norte,apartamento,3,,5055000,5460000,5736000,20
+Chia,Delicias Norte,casa,,,4074000,4721000,5429000,64
+Chia,Delicias Norte,casa,4 o más,,3743000,4272000,4932000,27
+Chia,Delicias Norte,casa,3,,4430000,4950000,5471000,35
+Chia,Delicias Sur Sector la Balsa,apartamento,,,4457000,4660000,4799000,19
+Chia,Delicias Sur Sector la Balsa,apartamento,3,,4418000,4500000,4820000,11
+Chia,Delicias Sur Sector la Balsa,apartamento,2,,4589000,4700000,4785000,8
+Chia,El Cairo,apartamento,,,4880000,5833000,6409000,87
+Chia,El Cairo,apartamento,3,,4582000,4840000,5289000,22
+Chia,El Cairo,apartamento,2,,4998000,5973000,6410000,53
+Chia,El Cairo,apartamento,1,,5947000,6453000,6768000,12
+Chia,El Cairo,casa,,,3360000,4048000,4766000,47
+Chia,El Cairo,casa,4 o más,,3361000,4107000,4642000,32
+Chia,El Cairo,casa,3,,3458000,3987000,5029000,14
+Chia,El Campin,apartamento,,,4727000,5263000,5938000,13
+Chia,El Campin,casa,,,3229000,4371000,5171000,9
+Chia,El Paraiso Sector Bojaca,casa,,,4244000,4941000,5833000,13
+Chia,El Paraiso Sector Bojaca,casa,3,,4605000,5108000,6245000,9
+Chia,Encenillos de Sindamanoy,casa,,,6275000,8037000,8823000,20
+Chia,Encenillos de Sindamanoy,casa,3,,6298000,8475000,8748000,14
+Chia,Fagua,casa,,,4428000,6000000,7057000,92
+Chia,Fagua,casa,3,,4758000,6202000,7097000,68
+Chia,Fagua,casa,4 o más,,3898000,5250000,6761000,22
+Chia,Fonquetá,apartamento,,,5100000,5288000,5453000,13
+Chia,Fonquetá,apartamento,3,,5075000,5234000,5291000,8
+Chia,Fonquetá,casa,,,4452000,5186000,5949000,184
+Chia,Fonquetá,casa,3,,4763000,5455000,6343000,112
+Chia,Fonquetá,casa,4 o más,,4148000,4563000,5629000,65
+Chia,Fontanar,casa,,,8030000,8523000,9313000,46
+Chia,Fontanar,casa,4 o más,,8283000,9049000,10165000,16
+Chia,Fontanar,casa,3,,7945000,8305000,9131000,28
+Chia,Fredonia,apartamento,,,5557000,6020000,6251000,19
+Chia,Fredonia,apartamento,2,,5400000,6020000,6120000,13
+Chia,Fusca,casa,,,5661000,6482000,7787000,70
+Chia,Fusca,casa,3,,5745000,7333000,8214000,17
+Chia,Fusca,casa,4 o más,,5647000,6200000,7115000,49
+Chia,Guaymaral,apartamento,,,6455000,7582000,8511000,27
+Chia,Guaymaral,apartamento,1,,7075000,7995000,8640000,8
+Chia,Guaymaral,apartamento,3,,6974000,7528000,8041000,9
+Chia,Guaymaral,casa,,,4993000,6105000,7495000,120
+Chia,Guaymaral,casa,4 o más,,4834000,6066000,7094000,80
+Chia,Guaymaral,casa,3,,5421000,6276000,7595000,37
+Chia,Hacienda Fontanar,apartamento,,,7456000,9946000,11696000,17
+Chia,Hacienda Fontanar,casa,,,7594000,8398000,9015000,134
+Chia,Hacienda Fontanar,casa,3,,7909000,8533000,9023000,79
+Chia,Hacienda Fontanar,casa,4 o más,,7415000,8017000,8943000,54
+Chia,Hacienda Samaria,casa,,,5310000,7463000,8921000,20
+Chia,Hacienda Samaria,casa,3,,6109000,8456000,9607000,11
+Chia,Hacienda Samaria,casa,4 o más,,5400000,6682000,7440000,9
+Chia,Hacienda San Jose,apartamento,,,5288000,5833000,6067000,34
+Chia,Hacienda San Jose,apartamento,2,,5926000,6102000,6325000,11
+Chia,Hacienda San Jose,apartamento,3,,5159000,5619000,5926000,22
+Chia,Hacienda San Jose,casa,,,3470000,4342000,4717000,18
+Chia,Hacienda San Jose,casa,4 o más,,2900000,4255000,4521000,13
+Chia,Ibaro,casa,,,4004000,4649000,5264000,15
+Chia,Ibaro,casa,3,,4130000,4726000,5353000,10
+Chia,La Balsa,apartamento,,,6014000,6561000,7346000,35
+Chia,La Balsa,apartamento,2,,5767000,6398000,6599000,14
+Chia,La Balsa,apartamento,1,,6815000,7763000,8412000,10
+Chia,La Balsa,apartamento,3,,5929000,6034000,6301000,9
+Chia,La Balsa,casa,,,4329000,5200000,6084000,119
+Chia,La Balsa,casa,3,,4675000,5831000,6361000,48
+Chia,La Balsa,casa,4 o más,,4018000,4899000,5444000,70
+Chia,La Estrella,apartamento,,,4839000,5100000,5760000,22
+Chia,La Estrella,apartamento,2,,4828000,5070000,5429000,9
+Chia,La Estrella,apartamento,3,,4582000,5094000,5647000,11
+Chia,La Estrella,casa,,,3707000,4648000,5473000,58
+Chia,La Estrella,casa,3,,4333000,5000000,5468000,29
+Chia,La Estrella,casa,4 o más,,3498000,4257000,4860000,28
+Chia,La Primavera,apartamento,,,3992000,4902000,5181000,18
+Chia,La Primavera,apartamento,3,,3887000,4254000,5155000,12
+Chia,La Primavera,casa,,,3110000,3803000,4936000,18
+Chia,La Primavera,casa,4 o más,,3153000,3606000,5111000,11
+Chia,La Siata,apartamento,,,5334000,5640000,6017000,10
+Chia,La Virginia,casa,,,3457000,3488000,3608000,9
+Chia,Las Delicias,apartamento,,,4104000,4930000,5881000,8
+Chia,Las Mercedarias,casa,,,4817000,4941000,5606000,13
+Chia,Las Mercedarias,casa,4 o más,,4844000,4941000,5015000,9
+Chia,Laura Vicuña,apartamento,,,4786000,5419000,5568000,30
+Chia,Laura Vicuña,apartamento,3,,4750000,5106000,5489000,18
+Chia,Laura Vicuña,apartamento,2,,5418000,5534000,5845000,10
+Chia,Laura Vicuña,casa,,,3750000,4446000,5200000,29
+Chia,Laura Vicuña,casa,3,,3858000,5000000,5497000,16
+Chia,Laura Vicuña,casa,4 o más,,3569000,3916000,4438000,12
+Chia,Los Cedros,apartamento,,,5561000,6190000,6960000,10
+Chia,Los Cedros,casa,,,3622000,4331000,4676000,27
+Chia,Los Cedros,casa,4 o más,,3576000,3853000,4636000,18
+Chia,Los Cedros,casa,3,,4352000,4448000,4663000,8
+Chia,Los Chilacos,casa,,,3446000,4418000,4859000,12
+Chia,Los Zipas,apartamento,,,5272000,5453000,6008000,9
+Chia,Lunaria,apartamento,,,4610000,4740000,4825000,14
+Chia,Lunaria,apartamento,3,,4744000,4810000,4865000,8
+Chia,Mercedes de Calahorra,casa,,,3462000,6091000,6507000,8
+Chia,Mercenario,casa,,,5819000,6976000,7820000,8
+Chia,Na,casa,,,5752000,6178000,8528000,8
+Chia,Norte,apartamento,,,5048000,5862000,6850000,19
+Chia,Norte,apartamento,2,,5700000,6081000,6625000,8
+Chia,Norte,apartamento,3,,4667000,5269000,5589000,9
+Chia,Norte,casa,,,4178000,4995000,5506000,41
+Chia,Norte,casa,3,,4511000,4850000,5385000,26
+Chia,Norte,casa,4 o más,,4137000,5061000,5709000,14
+Chia,Pinares,apartamento,,,4973000,5272000,5432000,8
+Chia,Pinares,casa,,,3672000,4588000,5014000,11
+Chia,Pinares,casa,4 o más,,3942000,4563000,5007000,8
+Chia,Portal de Fusca,casa,,,6107000,6475000,7704000,24
+Chia,Portal de Fusca,casa,4 o más,,5809000,6293000,6494000,14
+Chia,Portal de Fusca,casa,3,,7143000,8094000,8432000,9
+Chia,Portales de Chia,apartamento,,,7300000,9500000,10076000,11
+Chia,Portales de Chia,casa,,,6697000,8462000,10012000,11
+Chia,Quintas de San José,casa,,,3750000,4500000,4855000,17
+Chia,Quintas de San José,casa,3,,3855000,4514000,4855000,13
+Chia,Rio Frio,apartamento,,,5847000,6097000,6367000,16
+Chia,Rio Frio,apartamento,3,,5846000,6097000,6335000,10
+Chia,Rio Frio,casa,,,4133000,5041000,5472000,42
+Chia,Rio Frio,casa,3,,4096000,5154000,5456000,32
+Chia,Rio Frio,casa,4 o más,,4356000,4861000,5262000,8
+Chia,Samaria,apartamento,,,4556000,4977000,6193000,63
+Chia,Samaria,apartamento,3,,4304000,4643000,5189000,27
+Chia,Samaria,apartamento,2,,4670000,4989000,5998000,28
+Chia,Samaria,casa,,,4022000,5163000,8228000,27
+Chia,Samaria,casa,4 o más,,4089000,5190000,5759000,14
+Chia,Samaria,casa,3,,4077000,5000000,8456000,13
+Chia,San Francisco,apartamento,,,4620000,5311000,5658000,17
+Chia,San Francisco,apartamento,3,,4830000,5573000,5762000,12
+Chia,San Francisco,casa,,,3771000,4831000,5957000,19
+Chia,San Francisco,casa,3,,4756000,5621000,6913000,8
+Chia,San Francisco,casa,4 o más,,3497000,3789000,5208000,11
+Chia,San Jacinto,casa,,,7209000,7988000,9899000,16
+Chia,San Jacinto,casa,4 o más,,7197000,7600000,9151000,15
+Chia,San José,apartamento,,,5228000,5365000,5776000,8
+Chia,San Jose de los Arboles,casa,,,3217000,3455000,3897000,9
+Chia,San Jose de los Nogales,casa,,,3765000,4457000,4688000,9
+Chia,San Simon,casa,,,6351000,6679000,8033000,12
+Chia,San Simon,casa,4 o más,,6217000,6679000,8088000,10
+Chia,Santa Ana de Chia,apartamento,,,9208000,9926000,10238000,15
+Chia,Santa Ana de Chia,casa,,,7448000,8213000,9586000,28
+Chia,Santa Ana de Chia,casa,4 o más,,7448000,8213000,9440000,20
+Chia,Santa Lucia,apartamento,,,4600000,5221000,6000000,45
+Chia,Santa Lucia,apartamento,1,,4987000,5750000,6154000,9
+Chia,Santa Lucia,apartamento,2,,5407000,5767000,6275000,12
+Chia,Santa Lucia,apartamento,3,,4388000,4835000,5489000,23
+Chia,Santa Lucia,casa,,,3622000,4429000,5408000,57
+Chia,Santa Lucia,casa,4 o más,,3477000,3978000,4912000,32
+Chia,Santa Lucia,casa,3,,3788000,4972000,5869000,25
+Chia,Santa Maria de los Lagos,apartamento,,,5088000,5849000,6207000,11
+Chia,Santa Maria de los Lagos,casa,,,3818000,4653000,5158000,17
+Chia,Santa Maria de los Lagos,casa,3,,3724000,4591000,4725000,14
+Chia,Santa Rita,apartamento,,,4968000,5025000,5480000,12
+Chia,Santa Rita,apartamento,2,,4908000,5004000,5071000,10
+Chia,Santa Rita,casa,,,3906000,4458000,4899000,8
+Chia,Santa Rita,casa,4 o más,,3906000,4458000,4899000,8
+Chia,Sin Barrio,casa,,,4383000,5278000,6011000,8
+Chia,Sindamanoy,casa,,,6378000,7292000,9780000,42
+Chia,Sindamanoy,casa,4 o más,,6316000,7200000,11708000,23
+Chia,Sindamanoy,casa,3,,6846000,7500000,8915000,17
+Chia,Tiquiza,casa,,,4100000,5274000,6333000,94
+Chia,Tiquiza,casa,4 o más,,3704000,4261000,5489000,29
+Chia,Tiquiza,casa,3,,4590000,5339000,6332000,63
+Chia,Ub los Geranios,casa,,,3804000,4561000,6282000,9
+Chia,Valle de Luna,apartamento,,,5000000,5192000,5337000,9
+Chia,Valle de Luna,apartamento,3,,5000000,5192000,5337000,9
+Chia,Variante Chia Cota,apartamento,,,5122000,6325000,7533000,32
+Chia,Variante Chia Cota,apartamento,2,,5229000,6228000,6993000,13
+Chia,Variante Chia Cota,apartamento,3,,4800000,6382000,10102000,9
+Chia,Vereda Bojaca,apartamento,,,4643000,5549000,6026000,17
+Chia,Vereda Bojaca,apartamento,3,,4449000,5326000,5704000,11
+Chia,Vereda Bojaca,casa,,,4398000,4970000,6433000,86
+Chia,Vereda Bojaca,casa,3,,4773000,5682000,7152000,49
+Chia,Vereda Bojaca,casa,4 o más,,4333000,4559000,5015000,33
+Chia,Vereda Cerca de Piedra,apartamento,,,5249000,5510000,5850000,8
+Chia,Vereda Cerca de Piedra,casa,,,4607000,5084000,6200000,21
+Chia,Vereda Cerca de Piedra,casa,3,,5061000,5788000,6726000,10
+Chia,Vereda Cerca de Piedra,casa,4 o más,,4152000,4682000,5329000,10
+Chia,Vereda Fagua,casa,,,4197000,5738000,7107000,34
+Chia,Vereda Fagua,casa,3,,4803000,6225000,7083000,20
+Chia,Vereda Fagua,casa,4 o más,,3477000,4645000,6872000,14
+Chia,Vereda Fonqueta,casa,,,4417000,5294000,6144000,67
+Chia,Vereda Fonqueta,casa,3,,4641000,5650000,6252000,48
+Chia,Vereda Fonqueta,casa,4 o más,,4310000,4483000,5955000,16
+Chia,Vereda Fusca,casa,,,5775000,6843000,7833000,9
+Chia,Vereda la Balsa,apartamento,,,5418000,6034000,7320000,115
+Chia,Vereda la Balsa,apartamento,1,,6661000,7355000,7828000,34
+Chia,Vereda la Balsa,apartamento,2,,5629000,6000000,6790000,47
+Chia,Vereda la Balsa,apartamento,3,,4803000,5436000,5824000,33
+Chia,Vereda la Balsa,casa,,,3823000,4709000,5826000,333
+Chia,Vereda la Balsa,casa,3,,4061000,4845000,5930000,143
+Chia,Vereda la Balsa,casa,4 o más,,3665000,4365000,5563000,187
+Chia,Vereda Samaria,apartamento,,,4291000,4597000,4886000,24
+Chia,Vereda Samaria,apartamento,3,,4221000,4455000,4699000,15
+Chia,Vereda Samaria,apartamento,2,,4701000,5159000,5460000,8
+Chia,Vereda Samaria,casa,,,5250000,5517000,6818000,13
+Chia,Vereda Tiquiza,casa,,,4334000,5517000,6327000,26
+Chia,Vereda Tiquiza,casa,3,,4753000,6011000,6340000,23
+Chia,Vereda Yerbabuena,casa,,,5063000,5910000,6304000,22
+Chia,Vereda Yerbabuena,casa,4 o más,,4902000,6111000,6423000,15
+Chia,Villa Mercedes,casa,,,4180000,4352000,4903000,10
+Chia,Villa Mercedes,casa,4 o más,,4145000,4301000,4611000,9
+Chia,Villa Olimpica,apartamento,,,4720000,5515000,5970000,46
+Chia,Villa Olimpica,apartamento,3,,4257000,4500000,5659000,21
+Chia,Villa Olimpica,apartamento,2,,5167000,5601000,5779000,18
+Chia,Villa Olimpica,casa,,,4247000,4884000,5412000,42
+Chia,Villa Olimpica,casa,3,,4250000,4848000,5643000,17
+Chia,Villa Olimpica,casa,4 o más,,4007000,4905000,5405000,23
+Chia,Yerbabonita,casa,,,8523000,9278000,9848000,8
+Chia,Yerbabuena,apartamento,,,5592000,6829000,10578000,13
+Chia,Yerbabuena,casa,,,5283000,6579000,8000000,211
+Chia,Yerbabuena,casa,3,,5713000,7341000,8758000,79
+Chia,Yerbabuena,casa,4 o más,,5209000,6216000,7847000,126

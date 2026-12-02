@@ -1,0 +1,7 @@
+estudio,nivel,lugar,nombre,segmento,ahorro_apartaestudio,mediana_apartaestudio,mediana_apartamento_1_2,m2_apartaestudio,m2_apartamento,avisos_apartaestudio,avisos_apartamento
+apartaestudio-vs-apartamento/rionegro,ciudad,rionegro,Rionegro,,0.1538,2200000,2600000,45455,38462,299,4791
+apartaestudio-vs-apartamento/rionegro/san-antonio,barrio,rionegro/san-antonio,San Antonio,,0.2941,1800000,2550000,36667,39394,16,214
+apartaestudio-vs-apartamento/rionegro/llanogrande,barrio,rionegro/llanogrande,Llanogrande,,0.2170,4150000,5300000,75000,69343,16,95
+apartaestudio-vs-apartamento/rionegro/llano-grande,barrio,rionegro/llano-grande,Llano Grande,,0.1163,3800000,4300000,65854,58889,17,156
+apartaestudio-vs-apartamento/rionegro/centro,barrio,rionegro/centro,Centro,,0.1020,2200000,2450000,42647,38721,27,138
+apartaestudio-vs-apartamento/rionegro/el-porvenir,barrio,rionegro/el-porvenir,El Porvenir,,0.0435,2200000,2300000,40741,36458,65,716

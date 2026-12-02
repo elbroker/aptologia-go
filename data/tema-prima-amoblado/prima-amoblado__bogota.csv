@@ -1,0 +1,67 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-amoblado/bogota,ciudad,bogota,Bogotá,,0.0667,0.1712,3700000,3100000,29424,5037,24387
+prima-amoblado/bogota/apartamentos,ciudad,bogota,Bogotá,apartamentos,0.0667,0.1776,4200000,3000000,21729,3858,17871
+prima-amoblado/bogota/apartaestudios,ciudad,bogota,Bogotá,apartaestudios,0.1176,0.2146,2420000,1800000,4236,909,3327
+prima-amoblado/bogota/casas,ciudad,bogota,Bogotá,casas,-0.0323,0.0781,10500000,10500000,3459,270,3189
+prima-amoblado/bogota/1-habitacion,ciudad,bogota,Bogotá,1-habitacion,0.0556,0.2523,2995000,2200000,5946,1500,4446
+prima-amoblado/bogota/2-habitaciones,ciudad,bogota,Bogotá,2-habitaciones,0.1322,0.1636,5284000,2100000,7359,1204,6155
+prima-amoblado/bogota/3-habitaciones,ciudad,bogota,Bogotá,3-habitaciones,0.0213,0.1418,7500000,6500000,6819,967,5852
+prima-amoblado/bogota/estrato-3,ciudad,bogota,Bogotá,estrato-3,0.1176,0.1220,1800000,1600000,5550,677,4873
+prima-amoblado/bogota/estrato-4,ciudad,bogota,Bogotá,estrato-4,0.0732,0.1615,2450000,2500000,6509,1051,5458
+prima-amoblado/bogota/estrato-5,ciudad,bogota,Bogotá,estrato-5,0.0258,0.1868,3848000,4800000,3464,647,2817
+prima-amoblado/bogota/estrato-6,ciudad,bogota,Bogotá,estrato-6,0.0400,0.2236,7000000,10000000,8373,1872,6501
+prima-amoblado/bogota/el-recuerdo,barrio,bogota/el-recuerdo,El Recuerdo,,0.5299,0.4063,2800500,2204000,64,26,38
+prima-amoblado/bogota/fontibon,barrio,bogota/fontibon,Fontibon,,0.4682,0.1028,2850000,1500000,399,41,358
+prima-amoblado/bogota/santa-bibiana,barrio,bogota/santa-bibiana,Santa Bibiana,,0.4242,0.3448,5000000,4900000,87,30,57
+prima-amoblado/bogota/engativa,barrio,bogota/engativa,Engativá,,0.3815,0.1714,2262500,1700000,175,30,145
+prima-amoblado/bogota/la-macarena,barrio,bogota/la-macarena,La Macarena,,0.3636,0.2627,3000000,2300000,118,31,87
+prima-amoblado/bogota/el-salitre,barrio,bogota/el-salitre,El Salitre,,0.3494,0.3699,5000000,3400000,73,27,46
+prima-amoblado/bogota/barrios-unidos,barrio,bogota/barrios-unidos,Barrios Unidos,,0.3333,0.2081,2000000,1700000,221,46,175
+prima-amoblado/bogota/chapinero-central,barrio,bogota/chapinero-central,Chapinero Central,,0.3235,0.1373,2127000,1750000,357,49,308
+prima-amoblado/bogota/chapinero,barrio,bogota/chapinero,Chapinero,,0.3143,0.2147,2500000,2400000,764,164,600
+prima-amoblado/bogota/modelia,barrio,bogota/modelia,Modelia,,0.2886,0.1534,2500000,2000000,163,25,138
+prima-amoblado/bogota/rincon-del-chico,barrio,bogota/rincon-del-chico,Rincon del Chico,,0.2854,0.2083,4197200,5500000,144,30,114
+prima-amoblado/bogota/la-carolina,barrio,bogota/la-carolina,La Carolina,,0.2658,0.2733,8000000,8520000,172,47,125
+prima-amoblado/bogota/usaquen,barrio,bogota/usaquen,Usaquen,,0.1923,0.1261,3460000,5001000,230,29,201
+prima-amoblado/bogota/chico-reservado,barrio,bogota/chico-reservado,Chicó Reservado,,0.1912,0.2772,9000000,12000000,451,125,326
+prima-amoblado/bogota/la-calleja,barrio,bogota/la-calleja,La Calleja,,0.1875,0.1560,5200000,5218200,141,22,119
+prima-amoblado/bogota/las-nieves,barrio,bogota/las-nieves,Las Nieves,,0.1776,0.2595,1900000,1700000,262,68,194
+prima-amoblado/bogota/santa-barbara-oriental,barrio,bogota/santa-barbara-oriental,Santa Barbara Oriental,,0.1667,0.2130,3600000,4600000,108,23,85
+prima-amoblado/bogota/san-patricio,barrio,bogota/san-patricio,San Patricio,,0.1563,0.2376,5300000,5100000,282,67,215
+prima-amoblado/bogota/los-rosales,barrio,bogota/los-rosales,Los Rosales,,0.1500,0.1366,12000000,11000000,637,87,550
+prima-amoblado/bogota/santa-fe,barrio,bogota/santa-fe,Santa Fe,,0.1469,0.4583,2015000,1787500,48,22,26
+prima-amoblado/bogota/santa-barbara-occidental,barrio,bogota/santa-barbara-occidental,Santa Barbara Occidental,,0.1429,0.2065,4150000,4700000,155,32,123
+prima-amoblado/bogota/la-candelaria,barrio,bogota/la-candelaria,La Candelaria,,0.1389,0.2500,2125000,1850000,104,26,78
+prima-amoblado/bogota/el-virrey,barrio,bogota/el-virrey,El Virrey,,0.1370,0.2611,7900000,8660000,180,47,133
+prima-amoblado/bogota/las-aguas,barrio,bogota/las-aguas,Las Aguas,,0.1315,0.3929,1800000,1700000,84,33,51
+prima-amoblado/bogota/chapinero-alto,barrio,bogota/chapinero-alto,Chapinero Alto,,0.1245,0.1691,3182000,3000000,473,80,393
+prima-amoblado/bogota/chico-norte-iii,barrio,bogota/chico-norte-iii,Chico Norte Iii,,0.1111,0.2963,4052500,3950000,81,24,57
+prima-amoblado/bogota/san-felipe,barrio,bogota/san-felipe,San Felipe,,0.0899,0.3239,2000000,1800000,71,23,48
+prima-amoblado/bogota/santa-barbara,barrio,bogota/santa-barbara,Santa Barbara,,0.0861,0.2246,3900000,5000000,619,139,480
+prima-amoblado/bogota/ciudad-salitre,barrio,bogota/ciudad-salitre,Ciudad Salitre,,0.0859,0.1667,3288500,2901000,168,28,140
+prima-amoblado/bogota/chico,barrio,bogota/chico,Chico,,0.0774,0.2884,5500000,7500000,579,167,412
+prima-amoblado/bogota/chico-alto,barrio,bogota/chico-alto,Chicó Alto,,0.0714,0.2071,7000000,15000000,140,29,111
+prima-amoblado/bogota/chico-navarra,barrio,bogota/chico-navarra,Chicó Navarra,,0.0556,0.2299,5500000,6000000,274,63,211
+prima-amoblado/bogota/teusaquillo,barrio,bogota/teusaquillo,Teusaquillo,,0.0395,0.1379,2047000,2350000,232,32,200
+prima-amoblado/bogota/chico-norte,barrio,bogota/chico-norte,Chico Norte,,0.0270,0.3534,4900000,5554000,1330,470,860
+prima-amoblado/bogota/chico-virrey,barrio,bogota/chico-virrey,Chico Virrey,,0.0087,0.4130,8600000,8500000,46,19,27
+prima-amoblado/bogota/pasadena,barrio,bogota/pasadena,Pasadena,,0.0000,0.0966,2784000,3500000,207,20,187
+prima-amoblado/bogota/centro-internacional,barrio,bogota/centro-internacional,Centro Internacional,,-0.0094,0.2296,2500000,2275000,270,62,208
+prima-amoblado/bogota/santa-paula,barrio,bogota/santa-paula,Santa Paula,,-0.0200,0.3004,4474500,4900000,273,82,191
+prima-amoblado/bogota/santa-barbara-central,barrio,bogota/santa-barbara-central,Santa Barbara Central,,-0.0250,0.2455,4500000,4800000,224,55,169
+prima-amoblado/bogota/san-jose-de-bavaria,barrio,bogota/san-jose-de-bavaria,San Jose de Bavaria,,-0.0270,0.0846,12000000,8000000,272,23,249
+prima-amoblado/bogota/santa-barbara-norte,barrio,bogota/santa-barbara-norte,Santa Barbara Norte,,-0.0308,0.2124,5325000,5500000,113,24,89
+prima-amoblado/bogota/el-chico,barrio,bogota/el-chico,El Chico,,-0.0357,0.2840,6300000,7000000,405,115,290
+prima-amoblado/bogota/cedritos,barrio,bogota/cedritos,Cedritos,,-0.0435,0.2255,2545000,2681200,745,168,577
+prima-amoblado/bogota/antiguo-country,barrio,bogota/antiguo-country,Antiguo Country,,-0.0448,0.2442,5500000,5091500,172,42,130
+prima-amoblado/bogota/rosales,barrio,bogota/rosales,Rosales,,-0.0533,0.1697,8500000,10800000,165,28,137
+prima-amoblado/bogota/cabrera,barrio,bogota/cabrera,Cabrera,,-0.0972,0.1971,10000000,17300000,137,27,110
+prima-amoblado/bogota/virrey,barrio,bogota/virrey,Virrey,,-0.1090,0.2603,7000000,7800000,73,19,54
+prima-amoblado/bogota/bella-suiza,barrio,bogota/bella-suiza,Bella Suiza,,-0.1111,0.1394,3950000,4000000,208,29,179
+prima-amoblado/bogota/la-castellana,barrio,bogota/la-castellana,La Castellana,,-0.1118,0.1761,2300000,5000000,176,31,145
+prima-amoblado/bogota/el-nogal,barrio,bogota/el-nogal,El Nogal,,-0.1882,0.1916,5500000,9500000,334,64,270
+prima-amoblado/bogota/la-cabrera,barrio,bogota/la-cabrera,La Cabrera,,-0.2021,0.2014,12500000,16000000,571,115,456
+prima-amoblado/bogota/colina-campestre,barrio,bogota/colina-campestre,Colina Campestre,,-0.2195,0.1437,2226000,2441500,334,48,286
+prima-amoblado/bogota/el-redil,barrio,bogota/el-redil,El Redil,,-0.2948,0.4146,1000000,1509050,205,85,120
+prima-amoblado/bogota/mirandela,barrio,bogota/mirandela,Mirandela,,-0.3611,0.3718,1150000,2000000,78,29,49
+prima-amoblado/bogota/santa-barbara-alta,barrio,bogota/santa-barbara-alta,Santa Barbara Alta,,-0.6588,0.1734,5500000,20000000,173,30,143

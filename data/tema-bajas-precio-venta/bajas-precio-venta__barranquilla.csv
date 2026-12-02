@@ -1,0 +1,15 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/barranquilla,ciudad,barranquilla,Barranquilla,,0.0149,0.0509,0.0130,13426,200
+bajas-precio-venta/barranquilla/apartamentos,ciudad,barranquilla,Barranquilla,apartamentos,0.0172,0.0476,0.0135,9096,156
+bajas-precio-venta/barranquilla/casas,ciudad,barranquilla,Barranquilla,casas,0.0096,0.0580,0.0118,4066,39
+bajas-precio-venta/barranquilla/2-habitaciones,ciudad,barranquilla,Barranquilla,2-habitaciones,0.0207,0.0469,0.0112,2223,46
+bajas-precio-venta/barranquilla/3-habitaciones,ciudad,barranquilla,Barranquilla,3-habitaciones,0.0160,0.0476,0.0145,5881,94
+bajas-precio-venta/barranquilla/estrato-3,ciudad,barranquilla,Barranquilla,estrato-3,0.0187,0.0554,0.0104,1928,36
+bajas-precio-venta/barranquilla/estrato-4,ciudad,barranquilla,Barranquilla,estrato-4,0.0200,0.0500,0.0114,3959,79
+bajas-precio-venta/barranquilla/estrato-5,ciudad,barranquilla,Barranquilla,estrato-5,0.0128,0.0533,0.0157,3503,45
+bajas-precio-venta/barranquilla/estrato-6,ciudad,barranquilla,Barranquilla,estrato-6,0.0089,0.0451,0.0131,3367,30
+bajas-precio-venta/barranquilla/ciudad-mallorquin,barrio,barranquilla/ciudad-mallorquin,Ciudad Mallorquin,,0.0637,0.0361,0.0064,157,10
+bajas-precio-venta/barranquilla/miramar,barrio,barranquilla/miramar,Miramar,,0.0341,0.0390,0.0170,411,14
+bajas-precio-venta/barranquilla/ciudad-jardin,barrio,barranquilla/ciudad-jardin,Ciudad Jardin,,0.0230,0.0517,0.0153,652,15
+bajas-precio-venta/barranquilla/alameda-del-rio,barrio,barranquilla/alameda-del-rio,Alameda del Rio,,0.0203,0.0448,0.0110,543,11
+bajas-precio-venta/barranquilla/villa-santos,barrio,barranquilla/villa-santos,Villa Santos,,0.0150,0.0800,0.0190,735,11

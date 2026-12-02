@@ -1,0 +1,395 @@
+﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos
+Armenia,,apartamento,,,3767000,5039000,6348000,5912
+Armenia,,casa,,,2909000,4167000,5508000,3417
+Armenia,,apartamento,,4,3904000,4933000,5667000,471
+Armenia,,apartamento,,3,3189000,3606000,4284000,542
+Armenia,,casa,,2,2340000,2866000,3979000,98
+Armenia,,casa,,3,2590000,3300000,4167000,353
+Armenia,7 de Agosto,apartamento,,,3332000,3839000,5382000,10
+Armenia,,apartamento,,6,5026000,6522000,7340000,217
+Armenia,,apartamento,,5,5004000,6008000,6901000,1194
+Armenia,7 de Agosto,casa,,,2237000,2909000,3889000,13
+Armenia,7 de Agosto,casa,4 o más,,2275000,3137000,3889000,9
+Armenia,,apartaestudio,,5,5909000,6864000,7564000,197
+Armenia,,apartaestudio,,,5408000,6571000,7500000,530
+Armenia,,apartaestudio,,4,5228000,6233000,7482000,58
+Armenia,,casa,,5,4333000,5385000,6111000,577
+Armenia,,casa,,4,3464000,4542000,5570000,232
+Armenia,,casa,,6,4375000,5800000,7013000,146
+Armenia,,apartaestudio,,3,3741000,4380000,4995000,35
+Armenia,Alamos,casa,,,2155000,3103000,3636000,9
+Armenia,,apartamento,,2,2941000,3469000,3976000,43
+Armenia,Americas,apartamento,,,3125000,3581000,3731000,9
+Armenia,,casa,,1,2143000,2857000,3731000,41
+Armenia,Armenia,apartaestudio,,,6685000,7731000,8416000,8
+Armenia,Armenia,apartaestudio,1,,6685000,7731000,8416000,8
+Armenia,Armenia,apartamento,,,3582000,5019000,6315000,76
+Armenia,Armenia,apartamento,2,,4420000,6257000,7188000,24
+Armenia,Armenia,apartamento,3,,3552000,4962000,5759000,42
+Armenia,,apartamento,,1,3229000,4000000,4500000,41
+Armenia,Armenia,casa,,,3904000,5373000,6307000,72
+Armenia,Armenia,casa,3,,4925000,5729000,6446000,38
+Armenia,Armenia,casa,4 o más,,3437000,4194000,5388000,31
+Armenia,Av,apartaestudio,,,6880000,7273000,7627000,8
+Armenia,Av,apartaestudio,1,,6880000,7273000,7627000,8
+Armenia,,apartaestudio,,6,6678000,7500000,8296000,23
+Armenia,Av,apartamento,,,6000000,6590000,7005000,28
+Armenia,Av,apartamento,2,,6000000,6609000,8063000,12
+Armenia,Av,apartamento,3,,5903000,6574000,6819000,15
+Armenia,Av 19,apartamento,,,5048000,6202000,6607000,22
+Armenia,Av 19,apartamento,3,,4573000,5436000,6273000,15
+Armenia,Av 19 Norte,apartaestudio,,,5299000,5903000,6775000,8
+Armenia,Av 19 Norte,apartamento,,,5415000,5886000,6926000,40
+Armenia,Av 19 Norte,apartamento,2,,5684000,6225000,6847000,14
+Armenia,Av 19 Norte,apartamento,3,,5410000,6042000,6966000,17
+Armenia,Av Bolivar,apartamento,,,4290000,5217000,6310000,23
+Armenia,Av Bolivar,apartamento,2,,5217000,6071000,7111000,9
+Armenia,Av Bolivar,apartamento,3,,3562000,4467000,5338000,9
+Armenia,Av Centenario,apartaestudio,,,6923000,7308000,7750000,17
+Armenia,Av Centenario,apartaestudio,1,,6914000,7177000,7840000,16
+Armenia,Av Centenario,apartamento,,,5893000,6553000,7270000,122
+Armenia,Av Centenario,apartamento,3,,5718000,6474000,7163000,72
+Armenia,Av Centenario,apartamento,2,,6299000,6812000,8036000,32
+Armenia,Av Centenario,casa,,,3972000,4654000,5308000,28
+Armenia,Av Centenario,casa,3,,4500000,5000000,5455000,17
+Armenia,Av Centenario,casa,4 o más,,3152000,3912000,4396000,10
+Armenia,Av Centenario Norte,apartamento,,,6183000,6552000,6668000,11
+Armenia,Av Centenario Norte,apartamento,3,,6102000,6406000,6627000,8
+Armenia,Avenida 19,apartamento,,,4961000,5535000,6205000,48
+Armenia,Avenida 19,apartamento,2,,5254000,5500000,6125000,21
+Armenia,Avenida 19,apartamento,3,,4911000,5494000,6180000,25
+Armenia,Avenida 19,casa,,,4114000,4667000,5000000,23
+Armenia,Avenida 19,casa,4 o más,,4145000,4667000,4917000,9
+Armenia,Avenida 19,casa,3,,4103000,4563000,5375000,14
+Armenia,Avenida 19 Norte,apartaestudio,,,5427000,6571000,7438000,23
+Armenia,Avenida 19 Norte,apartaestudio,1,,5325000,6089000,7232000,20
+Armenia,Avenida 19 Norte,apartamento,,,5085000,5625000,6419000,97
+Armenia,Avenida 19 Norte,apartamento,2,,5380000,5840000,6788000,42
+Armenia,Avenida 19 Norte,apartamento,3,,5079000,5462000,6127000,52
+Armenia,Avenida 19 Norte,casa,,,4050000,4738000,5323000,26
+Armenia,Avenida 19 Norte,casa,3,,4331000,5125000,5597000,19
+Armenia,Avenida Bolivar,apartamento,,,4786000,5789000,6391000,53
+Armenia,Avenida Bolivar,apartamento,3,,4441000,5507000,6163000,25
+Armenia,Avenida Bolivar,apartamento,2,,5239000,5956000,6498000,26
+Armenia,Avenida Bolivar,casa,,,5001000,5613000,5934000,10
+Armenia,Avenida Bolivar Norte,apartamento,,,4729000,6667000,8648000,11
+Armenia,Avenida Centenario,apartaestudio,,,6795000,7297000,7895000,65
+Armenia,Avenida Centenario,apartaestudio,1,,6830000,7302000,7879000,62
+Armenia,Avenida Centenario,apartamento,,,6023000,6795000,7702000,298
+Armenia,Avenida Centenario,apartamento,3,,5875000,6675000,7343000,188
+Armenia,Avenida Centenario,apartamento,1,,6396000,7442000,8731000,19
+Armenia,Avenida Centenario,apartamento,2,,6207000,7115000,8088000,85
+Armenia,Avenida Centenario,casa,,,4850000,5572000,6293000,60
+Armenia,Avenida Centenario,casa,3,,4944000,5714000,6225000,39
+Armenia,Avenida Centenario,casa,4 o más,,4698000,5417000,6667000,21
+Armenia,Barrio Granada,casa,,,2297000,2985000,4268000,12
+Armenia,Barrio Granada,casa,4 o más,,2297000,2985000,4268000,12
+Armenia,Barrio la Castellana,apartamento,,,4451000,5232000,6353000,36
+Armenia,Barrio la Castellana,apartamento,2,,5390000,6237000,6872000,10
+Armenia,Barrio la Castellana,apartamento,3,,4430000,5127000,5898000,20
+Armenia,Barrio Laureles,apartamento,,,5491000,5834000,6883000,15
+Armenia,Barrio Laureles,apartamento,3,,4125000,5526000,5851000,8
+Armenia,Barrio Profesionales,apartamento,,,3657000,4895000,5260000,11
+Armenia,Barrio Profesionales,apartamento,3,,3523000,5063000,5361000,8
+Armenia,Bosques de Pinares,apartamento,,,2882000,3308000,4074000,9
+Armenia,Caimo,casa,,,4481000,5483000,6525000,36
+Armenia,Caimo,casa,3,,4965000,5801000,6923000,21
+Armenia,Caimo,casa,4 o más,,4221000,5111000,5510000,14
+Armenia,Caminos de San Lorenzo,apartamento,,,4844000,5662000,6906000,8
+Armenia,Castellana,apartaestudio,,,6313000,6510000,7481000,10
+Armenia,Castellana,apartaestudio,1,,6313000,6510000,7481000,10
+Armenia,Castellana,apartamento,,,4392000,5682000,6707000,73
+Armenia,Castellana,apartamento,2,,6029000,6909000,7385000,17
+Armenia,Castellana,apartamento,3,,4365000,5195000,6337000,44
+Armenia,Castellana,apartamento,4 o más,,3656000,3750000,4400000,9
+Armenia,Castellana,casa,,,3880000,4736000,4874000,12
+Armenia,Centenario,apartamento,,,5156000,6243000,6929000,20
+Armenia,Centenario,apartamento,3,,3914000,6237000,6887000,10
+Armenia,Centenario,apartamento,2,,5421000,6249000,6859000,10
+Armenia,Centro,apartaestudio,,,3136000,4545000,4643000,13
+Armenia,Centro,apartaestudio,1,,3529000,4545000,5136000,9
+Armenia,Centro,apartamento,,,2634000,3218000,3838000,135
+Armenia,Centro,apartamento,2,,2902000,3492000,4125000,43
+Armenia,Centro,apartamento,3,,2644000,3325000,3860000,65
+Armenia,Centro,apartamento,4 o más,,2073000,2636000,3152000,21
+Armenia,Centro,casa,,,2257000,2979000,3347000,35
+Armenia,Centro,casa,3,,2638000,3043000,3783000,12
+Armenia,Centro,casa,4 o más,,2225000,2732000,3150000,22
+Armenia,Cerca Al Aeropuerto,casa,,,4240000,5074000,7047000,8
+Armenia,Cerca Al Caimo,casa,,,5222000,6038000,6615000,17
+Armenia,Cerca Al Caimo,casa,3,,5530000,6429000,6679000,13
+Armenia,Cerca Al Club Campestre,casa,,,5691000,6608000,7693000,11
+Armenia,Circasia,casa,,,3979000,5861000,7097000,16
+Armenia,Circasia,casa,4 o más,,3677000,5953000,6870000,10
+Armenia,Ciudad Dorada,casa,,,2050000,2417000,2754000,13
+Armenia,Ciudad Dorada,casa,4 o más,,2046000,2231000,2620000,11
+Armenia,Ciudadela Puerto Espejo,apartamento,,,3111000,3833000,4306000,35
+Armenia,Ciudadela Puerto Espejo,apartamento,3,,2961000,3827000,4010000,24
+Armenia,Ciudadela Puerto Espejo,casa,,,2853000,4506000,5931000,70
+Armenia,Ciudadela Puerto Espejo,casa,3,,2222000,4462000,5980000,25
+Armenia,Ciudadela Puerto Espejo,casa,4 o más,,3077000,5259000,5824000,41
+Armenia,Club Campestre,apartamento,,,6634000,7378000,7993000,8
+Armenia,Club Campestre,casa,,,5010000,5487000,6847000,26
+Armenia,Club Campestre,casa,3,,5010000,5432000,6277000,10
+Armenia,Club Campestre,casa,4 o más,,4952000,5747000,7050000,16
+Armenia,Coinca,apartamento,,,5000000,5500000,5976000,17
+Armenia,Coinca,apartamento,3,,4625000,5304000,5940000,10
+Armenia,Coinca,casa,,,4375000,4500000,5760000,17
+Armenia,Coinca,casa,4 o más,,4456000,5249000,5886000,12
+Armenia,Coliseo del Cafe,apartamento,,,4739000,5208000,5537000,19
+Armenia,Coliseo del Cafe,apartamento,3,,4746000,5161000,5469000,13
+Armenia,Comuna 1 Centenario,apartamento,,,6217000,6972000,7507000,12
+Armenia,Comuna 1 Centenario,apartamento,3,,5509000,6784000,7356000,10
+Armenia,Condominio Navarra,apartamento,,,5141000,6047000,6313000,8
+Armenia,Conjunto Residencial Coinca,apartamento,,,4962000,6087000,6967000,327
+Armenia,Conjunto Residencial Coinca,apartamento,2,,5151000,6288000,7064000,111
+Armenia,Conjunto Residencial Coinca,apartamento,1,,5486000,6574000,7042000,15
+Armenia,Conjunto Residencial Coinca,apartamento,3,,4807000,6120000,6960000,190
+Armenia,Conjunto Residencial Coinca,apartamento,4 o más,,3449000,4121000,4452000,9
+Armenia,Conjunto Residencial Coinca,casa,,,4275000,5147000,6147000,100
+Armenia,Conjunto Residencial Coinca,casa,3,,4667000,5273000,6160000,61
+Armenia,Conjunto Residencial Coinca,casa,4 o más,,3243000,5000000,5980000,38
+Armenia,Cr. Brisas del Bosque,apartamento,,,3241000,3452000,4032000,9
+Armenia,El Caimo,apartamento,,,6845000,7826000,8523000,41
+Armenia,El Caimo,apartamento,3,,5993000,7793000,8547000,12
+Armenia,El Caimo,apartamento,2,,6825000,7739000,8262000,22
+Armenia,El Caimo,casa,,,3405000,5820000,6784000,112
+Armenia,El Caimo,casa,4 o más,,4308000,5714000,6829000,55
+Armenia,El Caimo,casa,3,,3225000,5870000,6775000,55
+Armenia,El Eden,casa,,,4709000,6000000,7021000,11
+Armenia,El Limonar I,casa,,,1957000,2811000,4074000,11
+Armenia,El Limonar I,casa,4 o más,,1957000,2811000,4074000,11
+Armenia,El Nogal,apartamento,,,3778000,4368000,4952000,10
+Armenia,El Paraiso,casa,,,2637000,3063000,3429000,12
+Armenia,Estadio Centenario,apartamento,,,4350000,4732000,4902000,8
+Armenia,Fundadores,apartaestudio,,,5389000,5938000,6274000,14
+Armenia,Fundadores,apartaestudio,1,,5446000,6000000,6282000,13
+Armenia,Fundadores,apartamento,,,4057000,5129000,5655000,88
+Armenia,Fundadores,apartamento,2,,4909000,5338000,5925000,27
+Armenia,Fundadores,apartamento,3,,4299000,5071000,5542000,40
+Armenia,Fundadores,apartamento,4 o más,,3477000,3824000,4839000,17
+Armenia,Fundadores,casa,,,3041000,3903000,4716000,22
+Armenia,Fundadores,casa,4 o más,,2826000,3843000,4400000,17
+Armenia,Galan,apartamento,,,4326000,6084000,6879000,48
+Armenia,Galan,apartamento,2,,4583000,6364000,6930000,19
+Armenia,Galan,apartamento,3,,5231000,6047000,6857000,25
+Armenia,Galan,casa,,,3042000,4103000,5200000,21
+Armenia,Galan,casa,4 o más,,2626000,3330000,3988000,12
+Armenia,Galan,casa,3,,4949000,5200000,5417000,9
+Armenia,Granada,apartamento,,,3833000,4375000,5088000,57
+Armenia,Granada,apartamento,2,,3784000,4130000,4808000,25
+Armenia,Granada,apartamento,3,,3712000,4319000,5143000,26
+Armenia,Granada,casa,,,2763000,3427000,4140000,31
+Armenia,Granada,casa,4 o más,,2639000,3000000,4114000,25
+Armenia,La Campiña,apartamento,,,4241000,4430000,6693000,14
+Armenia,La Campiña,apartamento,3,,4343000,4430000,5373000,8
+Armenia,La Castellana,apartaestudio,,,5962000,6603000,7646000,18
+Armenia,La Castellana,apartaestudio,1,,5962000,6603000,7646000,18
+Armenia,La Castellana,apartamento,,,4690000,6107000,6995000,127
+Armenia,La Castellana,apartamento,2,,6000000,6931000,7581000,37
+Armenia,La Castellana,apartamento,3,,4660000,6000000,6806000,69
+Armenia,La Castellana,apartamento,4 o más,,4187000,4750000,5751000,18
+Armenia,La Castellana,casa,,,4389000,4841000,6651000,30
+Armenia,La Castellana,casa,3,,4582000,4832000,7197000,11
+Armenia,La Castellana,casa,4 o más,,4327000,4857000,6422000,17
+Armenia,La Clarita,apartamento,,,3440000,3689000,3992000,10
+Armenia,La Clarita,apartamento,3,,3470000,3689000,3946000,8
+Armenia,La Clarita,casa,,,2697000,3611000,4206000,19
+Armenia,La Clarita,casa,3,,3139000,3893000,4282000,11
+Armenia,La Fachada,casa,,,1956000,3125000,3804000,11
+Armenia,La Nueva Cecilia,apartamento,,,3629000,4758000,5600000,77
+Armenia,La Nueva Cecilia,apartamento,3,,3543000,4667000,5072000,41
+Armenia,La Nueva Cecilia,apartamento,4 o más,,3306000,3749000,5130000,14
+Armenia,La Nueva Cecilia,apartamento,2,,4000000,5000000,6087000,17
+Armenia,La Nueva Cecilia,casa,,,2953000,3516000,4583000,27
+Armenia,La Nueva Cecilia,casa,4 o más,,2850000,3250000,4500000,23
+Armenia,La Patria,apartamento,,,3115000,3533000,3953000,46
+Armenia,La Patria,apartamento,2,,3069000,3417000,3894000,26
+Armenia,La Patria,apartamento,3,,3400000,3729000,4118000,17
+Armenia,La Patria,casa,,,2143000,2625000,3000000,29
+Armenia,La Patria,casa,3,,2108000,2449000,3250000,18
+Armenia,La Pavona,apartamento,,,3200000,3350000,3775000,16
+Armenia,La Suiza,apartamento,,,4167000,5455000,6061000,9
+Armenia,La Tebaida,casa,,,3904000,5568000,7009000,20
+Armenia,La Tebaida,casa,4 o más,,3614000,5181000,7157000,16
+Armenia,Las 60 Casas,apartamento,,,3000000,3732000,4226000,38
+Armenia,Las 60 Casas,apartamento,2,,3556000,3915000,5056000,14
+Armenia,Las 60 Casas,apartamento,3,,2942000,3675000,4016000,20
+Armenia,Las 60 Casas,casa,,,2058000,2667000,3292000,23
+Armenia,Las 60 Casas,casa,4 o más,,2228000,2667000,3292000,15
+Armenia,Las Américas,apartamento,,,3077000,3711000,4244000,20
+Armenia,Las Américas,apartamento,3,,3252000,3714000,4433000,15
+Armenia,Las Américas,casa,,,1883000,2833000,4799000,17
+Armenia,Las Américas,casa,4 o más,,2347000,2895000,4263000,10
+Armenia,Las Brisas,apartamento,,,3717000,5000000,5640000,42
+Armenia,Las Brisas,apartamento,3,,3594000,5000000,5645000,25
+Armenia,Las Brisas,apartamento,2,,4456000,5000000,5355000,15
+Armenia,Las Brisas,casa,,,3300000,4592000,5584000,13
+Armenia,Laureles,apartamento,,,3944000,5084000,6096000,246
+Armenia,Laureles,apartamento,3,,3816000,4690000,5656000,130
+Armenia,Laureles,apartamento,2,,5269000,6250000,7167000,73
+Armenia,Laureles,apartamento,4 o más,,3367000,3795000,4643000,33
+Armenia,Laureles,casa,,,3077000,4000000,5193000,89
+Armenia,Laureles,casa,3,,3580000,4906000,5328000,36
+Armenia,Laureles,casa,4 o más,,3000000,3654000,4681000,49
+Armenia,Laureles Armenia,apartamento,,,4535000,5112000,5288000,10
+Armenia,Laureles Armenia,casa,,,4412000,4543000,5000000,9
+Armenia,Los Alamos,casa,,,2590000,3103000,3409000,9
+Armenia,Los Fundadores,apartamento,,,4091000,4917000,5987000,19
+Armenia,Los Fundadores,apartamento,2,,5158000,5987000,6227000,8
+Armenia,Los Laureles,apartamento,,,4863000,5333000,6179000,35
+Armenia,Los Laureles,apartamento,3,,4368000,5315000,5764000,21
+Armenia,Los Laureles,apartamento,2,,5496000,6632000,7219000,10
+Armenia,Los Profesionales,apartamento,,,4034000,4941000,5500000,52
+Armenia,Los Profesionales,apartamento,3,,3913000,4897000,5477000,32
+Armenia,Los Profesionales,apartamento,2,,4837000,5117000,5500000,18
+Armenia,Los Profesionales,casa,,,3031000,3370000,4415000,14
+Armenia,Los Profesionales,casa,4 o más,,3000000,3463000,4620000,13
+Armenia,Manantiales,apartamento,,,3204000,4128000,6203000,48
+Armenia,Manantiales,apartamento,2,,3938000,4572000,7537000,16
+Armenia,Manantiales,apartamento,3,,3105000,3837000,5139000,30
+Armenia,Manantiales,casa,,,3628000,4848000,6108000,94
+Armenia,Manantiales,casa,3,,3958000,5000000,6077000,37
+Armenia,Manantiales,casa,4 o más,,3404000,4545000,6535000,55
+Armenia,Manantiales I,casa,,,3131000,3334000,3906000,10
+Armenia,Mercedes del Norte,apartamento,,,3208000,3583000,4380000,8
+Armenia,Mercedes del Norte,casa,,,2818000,3529000,4627000,42
+Armenia,Mercedes del Norte,casa,3,,2986000,3846000,5487000,17
+Armenia,Mercedes del Norte,casa,4 o más,,2776000,3190000,3938000,23
+Armenia,Murillo,casa,,,3721000,4770000,5720000,16
+Armenia,Murillo,casa,4 o más,,3612000,4770000,5445000,12
+Armenia,Norte,apartaestudio,,,5258000,6045000,7339000,83
+Armenia,Norte,apartaestudio,1,,5482000,6176000,7347000,75
+Armenia,Norte,apartamento,,,4230000,5231000,6202000,436
+Armenia,Norte,apartamento,3,,4110000,4923000,5978000,245
+Armenia,Norte,apartamento,2,,5103000,5783000,6769000,134
+Armenia,Norte,apartamento,1,,5393000,5635000,6795000,8
+Armenia,Norte,apartamento,4 o más,,3680000,4074000,4577000,34
+Armenia,Norte,casa,,,3214000,4453000,5367000,134
+Armenia,Norte,casa,4 o más,,2971000,3810000,4732000,67
+Armenia,Norte,casa,3,,4346000,5103000,5556000,61
+Armenia,Norte 1,apartamento,,,4459000,5017000,6071000,12
+Armenia,Norte Av 19,apartamento,,,4746000,5400000,6437000,34
+Armenia,Norte Av 19,apartamento,2,,4746000,5093000,6192000,10
+Armenia,Norte Av 19,apartamento,3,,4846000,5552000,6277000,24
+Armenia,Norte Av 19,casa,,,3765000,4525000,4895000,22
+Armenia,Norte Av 19,casa,4 o más,,3409000,4320000,4920000,10
+Armenia,Norte Av 19,casa,3,,4153000,4609000,4792000,12
+Armenia,Norte de Armenia,apartaestudio,,,6205000,7290000,7764000,12
+Armenia,Norte de Armenia,apartaestudio,1,,6182000,6847000,7683000,10
+Armenia,Norte de Armenia,apartamento,,,4530000,5702000,6985000,94
+Armenia,Norte de Armenia,apartamento,3,,4310000,5494000,6742000,41
+Armenia,Norte de Armenia,apartamento,2,,5211000,5851000,7302000,29
+Armenia,Norte de Armenia,apartamento,4 o más,,3105000,3768000,4695000,8
+Armenia,Norte de Armenia,casa,,,4313000,4645000,5143000,25
+Armenia,Norte de Armenia,casa,3,,4953000,5084000,5227000,10
+Armenia,Norte de Armenia,casa,4 o más,,3762000,4390000,4666000,15
+Armenia,Nueva Cecilia,apartamento,,,3385000,4286000,4915000,13
+Armenia,Nueva Cecilia,apartamento,3,,3385000,3992000,4844000,9
+Armenia,Nueva Cecilia,casa,,,2854000,3343000,4900000,10
+Armenia,Nueva Cecilia,casa,4 o más,,2691000,3343000,4700000,8
+Armenia,Occidente,apartamento,,,2933000,3256000,3660000,59
+Armenia,Occidente,apartamento,2,,2986000,3261000,3790000,19
+Armenia,Occidente,apartamento,3,,3018000,3313000,3579000,34
+Armenia,Occidente,casa,,,2111000,2816000,3855000,44
+Armenia,Occidente,casa,3,,2326000,2920000,3833000,21
+Armenia,Occidente,casa,4 o más,,2111000,2528000,3724000,22
+Armenia,Oro Negro,apartaestudio,,,5880000,6200000,7209000,21
+Armenia,Oro Negro,apartaestudio,1,,5868000,6129000,7202000,20
+Armenia,Oro Negro,apartamento,,,5244000,6008000,6734000,122
+Armenia,Oro Negro,apartamento,3,,5414000,6250000,6930000,63
+Armenia,Oro Negro,apartamento,2,,5185000,5750000,6508000,53
+Armenia,Oro Negro,casa,,,4628000,5191000,5720000,40
+Armenia,Oro Negro,casa,3,,5000000,5391000,5760000,25
+Armenia,Oro Negro,casa,4 o más,,3913000,4783000,4870000,13
+Armenia,Oronegro,apartamento,,,4335000,5130000,6179000,8
+Armenia,Parque Fundadores,apartamento,,,4256000,5954000,6748000,8
+Armenia,Parque Sucre,apartamento,,,2800000,3536000,4666000,13
+Armenia,Parque Sucre,apartamento,3,,3268000,3554000,4343000,8
+Armenia,Pinares,apartamento,,,2968000,3465000,4067000,148
+Armenia,Pinares,apartamento,2,,2857000,3222000,4231000,49
+Armenia,Pinares,apartamento,3,,3133000,3535000,3942000,84
+Armenia,Pinares,apartamento,4 o más,,2210000,2638000,3391000,8
+Armenia,Pinares,casa,,,2262000,3271000,4092000,131
+Armenia,Pinares,casa,2,,2135000,2662000,3963000,8
+Armenia,Pinares,casa,3,,2750000,3502000,4403000,61
+Armenia,Pinares,casa,4 o más,,2039000,2708000,3882000,61
+Armenia,Portal del Eden,apartamento,,,3861000,7498000,8801000,28
+Armenia,Portal del Eden,apartamento,2,,4667000,7500000,8799000,9
+Armenia,Portal del Eden,apartamento,3,,3310000,4287000,6473000,12
+Armenia,Portal del Eden,casa,,,4224000,5971000,6839000,71
+Armenia,Portal del Eden,casa,3,,5635000,6321000,6854000,34
+Armenia,Portal del Eden,casa,4 o más,,3530000,5040000,6394000,34
+Armenia,Profesionales,apartamento,,,4900000,5224000,5572000,25
+Armenia,Profesionales,apartamento,3,,5046000,5283000,5561000,18
+Armenia,Providencia,apartamento,,,4381000,5315000,6955000,275
+Armenia,Providencia,apartamento,3,,3967000,4822000,6070000,140
+Armenia,Providencia,apartamento,2,,5523000,6696000,7823000,93
+Armenia,Providencia,apartamento,1,,5326000,5789000,6632000,8
+Armenia,Providencia,apartamento,4 o más,,3568000,4466000,5216000,28
+Armenia,Providencia,casa,,,3046000,4524000,5375000,41
+Armenia,Providencia,casa,3,,3143000,4000000,5851000,17
+Armenia,Providencia,casa,4 o más,,3023000,4688000,5153000,23
+Armenia,Pueblo Tapao,casa,,,2971000,3400000,4843000,13
+Armenia,Pueblo Tapao,casa,4 o más,,3129000,3400000,4324000,9
+Armenia,Puerto Espejo,apartaestudio,,,3821000,4393000,4770000,8
+Armenia,Puerto Espejo,apartamento,,,3413000,3898000,4483000,148
+Armenia,Puerto Espejo,apartamento,3,,3351000,3863000,4451000,112
+Armenia,Puerto Espejo,apartamento,2,,3558000,4231000,5000000,25
+Armenia,Puerto Espejo,casa,,,3889000,5132000,6049000,27
+Armenia,Puerto Espejo,casa,4 o más,,3889000,4976000,6363000,18
+Armenia,Quindio,casa,,,3500000,5588000,6539000,13
+Armenia,Rural,casa,,,4198000,4788000,5362000,10
+Armenia,San Jose,apartamento,,,2639000,2937000,3580000,16
+Armenia,San Jose,apartamento,3,,2911000,3078000,3693000,10
+Armenia,San Jose,casa,,,2787000,3412000,3846000,17
+Armenia,San Jose,casa,4 o más,,2787000,3273000,4238000,11
+Armenia,Sector Centro,apartamento,,,3460000,4569000,5845000,608
+Armenia,Sector Centro,apartamento,2,,3872000,5216000,6576000,192
+Armenia,Sector Centro,apartamento,3,,3405000,4253000,5500000,323
+Armenia,Sector Centro,apartamento,1,,5364000,5619000,6948000,19
+Armenia,Sector Centro,apartamento,4 o más,,2681000,3505000,4511000,66
+Armenia,Sector Centro,casa,,,2459000,3411000,4648000,312
+Armenia,Sector Centro,casa,3,,2566000,3731000,4744000,136
+Armenia,Sector Centro,casa,4 o más,,2307000,3104000,4276000,160
+Armenia,Sector Centro,casa,2,,3071000,4722000,6975000,11
+Armenia,Sector Fogata,apartamento,,,4430000,4533000,5345000,13
+Armenia,Sector Fogata,apartamento,3,,4441000,4493000,4626000,8
+Armenia,Sector Oro Negro,apartamento,,,5177000,6607000,7050000,11
+Armenia,Sector Oro Negro,apartamento,3,,5051000,5336000,7387000,9
+Armenia,Sector Parque Valencia,apartamento,,,3362000,4090000,4956000,28
+Armenia,Sector Parque Valencia,apartamento,3,,3493000,4044000,4917000,19
+Armenia,Sector Parque Valencia,apartamento,2,,3231000,4255000,4625000,8
+Armenia,Sector Parque Valencia,casa,,,3256000,4164000,5410000,12
+Armenia,Sector Parque Valencia,casa,4 o más,,3237000,3590000,4516000,8
+Armenia,Sin Datos,apartamento,,,3738000,4636000,5461000,8
+Armenia,Super Inter Avenida 19,apartamento,,,5798000,6220000,6697000,18
+Armenia,Super Inter Avenida 19,apartamento,3,,5798000,6044000,6596000,10
+Armenia,Sur,apartamento,,,3213000,3590000,4254000,104
+Armenia,Sur,apartamento,2,,3371000,3851000,4534000,23
+Armenia,Sur,apartamento,3,,3194000,3590000,4203000,70
+Armenia,Sur,casa,,,2158000,2735000,3541000,107
+Armenia,Sur,casa,3,,2222000,3120000,3816000,37
+Armenia,Sur,casa,4 o más,,2068000,2636000,3421000,60
+Armenia,Suroccidente,apartamento,,,3372000,3556000,3710000,9
+Armenia,Unicentro,apartamento,,,5768000,5995000,6171000,8
+Armenia,Via Aeropuerto el Eden,casa,,,4077000,5856000,6389000,8
+Armenia,Via Al Caimo,casa,,,5000000,5844000,6429000,9
+Armenia,Via Armenia la Tebaida,casa,,,3608000,3886000,5587000,14
+Armenia,Via Armenia la Tebaida,casa,4 o más,,3075000,3660000,3885000,8
+Armenia,Vía el Caimo,apartamento,,,6816000,7325000,8023000,11
+Armenia,Vía el Caimo,casa,,,5172000,6200000,6838000,45
+Armenia,Vía el Caimo,casa,3,,5586000,6429000,6819000,27
+Armenia,Vía el Caimo,casa,4 o más,,4278000,5640000,6836000,18
+Armenia,Via el Eden,casa,,,4568000,5943000,7124000,27
+Armenia,Via el Eden,casa,3,,5250000,6167000,7088000,13
+Armenia,Via el Eden,casa,4 o más,,4135000,4568000,6351000,12
+Armenia,Via la Tebaida,casa,,,3610000,4337000,5239000,16
+Armenia,Via la Tebaida,casa,4 o más,,4048000,5167000,5652000,9
+Armenia,Villa del Carmen,casa,,,2014000,2595000,3424000,15
+Armenia,Villa del Carmen,casa,4 o más,,2014000,2800000,3424000,11
+Armenia,Villa Liliana,apartamento,,,2855000,3302000,3595000,48
+Armenia,Villa Liliana,apartamento,2,,2836000,3278000,3555000,20
+Armenia,Villa Liliana,apartamento,3,,2867000,3304000,3673000,28
+Armenia,Villa Liliana,casa,,,2222000,2456000,3439000,18
+Armenia,Villa Liliana,casa,4 o más,,2288000,2444000,3404000,11

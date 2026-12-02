@@ -1,0 +1,9 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_nuevo_viejo,venta_m2_mediana,avisos,bandas
+venta-m2-antiguedad/cartagena,ciudad,cartagena,Cartagena,,0.6479,8144280,6808,Hasta 5 años:8239689:4366|6 a 15 años:8888889:1658|16 a 30 años:6476190:743|Más de 30 años:5000000:41
+venta-m2-antiguedad/cartagena/bocagrande,barrio,cartagena/bocagrande,Bocagrande,,0.5029,10109371,998,Hasta 5 años:10115607:581|6 a 15 años:12967537:226|16 a 30 años:6730769:179
+venta-m2-antiguedad/cartagena/manga,barrio,cartagena/manga,Manga,,0.4967,6236111,460,Hasta 5 años:6714286:295|6 a 15 años:7000000:83|16 a 30 años:5000000:65|Más de 30 años:4485981:17
+venta-m2-antiguedad/cartagena/crespo,barrio,cartagena/crespo,Crespo,,0.3927,6845238,312,Hasta 5 años:7118437:172|6 a 15 años:7000000:105|16 a 30 años:5111111:32
+venta-m2-antiguedad/cartagena/castillogrande,barrio,cartagena/castillogrande,Castillogrande,,0.3385,10317460,339,Hasta 5 años:10736890:220|6 a 15 años:10707547:72|16 a 30 años:8021390:47
+venta-m2-antiguedad/cartagena/marbella,barrio,cartagena/marbella,Marbella,,0.2734,7017544,185,Hasta 5 años:7222222:119|6 a 15 años:7263253:44|16 a 30 años:5671642:21
+venta-m2-antiguedad/cartagena/pie-de-la-popa,barrio,cartagena/pie-de-la-popa,Pie de la Popa,,0.0535,3951613,131,Hasta 5 años:4000000:73|6 a 15 años:4750000:19|16 a 30 años:3796846:38
+venta-m2-antiguedad/cartagena/el-laguito,barrio,cartagena/el-laguito,El Laguito,,-0.0306,8828431,328,Hasta 5 años:8363636:175|6 a 15 años:9300000:75|16 a 30 años:8627568:78

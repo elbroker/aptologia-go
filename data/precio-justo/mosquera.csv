@@ -1,0 +1,112 @@
+﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos
+Mosquera,,apartamento,,3,3671000,4151000,4800000,313
+Mosquera,,apartamento,,,4149000,4926000,5542000,1147
+Mosquera,,apartamento,,1,3390000,3889000,4291000,9
+Mosquera,,casa,,,3132000,3842000,4761000,734
+Mosquera,Alcala,apartamento,,,4913000,5287000,5583000,68
+Mosquera,,apartamento,,4,4926000,5362000,5787000,484
+Mosquera,Alcala,apartamento,3,,4907000,5287000,5624000,60
+Mosquera,Alcala,casa,,,3724000,4334000,4907000,22
+Mosquera,Alcala,casa,3,,4661000,5117000,5984000,8
+Mosquera,,casa,,3,2900000,3553000,4144000,219
+Mosquera,Alcala,casa,4 o más,,3422000,3783000,4459000,14
+Mosquera,,casa,,2,2415000,2861000,3757000,63
+Mosquera,,casa,,4,3838000,4348000,5309000,240
+Mosquera,,casa,,5,3604000,4224000,4224000,9
+Mosquera,,apartamento,,2,3625000,3904000,4103000,19
+Mosquera,Centro,casa,,,3739000,4230000,5380000,18
+Mosquera,Centro,casa,3,,4151000,4345000,5588000,9
+Mosquera,Centro,casa,4 o más,,3459000,4079000,4854000,9
+Mosquera,Centro Historico,apartamento,,,3458000,4194000,4681000,37
+Mosquera,Centro Historico,apartamento,3,,3440000,4306000,4702000,35
+Mosquera,Centro Historico,casa,,,3353000,4286000,5278000,33
+Mosquera,Centro Historico,casa,4 o más,,3438000,4365000,5560000,11
+Mosquera,Centro Historico,casa,3,,3401000,4267000,4723000,22
+Mosquera,Ciudad del Sol,apartamento,,,4933000,5394000,5683000,10
+Mosquera,Ciudad del Sol,apartamento,3,,5221000,5530000,5714000,9
+Mosquera,Ciudad Sabana,apartamento,,,3393000,3674000,4148000,23
+Mosquera,Ciudad Sabana,apartamento,3,,3376000,3590000,3935000,20
+Mosquera,Ciudadela Hacienda Alcala,apartamento,,,5425000,5536000,5621000,8
+Mosquera,Cn Acanto,apartamento,,,3980000,4165000,4200000,9
+Mosquera,Conjunto Residencial Cortijo de Serrezuela,casa,,,3772000,4057000,4606000,10
+Mosquera,Conjunto Residencial la Estancia,apartamento,,,3569000,4033000,4304000,13
+Mosquera,Conjunto Residencial la Estancia,apartamento,3,,3530000,4033000,4367000,11
+Mosquera,Conjunto Residencial la Estancia,casa,,,2425000,2629000,2995000,8
+Mosquera,Conjunto Residencial Quintas del Marques,apartamento,,,4922000,5118000,5576000,15
+Mosquera,Conjunto Residencial Quintas del Marques,apartamento,3,,4922000,5118000,5576000,15
+Mosquera,Conjunto Residencial Quintas del Marques,casa,,,3422000,3735000,4299000,23
+Mosquera,Conjunto Residencial Quintas del Marques,casa,4 o más,,3409000,3531000,3805000,18
+Mosquera,Conjunto Residencial Reservas de Mallorca,apartamento,,,3942000,4205000,4625000,15
+Mosquera,Conjunto Residencial Reservas de Mallorca,apartamento,3,,3881000,4175000,4493000,14
+Mosquera,Conjunto Residencial Reservas de Mallorca,casa,,,3620000,3975000,4160000,10
+Mosquera,Diamante,casa,,,3578000,4409000,5639000,11
+Mosquera,Diamante Occidental,casa,,,3788000,4196000,5032000,22
+Mosquera,Diamante Occidental,casa,4 o más,,1716000,2881000,4545000,8
+Mosquera,Diamante Occidental,casa,3,,3916000,4568000,5032000,14
+Mosquera,El Carmen,apartamento,,,4113000,4884000,4945000,8
+Mosquera,El Cerrito,apartamento,,,3826000,4215000,4484000,16
+Mosquera,El Cerrito,apartamento,3,,3878000,4200000,4423000,13
+Mosquera,El Cerrito,casa,,,3471000,4286000,5077000,19
+Mosquera,El Cerrito,casa,4 o más,,1625000,3197000,5244000,8
+Mosquera,El Cerrito,casa,3,,3802000,4727000,4984000,11
+Mosquera,El Poblado,apartamento,,,3431000,4002000,4328000,9
+Mosquera,El Remanso,apartamento,,,3395000,3810000,3996000,19
+Mosquera,El Remanso,apartamento,3,,3365000,3653000,3918000,16
+Mosquera,El Remanso,casa,,,2607000,2760000,3182000,9
+Mosquera,El Remanso,casa,4 o más,,2693000,2902000,3205000,8
+Mosquera,Hacienda Alcala,apartamento,,,5030000,5378000,5704000,20
+Mosquera,Hacienda Alcala,apartamento,3,,4968000,5419000,5753000,18
+Mosquera,Hacienda Alcala de Prodesa,apartamento,,,5200000,5451000,5610000,21
+Mosquera,Hacienda Alcala de Prodesa,apartamento,3,,5170000,5457000,5624000,20
+Mosquera,Iregui,casa,,,2820000,3604000,3849000,11
+Mosquera,Iregui,casa,4 o más,,2736000,3253000,4113000,8
+Mosquera,La Cumbre,apartamento,,,3498000,3931000,4298000,10
+Mosquera,La Cumbre,apartamento,3,,3730000,4028000,4482000,8
+Mosquera,Mosquera,apartamento,,,4333000,4926000,5471000,61
+Mosquera,Mosquera,apartamento,3,,4291000,4911000,5453000,45
+Mosquera,Mosquera,apartamento,2,,4857000,5231000,5873000,14
+Mosquera,Mosquera,casa,,,3250000,4000000,4479000,37
+Mosquera,Mosquera,casa,3,,3850000,4179000,4477000,22
+Mosquera,Mosquera,casa,4 o más,,2920000,3098000,5063000,13
+Mosquera,Mosquera Centro,casa,,,3359000,3652000,4293000,8
+Mosquera,Novaterra,apartamento,,,4993000,5333000,5755000,43
+Mosquera,Novaterra,apartamento,3,,4986000,5326000,5690000,37
+Mosquera,Panorama del Campo,casa,,,3737000,4032000,5522000,25
+Mosquera,Panorama del Campo,casa,3,,4090000,4942000,5638000,12
+Mosquera,Panorama del Campo,casa,4 o más,,3538000,3789000,3882000,13
+Mosquera,Parque Industrial San Jorge,casa,,,4274000,4337000,4716000,8
+Mosquera,Parque Residencial Alejandria Real,apartamento,,,3898000,4317000,5000000,25
+Mosquera,Parque Residencial Alejandria Real,apartamento,3,,3885000,4213000,5067000,24
+Mosquera,Parque Residencial Alejandria Real,casa,,,3848000,4005000,5231000,14
+Mosquera,Parque Residencial Alejandria Real,casa,4 o más,,3719000,3935000,5387000,11
+Mosquera,Planadas,apartamento,,,4367000,4537000,5198000,8
+Mosquera,Puerta del Sol,apartamento,,,5203000,5677000,5954000,8
+Mosquera,Puerta del Sol,apartamento,3,,5203000,5677000,5954000,8
+Mosquera,Quintas del Marquez,casa,,,3498000,3838000,4327000,14
+Mosquera,Quintas del Marquez,casa,4 o más,,3443000,3758000,4295000,12
+Mosquera,San Jorge,apartamento,,,5338000,6325000,7006000,12
+Mosquera,San Jorge,apartamento,2,,6220000,6361000,7018000,10
+Mosquera,San Jose,apartamento,,,4965000,5411000,5805000,44
+Mosquera,San Jose,apartamento,3,,4951000,5401000,5725000,40
+Mosquera,San Jose,casa,,,3722000,4138000,5656000,11
+Mosquera,Santa Ana,casa,,,2450000,2968000,3748000,14
+Mosquera,Santa Ana,casa,4 o más,,2315000,2882000,3261000,12
+Mosquera,Serrezuela,apartamento,,,6043000,6510000,6763000,14
+Mosquera,Serrezuela,apartamento,3,,6058000,6379000,6733000,11
+Mosquera,Serrezuelita,apartamento,,,5059000,5500000,5918000,83
+Mosquera,Serrezuelita,apartamento,2,,5356000,6273000,6528000,16
+Mosquera,Serrezuelita,apartamento,3,,4976000,5453000,5778000,65
+Mosquera,Serrezuelita,casa,,,3413000,4610000,5125000,15
+Mosquera,Serrezuelita,casa,3,,3648000,4610000,4851000,9
+Mosquera,Sol Creciente,apartamento,,,4948000,5311000,5526000,15
+Mosquera,Sol Creciente,apartamento,3,,4948000,5311000,5526000,15
+Mosquera,Ub Alicante,apartamento,,,3974000,4593000,4904000,14
+Mosquera,Ub Alicante,apartamento,3,,3974000,4593000,4904000,14
+Mosquera,Ub Alicante,casa,,,2377000,2631000,3048000,8
+Mosquera,Ub el Trebol,apartamento,,,4597000,4914000,5254000,11
+Mosquera,Ub el Trebol,apartamento,3,,4597000,4914000,5254000,11
+Mosquera,Ub el Trebol,casa,,,3127000,3767000,4248000,38
+Mosquera,Ub el Trebol,casa,3,,3118000,3472000,4286000,17
+Mosquera,Ub el Trebol,casa,4 o más,,3026000,3947000,4231000,19
+Mosquera,Villa del Rocio,casa,,,2222000,2469000,2857000,17
+Mosquera,Villa del Rocio,casa,4 o más,,2198000,2385000,2810000,15

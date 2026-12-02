@@ -1,0 +1,221 @@
+﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos
+Rionegro,,casa,,5,5902000,7053000,8633000,856
+Rionegro,,casa,,,5494000,6957000,9000000,2862
+Rionegro,Abreo,apartamento,,,4903000,5365000,5630000,14
+Rionegro,Abreo,apartamento,2,,5000000,5208000,5577000,9
+Rionegro,,apartamento,,3,4899000,5600000,6508000,424
+Rionegro,,apartamento,,,5924000,7308000,8588000,4200
+Rionegro,,apartamento,,4,5714000,6496000,7600000,1194
+Rionegro,,apartaestudio,,6,10299000,10827000,12000000,24
+Rionegro,,apartaestudio,,,7059000,8780000,10820000,153
+Rionegro,,apartaestudio,,5,7181000,9210000,11111000,34
+Rionegro,Aeropuerto,apartamento,,,8411000,9091000,10241000,17
+Rionegro,,apartamento,,5,7648000,8369000,9354000,1124
+Rionegro,Aeropuerto,casa,,,5800000,7667000,9000000,33
+Rionegro,Aeropuerto,casa,3,,5667000,7778000,9325000,13
+Rionegro,,casa,,4,4683000,5763000,7818000,442
+Rionegro,Aeropuerto,casa,4 o más,,6028000,7768000,8483000,14
+Rionegro,,casa,,3,3889000,5000000,7500000,191
+Rionegro,,casa,,2,4319000,5607000,7708000,20
+Rionegro,,casa,,6,7054000,8610000,10278000,429
+Rionegro,Alto Bonito,apartamento,,,4717000,5189000,5714000,25
+Rionegro,Alto Bonito,apartamento,2,,4381000,4717000,4997000,11
+Rionegro,Alto Bonito,apartamento,3,,5192000,5624000,5939000,14
+Rionegro,Alto del Medio,apartamento,,,4803000,5440000,7701000,22
+Rionegro,Alto del Medio,apartamento,3,,4551000,4852000,6833000,15
+Rionegro,,apartamento,,2,5700000,6550000,9194000,18
+Rionegro,Alto del Medio,casa,,,3750000,4701000,7000000,13
+Rionegro,Alto del Medio,casa,4 o más,,3527000,3865000,4834000,8
+Rionegro,Barrio Blanco,apartamento,,,7784000,8118000,8277000,8
+Rionegro,Barro Blanco,apartamento,,,7554000,8160000,8771000,300
+Rionegro,Barro Blanco,apartamento,2,,7549000,8267000,8823000,163
+Rionegro,Barro Blanco,apartamento,3,,7633000,8087000,8946000,86
+Rionegro,,apartamento,,6,8784000,10531000,11952000,179
+Rionegro,Barro Blanco,casa,,,5075000,5869000,6836000,102
+Rionegro,Barro Blanco,casa,3,,5830000,6618000,7943000,33
+Rionegro,Barro Blanco,casa,4 o más,,5000000,5577000,6739000,63
+Rionegro,Barro Blanco Campestre,apartamento,,,8276000,8629000,10633000,9
+Rionegro,Barroblanco,apartamento,,,7602000,8144000,8572000,8
+Rionegro,Belchite,apartamento,,,7073000,7879000,8281000,13
+Rionegro,Belchite,apartamento,2,,7581000,8000000,8328000,8
+Rionegro,Cabeceras,casa,,,8903000,9767000,12918000,15
+Rionegro,Cabeceras,casa,4 o más,,9340000,9767000,12918000,11
+Rionegro,Cabeceras de Llanogrande,apartamento,,,8571000,11024000,12473000,9
+Rionegro,Cabeceras de Llanogrande,casa,,,8382000,9741000,10573000,18
+Rionegro,Cabeceras de Llanogrande,casa,4 o más,,9714000,10500000,10617000,13
+Rionegro,,apartaestudio,,4,6909000,7221000,8114000,20
+Rionegro,Centro,apartamento,,,5093000,6333000,7895000,97
+Rionegro,Centro,apartamento,3,,4929000,6207000,7717000,45
+Rionegro,Centro,apartamento,2,,5686000,6667000,8088000,41
+Rionegro,Centro,casa,,,3949000,5724000,7806000,55
+Rionegro,Centro,casa,4 o más,,3707000,4492000,6467000,34
+Rionegro,Centro,casa,3,,6143000,7273000,9762000,19
+Rionegro,Chipre,casa,,,6423000,6644000,7273000,9
+Rionegro,Cimarrona,apartamento,,,5409000,5757000,6308000,16
+Rionegro,Cimarrona,apartamento,2,,5440000,5714000,6060000,11
+Rionegro,Cimarronas,apartamento,,,5333000,5625000,6091000,81
+Rionegro,Cimarronas,apartamento,2,,5349000,5741000,6250000,37
+Rionegro,Cimarronas,apartamento,3,,5353000,5625000,5863000,35
+Rionegro,Club Llanogrande,casa,,,9587000,11138000,11648000,15
+Rionegro,Cuatro Esquinas,apartamento,,,5162000,5577000,6114000,64
+Rionegro,Cuatro Esquinas,apartamento,2,,5029000,5543000,6051000,42
+Rionegro,Cuatro Esquinas,apartamento,3,,5382000,5745000,6210000,19
+Rionegro,Cuatro Esquinas,casa,,,3218000,3494000,5000000,9
+Rionegro,Cuchillas de San Jose,apartamento,,,4980000,5711000,6417000,16
+Rionegro,Cuchillas de San Jose,apartamento,2,,4954000,5931000,6668000,10
+Rionegro,Cuchillas de San Jose,casa,,,4438000,6993000,8500000,8
+Rionegro,El Capiro,casa,,,8273000,8714000,12727000,17
+Rionegro,El Capiro,casa,4 o más,,7914000,8523000,9698000,9
+Rionegro,El Capiro,casa,3,,8381000,10564000,13045000,8
+Rionegro,El Faro,apartamento,,,6903000,7857000,8354000,35
+Rionegro,El Faro,apartamento,2,,7728000,8109000,8860000,10
+Rionegro,El Faro,apartamento,3,,6587000,7573000,8294000,22
+Rionegro,El Poblado,apartamento,,,6977000,9061000,10988000,13
+Rionegro,El Porvenir,apartaestudio,,,7000000,7760000,8487000,19
+Rionegro,El Porvenir,apartaestudio,1,,7273000,8182000,9000000,9
+Rionegro,El Porvenir,apartamento,,,6061000,7245000,8462000,501
+Rionegro,El Porvenir,apartamento,3,,5762000,7160000,8291000,188
+Rionegro,El Porvenir,apartamento,2,,6244000,7294000,8537000,276
+Rionegro,El Porvenir,apartamento,1,,8451000,9340000,10585000,12
+Rionegro,El Porvenir,casa,,,4750000,5915000,7600000,281
+Rionegro,El Porvenir,casa,2,,5052000,5966000,6692000,14
+Rionegro,El Porvenir,casa,4 o más,,4518000,5580000,7508000,140
+Rionegro,El Porvenir,casa,3,,5000000,6353000,7733000,118
+Rionegro,El Rosal,apartamento,,,5262000,5417000,5882000,23
+Rionegro,El Rosal,apartamento,2,,5306000,5714000,6042000,17
+Rionegro,El Rosal,casa,,,4018000,4731000,6719000,10
+Rionegro,El Tablazo,apartamento,,,8246000,9696000,10077000,10
+Rionegro,El Tablazo,casa,,,7309000,8750000,10277000,51
+Rionegro,El Tablazo,casa,3,,7837000,9400000,10110000,19
+Rionegro,El Tablazo,casa,4 o más,,7082000,8718000,10550000,26
+Rionegro,Fontibon,apartamento,,,5474000,5953000,6575000,338
+Rionegro,Fontibon,apartamento,2,,5439000,5932000,6552000,177
+Rionegro,Fontibon,apartamento,3,,5536000,5965000,6579000,137
+Rionegro,Gualanday,apartamento,,,8242000,8955000,9657000,43
+Rionegro,Gualanday,apartamento,2,,8146000,9224000,9797000,27
+Rionegro,Gualanday,apartamento,3,,8212000,8785000,9180000,12
+Rionegro,Gualanday,casa,,,6071000,6786000,7537000,135
+Rionegro,Gualanday,casa,3,,6440000,6875000,7568000,83
+Rionegro,Gualanday,casa,4 o más,,5758000,6585000,7500000,45
+Rionegro,Gualanday - Llanogrande,casa,,,6831000,7203000,7529000,8
+Rionegro,Guayabito,casa,,,6403000,9194000,10945000,16
+Rionegro,La Catolica,apartamento,,,5382000,5869000,6131000,11
+Rionegro,La Catolica,apartamento,2,,5500000,5869000,6122000,9
+Rionegro,La Catolica,casa,,,4026000,4654000,5870000,10
+Rionegro,La Convencion,casa,,,7130000,8528000,9310000,8
+Rionegro,La Honda,apartamento,,,5662000,6154000,7139000,14
+Rionegro,La Honda,apartamento,2,,5422000,6470000,7078000,8
+Rionegro,La Inmaculada,apartamento,,,4600000,4968000,5641000,8
+Rionegro,La Laja,apartamento,,,5611000,6043000,6651000,24
+Rionegro,La Laja,apartamento,3,,5689000,6086000,7157000,12
+Rionegro,La Laja,apartamento,2,,5589000,6029000,6352000,12
+Rionegro,La Macarena,apartamento,,,5600000,6156000,6878000,46
+Rionegro,La Macarena,apartamento,2,,5435000,6078000,6649000,31
+Rionegro,La Macarena,apartamento,3,,5727000,6364000,6883000,13
+Rionegro,La Macarena,casa,,,4311000,5670000,6985000,12
+Rionegro,La Macarena,casa,3,,4009000,5714000,6667000,9
+Rionegro,La Mosquita,casa,,,6333000,8387000,9091000,13
+Rionegro,La Mosquita,casa,4 o más,,5750000,8430000,9117000,8
+Rionegro,Laureles,apartamento,,,5184000,6197000,7401000,10
+Rionegro,Llano Grande,apartaestudio,,,8961000,10569000,11765000,22
+Rionegro,Llano Grande,apartaestudio,1,,9051000,10476000,11440000,19
+Rionegro,Llano Grande,apartamento,,,8000000,9483000,11340000,181
+Rionegro,Llano Grande,apartamento,2,,7993000,8750000,10772000,91
+Rionegro,Llano Grande,apartamento,3,,7632000,9589000,11709000,49
+Rionegro,Llano Grande,apartamento,1,,8750000,10345000,11642000,35
+Rionegro,Llano Grande,casa,,,6724000,8452000,10569000,359
+Rionegro,Llano Grande,casa,3,,6707000,8311000,10248000,148
+Rionegro,Llano Grande,casa,4 o más,,6875000,8541000,10750000,193
+Rionegro,Llano Grande,casa,2,,7725000,9929000,11296000,11
+Rionegro,Llanogrande,apartaestudio,,,9433000,10649000,11231000,19
+Rionegro,Llanogrande,apartaestudio,1,,9555000,10952000,12000000,12
+Rionegro,Llanogrande,apartamento,,,9194000,10714000,12390000,111
+Rionegro,Llanogrande,apartamento,1,,9295000,10833000,11637000,27
+Rionegro,Llanogrande,apartamento,2,,8354000,10053000,11485000,50
+Rionegro,Llanogrande,apartamento,3,,9983000,11753000,12948000,22
+Rionegro,Llanogrande,casa,,,7066000,8649000,10249000,331
+Rionegro,Llanogrande,casa,3,,6899000,8438000,10000000,127
+Rionegro,Llanogrande,casa,2,,9146000,10174000,11250000,13
+Rionegro,Llanogrande,casa,4 o más,,7131000,8738000,10169000,175
+Rionegro,Los Colegios,apartamento,,,6511000,7408000,8361000,156
+Rionegro,Los Colegios,apartamento,2,,6967000,7882000,8613000,59
+Rionegro,Los Colegios,apartamento,3,,6258000,7279000,8262000,82
+Rionegro,Los Colegios,casa,,,4624000,5030000,6286000,20
+Rionegro,Los Colegios,casa,3,,5030000,5893000,7483000,13
+Rionegro,Mampuesto,casa,,,5435000,7225000,7399000,11
+Rionegro,Mampuesto,casa,4 o más,,5202000,6677000,7325000,8
+Rionegro,Ojo de Agua,apartamento,,,7342000,7901000,8429000,118
+Rionegro,Ojo de Agua,apartamento,3,,7369000,7889000,8391000,63
+Rionegro,Ojo de Agua,apartamento,2,,7482000,7937000,8485000,45
+Rionegro,Oriente Antioqueño,apartamento,,,5626000,6439000,7928000,8
+Rionegro,Parque Barro Blanco,apartamento,,,6803000,7414000,8528000,15
+Rionegro,Parque Barro Blanco,apartamento,2,,6872000,7216000,8590000,10
+Rionegro,Pontezuela,casa,,,5811000,7209000,8889000,41
+Rionegro,Pontezuela,casa,3,,6316000,6867000,8161000,18
+Rionegro,Pontezuela,casa,4 o más,,5626000,7674000,8919000,18
+Rionegro,Porvenir,apartamento,,,6261000,6869000,7763000,60
+Rionegro,Porvenir,apartamento,2,,6157000,6800000,7656000,33
+Rionegro,Porvenir,apartamento,3,,6667000,6939000,8235000,17
+Rionegro,Porvenir,casa,,,3917000,5093000,5627000,28
+Rionegro,Porvenir,casa,3,,3750000,4000000,5364000,9
+Rionegro,Porvenir,casa,4 o más,,4486000,5336000,6000000,17
+Rionegro,Quirama,apartamento,,,8485000,9000000,9817000,14
+Rionegro,Quirama,casa,,,5067000,6591000,7333000,13
+Rionegro,Quirama,casa,4 o más,,5175000,6602000,7905000,10
+Rionegro,Rionegro,apartamento,,,5718000,7000000,8557000,367
+Rionegro,Rionegro,apartamento,1,,7738000,8448000,9048000,9
+Rionegro,Rionegro,apartamento,2,,5841000,7259000,8880000,179
+Rionegro,Rionegro,apartamento,3,,5606000,6826000,8236000,164
+Rionegro,Rionegro,casa,,,5218000,6812000,8232000,271
+Rionegro,Rionegro,casa,2,,5156000,8046000,10435000,12
+Rionegro,Rionegro,casa,3,,5962000,7024000,8108000,129
+Rionegro,Rionegro,casa,4 o más,,4743000,6367000,8095000,128
+Rionegro,"Rionegro, Llanogrande",casa,,,6636000,8773000,10382000,10
+Rionegro,Sajonia,apartamento,,,9822000,10577000,11743000,83
+Rionegro,Sajonia,apartamento,1,,9848000,10389000,11565000,8
+Rionegro,Sajonia,apartamento,2,,9933000,10758000,11879000,66
+Rionegro,Sajonia,casa,,,7313000,8370000,10043000,60
+Rionegro,Sajonia,casa,3,,7060000,7975000,9701000,41
+Rionegro,Sajonia,casa,4 o más,,8943000,10090000,11250000,12
+Rionegro,San Antonia de Pereira,apartamento,,,6975000,8125000,8584000,9
+Rionegro,San Antonio,apartamento,,,6709000,7950000,8615000,110
+Rionegro,San Antonio,apartamento,2,,7160000,8000000,8636000,49
+Rionegro,San Antonio,apartamento,3,,6881000,8071000,8942000,42
+Rionegro,San Antonio,casa,,,5235000,6349000,8324000,53
+Rionegro,San Antonio,casa,3,,5398000,7111000,8329000,23
+Rionegro,San Antonio,casa,4 o más,,5194000,5636000,8654000,23
+Rionegro,San Antonio de Pereira,apartaestudio,,,7308000,8793000,9074000,9
+Rionegro,San Antonio de Pereira,apartamento,,,6908000,7969000,8833000,352
+Rionegro,San Antonio de Pereira,apartamento,2,,7353000,8272000,9138000,161
+Rionegro,San Antonio de Pereira,apartamento,3,,6437000,7667000,8462000,137
+Rionegro,San Antonio de Pereira,apartamento,1,,7710000,8448000,8723000,19
+Rionegro,San Antonio de Pereira,apartamento,4 o más,,4761000,5200000,5788000,11
+Rionegro,San Antonio de Pereira,casa,,,5056000,5921000,7006000,184
+Rionegro,San Antonio de Pereira,casa,3,,5211000,6040000,7006000,80
+Rionegro,San Antonio de Pereira,casa,4 o más,,4752000,5588000,6995000,91
+Rionegro,San Nicolas,apartamento,,,7327000,8077000,9057000,51
+Rionegro,San Nicolas,apartamento,3,,7484000,7826000,8497000,16
+Rionegro,San Nicolas,apartamento,2,,7124000,8368000,8923000,29
+Rionegro,San Nicolas,casa,,,5301000,5568000,6323000,17
+Rionegro,Santa Ana,apartamento,,,6091000,7321000,8056000,109
+Rionegro,Santa Ana,apartamento,2,,5967000,7470000,8000000,58
+Rionegro,Santa Ana,apartamento,3,,6397000,7308000,8218000,47
+Rionegro,Santa Ana,casa,,,4612000,6306000,7513000,34
+Rionegro,Santa Ana,casa,4 o más,,4201000,5515000,6899000,23
+Rionegro,Santa Ana,casa,3,,5893000,7333000,8079000,11
+Rionegro,Sector Colegios,apartamento,,,5418000,6889000,7973000,8
+Rionegro,Sector los Colegios,apartamento,,,6154000,7559000,8285000,11
+Rionegro,Sector Tranvia,apartamento,,,5273000,5385000,5965000,9
+Rionegro,Tranvia,apartamento,,,5000000,5481000,5683000,31
+Rionegro,Tranvia,apartamento,2,,5185000,5556000,5926000,17
+Rionegro,Tranvia,apartamento,3,,4839000,5000000,5395000,8
+Rionegro,Ub. Ojo de Agua,apartamento,,,7759000,8533000,8614000,9
+Rionegro,Urbano,apartamento,,,5214000,6316000,7971000,9
+Rionegro,V,apartamento,,,6064000,7077000,7905000,10
+Rionegro,Vereda Fontibon,apartamento,,,5357000,6000000,6379000,21
+Rionegro,Vereda Fontibon,apartamento,2,,5130000,5862000,6315000,11
+Rionegro,Vereda Fontibon,apartamento,3,,5784000,6000000,6379000,9
+Rionegro,Via San Antonio la Ceja,casa,,,6522000,7361000,8308000,12
+Rionegro,Via San Antonio la Ceja,casa,4 o más,,6535000,7417000,8378000,10
+Rionegro,Vilachuaga,apartamento,,,10316000,11067000,12661000,8
+Rionegro,Vilachuaga,casa,,,9063000,9972000,10707000,9

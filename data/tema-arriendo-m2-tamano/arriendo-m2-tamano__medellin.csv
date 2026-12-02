@@ -1,0 +1,114 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/medellin,ciudad,medellin,Medellín,,0.3684,49250,57029,Menos de 40 m²:60000:2477|40 a 60 m²:50000:6540|60 a 80 m²:52273:11708|80 a 120 m²:50980:16143|Más de 120 m²:43846:20161
+arriendo-m2-tamano/medellin/apartamentos,ciudad,medellin,Medellín,apartamentos,0.4150,50000,46461,Menos de 40 m²:65714:940|40 a 60 m²:47500:4744|60 a 80 m²:51667:10837|80 a 120 m²:51685:15321|Más de 120 m²:46440:14619
+arriendo-m2-tamano/medellin/apartaestudios,ciudad,medellin,Medellín,apartaestudios,0.0395,59848,4163,Menos de 40 m²:57407:1525|40 a 60 m²:58696:1744|60 a 80 m²:63235:683|80 a 120 m²:56701:155|Más de 120 m²:55229:56
+arriendo-m2-tamano/medellin/casas,ciudad,medellin,Medellín,casas,-0.0283,34615,6405,40 a 60 m²:33636:52|60 a 80 m²:35714:188|80 a 120 m²:33333:667|Más de 120 m²:34615:5486
+arriendo-m2-tamano/medellin/1-habitacion,ciudad,medellin,Medellín,1-habitacion,0.2161,66667,4524,Menos de 40 m²:73333:724|40 a 60 m²:68421:1733|60 a 80 m²:66667:1398|80 a 120 m²:61111:565|Más de 120 m²:60303:104
+arriendo-m2-tamano/medellin/2-habitaciones,ciudad,medellin,Medellín,2-habitaciones,-0.0453,53333,15094,Menos de 40 m²:52778:177|40 a 60 m²:42222:2227|60 a 80 m²:52273:5336|80 a 120 m²:57992:5840|Más de 120 m²:55285:1514
+arriendo-m2-tamano/medellin/3-habitaciones,ciudad,medellin,Medellín,3-habitaciones,-0.2232,47198,23824,40 a 60 m²:36451:760|60 a 80 m²:48101:4045|80 a 120 m²:47826:8533|Más de 120 m²:46923:10482
+arriendo-m2-tamano/medellin/estrato-2,ciudad,medellin,Medellín,estrato-2,0.7857,28273,428,Menos de 40 m²:35714:95|40 a 60 m²:28889:186|60 a 80 m²:25934:64|80 a 120 m²:20263:52|Más de 120 m²:20000:31
+arriendo-m2-tamano/medellin/estrato-3,ciudad,medellin,Medellín,estrato-3,0.9649,34172,3910,Menos de 40 m²:46667:610|40 a 60 m²:35417:1417|60 a 80 m²:33333:1000|80 a 120 m²:29091:554|Más de 120 m²:23750:329
+arriendo-m2-tamano/medellin/estrato-4,ciudad,medellin,Medellín,estrato-4,1.0771,42188,7588,Menos de 40 m²:60000:683|40 a 60 m²:46000:1402|60 a 80 m²:43333:2316|80 a 120 m²:39024:1855|Más de 120 m²:28886:1332
+arriendo-m2-tamano/medellin/estrato-5,ciudad,medellin,Medellín,estrato-5,1.0073,47561,13326,Menos de 40 m²:73333:498|40 a 60 m²:60000:1313|60 a 80 m²:52308:2809|80 a 120 m²:47222:4286|Más de 120 m²:36533:4420
+arriendo-m2-tamano/medellin/estrato-6,ciudad,medellin,Medellín,estrato-6,1.1313,55952,22133,Menos de 40 m²:105714:198|40 a 60 m²:74138:1171|60 a 80 m²:61538:3503|80 a 120 m²:57778:6613|Más de 120 m²:49600:10648
+arriendo-m2-tamano/medellin/fatima,barrio,medellin/fatima,Fátima,,3.0404,43761,88,Menos de 40 m²:113636:32|60 a 80 m²:41176:17|80 a 120 m²:32986:12|Más de 120 m²:28125:17
+arriendo-m2-tamano/medellin/el-velodromo,barrio,medellin/el-velodromo,El Velodromo,,2.1896,36125,136,Menos de 40 m²:88158:13|40 a 60 m²:65000:13|60 a 80 m²:45000:13|80 a 120 m²:38000:33|Más de 120 m²:27639:64
+arriendo-m2-tamano/medellin/los-conquistadores,barrio,medellin/los-conquistadores,Los Conquistadores,,2.0709,41250,221,Menos de 40 m²:105057:14|40 a 60 m²:58173:20|60 a 80 m²:47682:26|80 a 120 m²:40686:85|Más de 120 m²:34211:76
+arriendo-m2-tamano/medellin/las-acacias,barrio,medellin/las-acacias,Las Acacias,,1.8175,41073,334,Menos de 40 m²:92000:19|40 a 60 m²:52990:32|60 a 80 m²:51471:39|80 a 120 m²:42727:95|Más de 120 m²:32653:149
+arriendo-m2-tamano/medellin/conquistadores,barrio,medellin/conquistadores,Conquistadores,,1.6018,41121,529,Menos de 40 m²:88571:38|40 a 60 m²:58696:43|60 a 80 m²:48000:79|80 a 120 m²:41667:160|Más de 120 m²:34043:209
+arriendo-m2-tamano/medellin/el-diamante-no-2,barrio,medellin/el-diamante-no-2,El Diamante No. 2,,1.5958,47662,374,Menos de 40 m²:109375:12|60 a 80 m²:64167:61|80 a 120 m²:47435:108|Más de 120 m²:42135:185
+arriendo-m2-tamano/medellin/santa-fe,barrio,medellin/santa-fe,Santa Fé,,1.5460,52603,184,40 a 60 m²:71429:41|60 a 80 m²:52941:78|80 a 120 m²:47494:28|Más de 120 m²:28056:30
+arriendo-m2-tamano/medellin/la-castellana,barrio,medellin/la-castellana,La Castellana,,1.5108,39130,623,Menos de 40 m²:77500:40|40 a 60 m²:46552:59|60 a 80 m²:42667:73|80 a 120 m²:40000:219|Más de 120 m²:30866:232
+arriendo-m2-tamano/medellin/boston,barrio,medellin/boston,Boston,,1.3128,35000,381,Menos de 40 m²:58125:96|40 a 60 m²:35136:110|60 a 80 m²:33824:55|80 a 120 m²:27957:60|Más de 120 m²:25132:60
+arriendo-m2-tamano/medellin/miravalle,barrio,medellin/miravalle,Miravalle,,1.2887,37500,61,Menos de 40 m²:60500:12|80 a 120 m²:33464:18|Más de 120 m²:26434:18
+arriendo-m2-tamano/medellin/estadio,barrio,medellin/estadio,Estadio,,1.2815,42498,378,Menos de 40 m²:73333:77|40 a 60 m²:52596:54|60 a 80 m²:38158:60|80 a 120 m²:41375:68|Más de 120 m²:32143:119
+arriendo-m2-tamano/medellin/lorena,barrio,medellin/lorena,Lorena,,1.2804,43103,363,Menos de 40 m²:66667:23|40 a 60 m²:49020:53|60 a 80 m²:45968:41|80 a 120 m²:45000:116|Más de 120 m²:29235:130
+arriendo-m2-tamano/medellin/el-salvador,barrio,medellin/el-salvador,El Salvador,,1.2388,26636,84,Menos de 40 m²:36667:15|40 a 60 m²:31364:22|60 a 80 m²:24643:22|Más de 120 m²:16378:16
+arriendo-m2-tamano/medellin/barrio-cristobal,barrio,medellin/barrio-cristobal,Barrio Cristobal,,1.2340,44338,250,Menos de 40 m²:52500:100|40 a 60 m²:40000:99|60 a 80 m²:35385:21|80 a 120 m²:30086:18|Más de 120 m²:23500:12
+arriendo-m2-tamano/medellin/la-america,barrio,medellin/la-america,La América,,1.2329,38095,302,Menos de 40 m²:52778:32|40 a 60 m²:44444:77|60 a 80 m²:37500:75|80 a 120 m²:32797:66|Más de 120 m²:23636:52
+arriendo-m2-tamano/medellin/laureles,barrio,medellin/laureles,Laureles,,1.2325,42168,3062,Menos de 40 m²:76000:161|40 a 60 m²:55000:340|60 a 80 m²:46667:304|80 a 120 m²:44340:917|Más de 120 m²:34043:1340
+arriendo-m2-tamano/medellin/la-floresta,barrio,medellin/la-floresta,La Floresta,,1.2099,36250,248,Menos de 40 m²:65714:21|40 a 60 m²:47273:33|60 a 80 m²:37333:52|80 a 120 m²:34321:74|Más de 120 m²:29737:68
+arriendo-m2-tamano/medellin/simon-bolivar,barrio,medellin/simon-bolivar,Simon Bolivar,,1.2032,36339,440,Menos de 40 m²:60000:32|40 a 60 m²:47500:66|60 a 80 m²:40000:49|80 a 120 m²:36220:99|Más de 120 m²:27233:194
+arriendo-m2-tamano/medellin/san-lucas,barrio,medellin/san-lucas,San Lucas,,1.1908,52500,1287,40 a 60 m²:104455:46|60 a 80 m²:80328:87|80 a 120 m²:63366:324|Más de 120 m²:47679:825
+arriendo-m2-tamano/medellin/la-aguacatala,barrio,medellin/la-aguacatala,La Aguacatala,,1.1889,55778,380,Menos de 40 m²:98438:30|40 a 60 m²:55556:87|60 a 80 m²:59194:88|80 a 120 m²:57778:83|Más de 120 m²:44972:92
+arriendo-m2-tamano/medellin/santa-monica,barrio,medellin/santa-monica,Santa Mónica,,1.1726,35636,280,Menos de 40 m²:51351:41|40 a 60 m²:39583:70|60 a 80 m²:35357:42|80 a 120 m²:27778:58|Más de 120 m²:23636:69
+arriendo-m2-tamano/medellin/suramericana,barrio,medellin/suramericana,Suramericana,,1.1310,33707,168,Menos de 40 m²:65453:16|40 a 60 m²:49926:14|60 a 80 m²:43077:14|80 a 120 m²:37585:20|Más de 120 m²:30714:104
+arriendo-m2-tamano/medellin/florida-nueva,barrio,medellin/florida-nueva,Florida Nueva,,1.1304,37956,375,Menos de 40 m²:70000:22|40 a 60 m²:50000:29|60 a 80 m²:40000:35|80 a 120 m²:38407:82|Más de 120 m²:32857:207
+arriendo-m2-tamano/medellin/belen-rosales,barrio,medellin/belen-rosales,Belen Rosales,,1.1212,34783,123,Menos de 40 m²:55405:12|40 a 60 m²:46667:19|60 a 80 m²:39685:14|80 a 120 m²:35238:29|Más de 120 m²:26119:49
+arriendo-m2-tamano/medellin/la-palma,barrio,medellin/la-palma,La Palma,,1.1000,40000,217,Menos de 40 m²:60000:27|40 a 60 m²:43170:34|60 a 80 m²:40000:63|80 a 120 m²:37778:51|Más de 120 m²:28571:42
+arriendo-m2-tamano/medellin/el-tesoro,barrio,medellin/el-tesoro,El Tesoro,,1.0836,55138,2006,Menos de 40 m²:105714:49|40 a 60 m²:73509:102|60 a 80 m²:65625:185|80 a 120 m²:59130:305|Más de 120 m²:50735:1365
+arriendo-m2-tamano/medellin/la-candelaria,barrio,medellin/la-candelaria,La Candelaria,,1.0812,48571,182,Menos de 40 m²:74000:56|40 a 60 m²:33875:24|60 a 80 m²:46154:30|80 a 120 m²:47267:30|Más de 120 m²:35556:42
+arriendo-m2-tamano/medellin/floresta,barrio,medellin/floresta,Floresta,,1.0805,38172,97,Menos de 40 m²:52941:15|40 a 60 m²:60000:13|60 a 80 m²:39028:18|80 a 120 m²:36471:27|Más de 120 m²:25447:24
+arriendo-m2-tamano/medellin/velodromo,barrio,medellin/velodromo,Velodromo,,1.0700,36667,203,Menos de 40 m²:65714:30|40 a 60 m²:65000:26|60 a 80 m²:44857:16|80 a 120 m²:37500:48|Más de 120 m²:31746:83
+arriendo-m2-tamano/medellin/belen-las-playas,barrio,medellin/belen-las-playas,Belen las Playas,,1.0690,36442,58,Menos de 40 m²:60000:14|60 a 80 m²:36538:14|80 a 120 m²:29000:15
+arriendo-m2-tamano/medellin/bolivariana,barrio,medellin/bolivariana,Bolivariana,,1.0314,44727,166,Menos de 40 m²:64286:17|40 a 60 m²:46429:17|60 a 80 m²:46753:37|80 a 120 m²:43648:52|Más de 120 m²:31646:43
+arriendo-m2-tamano/medellin/el-poblado,barrio,medellin/el-poblado,El Poblado,,1.0313,56000,7441,Menos de 40 m²:100000:98|40 a 60 m²:70761:546|60 a 80 m²:59459:1547|80 a 120 m²:56701:2315|Más de 120 m²:49231:2935
+arriendo-m2-tamano/medellin/san-joaquin,barrio,medellin/san-joaquin,San Joaquín,,1.0000,41250,333,Menos de 40 m²:66667:37|40 a 60 m²:53009:50|60 a 80 m²:44079:91|80 a 120 m²:37500:99|Más de 120 m²:33333:56
+arriendo-m2-tamano/medellin/rosales,barrio,medellin/rosales,Rosales,,0.9898,37234,264,Menos de 40 m²:55714:13|40 a 60 m²:45276:44|60 a 80 m²:41905:50|80 a 120 m²:35294:60|Más de 120 m²:28000:97
+arriendo-m2-tamano/medellin/los-alpes,barrio,medellin/los-alpes,Los Alpes,,0.9652,36498,80,Menos de 40 m²:66032:12|40 a 60 m²:40000:17|60 a 80 m²:40000:25|80 a 120 m²:33600:17
+arriendo-m2-tamano/medellin/belen-la-palma,barrio,medellin/belen-la-palma,Belen la Palma,,0.9250,44000,175,Menos de 40 m²:58333:14|40 a 60 m²:45119:30|60 a 80 m²:44615:73|80 a 120 m²:38947:35|Más de 120 m²:30303:23
+arriendo-m2-tamano/medellin/prado,barrio,medellin/prado,Prado,,0.9102,30885,142,Menos de 40 m²:40000:30|40 a 60 m²:31000:25|60 a 80 m²:30000:26|80 a 120 m²:27000:19|Más de 120 m²:20940:42
+arriendo-m2-tamano/medellin/calasanz,barrio,medellin/calasanz,Calasanz,,0.9059,40000,1285,Menos de 40 m²:52899:56|40 a 60 m²:44000:297|60 a 80 m²:41406:470|80 a 120 m²:38750:246|Más de 120 m²:27755:216
+arriendo-m2-tamano/medellin/centro,barrio,medellin/centro,Centro,,0.8889,34111,73,Menos de 40 m²:47222:19|40 a 60 m²:34913:20|Más de 120 m²:25000:19
+arriendo-m2-tamano/medellin/san-bernardo,barrio,medellin/san-bernardo,San Bernardo,,0.8868,34143,92,Menos de 40 m²:50000:12|60 a 80 m²:34833:32|80 a 120 m²:33229:30|Más de 120 m²:26500:14
+arriendo-m2-tamano/medellin/los-colores,barrio,medellin/los-colores,Los Colores,,0.8580,42553,424,40 a 60 m²:52256:32|60 a 80 m²:46667:141|80 a 120 m²:41176:156|Más de 120 m²:28125:86
+arriendo-m2-tamano/medellin/santa-lucia,barrio,medellin/santa-lucia,Santa Lucia,,0.8491,36626,86,Menos de 40 m²:61481:20|40 a 60 m²:40149:12|60 a 80 m²:40000:18|80 a 120 m²:33864:12|Más de 120 m²:33250:24
+arriendo-m2-tamano/medellin/el-nogal-los-almendros,barrio,medellin/el-nogal-los-almendros,El Nogal-los Almendros,,0.8284,37417,92,40 a 60 m²:53600:14|60 a 80 m²:41667:13|80 a 120 m²:38202:15|Más de 120 m²:29315:44
+arriendo-m2-tamano/medellin/loma-del-indio,barrio,medellin/loma-del-indio,Loma del Indio,,0.8079,52488,374,40 a 60 m²:54237:71|60 a 80 m²:52941:169|80 a 120 m²:50000:119|Más de 120 m²:30000:13
+arriendo-m2-tamano/medellin/la-milagrosa,barrio,medellin/la-milagrosa,La Milagrosa,,0.8000,27500,79,40 a 60 m²:33750:32|60 a 80 m²:24359:15|Más de 120 m²:18750:17
+arriendo-m2-tamano/medellin/belen-san-bernardo,barrio,medellin/belen-san-bernardo,Belén San Bernardo,,0.7870,33333,179,Menos de 40 m²:47059:29|40 a 60 m²:37778:18|60 a 80 m²:34667:59|80 a 120 m²:31010:54|Más de 120 m²:26333:19
+arriendo-m2-tamano/medellin/belen,barrio,medellin/belen,Belén,,0.7800,41429,774,Menos de 40 m²:54884:68|40 a 60 m²:50000:134|60 a 80 m²:41484:200|80 a 120 m²:41000:205|Más de 120 m²:30833:167
+arriendo-m2-tamano/medellin/belen-la-gloria,barrio,medellin/belen-la-gloria,Belen la Gloria,,0.7778,35714,73,40 a 60 m²:42222:15|60 a 80 m²:37564:22|80 a 120 m²:27583:14|Más de 120 m²:23750:12
+arriendo-m2-tamano/medellin/la-florida,barrio,medellin/la-florida,La Florida,,0.7508,50000,722,40 a 60 m²:83000:23|60 a 80 m²:63333:51|80 a 120 m²:52768:146|Más de 120 m²:47406:492
+arriendo-m2-tamano/medellin/el-diamante-2,barrio,medellin/el-diamante-2,El Diamante 2,,0.7477,50000,53,60 a 80 m²:80000:13|80 a 120 m²:49569:19|Más de 120 m²:45775:21
+arriendo-m2-tamano/medellin/aguacatala,barrio,medellin/aguacatala,Aguacatala,,0.7373,50000,131,40 a 60 m²:65000:13|60 a 80 m²:50667:37|80 a 120 m²:47024:41|Más de 120 m²:37415:39
+arriendo-m2-tamano/medellin/el-campestre,barrio,medellin/el-campestre,El Campestre,,0.7331,52083,209,60 a 80 m²:79683:28|80 a 120 m²:57778:25|Más de 120 m²:45977:153
+arriendo-m2-tamano/medellin/patio-bonito,barrio,medellin/patio-bonito,Patio Bonito,,0.7320,49587,681,40 a 60 m²:69811:49|60 a 80 m²:55224:166|80 a 120 m²:45652:209|Más de 120 m²:40306:254
+arriendo-m2-tamano/medellin/oriente,barrio,medellin/oriente,Oriente,,0.7202,46154,93,Menos de 40 m²:68571:17|40 a 60 m²:42222:21|80 a 120 m²:50588:18|Más de 120 m²:39864:26
+arriendo-m2-tamano/medellin/robledo,barrio,medellin/robledo,Robledo,,0.6992,33702,438,Menos de 40 m²:46111:38|40 a 60 m²:33636:268|60 a 80 m²:33973:92|80 a 120 m²:27136:30
+arriendo-m2-tamano/medellin/alejandria,barrio,medellin/alejandria,Alejandría,,0.6887,55941,876,40 a 60 m²:81307:66|60 a 80 m²:68157:144|80 a 120 m²:56522:226|Más de 120 m²:48148:437
+arriendo-m2-tamano/medellin/los-balsos,barrio,medellin/los-balsos,Los Balsos,,0.6693,54312,2502,40 a 60 m²:78000:93|60 a 80 m²:64615:334|80 a 120 m²:57627:829|Más de 120 m²:46725:1244
+arriendo-m2-tamano/medellin/las-lomas,barrio,medellin/las-lomas,Las Lomas,,0.6610,50000,481,40 a 60 m²:73000:38|60 a 80 m²:54667:57|80 a 120 m²:52000:121|Más de 120 m²:43949:263
+arriendo-m2-tamano/medellin/san-javier,barrio,medellin/san-javier,San Javier,,0.6576,41233,94,Menos de 40 m²:51667:25|40 a 60 m²:78750:33|60 a 80 m²:31169:19
+arriendo-m2-tamano/medellin/guayabal,barrio,medellin/guayabal,Guayabal,,0.6500,44048,215,40 a 60 m²:49029:40|60 a 80 m²:48000:81|80 a 120 m²:38546:54|Más de 120 m²:29714:31
+arriendo-m2-tamano/medellin/santa-teresita,barrio,medellin/santa-teresita,Santa Teresita,,0.6291,42857,112,40 a 60 m²:56000:22|80 a 120 m²:40449:48|Más de 120 m²:34375:30
+arriendo-m2-tamano/medellin/candelaria-centro,barrio,medellin/candelaria-centro,Candelaria Centro,,0.6154,44697,79,60 a 80 m²:62500:13|80 a 120 m²:52051:20|Más de 120 m²:38690:35
+arriendo-m2-tamano/medellin/el-rincon,barrio,medellin/el-rincon,El Rincón,,0.6034,35449,150,40 a 60 m²:38750:29|60 a 80 m²:38333:41|80 a 120 m²:34216:38|Más de 120 m²:24167:33
+arriendo-m2-tamano/medellin/san-diego,barrio,medellin/san-diego,San Diego,,0.5989,50000,391,40 a 60 m²:53571:67|60 a 80 m²:52857:181|80 a 120 m²:43875:122|Más de 120 m²:33505:15
+arriendo-m2-tamano/medellin/belen-parque,barrio,medellin/belen-parque,Belen Parque,,0.5879,45455,101,Menos de 40 m²:56712:32|40 a 60 m²:45455:27|60 a 80 m²:35714:25
+arriendo-m2-tamano/medellin/astorga,barrio,medellin/astorga,Astorga,,0.5731,58182,183,40 a 60 m²:72414:31|60 a 80 m²:58378:30|80 a 120 m²:56250:25|Más de 120 m²:46032:97
+arriendo-m2-tamano/medellin/villa-carlota,barrio,medellin/villa-carlota,Villa Carlota,,0.5718,58750,345,40 a 60 m²:78571:61|60 a 80 m²:60156:99|80 a 120 m²:54821:152|Más de 120 m²:49987:30
+arriendo-m2-tamano/medellin/villa-hermosa,barrio,medellin/villa-hermosa,Villa Hermosa,,0.5685,29412,65,Menos de 40 m²:42929:16|40 a 60 m²:36607:12|60 a 80 m²:26667:21|80 a 120 m²:27368:12
+arriendo-m2-tamano/medellin/la-mota,barrio,medellin/la-mota,La Mota,,0.5645,39680,146,40 a 60 m²:44821:14|60 a 80 m²:41667:38|80 a 120 m²:36875:63|Más de 120 m²:28649:28
+arriendo-m2-tamano/medellin/loma-de-los-gonzalez,barrio,medellin/loma-de-los-gonzalez,Loma de los Gonzalez,,0.5000,58400,510,40 a 60 m²:75000:19|60 a 80 m²:64615:147|80 a 120 m²:58036:183|Más de 120 m²:50000:161
+arriendo-m2-tamano/medellin/loma-de-los-bernal,barrio,medellin/loma-de-los-bernal,Loma de los Bernal,,0.4960,42857,752,40 a 60 m²:51000:97|60 a 80 m²:42857:307|80 a 120 m²:43000:268|Más de 120 m²:34091:77
+arriendo-m2-tamano/medellin/poblado,barrio,medellin/poblado,Poblado,,0.4727,57895,2359,40 a 60 m²:74788:142|60 a 80 m²:65068:377|80 a 120 m²:58235:799|Más de 120 m²:50781:1036
+arriendo-m2-tamano/medellin/altos-del-poblado,barrio,medellin/altos-del-poblado,Altos del Poblado,,0.4666,58750,986,40 a 60 m²:71111:38|60 a 80 m²:60000:272|80 a 120 m²:61763:340|Más de 120 m²:48488:336
+arriendo-m2-tamano/medellin/ciudad-del-rio,barrio,medellin/ciudad-del-rio,Ciudad del Rio,,0.4519,60000,1009,40 a 60 m²:77778:187|60 a 80 m²:60000:399|80 a 120 m²:55102:371|Más de 120 m²:53571:41
+arriendo-m2-tamano/medellin/cristo-rey,barrio,medellin/cristo-rey,Cristo Rey,,0.4423,36000,70,40 a 60 m²:37500:13|60 a 80 m²:37143:17|80 a 120 m²:31250:13|Más de 120 m²:26000:19
+arriendo-m2-tamano/medellin/los-naranjos,barrio,medellin/los-naranjos,Los Naranjos,,0.4326,56522,407,40 a 60 m²:75000:21|60 a 80 m²:65625:76|80 a 120 m²:55085:113|Más de 120 m²:52353:195
+arriendo-m2-tamano/medellin/milla-de-oro,barrio,medellin/milla-de-oro,Milla de Oro,,0.4296,55556,228,40 a 60 m²:67544:15|60 a 80 m²:62500:23|80 a 120 m²:57500:71|Más de 120 m²:47246:118
+arriendo-m2-tamano/medellin/cola-del-zorro,barrio,medellin/cola-del-zorro,Cola del Zorro,,0.4286,52381,124,60 a 80 m²:71429:14|80 a 120 m²:55932:26|Más de 120 m²:50000:76
+arriendo-m2-tamano/medellin/oviedo,barrio,medellin/oviedo,Oviedo,,0.4259,56250,73,40 a 60 m²:67426:14|60 a 80 m²:56452:13|80 a 120 m²:57778:23|Más de 120 m²:47286:22
+arriendo-m2-tamano/medellin/castropol,barrio,medellin/castropol,Castropol,,0.3877,53000,1891,40 a 60 m²:66182:44|60 a 80 m²:53333:253|80 a 120 m²:54255:974|Más de 120 m²:47692:618
+arriendo-m2-tamano/medellin/el-castillo,barrio,medellin/el-castillo,El Castillo,,0.3872,55769,210,60 a 80 m²:62857:23|80 a 120 m²:59783:91|Más de 120 m²:45313:95
+arriendo-m2-tamano/medellin/cabecera-san-antonio-de-prado,barrio,medellin/cabecera-san-antonio-de-prado,Cabecera San Antonio de Prado,,0.3684,30000,99,Menos de 40 m²:34211:13|40 a 60 m²:30000:67|60 a 80 m²:25000:13
+arriendo-m2-tamano/medellin/loma-los-gonzalez,barrio,medellin/loma-los-gonzalez,Loma los Gonzalez,,0.3329,61429,201,60 a 80 m²:68254:81|80 a 120 m²:58889:69|Más de 120 m²:51208:44
+arriendo-m2-tamano/medellin/rodeo-alto,barrio,medellin/rodeo-alto,Rodeo Alto,,0.3313,38462,330,40 a 60 m²:42164:86|60 a 80 m²:37500:211|80 a 120 m²:31672:24
+arriendo-m2-tamano/medellin/la-pilarica,barrio,medellin/la-pilarica,La Pilarica,,0.3179,40230,109,40 a 60 m²:51250:29|60 a 80 m²:39394:31|80 a 120 m²:38889:29
+arriendo-m2-tamano/medellin/santa-maria-de-los-angeles,barrio,medellin/santa-maria-de-los-angeles,Santa María de los Ángeles,,0.3103,52222,1381,40 a 60 m²:65517:32|60 a 80 m²:53226:300|80 a 120 m²:52551:519|Más de 120 m²:50000:525
+arriendo-m2-tamano/medellin/buenos-aires,barrio,medellin/buenos-aires,Buenos Aires,,0.2897,40000,345,Menos de 40 m²:43333:39|40 a 60 m²:36250:89|60 a 80 m²:43333:131|80 a 120 m²:43902:63|Más de 120 m²:33600:23
+arriendo-m2-tamano/medellin/manila,barrio,medellin/manila,Manila,,0.2800,56667,237,40 a 60 m²:72000:41|60 a 80 m²:56036:32|80 a 120 m²:50000:61|Más de 120 m²:56250:99
+arriendo-m2-tamano/medellin/los-balsos-no-1,barrio,medellin/los-balsos-no-1,Los Balsos No.1,,0.2783,57143,75,60 a 80 m²:67164:13|80 a 120 m²:57321:30|Más de 120 m²:52542:31
+arriendo-m2-tamano/medellin/transversal-inferior,barrio,medellin/transversal-inferior,Transversal Inferior,,0.2727,48392,76,60 a 80 m²:53333:19|80 a 120 m²:50588:19|Más de 120 m²:41905:37
+arriendo-m2-tamano/medellin/lalinde,barrio,medellin/lalinde,Lalinde,,0.2627,63043,660,40 a 60 m²:72727:41|60 a 80 m²:58824:74|80 a 120 m²:64317:306|Más de 120 m²:57595:229
+arriendo-m2-tamano/medellin/la-frontera,barrio,medellin/la-frontera,La Frontera,,0.2445,48000,143,60 a 80 m²:49965:18|80 a 120 m²:48913:67|Más de 120 m²:40149:44
+arriendo-m2-tamano/medellin/provenza,barrio,medellin/provenza,Provenza,,0.2364,60714,230,40 a 60 m²:74537:18|60 a 80 m²:75000:34|80 a 120 m²:55000:43|Más de 120 m²:60287:132
+arriendo-m2-tamano/medellin/san-german,barrio,medellin/san-german,San German,,0.2161,47143,312,40 a 60 m²:54545:76|60 a 80 m²:47143:144|80 a 120 m²:44853:72
+arriendo-m2-tamano/medellin/la-loma-del-indio,barrio,medellin/la-loma-del-indio,La Loma del Indio,,0.2008,52238,56,40 a 60 m²:54705:18|60 a 80 m²:52941:23|80 a 120 m²:45556:13
+arriendo-m2-tamano/medellin/loma-de-san-julian,barrio,medellin/loma-de-san-julian,Loma de San Julian,,0.1273,50000,132,40 a 60 m²:56364:13|60 a 80 m²:49306:54|80 a 120 m²:50000:61
+arriendo-m2-tamano/medellin/pilarica,barrio,medellin/pilarica,Pilarica,,0.0937,38284,58,40 a 60 m²:41818:15|60 a 80 m²:36000:21|80 a 120 m²:38235:17
+arriendo-m2-tamano/medellin/las-palmas,barrio,medellin/las-palmas,Las Palmas,,0.0880,57353,998,40 a 60 m²:56071:54|60 a 80 m²:56757:416|80 a 120 m²:59804:317|Más de 120 m²:51538:201
+arriendo-m2-tamano/medellin/via-las-palmas,barrio,medellin/via-las-palmas,Vía las Palmas,,0.0385,58889,351,40 a 60 m²:55769:25|60 a 80 m²:59848:115|80 a 120 m²:59653:128|Más de 120 m²:53704:83
+arriendo-m2-tamano/medellin/calasanz-parte-alta,barrio,medellin/calasanz-parte-alta,Calasanz Parte Alta,,-0.0200,46774,316,40 a 60 m²:42593:48|60 a 80 m²:47059:98|80 a 120 m²:50000:81|Más de 120 m²:43463:86
+arriendo-m2-tamano/medellin/los-parra,barrio,medellin/los-parra,Los Parra,,-0.0278,53063,184,40 a 60 m²:50000:14|60 a 80 m²:58333:16|80 a 120 m²:66827:18|Más de 120 m²:51429:133

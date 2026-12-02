@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/zipaquira,ciudad,zipaquira,Zipaquirá,,-0.5398,21296,565,40 a 60 m²:21296:175|60 a 80 m²:19077:246|80 a 120 m²:41976:50|Más de 120 m²:46273:88
+arriendo-m2-tamano/zipaquira/apartamentos,ciudad,zipaquira,Zipaquirá,apartamentos,-0.5873,21186,526,40 a 60 m²:21296:173|60 a 80 m²:19167:245|80 a 120 m²:43631:46|Más de 120 m²:51602:60
+arriendo-m2-tamano/zipaquira/3-habitaciones,ciudad,zipaquira,Zipaquirá,3-habitaciones,-0.5800,20370,435,40 a 60 m²:21429:145|60 a 80 m²:18667:221|80 a 120 m²:22892:26|Más de 120 m²:51020:43
+arriendo-m2-tamano/zipaquira/algarra-iii,barrio,zipaquira/algarra-iii,Algarra Iii,,-0.0698,50817,118,60 a 80 m²:48000:17|80 a 120 m²:54444:27|Más de 120 m²:51602:62

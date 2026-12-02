@@ -1,0 +1,14 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-parqueadero/cartagena,ciudad,cartagena,Cartagena,,0.2162,0.9131,4000000,2500000,3442,3143,299
+prima-parqueadero/cartagena/apartamentos,ciudad,cartagena,Cartagena,apartamentos,0.2047,0.9185,3900000,2375000,3069,2819,250
+prima-parqueadero/cartagena/casas,ciudad,cartagena,Cartagena,casas,1.1333,0.8734,8000000,6000000,316,276,40
+prima-parqueadero/cartagena/1-habitacion,ciudad,cartagena,Cartagena,1-habitacion,0.2789,0.8979,3000000,2607000,470,422,48
+prima-parqueadero/cartagena/2-habitaciones,ciudad,cartagena,Cartagena,2-habitaciones,0.0808,0.9226,3500000,2250000,1512,1395,117
+prima-parqueadero/cartagena/3-habitaciones,ciudad,cartagena,Cartagena,3-habitaciones,0.1306,0.9210,5220000,2345000,987,909,78
+prima-parqueadero/cartagena/estrato-3,ciudad,cartagena,Cartagena,estrato-3,0.0345,0.6329,2120000,1800000,286,181,105
+prima-parqueadero/cartagena/estrato-4,ciudad,cartagena,Cartagena,estrato-4,0.1284,0.8992,2850000,2300000,655,589,66
+prima-parqueadero/cartagena/estrato-5,ciudad,cartagena,Cartagena,estrato-5,0.1842,0.9430,4000000,3800000,1369,1291,78
+prima-parqueadero/cartagena/estrato-6,ciudad,cartagena,Cartagena,estrato-6,0.5039,0.9577,5458500,4584000,1088,1042,46
+prima-parqueadero/cartagena/bocagrande,barrio,cartagena/bocagrande,Bocagrande,,0.4286,0.9118,5275000,4205000,272,248,24
+prima-parqueadero/cartagena/manga,barrio,cartagena/manga,Manga,,0.3953,0.9500,5705000,5925000,360,342,18
+prima-parqueadero/cartagena/crespo,barrio,cartagena/crespo,Crespo,,0.3871,0.8848,4500000,2900000,191,169,22

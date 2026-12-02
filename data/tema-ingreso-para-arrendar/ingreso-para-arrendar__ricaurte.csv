@@ -1,0 +1,6 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/ricaurte,ciudad,ricaurte,Ricaurte,,4000000,2.28,1200000,121
+ingreso-para-arrendar/ricaurte/apartamentos,ciudad,ricaurte,Ricaurte,apartamentos,4000000,2.28,1200000,106
+ingreso-para-arrendar/ricaurte/2-habitaciones,ciudad,ricaurte,Ricaurte,2-habitaciones,3750000,2.14,1125000,84
+ingreso-para-arrendar/ricaurte/estrato-4,ciudad,ricaurte,Ricaurte,estrato-4,4333333,2.47,1300000,59
+ingreso-para-arrendar/ricaurte/las-palmas,barrio,ricaurte/las-palmas,Las Palmas,,4000000,2.28,1200000,30

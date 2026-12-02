@@ -1,0 +1,4 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/copacabana,ciudad,copacabana,Copacabana,,0.0361,0.5000,1825000,1900000,264,132,132
+prima-balcon/copacabana/apartamentos,ciudad,copacabana,Copacabana,apartamentos,0.0244,0.5438,1800000,1850000,217,118,99
+prima-balcon/copacabana/3-habitaciones,ciudad,copacabana,Copacabana,3-habitaciones,0.0361,0.6364,1825000,2050000,110,70,40

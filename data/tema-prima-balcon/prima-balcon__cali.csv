@@ -1,0 +1,27 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/cali,ciudad,cali,Cali,,0.0667,0.2780,2700000,1900000,6044,1680,4364
+prima-balcon/cali/apartamentos,ciudad,cali,Cali,apartamentos,0.0690,0.3216,2400000,1700000,3934,1265,2669
+prima-balcon/cali/apartaestudios,ciudad,cali,Cali,apartaestudios,0.0000,0.1969,2150000,1190000,1016,200,816
+prima-balcon/cali/casas,ciudad,cali,Cali,casas,0.0000,0.1965,9500000,8800000,1094,215,879
+prima-balcon/cali/1-habitacion,ciudad,cali,Cali,1-habitacion,0.1600,0.1625,2750000,1900000,554,90,464
+prima-balcon/cali/2-habitaciones,ciudad,cali,Cali,2-habitaciones,0.0667,0.3106,1600000,1400000,1478,459,1019
+prima-balcon/cali/3-habitaciones,ciudad,cali,Cali,3-habitaciones,0.0667,0.3700,3500000,2211111,1635,605,1030
+prima-balcon/cali/estrato-3,ciudad,cali,Cali,estrato-3,0.0000,0.1786,1200000,1000000,739,132,607
+prima-balcon/cali/estrato-4,ciudad,cali,Cali,estrato-4,0.0667,0.3941,1600000,1500000,1246,491,755
+prima-balcon/cali/estrato-5,ciudad,cali,Cali,estrato-5,0.0066,0.3670,3420000,2700000,1011,371,640
+prima-balcon/cali/estrato-6,ciudad,cali,Cali,estrato-6,0.0769,0.4705,7500000,6500000,1169,550,619
+prima-balcon/cali/santa-rita,barrio,cali/santa-rita,Santa Rita,,1.8966,0.3125,9250000,7500000,64,20,44
+prima-balcon/cali/caney,barrio,cali/caney,Caney,,0.9158,0.3393,1820000,1200000,56,19,37
+prima-balcon/cali/ciudad-jardin,barrio,cali/ciudad-jardin,Ciudad Jardin,,0.3000,0.2971,6750000,6500000,276,82,194
+prima-balcon/cali/normandia,barrio,cali/normandia,Normandia,,0.2857,0.3178,9000000,6500000,129,41,88
+prima-balcon/cali/santa-teresita,barrio,cali/santa-teresita,Santa Teresita,,0.2833,0.4626,6950000,6000000,147,68,79
+prima-balcon/cali/ciudad-pacifica,barrio,cali/ciudad-pacifica,Ciudad Pacifica,,0.2000,0.5857,1500000,1300000,70,41,29
+prima-balcon/cali/la-flora,barrio,cali/la-flora,La Flora,,0.1875,0.2056,1950000,2100000,107,22,85
+prima-balcon/cali/santa-monica,barrio,cali/santa-monica,Santa Monica,,0.1206,0.2857,6800000,5800000,91,26,65
+prima-balcon/cali/ciudad-melendez,barrio,cali/ciudad-melendez,Ciudad Melendez,,0.0667,0.6602,1600000,1500000,103,68,35
+prima-balcon/cali/valle-del-lili,barrio,cali/valle-del-lili,Valle del Lili,,0.0000,0.3259,1650000,1600000,405,132,273
+prima-balcon/cali/pance,barrio,cali/pance,Pance,,0.0000,0.4035,5700000,4000000,451,182,269
+prima-balcon/cali/juanambu,barrio,cali/juanambu,Juanambu,,0.0000,0.5373,6700000,5600000,67,36,31
+prima-balcon/cali/bellavista,barrio,cali/bellavista,Bellavista,,-0.0395,0.3583,4700000,5500000,120,43,77
+prima-balcon/cali/bochalema,barrio,cali/bochalema,Bochalema,,-0.0625,0.7903,1600000,1610000,124,98,26
+prima-balcon/cali/cristales,barrio,cali/cristales,Cristales,,-0.1213,0.4286,5100000,5000000,77,33,44

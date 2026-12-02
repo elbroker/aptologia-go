@@ -1,0 +1,8 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/la-estrella,ciudad,la-estrella,La Estrella,,0.0102,0.6255,2550000,2500000,1378,862,516
+prima-balcon/la-estrella/apartamentos,ciudad,la-estrella,La Estrella,apartamentos,0.0102,0.6439,2500000,2500000,1289,830,459
+prima-balcon/la-estrella/2-habitaciones,ciudad,la-estrella,La Estrella,2-habitaciones,0.0000,0.6177,2400000,2400000,599,370,229
+prima-balcon/la-estrella/3-habitaciones,ciudad,la-estrella,La Estrella,3-habitaciones,0.0566,0.6817,2700000,2700000,663,452,211
+prima-balcon/la-estrella/estrato-3,ciudad,la-estrella,La Estrella,estrato-3,-0.0059,0.7692,2100000,2200000,299,230,69
+prima-balcon/la-estrella/estrato-4,ciudad,la-estrella,La Estrella,estrato-4,0.0000,0.8150,2650000,2700000,600,489,111
+prima-balcon/la-estrella/la-aldea,barrio,la-estrella/la-aldea,La Aldea,,0.0102,0.8084,2600000,2700000,308,249,59

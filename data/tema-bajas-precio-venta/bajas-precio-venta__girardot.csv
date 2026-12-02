@@ -1,0 +1,6 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/girardot,ciudad,girardot,Girardot,,0.0248,0.0769,0.0094,848,21
+bajas-precio-venta/girardot/apartamentos,ciudad,girardot,Girardot,apartamentos,0.0451,0.1220,0.0041,244,11
+bajas-precio-venta/girardot/casas,ciudad,girardot,Girardot,casas,0.0166,0.0556,0.0116,603,10
+bajas-precio-venta/girardot/3-habitaciones,ciudad,girardot,Girardot,3-habitaciones,0.0862,0.1220,0.0086,116,10
+bajas-precio-venta/girardot/estrato-4,ciudad,girardot,Girardot,estrato-4,0.0526,0.0721,0.0075,266,14

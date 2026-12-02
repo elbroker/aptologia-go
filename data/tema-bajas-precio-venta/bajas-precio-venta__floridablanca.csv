@@ -1,0 +1,9 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/floridablanca,ciudad,floridablanca,Floridablanca,,0.0256,0.0385,0.0215,1444,37
+bajas-precio-venta/floridablanca/apartamentos,ciudad,floridablanca,Floridablanca,apartamentos,0.0303,0.0354,0.0249,924,28
+bajas-precio-venta/floridablanca/casas,ciudad,floridablanca,Floridablanca,casas,0.0178,0.0532,0.0158,505,9
+bajas-precio-venta/floridablanca/3-habitaciones,ciudad,floridablanca,Floridablanca,3-habitaciones,0.0295,0.0354,0.0268,746,22
+bajas-precio-venta/floridablanca/estrato-3,ciudad,floridablanca,Floridablanca,estrato-3,0.0484,0.0324,0.0269,186,9
+bajas-precio-venta/floridablanca/estrato-4,ciudad,floridablanca,Floridablanca,estrato-4,0.0212,0.0444,0.0192,520,11
+bajas-precio-venta/floridablanca/estrato-5,ciudad,floridablanca,Floridablanca,estrato-5,0.0264,0.0308,0.0264,531,14
+bajas-precio-venta/floridablanca/canaveral,barrio,floridablanca/canaveral,Cañaveral,,0.0229,0.0625,0.0271,480,11

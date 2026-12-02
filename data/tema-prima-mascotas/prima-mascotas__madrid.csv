@@ -1,0 +1,7 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-mascotas/madrid,ciudad,madrid,Madrid,,0.0000,0.1402,1100000,1150000,585,82,503
+prima-mascotas/madrid/apartamentos,ciudad,madrid,Madrid,apartamentos,0.0000,0.1421,1100000,1146984,577,82,495
+prima-mascotas/madrid/3-habitaciones,ciudad,madrid,Madrid,3-habitaciones,0.0000,0.1441,1100000,1106658,465,67,398
+prima-mascotas/madrid/estrato-3,ciudad,madrid,Madrid,estrato-3,0.0476,0.2368,1037500,1200000,152,36,116
+prima-mascotas/madrid/estrato-4,ciudad,madrid,Madrid,estrato-4,0.0392,0.2324,1200000,1200000,185,43,142
+prima-mascotas/madrid/la-prosperidad,barrio,madrid/la-prosperidad,La Prosperidad,,0.0000,0.2376,1100000,1100000,181,43,138

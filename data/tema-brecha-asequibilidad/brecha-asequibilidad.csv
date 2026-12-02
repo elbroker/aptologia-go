@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,brecha,presupuesto_mediano_demanda,arriendo_mediano_oferta,pct_oferta_dentro_del_presupuesto,avisos,requerimientos
+brecha-asequibilidad/bogota,ciudad,bogota,Bogotá,,1.3333,1200000,2800000,0.0719,25965,209
+brecha-asequibilidad/bucaramanga,ciudad,bucaramanga,Bucaramanga,,1.2000,1000000,2200000,0.0829,965,18
+brecha-asequibilidad/cali,ciudad,cali,Cali,,0.7500,1000000,1750000,0.1873,4950,26
+brecha-asequibilidad/medellin,ciudad,medellin,Medellín,,2.7500,1200000,4500000,0.0140,50930,38

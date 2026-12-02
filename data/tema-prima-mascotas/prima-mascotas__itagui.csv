@@ -1,0 +1,9 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-mascotas/itagui,ciudad,itagui,Itagüí,,0.0000,0.0979,2900000,2700000,2003,196,1807
+prima-mascotas/itagui/apartamentos,ciudad,itagui,Itagüí,apartamentos,0.0000,0.1054,2900000,2700000,1802,190,1612
+prima-mascotas/itagui/2-habitaciones,ciudad,itagui,Itagüí,2-habitaciones,0.0000,0.0995,2800000,2550000,563,56,507
+prima-mascotas/itagui/3-habitaciones,ciudad,itagui,Itagüí,3-habitaciones,0.0000,0.1158,2900000,2800000,1140,132,1008
+prima-mascotas/itagui/estrato-3,ciudad,itagui,Itagüí,estrato-3,0.0172,0.0967,2525000,2425000,662,64,598
+prima-mascotas/itagui/estrato-4,ciudad,itagui,Itagüí,estrato-4,0.0182,0.1546,3000000,2900000,744,115,629
+prima-mascotas/itagui/suramerica,barrio,itagui/suramerica,Suramerica,,0.0000,0.1937,2800000,2800000,284,55,229
+prima-mascotas/itagui/ditaires,barrio,itagui/ditaires,Ditaires,,0.0000,0.1299,2700000,2700000,154,20,134

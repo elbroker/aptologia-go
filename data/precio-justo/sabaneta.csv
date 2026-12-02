@@ -1,0 +1,231 @@
+﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos
+Sabaneta,Aburra Sur,apartamento,,,6363000,6768000,7955000,10
+Sabaneta,,apartamento,,,6213000,7111000,7937000,5718
+Sabaneta,,apartamento,,4,6630000,7386000,8088000,3049
+Sabaneta,,apartamento,,5,6489000,7279000,8213000,250
+Sabaneta,,casa,,5,4259000,5521000,6286000,119
+Sabaneta,,casa,,,4095000,5300000,6250000,551
+Sabaneta,Alcazares,apartamento,,,6600000,7740000,8464000,22
+Sabaneta,Alcazares,apartamento,3,,6756000,7794000,8560000,18
+Sabaneta,,apartamento,,3,5408000,6190000,7069000,779
+Sabaneta,,casa,,2,3238000,4800000,6977000,13
+Sabaneta,,casa,,4,3982000,5000000,6176000,201
+Sabaneta,,casa,,3,4492000,5578000,7329000,52
+Sabaneta,,apartaestudio,,,7500000,8000000,9297000,232
+Sabaneta,Alto de las Flores,apartamento,,,6587000,7500000,8667000,65
+Sabaneta,Alto de las Flores,apartamento,3,,6547000,7466000,8518000,40
+Sabaneta,,apartamento,,2,5030000,5652000,6278000,167
+Sabaneta,Alto de las Flores,apartamento,2,,7120000,7834000,8848000,20
+Sabaneta,,casa,,6,4688000,5909000,8711000,12
+Sabaneta,,apartaestudio,,5,6875000,8542000,9811000,9
+Sabaneta,Alto las Flores,apartamento,,,6289000,7036000,7705000,40
+Sabaneta,Alto las Flores,apartamento,3,,6430000,6926000,7707000,30
+Sabaneta,Alto las Flores,apartamento,2,,6750000,7051000,7692000,9
+Sabaneta,,apartaestudio,,4,7688000,8830000,10676000,81
+Sabaneta,Ancon Sur,apartamento,,,6797000,7503000,8020000,46
+Sabaneta,Ancon Sur,apartamento,3,,7050000,7503000,7953000,38
+Sabaneta,Asdesilla,apartamento,,,7706000,8200000,8718000,14
+Sabaneta,Asdesilla,apartamento,3,,7639000,8420000,8654000,9
+Sabaneta,Asdesillas,apartamento,,,6633000,7267000,8159000,83
+Sabaneta,Asdesillas,apartamento,3,,6695000,7184000,7966000,67
+Sabaneta,Asdesillas,apartamento,2,,6380000,8516000,9030000,12
+Sabaneta,,apartaestudio,,3,7607000,7867000,8519000,61
+Sabaneta,Av las Vegas,apartamento,,,7247000,7860000,9692000,15
+Sabaneta,Av las Vegas,apartamento,2,,7593000,8545000,9923000,9
+Sabaneta,Aves Maria,apartaestudio,,,6782000,7892000,8083000,16
+Sabaneta,Aves Maria,apartaestudio,1,,7057000,7892000,8231000,10
+Sabaneta,Aves Maria,apartamento,,,5863000,6602000,7391000,390
+Sabaneta,Aves Maria,apartamento,2,,6163000,6818000,7583000,89
+Sabaneta,Aves Maria,apartamento,4 o más,,3835000,5118000,5971000,31
+Sabaneta,Aves Maria,apartamento,3,,5907000,6580000,7308000,255
+Sabaneta,,apartamento,,6,7177000,8067000,9027000,24
+Sabaneta,Aves Maria,casa,,,3936000,4583000,5556000,33
+Sabaneta,Aves Maria,casa,3,,4277000,5478000,5764000,10
+Sabaneta,Aves Maria,casa,4 o más,,3906000,4472000,5440000,23
+Sabaneta,Aves Marias,apartamento,,,5909000,6771000,7489000,46
+Sabaneta,Aves Marias,apartamento,3,,6137000,6957000,7479000,31
+Sabaneta,Avesmaría,apartamento,,,6125000,6907000,7093000,10
+Sabaneta,Avesmaría,apartamento,3,,6557000,6907000,7087000,8
+Sabaneta,Betania,apartaestudio,,,7700000,7711000,7718000,13
+Sabaneta,Betania,apartaestudio,1,,7700000,7711000,7718000,13
+Sabaneta,Betania,apartamento,,,4898000,6276000,7027000,68
+Sabaneta,Betania,apartamento,3,,4528000,5856000,6854000,43
+Sabaneta,Betania,apartamento,2,,5327000,6440000,7043000,16
+Sabaneta,Calle del Banco,apartamento,,,5889000,6408000,7079000,22
+Sabaneta,Calle del Banco,apartamento,2,,5926000,6522000,6889000,9
+Sabaneta,Calle del Banco,apartamento,3,,5985000,6387000,7238000,11
+Sabaneta,Calle Larga,apartaestudio,,,7411000,7811000,8915000,26
+Sabaneta,Calle Larga,apartaestudio,1,,7352000,7739000,9286000,24
+Sabaneta,Calle Larga,apartamento,,,5731000,6765000,7780000,171
+Sabaneta,Calle Larga,apartamento,3,,5476000,6185000,7212000,92
+Sabaneta,Calle Larga,apartamento,2,,6698000,7520000,7991000,54
+Sabaneta,Calle Larga,apartamento,1,,7353000,7774000,10406000,14
+Sabaneta,Calle Larga,apartamento,4 o más,,4290000,4345000,4929000,9
+Sabaneta,Calle Nueva,apartamento,,,7449000,7851000,8429000,10
+Sabaneta,Cañaveralejo,apartamento,,,6335000,6944000,7748000,147
+Sabaneta,Cañaveralejo,apartamento,2,,6446000,7429000,8099000,47
+Sabaneta,Cañaveralejo,apartamento,3,,6250000,6875000,7431000,89
+Sabaneta,Cañaveralejo,casa,,,4924000,5398000,5729000,8
+Sabaneta,Cañaveralejo,casa,4 o más,,4924000,5398000,5729000,8
+Sabaneta,Carmelo,apartamento,,,6775000,7033000,8438000,12
+Sabaneta,Centro,apartamento,,,4966000,6400000,6528000,9
+Sabaneta,Ciudadela Monteazul,apartamento,,,7127000,7815000,7970000,12
+Sabaneta,Ciudadela Monteazul,apartamento,2,,7127000,7529000,7878000,8
+Sabaneta,Colombia / Antioquia / Sabaneta,apartamento,,,7245000,7882000,9583000,18
+Sabaneta,Colombia / Antioquia / Sabaneta,apartamento,3,,6876000,7533000,8227000,10
+Sabaneta,El Carmelo,apartamento,,,6605000,7416000,8075000,92
+Sabaneta,El Carmelo,apartamento,3,,6596000,7416000,8075000,58
+Sabaneta,El Carmelo,apartamento,2,,6525000,7155000,7881000,28
+Sabaneta,El Carmelo,casa,,,4103000,4890000,5643000,8
+Sabaneta,El Carmelo Ii,apartamento,,,7098000,7740000,8100000,24
+Sabaneta,El Carmelo Ii,apartamento,3,,7029000,7546000,7897000,16
+Sabaneta,El Carmelo Ii,apartamento,2,,7612000,7904000,8190000,8
+Sabaneta,El Trapiche,apartamento,,,6576000,7167000,7473000,18
+Sabaneta,El Trapiche,apartamento,2,,6886000,7611000,8332000,8
+Sabaneta,El Trapiche,apartamento,3,,6276000,6948000,7358000,10
+Sabaneta,Entre Amigos,apartamento,,,6349000,6957000,7719000,31
+Sabaneta,Entre Amigos,apartamento,2,,6418000,6860000,8133000,9
+Sabaneta,Entre Amigos,apartamento,3,,6055000,6560000,7595000,13
+Sabaneta,Entreamigos,apartaestudio,,,7445000,8364000,9464000,8
+Sabaneta,Entreamigos,apartamento,,,6169000,7121000,7857000,147
+Sabaneta,Entreamigos,apartamento,1,,7144000,7783000,9595000,16
+Sabaneta,Entreamigos,apartamento,3,,5934000,7092000,7885000,86
+Sabaneta,Entreamigos,apartamento,2,,6463000,7121000,7481000,41
+Sabaneta,Entreamigos,casa,,,4597000,6286000,7895000,15
+Sabaneta,Entreamigos,casa,4 o más,,4063000,5398000,7268000,11
+Sabaneta,Holanda,apartamento,,,6435000,6919000,7294000,28
+Sabaneta,Holanda,apartamento,3,,6446000,6929000,7209000,17
+Sabaneta,La Barquereña,apartamento,,,5970000,6916000,7868000,12
+Sabaneta,La Barquereña,apartamento,3,,6105000,6600000,7500000,9
+Sabaneta,La Doctora,apartaestudio,,,7560000,7688000,7952000,11
+Sabaneta,La Doctora,apartamento,,,6132000,7040000,7934000,358
+Sabaneta,La Doctora,apartamento,3,,6027000,6842000,7711000,223
+Sabaneta,La Doctora,apartamento,2,,6667000,7581000,8299000,105
+Sabaneta,La Doctora,casa,,,3936000,4833000,6000000,89
+Sabaneta,La Doctora,casa,4 o más,,3936000,4750000,5622000,71
+Sabaneta,La Doctora,casa,3,,3998000,5556000,6502000,15
+Sabaneta,La Florida,apartamento,,,6043000,6747000,7616000,78
+Sabaneta,La Florida,apartamento,2,,5537000,6667000,7500000,17
+Sabaneta,La Florida,apartamento,3,,6133000,6933000,7581000,57
+Sabaneta,La Ladera,apartaestudio,,,7700000,7700000,7717000,9
+Sabaneta,La Ladera,apartaestudio,1,,7700000,7700000,7717000,9
+Sabaneta,La Lomitas,apartamento,,,6761000,7153000,7414000,8
+Sabaneta,Lagos de la Doctora,apartamento,,,6883000,8037000,8549000,11
+Sabaneta,Lagos de la Doctora,apartamento,3,,6946000,7900000,8275000,8
+Sabaneta,Las Lomitas,apartaestudio,,,7113000,7917000,8568000,12
+Sabaneta,Las Lomitas,apartaestudio,1,,7057000,7917000,8594000,11
+Sabaneta,Las Lomitas,apartamento,,,6353000,7027000,7961000,570
+Sabaneta,Las Lomitas,apartamento,3,,6334000,7027000,7974000,375
+Sabaneta,Las Lomitas,apartamento,2,,6500000,7049000,7962000,153
+Sabaneta,Las Lomitas,apartamento,4 o más,,5456000,6094000,6858000,18
+Sabaneta,Las Lomitas,casa,,,4129000,5472000,6039000,52
+Sabaneta,Las Lomitas,casa,4 o más,,4125000,5394000,5967000,42
+Sabaneta,Las Lomitas,casa,3,,4600000,5521000,6173000,9
+Sabaneta,Las Vegas,apartamento,,,7256000,8177000,10354000,34
+Sabaneta,Las Vegas,apartamento,2,,7318000,8367000,10855000,20
+Sabaneta,Las Vegas,apartamento,3,,6747000,7591000,8437000,12
+Sabaneta,Loma de la Doctora,apartamento,,,6764000,7429000,8358000,103
+Sabaneta,Loma de la Doctora,apartamento,2,,7051000,8182000,8667000,33
+Sabaneta,Loma de la Doctora,apartamento,3,,6764000,7254000,8000000,59
+Sabaneta,Loma de la Doctora,apartamento,4 o más,,6028000,6490000,7266000,8
+Sabaneta,Loma de la Doctora,casa,,,3936000,5000000,6373000,15
+Sabaneta,Loma de la Doctora,casa,4 o más,,3936000,4750000,5909000,13
+Sabaneta,Loma de San Jose,apartamento,,,6631000,7179000,7808000,155
+Sabaneta,Loma de San Jose,apartamento,2,,6731000,7640000,8182000,63
+Sabaneta,Loma de San Jose,apartamento,3,,6473000,7029000,7513000,83
+Sabaneta,Loma de San Jose,casa,,,4588000,5521000,7000000,19
+Sabaneta,Loma de San Jose,casa,4 o más,,4483000,5042000,6877000,16
+Sabaneta,Loma Linda,apartamento,,,3846000,6667000,7231000,9
+Sabaneta,Loma San Jose,apartamento,,,6652000,7258000,8161000,102
+Sabaneta,Loma San Jose,apartamento,2,,6009000,6860000,7854000,26
+Sabaneta,Loma San Jose,apartamento,3,,6833000,7391000,8111000,71
+Sabaneta,Loma San Jose,casa,,,3914000,5000000,5432000,10
+Sabaneta,Lomitas,apartamento,,,6508000,6818000,8836000,9
+Sabaneta,Los Alcazares,apartamento,,,7194000,7946000,8576000,54
+Sabaneta,Los Alcazares,apartamento,2,,7224000,7917000,8208000,19
+Sabaneta,Los Alcazares,apartamento,3,,7595000,8140000,8730000,33
+Sabaneta,Maria Auxiliadora,apartamento,,,5000000,5640000,6552000,151
+Sabaneta,Maria Auxiliadora,apartamento,2,,5053000,5800000,6417000,39
+Sabaneta,Maria Auxiliadora,apartamento,3,,5000000,5588000,6701000,105
+Sabaneta,Mayorca,apartamento,,,6009000,7102000,7918000,130
+Sabaneta,Mayorca,apartamento,2,,5818000,6694000,7816000,49
+Sabaneta,Mayorca,apartamento,3,,6062000,7083000,7872000,75
+Sabaneta,Monteazul,apartaestudio,,,8898000,9373000,9965000,8
+Sabaneta,Monteazul,apartamento,,,6958000,7407000,8076000,114
+Sabaneta,Monteazul,apartamento,2,,7148000,7770000,8223000,50
+Sabaneta,Monteazul,apartamento,3,,6897000,7297000,7986000,57
+Sabaneta,Monteazul,casa,,,4408000,5398000,6345000,11
+Sabaneta,Monteazul,casa,4 o más,,4361000,5398000,5807000,10
+Sabaneta,Pan de Azucar,apartamento,,,6485000,7468000,8162000,232
+Sabaneta,Pan de Azucar,apartamento,3,,6429000,7551000,8168000,86
+Sabaneta,Pan de Azucar,apartamento,2,,6635000,7494000,8170000,131
+Sabaneta,Pan de Azucar,casa,,,1986000,4515000,6162000,10
+Sabaneta,Parque,apartamento,,,5850000,6750000,7616000,16
+Sabaneta,Parque,apartamento,3,,5622000,6740000,7568000,10
+Sabaneta,Parque Principal,apartamento,,,5653000,6824000,7749000,15
+Sabaneta,Prados de Sabaneta,apartamento,,,6226000,7077000,7832000,67
+Sabaneta,Prados de Sabaneta,apartamento,3,,6042000,6943000,7779000,46
+Sabaneta,Prados de Sabaneta,apartamento,2,,7125000,7680000,7848000,16
+Sabaneta,Prados de Sabaneta,casa,,,4629000,5576000,6658000,15
+Sabaneta,Prados de Sabaneta,casa,4 o más,,4387000,4913000,6184000,12
+Sabaneta,Restrepo Naranjo,apartamento,,,5926000,6686000,7739000,38
+Sabaneta,Restrepo Naranjo,apartamento,2,,6508000,6836000,7933000,12
+Sabaneta,Restrepo Naranjo,apartamento,3,,5724000,6500000,7111000,19
+Sabaneta,Sabaneta,apartaestudio,,,8031000,8712000,11076000,18
+Sabaneta,Sabaneta,apartaestudio,1,,8125000,8846000,11341000,17
+Sabaneta,Sabaneta,apartamento,,,6500000,7349000,8058000,440
+Sabaneta,Sabaneta,apartamento,3,,6438000,7164000,7963000,263
+Sabaneta,Sabaneta,apartamento,2,,7013000,7719000,8254000,145
+Sabaneta,Sabaneta,apartamento,1,,6667000,8000000,9577000,13
+Sabaneta,Sabaneta,apartamento,4 o más,,4128000,5179000,6000000,14
+Sabaneta,Sabaneta,casa,,,3855000,5000000,6032000,47
+Sabaneta,Sabaneta,casa,3,,3549000,4700000,5710000,11
+Sabaneta,Sabaneta,casa,4 o más,,4084000,5000000,6032000,35
+Sabaneta,Sabaneta Real,apartamento,,,6418000,7456000,8045000,73
+Sabaneta,Sabaneta Real,apartamento,2,,7164000,7667000,8209000,21
+Sabaneta,Sabaneta Real,apartamento,3,,6378000,7442000,7970000,44
+Sabaneta,Sabaneta Real,casa,,,5000000,5952000,9045000,9
+Sabaneta,"Sabaneta, San José",apartamento,,,7524000,7880000,8446000,8
+Sabaneta,San Joaquin,apartamento,,,5385000,6667000,7368000,25
+Sabaneta,San Joaquin,apartamento,3,,5385000,6667000,7075000,13
+Sabaneta,San Joaquin,apartamento,2,,6134000,6739000,7515000,12
+Sabaneta,San Jose,apartamento,,,6247000,7107000,7943000,418
+Sabaneta,San Jose,apartamento,3,,6126000,6917000,7744000,255
+Sabaneta,San Jose,apartamento,2,,6364000,7581000,8214000,137
+Sabaneta,San Jose,apartamento,4 o más,,6464000,6667000,7185000,15
+Sabaneta,San Jose,casa,,,3906000,4807000,6099000,50
+Sabaneta,San Jose,casa,3,,3786000,5500000,6143000,8
+Sabaneta,San Jose,casa,4 o más,,3938000,4769000,5606000,38
+Sabaneta,San Remo,apartamento,,,6919000,7393000,7719000,90
+Sabaneta,San Remo,apartamento,2,,7249000,7639000,7900000,29
+Sabaneta,San Remo,apartamento,3,,6728000,7219000,7629000,58
+Sabaneta,Santa Ana,apartamento,,,4411000,5458000,5841000,18
+Sabaneta,Santa Ana,apartamento,3,,4268000,4762000,5833000,13
+Sabaneta,Sur,apartamento,,,6643000,7164000,7400000,15
+Sabaneta,Sur,apartamento,2,,6690000,7164000,7257000,11
+Sabaneta,Suroriente,apartamento,,,6813000,7535000,8246000,8
+Sabaneta,Trapiche,apartamento,,,6828000,7286000,7956000,14
+Sabaneta,Trapiche,apartamento,3,,6865000,7286000,7483000,10
+Sabaneta,Tres Esquinas,apartamento,,,6678000,7596000,8140000,114
+Sabaneta,Tres Esquinas,apartamento,2,,7329000,7988000,8342000,32
+Sabaneta,Tres Esquinas,apartamento,3,,6605000,7399000,8024000,78
+Sabaneta,Vegas de la Doctora,apartamento,,,6061000,6683000,7772000,68
+Sabaneta,Vegas de la Doctora,apartamento,2,,6491000,7202000,8393000,16
+Sabaneta,Vegas de la Doctora,apartamento,3,,6031000,6641000,7576000,46
+Sabaneta,Vegas de San Jose,apartamento,,,6998000,7237000,7908000,23
+Sabaneta,Vegas de San Jose,apartamento,3,,6929000,7179000,7851000,17
+Sabaneta,Vereda la Doctora,apartamento,,,6095000,7165000,7715000,30
+Sabaneta,Vereda la Doctora,apartamento,2,,5237000,5833000,7629000,10
+Sabaneta,Vereda la Doctora,apartamento,3,,6528000,7246000,7717000,17
+Sabaneta,Vereda las Lomitas,apartamento,,,6407000,7192000,7868000,13
+Sabaneta,Vereda las Lomitas,apartamento,3,,6250000,7096000,7797000,10
+Sabaneta,Vereda Pan de Azucar,apartamento,,,7115000,7987000,8824000,25
+Sabaneta,Vereda Pan de Azucar,apartamento,2,,7019000,7531000,8250000,11
+Sabaneta,Vereda Pan de Azucar,apartamento,3,,7494000,8590000,8918000,14
+Sabaneta,Vereda San Jose,apartamento,,,6142000,6555000,7344000,34
+Sabaneta,Vereda San Jose,apartamento,3,,6063000,6547000,7058000,26
+Sabaneta,Villas del Carmen,apartamento,,,5664000,7125000,7762000,22
+Sabaneta,Villas del Carmen,apartamento,3,,5405000,6471000,7247000,11
+Sabaneta,Villas del Carmen,apartamento,2,,7164000,7536000,8093000,10
+Sabaneta,Virgen del Carmen,apartamento,,,4637000,5446000,6541000,18
+Sabaneta,Virgen del Carmen,apartamento,2,,4465000,4914000,6341000,12

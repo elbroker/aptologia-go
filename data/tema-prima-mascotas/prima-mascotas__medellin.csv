@@ -1,0 +1,41 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-mascotas/medellin,ciudad,medellin,Medellín,,0.0288,0.0405,5000000,4700000,57765,2337,55428
+prima-mascotas/medellin/apartamentos,ciudad,medellin,Medellín,apartamentos,0.0288,0.0427,5000000,4700000,46709,1993,44716
+prima-mascotas/medellin/apartaestudios,ciudad,medellin,Medellín,apartaestudios,-0.0375,0.0417,3200000,2500000,4221,176,4045
+prima-mascotas/medellin/casas,ciudad,medellin,Medellín,casas,-0.0366,0.0246,10761500,8300000,6835,168,6667
+prima-mascotas/medellin/1-habitacion,ciudad,medellin,Medellín,1-habitacion,0.0630,0.0339,3800000,3900000,4545,154,4391
+prima-mascotas/medellin/2-habitaciones,ciudad,medellin,Medellín,2-habitaciones,0.0288,0.0414,4500000,4200000,15175,629,14546
+prima-mascotas/medellin/3-habitaciones,ciudad,medellin,Medellín,3-habitaciones,0.0182,0.0440,5200000,5150000,23924,1053,22871
+prima-mascotas/medellin/estrato-3,ciudad,medellin,Medellín,estrato-3,-0.0124,0.0291,2050000,2000000,3950,115,3835
+prima-mascotas/medellin/estrato-4,ciudad,medellin,Medellín,estrato-4,0.0200,0.0493,3300000,3055000,7652,377,7275
+prima-mascotas/medellin/estrato-5,ciudad,medellin,Medellín,estrato-5,0.0658,0.0554,4500000,4500000,13445,745,12700
+prima-mascotas/medellin/estrato-6,ciudad,medellin,Medellín,estrato-6,0.0042,0.0471,6500000,6450000,22407,1055,21352
+prima-mascotas/medellin/alejandria,barrio,medellin/alejandria,Alejandría,,0.2464,0.0385,6750000,6400000,882,34,848
+prima-mascotas/medellin/la-florida,barrio,medellin/la-florida,La Florida,,0.2174,0.0345,8800000,7000000,725,25,700
+prima-mascotas/medellin/villa-carlota,barrio,medellin/villa-carlota,Villa Carlota,,0.2000,0.0551,5800000,4600000,345,19,326
+prima-mascotas/medellin/estadio,barrio,medellin/estadio,Estadio,,0.1538,0.0472,3303000,3000000,381,18,363
+prima-mascotas/medellin/el-tesoro,barrio,medellin/el-tesoro,El Tesoro,,0.1364,0.0372,11500000,8000000,2041,76,1965
+prima-mascotas/medellin/laureles,barrio,medellin/laureles,Laureles,,0.1304,0.0358,4800000,4500000,3102,111,2991
+prima-mascotas/medellin/los-colores,barrio,medellin/los-colores,Los Colores,,0.1143,0.0488,4200000,3600000,430,21,409
+prima-mascotas/medellin/santa-maria-de-los-angeles,barrio,medellin/santa-maria-de-los-angeles,Santa María de los Ángeles,,0.0833,0.0483,6000000,5500000,1387,67,1320
+prima-mascotas/medellin/ciudad-del-rio,barrio,medellin/ciudad-del-rio,Ciudad del Rio,,0.0710,0.0813,4800000,4435000,1021,83,938
+prima-mascotas/medellin/calasanz,barrio,medellin/calasanz,Calasanz,,0.0667,0.0332,2700000,2800000,1296,43,1253
+prima-mascotas/medellin/altos-del-poblado,barrio,medellin/altos-del-poblado,Altos del Poblado,,0.0398,0.0386,5800000,5925000,1011,39,972
+prima-mascotas/medellin/conquistadores,barrio,medellin/conquistadores,Conquistadores,,0.0357,0.0390,4072000,4200000,538,21,517
+prima-mascotas/medellin/belen,barrio,medellin/belen,Belén,,0.0324,0.0419,3720000,3250000,787,33,754
+prima-mascotas/medellin/lalinde,barrio,medellin/lalinde,Lalinde,,0.0250,0.0316,7500000,6200000,664,21,643
+prima-mascotas/medellin/castropol,barrio,medellin/castropol,Castropol,,0.0182,0.0494,5500000,5350000,1901,94,1807
+prima-mascotas/medellin/la-aguacatala,barrio,medellin/la-aguacatala,La Aguacatala,,0.0000,0.0651,2500000,4700000,384,25,359
+prima-mascotas/medellin/las-palmas,barrio,medellin/las-palmas,Las Palmas,,0.0000,0.0633,5450000,4600000,1027,65,962
+prima-mascotas/medellin/la-calera,barrio,medellin/la-calera,La Calera,,-0.0217,0.0697,12750000,12300000,287,20,267
+prima-mascotas/medellin/el-poblado,barrio,medellin/el-poblado,El Poblado,,-0.0244,0.0365,5700000,5800000,7506,274,7232
+prima-mascotas/medellin/patio-bonito,barrio,medellin/patio-bonito,Patio Bonito,,-0.0246,0.0322,4250000,4500000,683,22,661
+prima-mascotas/medellin/loma-de-los-bernal,barrio,medellin/loma-de-los-bernal,Loma de los Bernal,,-0.0294,0.1005,3200000,3350000,756,76,680
+prima-mascotas/medellin/san-lucas,barrio,medellin/san-lucas,San Lucas,,-0.0385,0.0289,7750000,7950000,1315,38,1277
+prima-mascotas/medellin/rodeo-alto,barrio,medellin/rodeo-alto,Rodeo Alto,,-0.0400,0.0843,2400000,2500000,332,28,304
+prima-mascotas/medellin/loma-del-indio,barrio,medellin/loma-del-indio,Loma del Indio,,-0.0411,0.0638,3800000,3700000,376,24,352
+prima-mascotas/medellin/robledo,barrio,medellin/robledo,Robledo,,-0.0444,0.0500,1900000,1800000,440,22,418
+prima-mascotas/medellin/san-german,barrio,medellin/san-german,San German,,-0.0571,0.0955,3100000,3300000,314,30,284
+prima-mascotas/medellin/los-balsos,barrio,medellin/los-balsos,Los Balsos,,-0.0714,0.0336,6500000,6525000,2531,85,2446
+prima-mascotas/medellin/calasanz-parte-alta,barrio,medellin/calasanz-parte-alta,Calasanz Parte Alta,,-0.1429,0.0597,3300000,4000000,318,19,299
+prima-mascotas/medellin/poblado,barrio,medellin/poblado,Poblado,,-0.1538,0.0689,5600000,6150000,2394,165,2229

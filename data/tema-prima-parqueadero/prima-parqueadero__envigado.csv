@@ -1,0 +1,21 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-parqueadero/envigado,ciudad,envigado,Envigado,,0.1111,0.9411,4650000,3250000,15348,14444,904
+prima-parqueadero/envigado/apartamentos,ciudad,envigado,Envigado,apartamentos,0.1111,0.9503,4500000,3600000,12128,11525,603
+prima-parqueadero/envigado/casas,ciudad,envigado,Envigado,casas,0.2706,0.9553,12000000,4700000,2886,2757,129
+prima-parqueadero/envigado/2-habitaciones,ciudad,envigado,Envigado,2-habitaciones,-0.0444,0.9615,4250000,3800000,4259,4095,164
+prima-parqueadero/envigado/3-habitaciones,ciudad,envigado,Envigado,3-habitaciones,0.1392,0.9494,4500000,3450000,7110,6750,360
+prima-parqueadero/envigado/estrato-3,ciudad,envigado,Envigado,estrato-3,0.2069,0.6286,3700000,2300000,964,606,358
+prima-parqueadero/envigado/estrato-4,ciudad,envigado,Envigado,estrato-4,0.0526,0.9355,3950000,3300000,3489,3264,225
+prima-parqueadero/envigado/estrato-5,ciudad,envigado,Envigado,estrato-5,0.0000,0.9761,4800000,4500000,8644,8437,207
+prima-parqueadero/envigado/mesa,barrio,envigado/mesa,Mesa,,0.5254,0.8806,4600000,3000000,268,236,32
+prima-parqueadero/envigado/la-magnolia,barrio,envigado/la-magnolia,La Magnolia,,0.4655,0.5217,4500000,3300000,69,36,33
+prima-parqueadero/envigado/el-dorado,barrio,envigado/el-dorado,El Dorado,,0.1481,0.3966,3200000,1700000,179,71,108
+prima-parqueadero/envigado/la-mina,barrio,envigado/la-mina,La Mina,,0.1429,0.8588,5990000,2100000,177,152,25
+prima-parqueadero/envigado/el-portal,barrio,envigado/el-portal,El Portal,,0.1392,0.8980,4300000,3850000,196,176,20
+prima-parqueadero/envigado/loma-del-escobero,barrio,envigado/loma-del-escobero,Loma del Escobero,,0.1111,0.9754,5000000,4800000,854,833,21
+prima-parqueadero/envigado/loma-del-barro,barrio,envigado/loma-del-barro,Loma del Barro,,0.1111,0.8403,3175000,2700000,119,100,19
+prima-parqueadero/envigado/alcala,barrio,envigado/alcala,Alcala,,0.1071,0.6049,3500000,2925000,81,49,32
+prima-parqueadero/envigado/loma-de-las-brujas,barrio,envigado/loma-de-las-brujas,Loma de las Brujas,,0.0353,0.9760,5500000,4400000,792,773,19
+prima-parqueadero/envigado/cumbres,barrio,envigado/cumbres,Cumbres,,0.0112,0.9805,4500000,4650000,922,904,18
+prima-parqueadero/envigado/zuniga,barrio,envigado/zuniga,Zuñiga,,0.0000,0.9504,5000000,4800000,464,441,23
+prima-parqueadero/envigado/el-esmeraldal,barrio,envigado/el-esmeraldal,El Esmeraldal,,-0.0667,0.9067,4475000,4500000,375,340,35

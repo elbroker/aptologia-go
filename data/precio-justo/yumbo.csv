@@ -1,0 +1,39 @@
+﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos
+Yumbo,,apartamento,,4,3302000,3715000,4073000,166
+Yumbo,,apartamento,,,3333000,3660000,4000000,566
+Yumbo,,casa,,3,3121000,4539000,5800000,14
+Yumbo,,casa,,,3033000,5143000,6667000,117
+Yumbo,,casa,,5,5219000,6609000,7713000,10
+Yumbo,,casa,,6,6146000,6457000,6667000,8
+Yumbo,Alto Dapa,casa,,,3333000,5209000,7241000,25
+Yumbo,Alto Dapa,casa,4 o más,,3023000,5034000,6667000,18
+Yumbo,,apartamento,,3,3370000,3558000,3832000,122
+Yumbo,Arroyohondo,apartamento,,,3358000,3690000,4040000,132
+Yumbo,Arroyohondo,apartamento,2,,3428000,3714000,4065000,81
+Yumbo,Arroyohondo,apartamento,3,,3342000,3684000,3933000,47
+Yumbo,Arroyohondo,casa,,,6146000,7179000,11112000,8
+Yumbo,Arroyohondo,casa,4 o más,,6146000,7179000,11112000,8
+Yumbo,Belalcázar,apartamento,,,3320000,3540000,3923000,81
+Yumbo,Belalcázar,apartamento,2,,3323000,3562000,3948000,50
+Yumbo,Belalcázar,apartamento,3,,3330000,3527000,3846000,28
+Yumbo,Belalcázar,casa,,,2939000,3660000,4954000,8
+Yumbo,Ciudad Guabinas,apartamento,,,3445000,3696000,4050000,87
+Yumbo,Ciudad Guabinas,apartamento,2,,3450000,3736000,4038000,53
+Yumbo,Ciudad Guabinas,apartamento,3,,3442000,3650000,3958000,30
+Yumbo,Ciudad Gubinas,apartamento,,,3469000,3534000,3660000,13
+Yumbo,Ciudad Gubinas,apartamento,3,,3517000,3561000,3757000,8
+Yumbo,Dapa,casa,,,3399000,6011000,6285000,10
+Yumbo,Guabinas,apartamento,,,3534000,3800000,4100000,47
+Yumbo,Guabinas,apartamento,2,,3568000,3842000,4109000,30
+Yumbo,Guabinas,apartamento,3,,3533000,3587000,3750000,13
+Yumbo,La Estancia,apartamento,,,2569000,2834000,3596000,10
+Yumbo,,apartamento,,2,2569000,2673000,3186000,9
+Yumbo,Las Americas,apartamento,,,3360000,3520000,3700000,17
+Yumbo,Las Americas,apartamento,2,,3470000,3546000,3692000,14
+Yumbo,Medio Dapa,casa,,,5142000,6256000,6632000,12
+Yumbo,Medio Dapa,casa,4 o más,,5142000,5779000,6632000,8
+Yumbo,Sin Datos,apartamento,,,3219000,3468000,3920000,86
+Yumbo,Sin Datos,apartamento,2,,3289000,3591000,4040000,54
+Yumbo,Sin Datos,apartamento,3,,3128000,3468000,3710000,28
+Yumbo,Zona Industrial,apartamento,,,3255000,3769000,3856000,27
+Yumbo,Zona Industrial,apartamento,2,,3250000,3769000,3879000,21

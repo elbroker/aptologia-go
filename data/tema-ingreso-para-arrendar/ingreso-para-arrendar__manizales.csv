@@ -1,0 +1,29 @@
+estudio,nivel,lugar,nombre,segmento,ingreso_necesario,salarios_minimos,arriendo_mas_admin_mediano,avisos
+ingreso-para-arrendar/manizales,ciudad,manizales,Manizales,,6000000,3.43,1800000,1541
+ingreso-para-arrendar/manizales/apartamentos,ciudad,manizales,Manizales,apartamentos,5666667,3.24,1700000,865
+ingreso-para-arrendar/manizales/apartaestudios,ciudad,manizales,Manizales,apartaestudios,4000000,2.28,1200000,304
+ingreso-para-arrendar/manizales/casas,ciudad,manizales,Manizales,casas,20000000,11.42,6000000,372
+ingreso-para-arrendar/manizales/1-habitacion,ciudad,manizales,Manizales,1-habitacion,4436667,2.53,1331000,81
+ingreso-para-arrendar/manizales/2-habitaciones,ciudad,manizales,Manizales,2-habitaciones,5000000,2.86,1500000,374
+ingreso-para-arrendar/manizales/3-habitaciones,ciudad,manizales,Manizales,3-habitaciones,6666667,3.81,2000000,342
+ingreso-para-arrendar/manizales/estrato-3,ciudad,manizales,Manizales,estrato-3,4333333,2.47,1300000,153
+ingreso-para-arrendar/manizales/estrato-4,ciudad,manizales,Manizales,estrato-4,5666667,3.24,1700000,214
+ingreso-para-arrendar/manizales/estrato-5,ciudad,manizales,Manizales,estrato-5,5666667,3.24,1700000,141
+ingreso-para-arrendar/manizales/estrato-6,ciudad,manizales,Manizales,estrato-6,12666667,7.23,3800000,297
+ingreso-para-arrendar/manizales/laureles,barrio,manizales/laureles,Laureles,,13716667,7.83,4115000,32
+ingreso-para-arrendar/manizales/palermo,barrio,manizales/palermo,Palermo,,10333333,5.90,3100000,127
+ingreso-para-arrendar/manizales/milan,barrio,manizales/milan,Milan,,10000000,5.71,3000000,58
+ingreso-para-arrendar/manizales/palogrande,barrio,manizales/palogrande,Palogrande,,9583333,5.47,2875000,26
+ingreso-para-arrendar/manizales/la-rambla,barrio,manizales/la-rambla,La Rambla,,8600000,4.91,2580000,26
+ingreso-para-arrendar/manizales/guayacanes,barrio,manizales/guayacanes,Guayacanes,,8333333,4.76,2500000,34
+ingreso-para-arrendar/manizales/avenida-santander,barrio,manizales/avenida-santander,Avenida Santander,,8000000,4.57,2400000,49
+ingreso-para-arrendar/manizales/centro,barrio,manizales/centro,Centro,,7666667,4.38,2300000,92
+ingreso-para-arrendar/manizales/baja-suiza,barrio,manizales/baja-suiza,Baja Suiza,,7333333,4.19,2200000,26
+ingreso-para-arrendar/manizales/la-francia,barrio,manizales/la-francia,La Francia,,7333333,4.19,2200000,77
+ingreso-para-arrendar/manizales/santa-helena,barrio,manizales/santa-helena,Santa Helena,,6666667,3.81,2000000,32
+ingreso-para-arrendar/manizales/el-centro,barrio,manizales/el-centro,El Centro,,6500000,3.71,1950000,27
+ingreso-para-arrendar/manizales/la-sultana,barrio,manizales/la-sultana,La Sultana,,5833333,3.33,1750000,34
+ingreso-para-arrendar/manizales/la-enea,barrio,manizales/la-enea,La Enea,,5666667,3.24,1700000,28
+ingreso-para-arrendar/manizales/alta-suiza,barrio,manizales/alta-suiza,Alta Suiza,,5000000,2.86,1500000,49
+ingreso-para-arrendar/manizales/los-alcazares,barrio,manizales/los-alcazares,Los Alcazares,,4833333,2.76,1450000,29
+ingreso-para-arrendar/manizales/chipre,barrio,manizales/chipre,Chipre,,4000000,2.28,1200000,59

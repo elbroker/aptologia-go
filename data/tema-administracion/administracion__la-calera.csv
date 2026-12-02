@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,administracion_mediana,pct_arriendo,arriendo_mediano,avisos
+administracion/la-calera,ciudad,la-calera,La Calera,,1711850,0.1443,12000000,194
+administracion/la-calera/casas,ciudad,la-calera,La Calera,casas,1850000,0.1379,12950000,160
+administracion/la-calera/estrato-6,ciudad,la-calera,La Calera,estrato-6,2000000,0.1400,13000000,138
+administracion/la-calera/arboretto,barrio,la-calera/arboretto,Arboretto,,2206900,0.1609,12900000,33

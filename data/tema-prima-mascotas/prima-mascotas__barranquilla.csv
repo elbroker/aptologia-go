@@ -1,0 +1,15 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-mascotas/barranquilla,ciudad,barranquilla,Barranquilla,,0.0253,0.0354,2675000,3000000,11454,406,11048
+prima-mascotas/barranquilla/apartamentos,ciudad,barranquilla,Barranquilla,apartamentos,0.0000,0.0407,2643660,2750000,8908,363,8545
+prima-mascotas/barranquilla/apartaestudios,ciudad,barranquilla,Barranquilla,apartaestudios,0.1212,0.0390,2500000,1928000,769,30,739
+prima-mascotas/barranquilla/1-habitacion,ciudad,barranquilla,Barranquilla,1-habitacion,-0.0187,0.0351,1950000,2208000,941,33,908
+prima-mascotas/barranquilla/2-habitaciones,ciudad,barranquilla,Barranquilla,2-habitaciones,-0.0125,0.0470,2250000,2200000,3341,157,3184
+prima-mascotas/barranquilla/3-habitaciones,ciudad,barranquilla,Barranquilla,3-habitaciones,0.1491,0.0382,3200000,3300000,4345,166,4179
+prima-mascotas/barranquilla/estrato-3,ciudad,barranquilla,Barranquilla,estrato-3,0.0000,0.0622,1591000,1550000,1254,78,1176
+prima-mascotas/barranquilla/estrato-4,ciudad,barranquilla,Barranquilla,estrato-4,0.0000,0.0475,2400000,2600000,2588,123,2465
+prima-mascotas/barranquilla/estrato-5,ciudad,barranquilla,Barranquilla,estrato-5,0.0000,0.0410,3025000,3300000,2636,108,2528
+prima-mascotas/barranquilla/estrato-6,ciudad,barranquilla,Barranquilla,estrato-6,0.0400,0.0462,4600000,4800000,1947,90,1857
+prima-mascotas/barranquilla/miramar,barrio,barranquilla/miramar,Miramar,,0.1491,0.1357,2377000,2150000,280,38,242
+prima-mascotas/barranquilla/ciudad-mallorquin,barrio,barranquilla/ciudad-mallorquin,Ciudad Mallorquin,,0.0882,0.1081,2215000,1700000,222,24,198
+prima-mascotas/barranquilla/villa-santos,barrio,barranquilla/villa-santos,Villa Santos,,0.0000,0.0252,3180000,3500000,755,19,736
+prima-mascotas/barranquilla/alameda-del-rio,barrio,barranquilla/alameda-del-rio,Alameda del Rio,,-0.0304,0.1047,1350000,1400000,382,40,342

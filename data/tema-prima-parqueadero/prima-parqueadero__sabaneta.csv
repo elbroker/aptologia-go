@@ -1,0 +1,22 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-parqueadero/sabaneta,ciudad,sabaneta,Sabaneta,,0.1591,0.8766,3200000,2400000,6515,5711,804
+prima-parqueadero/sabaneta/apartamentos,ciudad,sabaneta,Sabaneta,apartamentos,0.1591,0.8848,3200000,2500000,6190,5477,713
+prima-parqueadero/sabaneta/apartaestudios,ciudad,sabaneta,Sabaneta,apartaestudios,0.2658,0.5172,2500000,1850000,145,75,70
+prima-parqueadero/sabaneta/1-habitacion,ciudad,sabaneta,Sabaneta,1-habitacion,0.3684,0.6543,2771000,2200000,162,106,56
+prima-parqueadero/sabaneta/2-habitaciones,ciudad,sabaneta,Sabaneta,2-habitaciones,0.2308,0.8485,3000000,2300000,1874,1590,284
+prima-parqueadero/sabaneta/3-habitaciones,ciudad,sabaneta,Sabaneta,3-habitaciones,0.1071,0.9110,3300000,2700000,4078,3715,363
+prima-parqueadero/sabaneta/estrato-2,ciudad,sabaneta,Sabaneta,estrato-2,0.0270,0.4699,2100000,2000000,183,86,97
+prima-parqueadero/sabaneta/estrato-3,ciudad,sabaneta,Sabaneta,estrato-3,0.1127,0.6601,2700000,2100000,909,600,309
+prima-parqueadero/sabaneta/estrato-4,ciudad,sabaneta,Sabaneta,estrato-4,0.0583,0.9342,3200000,3000000,5016,4686,330
+prima-parqueadero/sabaneta/maria-auxiliadora,barrio,sabaneta/maria-auxiliadora,Maria Auxiliadora,,0.4865,0.3382,2100000,1900000,207,70,137
+prima-parqueadero/sabaneta/prados-de-sabaneta,barrio,sabaneta/prados-de-sabaneta,Prados de Sabaneta,,0.4286,0.9329,3100000,2700000,283,264,19
+prima-parqueadero/sabaneta/canaveralejo,barrio,sabaneta/canaveralejo,Cañaveralejo,,0.3333,0.8851,3100000,2100000,174,154,20
+prima-parqueadero/sabaneta/la-florida,barrio,sabaneta/la-florida,La Florida,,0.3182,0.8298,2950000,2175000,141,117,24
+prima-parqueadero/sabaneta/pan-de-azucar,barrio,sabaneta/pan-de-azucar,Pan de Azucar,,0.2170,0.9187,3100000,2200000,283,260,23
+prima-parqueadero/sabaneta/la-doctora,barrio,sabaneta/la-doctora,La Doctora,,0.1071,0.8981,3200000,2700000,363,326,37
+prima-parqueadero/sabaneta/entreamigos,barrio,sabaneta/entreamigos,Entreamigos,,0.0714,0.7788,3100000,2400000,113,88,25
+prima-parqueadero/sabaneta/calle-larga,barrio,sabaneta/calle-larga,Calle Larga,,0.0400,0.6373,2800000,2500000,193,123,70
+prima-parqueadero/sabaneta/san-jose,barrio,sabaneta/san-jose,San Jose,,0.0303,0.9137,3200000,3150000,394,360,34
+prima-parqueadero/sabaneta/aves-maria,barrio,sabaneta/aves-maria,Aves Maria,,-0.0278,0.9609,3500000,3100000,588,565,23
+prima-parqueadero/sabaneta/las-lomitas,barrio,sabaneta/las-lomitas,Las Lomitas,,-0.0286,0.9415,3300000,3350000,615,579,36
+prima-parqueadero/sabaneta/mayorca,barrio,sabaneta/mayorca,Mayorca,,-0.0303,0.8929,3200000,2950000,224,200,24

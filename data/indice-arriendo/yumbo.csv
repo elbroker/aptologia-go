@@ -1,0 +1,16 @@
+lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante
+Yumbo,Yumbo,2026-12-01,foto_diaria,indice_aptologia_apartamentos,942,1300000,,
+Yumbo,Yumbo,2026-10,mes,todos,76,1225000,21800,21700
+Yumbo,Yumbo,2026-10,mes,apartamento,73,1200000,21700,
+Yumbo,Yumbo,2026-10,mes,2-habitaciones,62,1200000,21500,
+Yumbo,Yumbo,2026-10,mes,3+-habitaciones,13,1350000,22900,
+Yumbo,Yumbo,2026-11,mes,todos,141,1250000,22000,21900
+Yumbo,Yumbo,2026-11,mes,apartamento,131,1200000,22000,
+Yumbo,Yumbo,2026-11,mes,casa,10,8100000,19100,
+Yumbo,Yumbo,2026-11,mes,2-habitaciones,102,1200000,22000,
+Yumbo,Yumbo,2026-11,mes,3+-habitaciones,35,1400000,22100,
+Yumbo,Yumbo,2026-10-12,semana,todos,50,1200000,21300,20700
+Yumbo,Yumbo,2026-10-19,semana,todos,55,1250000,22200,21600
+Yumbo,Yumbo,2026-10-26,semana,todos,64,1250000,22100,21800
+Yumbo,Yumbo,2026-11-02,semana,todos,130,1250000,22000,21900
+Yumbo,Yumbo,2026-11-09,semana,todos,73,1250000,21900,21800

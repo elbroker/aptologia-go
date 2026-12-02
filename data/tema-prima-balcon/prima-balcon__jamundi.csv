@@ -1,0 +1,4 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/jamundi,ciudad,jamundi,Jamundí,,0.0000,0.2532,1220000,1200000,553,140,413
+prima-balcon/jamundi/apartamentos,ciudad,jamundi,Jamundí,apartamentos,0.0000,0.3000,1200000,1150000,390,117,273
+prima-balcon/jamundi/2-habitaciones,ciudad,jamundi,Jamundí,2-habitaciones,0.0000,0.2977,1200000,1120000,299,89,210

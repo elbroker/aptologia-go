@@ -1,0 +1,6 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/ibague,ciudad,ibague,Ibagué,,0.3180,0.4643,1400000,1200000,616,286,330
+prima-balcon/ibague/apartamentos,ciudad,ibague,Ibagué,apartamentos,0.3180,0.4981,1400000,1079158,530,264,266
+prima-balcon/ibague/2-habitaciones,ciudad,ibague,Ibagué,2-habitaciones,0.3278,0.4463,1229000,850000,177,79,98
+prima-balcon/ibague/3-habitaciones,ciudad,ibague,Ibagué,3-habitaciones,0.0534,0.5168,1443386,1200000,327,169,158
+prima-balcon/ibague/estrato-3,ciudad,ibague,Ibagué,estrato-3,0.1193,0.5348,1200000,1100000,230,123,107

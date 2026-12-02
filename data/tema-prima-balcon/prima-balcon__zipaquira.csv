@@ -1,0 +1,8 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-balcon/zipaquira,ciudad,zipaquira,Zipaquirá,,0.0000,0.3673,1300000,1350000,569,209,360
+prima-balcon/zipaquira/apartamentos,ciudad,zipaquira,Zipaquirá,apartamentos,0.0000,0.3856,1250000,1300000,529,204,325
+prima-balcon/zipaquira/3-habitaciones,ciudad,zipaquira,Zipaquirá,3-habitaciones,0.0000,0.4266,1275000,1200400,436,186,250
+prima-balcon/zipaquira/estrato-3,ciudad,zipaquira,Zipaquirá,estrato-3,0.0685,0.4506,1100000,1100000,233,105,128
+prima-balcon/zipaquira/estrato-4,ciudad,zipaquira,Zipaquirá,estrato-4,0.0973,0.6102,1375000,1350000,118,72,46
+prima-balcon/zipaquira/san-rafael,barrio,zipaquira/san-rafael,San Rafael,,0.0000,0.3919,1000000,1000000,74,29,45
+prima-balcon/zipaquira/las-villas,barrio,zipaquira/las-villas,Las Villas,,-0.0109,0.6061,1250000,1275000,66,40,26

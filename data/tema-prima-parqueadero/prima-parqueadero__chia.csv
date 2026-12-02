@@ -1,0 +1,5 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-parqueadero/chia,ciudad,chia,Chía,,0.5078,0.9042,5900000,1450000,1295,1171,124
+prima-parqueadero/chia/apartamentos,ciudad,chia,Chía,apartamentos,0.5078,0.7811,2250000,1450000,466,364,102
+prima-parqueadero/chia/2-habitaciones,ciudad,chia,Chía,2-habitaciones,0.5078,0.7000,1900000,1450000,210,147,63
+prima-parqueadero/chia/estrato-3,ciudad,chia,Chía,estrato-3,0.1386,0.6742,2000000,1450000,310,209,101

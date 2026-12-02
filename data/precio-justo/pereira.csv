@@ -1,0 +1,515 @@
+﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos
+Pereira,,casa,,,3313000,4318000,5501000,6740
+Pereira,,casa,,3,2391000,3121000,4103000,512
+Pereira,,apartamento,,,4326000,5500000,6799000,8314
+Pereira,,apartamento,,3,3542000,4516000,5245000,309
+Pereira,2500 Lotes,casa,,,2282000,2951000,3941000,10
+Pereira,,casa,,2,2182000,3000000,4270000,181
+Pereira,30 de Agosto,apartamento,,,4222000,5139000,5726000,11
+Pereira,,apartamento,,4,4000000,4930000,5699000,983
+Pereira,,apartamento,,5,4336000,5714000,6730000,1347
+Pereira,,apartamento,,6,4745000,6104000,7353000,1837
+Pereira,30 de Agosto,casa,,,3519000,4203000,4357000,8
+Pereira,,casa,,5,3563000,4364000,5230000,993
+Pereira,,casa,,6,3894000,4914000,6200000,1239
+Pereira,30 de Agosto - del Café,apartamento,,,4034000,5650000,6905000,68
+Pereira,30 de Agosto - del Café,apartamento,2,,5538000,6500000,7477000,23
+Pereira,30 de Agosto - del Café,apartamento,3,,3911000,4688000,6708000,35
+Pereira,30 de Agosto - del Café,casa,,,3241000,4000000,5533000,33
+Pereira,30 de Agosto - del Café,casa,4 o más,,3247000,3772000,4671000,22
+Pereira,30 de Agosto - del Café,casa,3,,4439000,5558000,5882000,8
+Pereira,,apartaestudio,,5,6208000,7736000,9217000,127
+Pereira,,apartaestudio,,,6000000,7243000,8764000,494
+Pereira,Aeropuerto,apartamento,,,4652000,6257000,7167000,32
+Pereira,Aeropuerto,apartamento,2,,5187000,6525000,7104000,10
+Pereira,Aeropuerto,apartamento,3,,4532000,5601000,6859000,20
+Pereira,Aeropuerto,casa,,,3832000,4348000,4987000,16
+Pereira,Aeropuerto,casa,3,,4016000,4700000,5246000,12
+Pereira,,casa,,1,1905000,3095000,4000000,37
+Pereira,Alamos,apartaestudio,,,6986000,8049000,8831000,27
+Pereira,Alamos,apartaestudio,1,,7032000,8136000,8854000,26
+Pereira,,apartaestudio,,6,6172000,7436000,8750000,189
+Pereira,Alamos,apartamento,,,4449000,5785000,6667000,366
+Pereira,Alamos,apartamento,3,,4136000,5200000,6415000,193
+Pereira,Alamos,apartamento,1,,6562000,6957000,8726000,15
+Pereira,Alamos,apartamento,2,,5435000,6334000,7379000,112
+Pereira,Alamos,apartamento,4 o más,,3679000,4485000,6090000,38
+Pereira,Alamos,casa,,,3564000,4308000,5547000,121
+Pereira,Alamos,casa,4 o más,,3214000,3985000,5492000,66
+Pereira,Alamos,casa,3,,3742000,4730000,5229000,53
+Pereira,,casa,,4,3161000,4118000,5150000,616
+Pereira,Alfonso Lopez,apartamento,,,3303000,3857000,6685000,11
+Pereira,Alfonso Lopez,casa,,,2073000,2719000,3824000,29
+Pereira,Alfonso Lopez,casa,4 o más,,1925000,2622000,3562000,22
+Pereira,Alpes,apartaestudio,,,5417000,5961000,6638000,12
+Pereira,Alpes,apartaestudio,1,,5728000,6202000,7279000,10
+Pereira,Alpes,apartamento,,,4932000,5521000,7099000,56
+Pereira,Alpes,apartamento,2,,5493000,6797000,8023000,22
+Pereira,Alpes,apartamento,3,,4418000,5359000,5859000,24
+Pereira,Alpes,apartamento,4 o más,,4286000,5113000,5285000,9
+Pereira,Alpes,casa,,,3657000,4019000,5399000,14
+Pereira,Alpes,casa,4 o más,,3623000,4037000,5532000,13
+Pereira,Altagracia,casa,,,2353000,3548000,3718000,13
+Pereira,Altos de Belmonte,casa,,,4547000,5184000,5515000,30
+Pereira,Altos de Belmonte,casa,4 o más,,4547000,5091000,5437000,22
+Pereira,Altos de Belmonte,casa,3,,5114000,5429000,6514000,8
+Pereira,,apartamento,,1,3067000,3643000,5326000,22
+Pereira,,apartaestudio,,4,5200000,6170000,7170000,48
+Pereira,Av,apartamento,,,5790000,6511000,7072000,54
+Pereira,Av,apartamento,2,,6077000,6667000,7272000,27
+Pereira,Av,apartamento,3,,4753000,6226000,6771000,23
+Pereira,Av,casa,,,3571000,4483000,4941000,21
+Pereira,Av,casa,4 o más,,3363000,4241000,5083000,14
+Pereira,Av 30 de Agosto,apartaestudio,,,8438000,9539000,10250000,10
+Pereira,Av 30 de Agosto,apartaestudio,1,,8333000,9512000,10000000,9
+Pereira,Av 30 de Agosto,apartamento,,,3944000,6250000,7404000,63
+Pereira,Av 30 de Agosto,apartamento,3,,3875000,6241000,7300000,42
+Pereira,Av 30 de Agosto,apartamento,2,,5404000,6146000,7456000,12
+Pereira,Av 30 de Agosto,casa,,,3056000,3824000,5313000,21
+Pereira,Av 30 de Agosto,casa,4 o más,,2969000,3738000,5080000,20
+Pereira,Av de las Americas,apartamento,,,5384000,6435000,6852000,30
+Pereira,Av de las Americas,apartamento,3,,5000000,6515000,7191000,21
+Pereira,Av de las Americas,apartamento,2,,5873000,6282000,6774000,9
+Pereira,Av de las Americas,casa,,,3990000,4249000,4686000,10
+Pereira,Av Sur,apartaestudio,,,6176000,7000000,7755000,9
+Pereira,Av Sur,apartamento,,,5356000,6202000,6727000,100
+Pereira,Av Sur,apartamento,2,,5675000,6381000,6824000,40
+Pereira,Av Sur,apartamento,3,,5188000,5818000,6667000,53
+Pereira,Av Sur,casa,,,3741000,4356000,4915000,32
+Pereira,Av Sur,casa,4 o más,,3531000,4063000,4818000,19
+Pereira,Av Sur,casa,3,,3932000,4522000,5000000,9
+Pereira,Avenida 30 de Agosto,apartaestudio,,,6884000,11607000,14202000,10
+Pereira,Avenida 30 de Agosto,apartaestudio,1,,7111000,11652000,14208000,9
+Pereira,Avenida 30 de Agosto,apartamento,,,3999000,5923000,7040000,71
+Pereira,Avenida 30 de Agosto,apartamento,2,,5377000,5923000,7314000,19
+Pereira,Avenida 30 de Agosto,apartamento,3,,3900000,5962000,6838000,36
+Pereira,,apartamento,,2,3518000,3958000,4552000,58
+Pereira,Avenida 30 de Agosto,apartamento,4 o más,,2881000,4043000,6580000,13
+Pereira,Avenida 30 de Agosto,casa,,,3818000,4344000,4920000,28
+Pereira,Avenida 30 de Agosto,casa,4 o más,,3762000,4094000,4688000,23
+Pereira,Avenida 30 de Agosto del Café,apartamento,,,3811000,5387000,7590000,10
+Pereira,Avenida Condina,apartamento,,,4768000,5179000,5627000,15
+Pereira,Avenida Condina,apartamento,3,,4727000,5179000,5800000,13
+Pereira,Avenida de las Americas,apartamento,,,5484000,6364000,6850000,9
+Pereira,Avenida del Sur,apartamento,,,5866000,6378000,6967000,16
+Pereira,Avenida del Sur,apartamento,3,,5949000,6337000,6929000,10
+Pereira,Avenida las Americas,apartamento,,,5773000,6074000,6408000,12
+Pereira,Avenida Sur,apartaestudio,,,6270000,6933000,7805000,12
+Pereira,Avenida Sur,apartaestudio,1,,6717000,7023000,7905000,10
+Pereira,Avenida Sur,apartamento,,,5286000,6136000,6838000,120
+Pereira,Avenida Sur,apartamento,2,,5715000,6303000,7215000,52
+Pereira,Avenida Sur,apartamento,3,,4894000,6091000,6719000,63
+Pereira,Avenida Sur,casa,,,3587000,4130000,4819000,51
+Pereira,Avenida Sur,casa,4 o más,,3564000,4080000,4492000,30
+Pereira,Avenida Sur,casa,3,,3523000,4135000,4489000,18
+Pereira,"Avenida Sur, Pereira",apartamento,,,5746000,6627000,7036000,12
+Pereira,Bavaria,apartamento,,,2500000,3056000,4000000,13
+Pereira,Bavaria,casa,,,2033000,2174000,2542000,13
+Pereira,Bavaria,casa,4 o más,,1973000,2269000,2573000,12
+Pereira,Belmonte,apartamento,,,5000000,5822000,6646000,134
+Pereira,Belmonte,apartamento,2,,5365000,6093000,6793000,52
+Pereira,Belmonte,apartamento,3,,4824000,5754000,6494000,72
+Pereira,Belmonte,casa,,,3667000,4559000,5369000,149
+Pereira,Belmonte,casa,4 o más,,3092000,4017000,5003000,62
+Pereira,Belmonte,casa,3,,4109000,4851000,5486000,85
+Pereira,Belmonte A,apartamento,,,5251000,6250000,6787000,31
+Pereira,Belmonte A,apartamento,3,,4780000,6201000,6782000,18
+Pereira,Belmonte A,apartamento,2,,5711000,6383000,6835000,12
+Pereira,Belmonte A,casa,,,3981000,4583000,5085000,29
+Pereira,Belmonte A,casa,3,,4233000,4622000,5087000,19
+Pereira,Belmonte A,casa,4 o más,,3733000,4128000,4848000,10
+Pereira,Berlin,casa,,,2290000,2833000,4147000,22
+Pereira,Berlin,casa,4 o más,,2250000,2675000,3371000,18
+Pereira,Bosques de Santa Elena,apartamento,,,5325000,6286000,6683000,19
+Pereira,Bosques de Santa Elena,apartamento,2,,6046000,6533000,7116000,11
+Pereira,Bosques de Santa Elena,casa,,,3556000,3949000,5417000,14
+Pereira,Bosques de Santa Elena,casa,4 o más,,3579000,3800000,5313000,11
+Pereira,Boston,apartamento,,,4886000,5328000,5870000,8
+Pereira,Boston,casa,,,2747000,3138000,3655000,10
+Pereira,Boston,casa,4 o más,,2594000,3131000,3621000,8
+Pereira,Boston - el Poblado,apartamento,,,5000000,5328000,5863000,10
+Pereira,Cambulos,apartamento,,,4918000,5755000,6829000,22
+Pereira,Cambulos,apartamento,3,,4486000,5304000,6171000,12
+Pereira,Canaveral Ii,apartamento,,,4261000,4493000,7350000,18
+Pereira,Canaveral Ii,apartamento,3,,4030000,4365000,4475000,10
+Pereira,Canaveral Ii,casa,,,3748000,3844000,4595000,10
+Pereira,Canaveral Ii,casa,4 o más,,3722000,3824000,4452000,9
+Pereira,Centenario,apartamento,,,3395000,3792000,4750000,32
+Pereira,Centenario,apartamento,3,,3488000,4018000,4806000,22
+Pereira,Centenario,apartamento,2,,3259000,3571000,4027000,8
+Pereira,Centenario,casa,,,2942000,4091000,4862000,31
+Pereira,Centenario,casa,4 o más,,2942000,4133000,5591000,23
+Pereira,Centro,apartaestudio,,,4099000,5473000,6554000,14
+Pereira,Centro,apartaestudio,1,,4395000,5589000,6667000,13
+Pereira,Centro,apartamento,,,3448000,4583000,6044000,841
+Pereira,Centro,apartamento,2,,4000000,5500000,6882000,173
+Pereira,Centro,apartamento,3,,3564000,4488000,5730000,444
+Pereira,Centro,apartamento,1,,5833000,6498000,7839000,64
+Pereira,Centro,apartamento,4 o más,,2830000,3306000,4182000,154
+Pereira,Centro,casa,,,2750000,3754000,5000000,543
+Pereira,Centro,casa,3,,3279000,4138000,5156000,159
+Pereira,Centro,casa,4 o más,,2561000,3501000,4744000,370
+Pereira,Cerritos,apartaestudio,,,7531000,8323000,9344000,76
+Pereira,Cerritos,apartaestudio,1,,7531000,8360000,9344000,68
+Pereira,Cerritos,apartamento,,,5944000,7143000,8125000,795
+Pereira,Cerritos,apartamento,3,,5544000,6848000,7678000,434
+Pereira,Cerritos,apartamento,2,,6364000,7394000,8290000,273
+Pereira,Cerritos,apartamento,1,,8079000,9470000,10699000,63
+Pereira,Cerritos,apartamento,4 o más,,5625000,7692000,8831000,15
+Pereira,Cerritos,casa,,,4167000,5405000,7000000,1017
+Pereira,Cerritos,casa,2,,3565000,5667000,7399000,15
+Pereira,Cerritos,casa,3,,4608000,5962000,7353000,371
+Pereira,Cerritos,casa,4 o más,,4000000,5000000,6689000,607
+Pereira,"Cerritos, Pereira",apartamento,,,5621000,6751000,8317000,12
+Pereira,"Cerritos, Pereira",casa,,,4302000,4956000,6275000,18
+Pereira,"Cerritos, Pereira",casa,4 o más,,4048000,4382000,6051000,11
+Pereira,Circunvalar,apartaestudio,,,6429000,7833000,10224000,17
+Pereira,Circunvalar,apartaestudio,1,,6429000,7833000,10224000,17
+Pereira,Circunvalar,apartamento,,,3919000,4901000,6305000,138
+Pereira,Circunvalar,apartamento,3,,3835000,4661000,5702000,88
+Pereira,Circunvalar,apartamento,2,,6000000,6716000,7900000,25
+Pereira,Circunvalar,apartamento,4 o más,,3662000,4393000,5494000,22
+Pereira,Circunvalar,casa,,,3786000,4348000,6278000,34
+Pereira,Circunvalar,casa,3,,4348000,5333000,5862000,9
+Pereira,Circunvalar,casa,4 o más,,3748000,4133000,5709000,23
+Pereira,Circunvalar - Alamos,apartamento,,,4695000,5700000,6923000,27
+Pereira,Circunvalar - Alamos,apartamento,3,,4455000,5069000,6618000,12
+Pereira,Circunvalar - Alamos,apartamento,2,,6000000,6847000,7900000,9
+Pereira,Ciudad Jardin,apartamento,,,4709000,5222000,9710000,36
+Pereira,Ciudad Jardin,apartamento,3,,4634000,4875000,5714000,25
+Pereira,Ciudad Jardin,apartamento,2,,8903000,10907000,11927000,8
+Pereira,Ciudad Pereira,apartamento,,,3725000,3953000,5849000,20
+Pereira,Ciudad Pereira,apartamento,3,,3725000,3898000,5017000,16
+Pereira,Combia,casa,,,3567000,4390000,5455000,198
+Pereira,Combia,casa,4 o más,,3482000,4244000,4992000,134
+Pereira,Combia,casa,3,,4302000,5298000,6098000,53
+Pereira,Combia Baja,casa,,,3874000,4571000,5349000,13
+Pereira,Condina,apartamento,,,4551000,5013000,5654000,234
+Pereira,Condina,apartamento,3,,4498000,4916000,5524000,160
+Pereira,Condina,apartamento,2,,4879000,5273000,5831000,67
+Pereira,Condina,casa,,,4103000,4875000,5862000,137
+Pereira,Condina,casa,3,,4626000,5294000,6322000,39
+Pereira,Condina,casa,4 o más,,3916000,4706000,5410000,87
+Pereira,Corales,apartamento,,,4286000,6141000,6935000,21
+Pereira,Corales,apartamento,3,,4092000,6633000,6997000,15
+Pereira,Corales,casa,,,2917000,3750000,4583000,29
+Pereira,Corales,casa,4 o más,,2902000,3732000,4044000,22
+Pereira,Corocito,casa,,,1577000,1905000,2872000,16
+Pereira,Corocito,casa,4 o más,,1601000,1905000,2789000,14
+Pereira,Cuba,apartamento,,,3390000,4214000,4755000,59
+Pereira,Cuba,apartamento,2,,3250000,4000000,4468000,17
+Pereira,Cuba,apartamento,3,,3641000,4344000,4787000,40
+Pereira,Cuba,casa,,,2386000,2974000,4245000,112
+Pereira,Cuba,casa,2,,2650000,3639000,4504000,8
+Pereira,Cuba,casa,3,,2417000,3333000,5000000,25
+Pereira,Cuba,casa,4 o más,,2386000,2824000,3846000,76
+Pereira,Cuba Cuba,apartamento,,,4286000,4968000,5789000,209
+Pereira,Cuba Cuba,apartamento,3,,4298000,4770000,5545000,138
+Pereira,Cuba Cuba,apartamento,2,,5000000,5469000,6211000,54
+Pereira,Cuba Cuba,apartamento,1,,4921000,5789000,7647000,9
+Pereira,Cuba Cuba,apartamento,4 o más,,2768000,3105000,3414000,8
+Pereira,Cuba Cuba,casa,,,2966000,3763000,5175000,194
+Pereira,Cuba Cuba,casa,3,,3375000,4308000,5630000,55
+Pereira,Cuba Cuba,casa,4 o más,,2753000,3600000,4842000,131
+Pereira,Cuba - San Joaquin,casa,,,2652000,3304000,4098000,10
+Pereira,Cuba - San Joaquin,casa,4 o más,,2477000,2942000,3639000,8
+Pereira,Cuba (Zona 15),apartamento,,,3878000,4087000,4655000,10
+Pereira,Cuba (Zona 15),casa,,,2536000,2946000,4073000,22
+Pereira,Cuba (Zona 15),casa,4 o más,,2490000,2867000,3456000,16
+Pereira,Dosquebradas,apartamento,,,4199000,4652000,5607000,30
+Pereira,Dosquebradas,apartamento,2,,4356000,4829000,5715000,12
+Pereira,Dosquebradas,apartamento,3,,4107000,4634000,4918000,17
+Pereira,Dosquebradas,casa,,,3021000,3949000,4348000,13
+Pereira,El Bosque,casa,,,1967000,2296000,2784000,9
+Pereira,El Dorado,apartamento,,,5213000,5793000,6880000,48
+Pereira,El Dorado,apartamento,3,,4721000,5556000,6483000,27
+Pereira,El Dorado,apartamento,2,,5624000,5857000,6803000,19
+Pereira,El Jardin,apartamento,,,3689000,5824000,6477000,32
+Pereira,El Jardin,apartamento,3,,3235000,3609000,6311000,14
+Pereira,El Jardin,apartamento,2,,5793000,6143000,6525000,16
+Pereira,El Jardin,casa,,,2775000,3727000,3993000,20
+Pereira,El Jardin,casa,3,,2717000,3630000,4152000,11
+Pereira,El Jardin,casa,4 o más,,3442000,3877000,3993000,8
+Pereira,El Poblado,apartamento,,,4894000,5348000,5699000,38
+Pereira,El Poblado,apartamento,2,,4636000,5052000,5624000,18
+Pereira,El Poblado,apartamento,3,,5150000,5476000,6009000,20
+Pereira,El Poblado I Etapa,apartamento,,,5169000,5389000,5714000,14
+Pereira,El Poblado I Etapa,apartamento,2,,5472000,5582000,5806000,8
+Pereira,El Poblado Ii Etapa,apartamento,,,5100000,5343000,5631000,36
+Pereira,El Poblado Ii Etapa,apartamento,2,,4750000,5222000,5452000,15
+Pereira,El Poblado Ii Etapa,apartamento,3,,5231000,5443000,5631000,20
+Pereira,El Poblado Ii Etapa,casa,,,3103000,3309000,3600000,13
+Pereira,El Poblado Ii Etapa,casa,4 o más,,3034000,3133000,3571000,9
+Pereira,El Tigre,casa,,,4236000,5018000,6495000,42
+Pereira,El Tigre,casa,4 o más,,3915000,4600000,5208000,27
+Pereira,El Tigre,casa,3,,4896000,6134000,6850000,12
+Pereira,Galicia,apartaestudio,,,7250000,9048000,10323000,9
+Pereira,Galicia,apartaestudio,1,,7438000,9529000,10359000,8
+Pereira,Galicia,apartamento,,,4830000,5753000,7034000,183
+Pereira,Galicia,apartamento,3,,4745000,5714000,6937000,140
+Pereira,Galicia,apartamento,2,,5185000,5833000,7470000,37
+Pereira,Galicia,casa,,,3973000,4598000,5575000,229
+Pereira,Galicia,casa,3,,4248000,4850000,6647000,120
+Pereira,Galicia,casa,4 o más,,3876000,4359000,4874000,99
+Pereira,Gamma,apartamento,,,3387000,4558000,5000000,28
+Pereira,Gamma,apartamento,3,,3590000,4545000,4923000,21
+Pereira,Gamma Belmonte,apartamento,,,5779000,6582000,6846000,11
+Pereira,Hacienda Cuba,casa,,,2682000,3333000,3571000,13
+Pereira,Homcenter,apartamento,,,3352000,5585000,6600000,16
+Pereira,Homcenter,casa,,,2268000,2596000,3535000,10
+Pereira,Homcenter,casa,4 o más,,2221000,2478000,2923000,8
+Pereira,Homecenter,apartamento,,,4863000,6218000,6817000,12
+Pereira,Homecenter,apartamento,3,,4863000,6551000,7215000,8
+Pereira,Jardín I,apartamento,,,4020000,5303000,6301000,117
+Pereira,Jardín I,apartamento,3,,4037000,5139000,6152000,62
+Pereira,Jardín I,apartamento,2,,5014000,5647000,6633000,35
+Pereira,Jardín I,apartamento,4 o más,,3587000,4542000,6330000,16
+Pereira,Jardín I,casa,,,3304000,4183000,5385000,76
+Pereira,Jardín I,casa,3,,3820000,4424000,5940000,22
+Pereira,Jardín I,casa,4 o más,,3214000,3922000,4839000,45
+Pereira,Jardin I Etapa,casa,,,2883000,3564000,4019000,8
+Pereira,Jardín Ii,apartamento,,,5497000,6286000,6935000,65
+Pereira,Jardín Ii,apartamento,3,,5077000,6250000,6915000,35
+Pereira,Jardín Ii,apartamento,2,,5929000,6429000,6909000,23
+Pereira,Jardín Ii,casa,,,3657000,4094000,4706000,38
+Pereira,Jardín Ii,casa,4 o más,,3625000,4125000,4737000,29
+Pereira,Jardín Ii,casa,3,,3827000,4133000,4611000,8
+Pereira,Kenedy,casa,,,1994000,2619000,3043000,8
+Pereira,Kennedy,apartamento,,,2748000,4888000,5798000,11
+Pereira,Kennedy,apartamento,3,,2576000,4110000,5148000,8
+Pereira,Kennedy,casa,,,2799000,3714000,4753000,34
+Pereira,Kennedy,casa,3,,3393000,4000000,4537000,9
+Pereira,Kennedy,casa,4 o más,,2766000,3563000,4753000,22
+Pereira,La Bella,casa,,,3479000,3852000,4826000,8
+Pereira,La Elvira,apartamento,,,3778000,4688000,6250000,33
+Pereira,La Elvira,apartamento,3,,3520000,4512000,5822000,23
+Pereira,La Elvira,casa,,,3375000,4601000,5072000,25
+Pereira,La Elvira,casa,3,,3738000,4966000,5290000,14
+Pereira,La Elvira,casa,4 o más,,2888000,4094000,4602000,11
+Pereira,La Esperanza,casa,,,1521000,2330000,2758000,10
+Pereira,La Florida,casa,,,2500000,4054000,5667000,25
+Pereira,La Florida,casa,4 o más,,2500000,3125000,6269000,15
+Pereira,La Julia,apartamento,,,4074000,5041000,5182000,9
+Pereira,La Palmilla,casa,,,1882000,4978000,6028000,16
+Pereira,La Palmilla,casa,4 o más,,2319000,5563000,6083000,10
+Pereira,La Rebeca,apartamento,,,4587000,4889000,5138000,8
+Pereira,La Villa,apartamento,,,4234000,5242000,6144000,86
+Pereira,La Villa,apartamento,2,,5430000,5588000,6741000,23
+Pereira,La Villa,apartamento,3,,4133000,4929000,5735000,58
+Pereira,La Villa,casa,,,3611000,4224000,5000000,86
+Pereira,La Villa,casa,3,,3617000,4319000,5077000,54
+Pereira,La Villa,casa,4 o más,,3335000,4080000,4405000,26
+Pereira,Los Alamos,apartaestudio,,,6463000,7250000,8049000,17
+Pereira,Los Alamos,apartaestudio,1,,6463000,7250000,8049000,17
+Pereira,Los Alamos,apartamento,,,5000000,6255000,7472000,445
+Pereira,Los Alamos,apartamento,3,,4805000,6104000,7148000,219
+Pereira,Los Alamos,apartamento,2,,5891000,6500000,7740000,115
+Pereira,Los Alamos,apartamento,1,,6767000,7444000,9014000,48
+Pereira,Los Alamos,apartamento,4 o más,,3729000,4461000,5666000,58
+Pereira,Los Alamos,casa,,,3566000,4279000,5383000,170
+Pereira,Los Alamos,casa,3,,3654000,4750000,6094000,68
+Pereira,Los Alamos,casa,4 o más,,3562000,4163000,5000000,96
+Pereira,Los Alpes,apartaestudio,,,5909000,7295000,8056000,12
+Pereira,Los Alpes,apartaestudio,1,,5909000,7295000,8056000,12
+Pereira,Los Alpes,apartamento,,,4237000,5357000,6285000,247
+Pereira,Los Alpes,apartamento,1,,5535000,6341000,7650000,20
+Pereira,Los Alpes,apartamento,2,,5268000,6000000,7169000,63
+Pereira,Los Alpes,apartamento,3,,4021000,5048000,5858000,142
+Pereira,Los Alpes,apartamento,4 o más,,3779000,4286000,5113000,21
+Pereira,Los Alpes,casa,,,3618000,4348000,5405000,37
+Pereira,Los Alpes,casa,3,,3353000,4301000,5355000,15
+Pereira,Los Alpes,casa,4 o más,,3781000,4843000,5469000,22
+Pereira,Los Angeles,apartaestudio,,,5735000,6626000,7976000,8
+Pereira,Los Angeles,apartaestudio,1,,5735000,6626000,7976000,8
+Pereira,Los Angeles,apartamento,,,4523000,5397000,6799000,19
+Pereira,Los Angeles,apartamento,3,,4496000,4771000,5687000,8
+Pereira,Los Corales,apartamento,,,3958000,4777000,5364000,85
+Pereira,Los Corales,apartamento,3,,3668000,4714000,5287000,59
+Pereira,Los Corales,apartamento,2,,4314000,4792000,6128000,26
+Pereira,Los Corales,casa,,,2708000,3125000,4063000,41
+Pereira,Los Corales,casa,4 o más,,2616000,3045000,3964000,35
+Pereira,Los Rosales,apartamento,,,4857000,5241000,6324000,13
+Pereira,Malaga,casa,,,1940000,2800000,4123000,12
+Pereira,Malaga,casa,4 o más,,1692000,2456000,3164000,8
+Pereira,Maraya,apartamento,,,4135000,5493000,6406000,120
+Pereira,Maraya,apartamento,1,,5841000,6621000,7412000,14
+Pereira,Maraya,apartamento,3,,4055000,5000000,5776000,74
+Pereira,Maraya,apartamento,2,,5208000,6081000,6897000,29
+Pereira,Maraya,casa,,,3127000,3750000,4513000,154
+Pereira,Maraya,casa,4 o más,,2889000,3512000,4288000,112
+Pereira,Maraya,casa,3,,3836000,4500000,5029000,35
+Pereira,Mercasa,apartamento,,,5968000,6066000,6611000,14
+Pereira,Mirador de Llano Grande,apartamento,,,3491000,3787000,4062000,10
+Pereira,Mirador de Llano Grande,apartamento,3,,3491000,3787000,4062000,10
+Pereira,Mirador de Llano Grande,casa,,,3556000,4071000,4722000,13
+Pereira,Mirador de Llano Grande,casa,4 o más,,3806000,4225000,5137000,8
+Pereira,Morelia,apartamento,,,4877000,5000000,5580000,20
+Pereira,Morelia,apartamento,3,,4714000,4910000,5216000,14
+Pereira,Morelia,casa,,,3529000,4714000,5806000,61
+Pereira,Morelia,casa,3,,4105000,5000000,5940000,15
+Pereira,Morelia,casa,4 o más,,3500000,4559000,5758000,45
+Pereira,Mundo Nuevo,casa,,,3196000,4678000,6250000,18
+Pereira,Mundo Nuevo,casa,4 o más,,3947000,5789000,6250000,13
+Pereira,Norte,apartamento,,,3330000,3980000,4620000,22
+Pereira,Norte,apartamento,3,,3125000,3622000,4500000,13
+Pereira,Norte,casa,,,2244000,3527000,5475000,20
+Pereira,Norte,casa,4 o más,,2326000,3600000,5902000,13
+Pereira,Olaya Herrera,casa,,,2162000,2703000,3085000,11
+Pereira,Olaya Herrera,casa,4 o más,,2223000,2808000,3002000,8
+Pereira,Paraje Combia,casa,,,3166000,4052000,5639000,28
+Pereira,Paraje Combia,casa,4 o más,,3166000,3986000,5729000,16
+Pereira,Paraje Combia,casa,3,,3618000,5250000,5653000,11
+Pereira,Parque Industrial,apartamento,,,3469000,3800000,4425000,31
+Pereira,Parque Industrial,apartamento,3,,3542000,3800000,4375000,25
+Pereira,Parque Industrial,casa,,,2433000,3076000,4217000,48
+Pereira,Parque Industrial,casa,4 o más,,2256000,2829000,3200000,30
+Pereira,Parque Industrial,casa,3,,2941000,4167000,4722000,17
+Pereira,Pereira,apartamento,,,4410000,5088000,6682000,47
+Pereira,Pereira,apartamento,3,,4254000,4720000,6016000,28
+Pereira,Pereira,apartamento,2,,4927000,5875000,7167000,16
+Pereira,Pereira,casa,,,3234000,4048000,5337000,41
+Pereira,Pereira,casa,4 o más,,3266000,3852000,5043000,28
+Pereira,Pereira,casa,3,,3217000,5000000,6545000,13
+Pereira,Pinares,apartaestudio,,,5766000,6737000,8176000,104
+Pereira,Pinares,apartaestudio,1,,5833000,6814000,8196000,94
+Pereira,Pinares,apartamento,,,4864000,6000000,7450000,854
+Pereira,Pinares,apartamento,1,,6208000,7055000,9549000,34
+Pereira,Pinares,apartamento,3,,4737000,5889000,7416000,441
+Pereira,Pinares,apartamento,2,,5670000,6711000,7707000,196
+Pereira,Pinares,apartamento,4 o más,,4196000,5068000,6136000,163
+Pereira,Pinares,casa,,,3898000,4592000,5508000,236
+Pereira,Pinares,casa,4 o más,,3913000,4600000,5452000,143
+Pereira,Pinares,casa,3,,3898000,4533000,5481000,88
+Pereira,Pinares Alto,apartamento,,,6296000,8042000,9517000,63
+Pereira,Pinares Alto,apartamento,2,,7456000,8000000,8955000,9
+Pereira,Pinares Alto,apartamento,3,,6546000,8490000,9547000,46
+Pereira,Pinares Alto,casa,,,3339000,3556000,4878000,11
+Pereira,Pinares de San Martin,apartamento,,,4636000,5756000,7085000,300
+Pereira,Pinares de San Martin,apartamento,2,,5556000,6333000,7896000,73
+Pereira,Pinares de San Martin,apartamento,1,,5789000,6855000,7579000,20
+Pereira,Pinares de San Martin,apartamento,3,,4344000,5556000,7023000,144
+Pereira,Pinares de San Martin,apartamento,4 o más,,3940000,5000000,5831000,63
+Pereira,Pinares de San Martin,casa,,,3333000,4571000,5479000,105
+Pereira,Pinares de San Martin,casa,3,,4423000,5000000,5955000,31
+Pereira,Pinares de San Martin,casa,4 o más,,2988000,4199000,5279000,72
+Pereira,Poblado,apartamento,,,5193000,5486000,5847000,20
+Pereira,Poblado,apartamento,2,,5212000,5575000,5835000,10
+Pereira,Poblado,apartamento,3,,5169000,5327000,5802000,10
+Pereira,Poblado 1,apartamento,,,4901000,5414000,5559000,19
+Pereira,Poblado 1,apartamento,2,,4732000,5319000,5486000,11
+Pereira,Poblado 1,apartamento,3,,5134000,5488000,5718000,8
+Pereira,Poblado I,apartamento,,,5208000,5319000,5556000,33
+Pereira,Poblado I,apartamento,2,,5107000,5230000,5345000,18
+Pereira,Poblado I,apartamento,3,,5286000,5407000,5582000,14
+Pereira,Poblado Ii,apartamento,,,4769000,5127000,5454000,13
+Pereira,Poblado Ii,casa,,,3574000,3864000,4920000,10
+Pereira,Popular Modelo,apartamento,,,3784000,4226000,4593000,14
+Pereira,Popular Modelo,apartamento,3,,3668000,3900000,4348000,8
+Pereira,Popular Modelo,casa,,,3318000,3681000,4315000,33
+Pereira,Popular Modelo,casa,4 o más,,3400000,3681000,4091000,25
+Pereira,Porvenir,casa,,,4178000,4522000,6202000,11
+Pereira,Primero de Febrero,apartamento,,,2715000,3023000,3774000,18
+Pereira,Primero de Febrero,apartamento,3,,2931000,3310000,3927000,12
+Pereira,Primero de Febrero,casa,,,2381000,2731000,3305000,21
+Pereira,Primero de Febrero,casa,4 o más,,2334000,2650000,3076000,16
+Pereira,Primero de Mayo,casa,,,3185000,3694000,4528000,14
+Pereira,Providencia,apartamento,,,4233000,5116000,5680000,138
+Pereira,Providencia,apartamento,3,,4160000,5144000,5742000,86
+Pereira,Providencia,apartamento,2,,4733000,5154000,5617000,44
+Pereira,Providencia,casa,,,3142000,4092000,5174000,98
+Pereira,Providencia,casa,4 o más,,2941000,3794000,4777000,62
+Pereira,Providencia,casa,3,,3583000,4455000,5714000,33
+Pereira,Pueblito Cafetero,apartamento,,,4084000,4918000,5640000,12
+Pereira,Pueblito Cafetero,casa,,,4439000,5133000,6202000,250
+Pereira,Pueblito Cafetero,casa,4 o más,,4166000,4893000,6134000,144
+Pereira,Pueblito Cafetero,casa,3,,4759000,5292000,6139000,98
+Pereira,"Pueblito Cafetero, Pereira",casa,,,4483000,5410000,6833000,13
+Pereira,"Pueblito Cafetero, Pereira",casa,4 o más,,4268000,5526000,6923000,10
+Pereira,Rafael Uribe I,apartamento,,,5975000,6268000,6483000,8
+Pereira,Samaria,casa,,,2267000,2679000,4762000,21
+Pereira,Samaria,casa,4 o más,,2155000,2506000,6151000,14
+Pereira,Samaria I,casa,,,2325000,4025000,4850000,8
+Pereira,Samaria I Etapa,casa,,,2297000,2817000,3975000,24
+Pereira,Samaria I Etapa,casa,4 o más,,2073000,2333000,2817000,15
+Pereira,Samaria Ii,casa,,,2410000,3169000,3697000,12
+Pereira,San Fernando,casa,,,2281000,2814000,4208000,14
+Pereira,San Fernando,casa,4 o más,,2222000,2469000,3851000,10
+Pereira,San Joaquin,apartamento,,,4194000,4727000,5283000,9
+Pereira,San Jorge,casa,,,2932000,3414000,4263000,24
+Pereira,San Jorge,casa,4 o más,,2728000,3149000,4266000,14
+Pereira,San José,apartamento,,,4691000,5833000,7816000,13
+Pereira,San José,casa,,,4393000,5458000,6407000,60
+Pereira,San José,casa,4 o más,,4393000,5458000,6440000,36
+Pereira,San José,casa,3,,4667000,5667000,6267000,21
+Pereira,San Jose Sur,apartamento,,,3333000,4256000,5702000,57
+Pereira,San Jose Sur,apartamento,3,,3520000,4229000,5711000,32
+Pereira,San Jose Sur,apartamento,2,,3846000,5000000,6875000,13
+Pereira,San Jose Sur,apartamento,4 o más,,2963000,3178000,3231000,9
+Pereira,San Jose Sur,casa,,,2600000,3770000,5099000,40
+Pereira,San Jose Sur,casa,4 o más,,2533000,3667000,4968000,31
+Pereira,San Luis,apartamento,,,3615000,3688000,4052000,10
+Pereira,San Nicolás,casa,,,1934000,2917000,4702000,11
+Pereira,San Nicolás,casa,4 o más,,1934000,2917000,4702000,11
+Pereira,Sector Belmonte,apartamento,,,5806000,6102000,6351000,29
+Pereira,Sector Belmonte,apartamento,2,,5583000,5820000,6141000,16
+Pereira,Sector Belmonte,apartamento,3,,6000000,6282000,6486000,13
+Pereira,Sector Belmonte,casa,,,3492000,4108000,4688000,14
+Pereira,Sector Belmonte,casa,3,,3632000,4306000,4766000,11
+Pereira,Sector Galeria Central,apartamento,,,3166000,3806000,5211000,20
+Pereira,Sector Galeria Central,apartamento,3,,3258000,3911000,5211000,12
+Pereira,Sector Galeria Central,casa,,,2253000,2909000,4807000,10
+Pereira,Sector Lago Uribe,apartamento,,,3250000,3678000,3983000,35
+Pereira,Sector Lago Uribe,apartamento,2,,3418000,3714000,3802000,9
+Pereira,Sector Lago Uribe,apartamento,3,,3333000,3750000,4167000,17
+Pereira,Sector Lago Uribe,apartamento,4 o más,,3043000,3636000,3883000,9
+Pereira,Sector Lago Uribe,casa,,,1954000,3241000,5006000,24
+Pereira,Sector Lago Uribe,casa,4 o más,,1944000,3305000,5208000,17
+Pereira,Sector Plaza de Bolivar,apartamento,,,3099000,3544000,4500000,71
+Pereira,Sector Plaza de Bolivar,apartamento,3,,3289000,4245000,5079000,31
+Pereira,Sector Plaza de Bolivar,apartamento,2,,3214000,3939000,5000000,9
+Pereira,Sector Plaza de Bolivar,apartamento,4 o más,,2721000,3148000,3502000,28
+Pereira,Sector Plaza de Bolivar,casa,,,2381000,3583000,3776000,17
+Pereira,Sector Plaza de Bolivar,casa,4 o más,,2377000,3518000,3765000,12
+Pereira,Senderos de Unicentro,apartamento,,,5596000,6419000,6775000,8
+Pereira,Sin Datos,apartamento,,,3994000,5313000,6569000,63
+Pereira,Sin Datos,apartamento,2,,4977000,6272000,6764000,14
+Pereira,Sin Datos,apartamento,3,,3933000,5145000,6322000,45
+Pereira,Sin Datos,casa,,,3800000,4487000,5294000,37
+Pereira,Sin Datos,casa,3,,3908000,4672000,5314000,20
+Pereira,Sin Datos,casa,4 o más,,3221000,4270000,5000000,17
+Pereira,Terminal,apartamento,,,3529000,4156000,4545000,13
+Pereira,Torres de San Mateo,apartamento,,,3208000,4600000,5000000,17
+Pereira,Torres de San Mateo,apartamento,3,,3247000,4500000,4813000,11
+Pereira,Tribunas Corcega,casa,,,3750000,4516000,5500000,73
+Pereira,Tribunas Corcega,casa,4 o más,,3571000,4483000,5000000,53
+Pereira,Tribunas Corcega,casa,3,,4095000,5000000,6360000,19
+Pereira,Unicentro,apartamento,,,4261000,4668000,6775000,46
+Pereira,Unicentro,apartamento,2,,6166000,6700000,7083000,11
+Pereira,Unicentro,apartamento,3,,4085000,4519000,5443000,32
+Pereira,Unicentro,casa,,,3713000,4118000,4851000,31
+Pereira,Unicentro,casa,3,,4165000,4784000,5478000,18
+Pereira,Unicentro,casa,4 o más,,3477000,3814000,4071000,12
+Pereira,Via Alcala,casa,,,2854000,3367000,4680000,14
+Pereira,Via Armenia,casa,,,3520000,4671000,5879000,94
+Pereira,Via Armenia,casa,4 o más,,3466000,4559000,5633000,67
+Pereira,Via Armenia,casa,3,,4092000,4869000,6055000,24
+Pereira,Via Cerritos,apartamento,,,7297000,7521000,7550000,10
+Pereira,Via Cerritos,apartamento,3,,7231000,7500000,7544000,9
+Pereira,Via Condina,apartamento,,,4700000,5000000,5133000,23
+Pereira,Via Condina,apartamento,3,,4508000,4917000,5061000,19
+Pereira,Via Condina,casa,,,4647000,5397000,7111000,12
+Pereira,Via Condina,casa,4 o más,,5373000,6053000,7111000,9
+Pereira,Via Variante Condina,apartamento,,,4798000,5089000,5947000,24
+Pereira,Via Variante Condina,apartamento,3,,4798000,5135000,5947000,20
+Pereira,Villa del Prado,apartamento,,,4363000,5179000,5625000,12
+Pereira,Villa del Prado,casa,,,3307000,4033000,5233000,44
+Pereira,Villa del Prado,casa,4 o más,,2500000,3841000,5994000,24
+Pereira,Villa del Prado,casa,3,,3917000,4130000,5165000,17
+Pereira,Villa Elisa,casa,,,2800000,3103000,3571000,9
+Pereira,Villa Olimpica,apartamento,,,5571000,6750000,7200000,15
+Pereira,Villa Olimpica,apartamento,3,,5532000,6159000,6937000,10
+Pereira,Villa Verde,apartamento,,,4683000,5239000,5825000,28
+Pereira,Villa Verde,apartamento,3,,4750000,5463000,5926000,21
+Pereira,Villa Verde,casa,,,4548000,5170000,5735000,56
+Pereira,Villa Verde,casa,4 o más,,4625000,4983000,5357000,25
+Pereira,Villa Verde,casa,3,,4629000,5401000,5792000,24

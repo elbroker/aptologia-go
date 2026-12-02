@@ -1,0 +1,8 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-arriendo/bello,ciudad,bello,Bello,,0.0703,0.0556,0.0130,924,65
+bajas-precio-arriendo/bello/apartamentos,ciudad,bello,Bello,apartamentos,0.0692,0.0556,0.0117,852,59
+bajas-precio-arriendo/bello/2-habitaciones,ciudad,bello,Bello,2-habitaciones,0.0538,0.0539,0.0000,223,12
+bajas-precio-arriendo/bello/3-habitaciones,ciudad,bello,Bello,3-habitaciones,0.0746,0.0556,0.0166,603,45
+bajas-precio-arriendo/bello/estrato-3,ciudad,bello,Bello,estrato-3,0.0823,0.0548,0.0103,486,40
+bajas-precio-arriendo/bello/estrato-4,ciudad,bello,Bello,estrato-4,0.0524,0.0523,0.0175,401,21
+bajas-precio-arriendo/bello/santa-ana,barrio,bello/santa-ana,Santa Ana,,0.1100,0.0263,0.0200,100,11

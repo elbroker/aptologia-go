@@ -1,0 +1,19 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-parqueadero/barranquilla,ciudad,barranquilla,Barranquilla,,0.1053,0.9121,3300000,1600000,7228,6593,635
+prima-parqueadero/barranquilla/apartamentos,ciudad,barranquilla,Barranquilla,apartamentos,0.1250,0.9159,3090000,1500000,5419,4963,456
+prima-parqueadero/barranquilla/apartaestudios,ciudad,barranquilla,Barranquilla,apartaestudios,0.1964,0.8841,2200000,1300000,630,557,73
+prima-parqueadero/barranquilla/casas,ciudad,barranquilla,Barranquilla,casas,-0.1818,0.9101,8200000,8000000,1179,1073,106
+prima-parqueadero/barranquilla/1-habitacion,ciudad,barranquilla,Barranquilla,1-habitacion,-0.0385,0.9014,2450000,1500000,497,448,49
+prima-parqueadero/barranquilla/2-habitaciones,ciudad,barranquilla,Barranquilla,2-habitaciones,0.0969,0.8672,2604715,1500000,1920,1665,255
+prima-parqueadero/barranquilla/3-habitaciones,ciudad,barranquilla,Barranquilla,3-habitaciones,0.3514,0.9487,3500000,1700000,2826,2681,145
+prima-parqueadero/barranquilla/estrato-3,ciudad,barranquilla,Barranquilla,estrato-3,0.0566,0.6384,1800000,1392500,708,452,256
+prima-parqueadero/barranquilla/estrato-4,ciudad,barranquilla,Barranquilla,estrato-4,0.1111,0.9118,2850000,1800000,2165,1974,191
+prima-parqueadero/barranquilla/estrato-5,ciudad,barranquilla,Barranquilla,estrato-5,-0.0173,0.9590,3300000,2400000,2414,2315,99
+prima-parqueadero/barranquilla/estrato-6,ciudad,barranquilla,Barranquilla,estrato-6,-0.1912,0.9750,4700000,6561600,1843,1797,46
+prima-parqueadero/barranquilla/la-concepcion,barrio,barranquilla/la-concepcion,La Concepcion,,0.6657,0.6389,6000000,1700000,72,46,26
+prima-parqueadero/barranquilla/el-porvenir,barrio,barranquilla/el-porvenir,El Porvenir,,0.2353,0.7824,2950000,1600000,170,133,37
+prima-parqueadero/barranquilla/miramar,barrio,barranquilla/miramar,Miramar,,0.2286,0.9024,2300000,1800000,246,222,24
+prima-parqueadero/barranquilla/paraiso,barrio,barranquilla/paraiso,Paraiso,,0.1429,0.8614,2600000,1900000,166,143,23
+prima-parqueadero/barranquilla/alameda-del-rio,barrio,barranquilla/alameda-del-rio,Alameda del Rio,,0.0969,0.4981,1500000,1300000,263,131,132
+prima-parqueadero/barranquilla/el-prado,barrio,barranquilla/el-prado,El Prado,,-0.2000,0.8941,7750000,8000000,255,228,27
+prima-parqueadero/barranquilla/boston,barrio,barranquilla/boston,Boston,,-0.2680,0.7449,2500000,1900000,98,73,25

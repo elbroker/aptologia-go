@@ -1,0 +1,47 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/barranquilla,ciudad,barranquilla,Barranquilla,,0.6327,32688,11135,Menos de 40 m²:47619:334|40 a 60 m²:33971:2500|60 a 80 m²:33333:2249|80 a 120 m²:33043:2671|Más de 120 m²:29167:3381
+arriendo-m2-tamano/barranquilla/apartamentos,ciudad,barranquilla,Barranquilla,apartamentos,0.3985,33333,8846,Menos de 40 m²:44286:169|40 a 60 m²:32000:1994|60 a 80 m²:33824:2133|80 a 120 m²:33350:2586|Más de 120 m²:31667:1964
+arriendo-m2-tamano/barranquilla/apartaestudios,ciudad,barranquilla,Barranquilla,apartaestudios,0.6204,42500,766,Menos de 40 m²:48611:165|40 a 60 m²:42679:498|60 a 80 m²:30000:97
+arriendo-m2-tamano/barranquilla/1-habitacion,ciudad,barranquilla,Barranquilla,1-habitacion,-0.0239,46000,933,Menos de 40 m²:43924:161|40 a 60 m²:47414:601|60 a 80 m²:45000:152
+arriendo-m2-tamano/barranquilla/2-habitaciones,ciudad,barranquilla,Barranquilla,2-habitaciones,0.2487,32000,3323,40 a 60 m²:29267:1152|60 a 80 m²:35714:1234|80 a 120 m²:34234:846|Más de 120 m²:23438:87
+arriendo-m2-tamano/barranquilla/3-habitaciones,ciudad,barranquilla,Barranquilla,3-habitaciones,-0.2007,32000,4321,40 a 60 m²:26425:236|60 a 80 m²:29851:733|80 a 120 m²:33043:1692|Más de 120 m²:33058:1660
+arriendo-m2-tamano/barranquilla/estrato-3,ciudad,barranquilla,Barranquilla,estrato-3,1.0899,26667,1243,Menos de 40 m²:38048:64|40 a 60 m²:27000:661|60 a 80 m²:24736:300|80 a 120 m²:20000:118|Más de 120 m²:18205:100
+arriendo-m2-tamano/barranquilla/estrato-4,ciudad,barranquilla,Barranquilla,estrato-4,0.7032,31169,2542,Menos de 40 m²:42262:80|40 a 60 m²:34615:509|60 a 80 m²:30767:662|80 a 120 m²:30220:678|Más de 120 m²:24814:613
+arriendo-m2-tamano/barranquilla/estrato-5,ciudad,barranquilla,Barranquilla,estrato-5,1.4076,36054,2563,Menos de 40 m²:63636:83|40 a 60 m²:44231:441|60 a 80 m²:41429:502|80 a 120 m²:36207:739|Más de 120 m²:26432:798
+arriendo-m2-tamano/barranquilla/estrato-6,ciudad,barranquilla,Barranquilla,estrato-6,1.1615,39286,1865,Menos de 40 m²:75738:31|40 a 60 m²:54535:246|60 a 80 m²:52857:185|80 a 120 m²:37209:407|Más de 120 m²:35039:996
+arriendo-m2-tamano/barranquilla/nuevo-horizonte,barrio,barranquilla/nuevo-horizonte,Nuevo Horizonte,,1.7975,29528,99,40 a 60 m²:40122:24|60 a 80 m²:40000:15|80 a 120 m²:27301:20|Más de 120 m²:14342:32
+arriendo-m2-tamano/barranquilla/alto-prado,barrio,barranquilla/alto-prado,Alto Prado,,1.4996,35000,612,Menos de 40 m²:72129:17|40 a 60 m²:53753:128|60 a 80 m²:44629:62|80 a 120 m²:31918:113|Más de 120 m²:28857:292
+arriendo-m2-tamano/barranquilla/andalucia,barrio,barranquilla/andalucia,Andalucia,,1.4915,34186,138,Menos de 40 m²:71081:12|40 a 60 m²:38780:24|60 a 80 m²:28481:27|80 a 120 m²:32442:53|Más de 120 m²:28530:22
+arriendo-m2-tamano/barranquilla/el-poblado,barrio,barranquilla/el-poblado,El Poblado,,1.1869,38636,127,40 a 60 m²:56859:38|60 a 80 m²:33571:21|80 a 120 m²:36145:29|Más de 120 m²:26000:34
+arriendo-m2-tamano/barranquilla/la-campina,barrio,barranquilla/la-campina,La Campiña,,0.9525,31545,136,40 a 60 m²:57273:31|60 a 80 m²:28571:22|80 a 120 m²:27525:42|Más de 120 m²:29333:40
+arriendo-m2-tamano/barranquilla/villa-santos,barrio,barranquilla/villa-santos,Villa Santos,,0.8606,38133,752,Menos de 40 m²:60000:12|40 a 60 m²:42373:94|60 a 80 m²:42762:188|80 a 120 m²:37037:225|Más de 120 m²:32249:233
+arriendo-m2-tamano/barranquilla/el-porvenir,barrio,barranquilla/el-porvenir,El Porvenir,,0.8095,29517,224,Menos de 40 m²:42857:20|40 a 60 m²:31111:55|60 a 80 m²:28000:25|80 a 120 m²:25926:35|Más de 120 m²:23684:89
+arriendo-m2-tamano/barranquilla/el-tabor,barrio,barranquilla/el-tabor,El Tabor,,0.7768,30609,194,40 a 60 m²:44256:26|60 a 80 m²:35333:38|80 a 120 m²:33721:68|Más de 120 m²:24908:59
+arriendo-m2-tamano/barranquilla/altos-del-prado,barrio,barranquilla/altos-del-prado,Altos del Prado,,0.7676,35833,371,40 a 60 m²:51137:74|60 a 80 m²:47945:33|80 a 120 m²:35714:71|Más de 120 m²:28929:184
+arriendo-m2-tamano/barranquilla/altos-de-riomar,barrio,barranquilla/altos-de-riomar,Altos de Riomar,,0.7567,33205,681,40 a 60 m²:54717:61|60 a 80 m²:41158:46|80 a 120 m²:30000:211|Más de 120 m²:31148:354
+arriendo-m2-tamano/barranquilla/ciudad-jardin,barrio,barranquilla/ciudad-jardin,Ciudad Jardin,,0.7061,31250,395,Menos de 40 m²:41429:23|40 a 60 m²:37500:121|60 a 80 m²:34722:43|80 a 120 m²:29546:102|Más de 120 m²:24282:106
+arriendo-m2-tamano/barranquilla/san-vicente,barrio,barranquilla/san-vicente,San Vicente,,0.7057,35398,293,40 a 60 m²:51036:119|60 a 80 m²:27143:64|80 a 120 m²:29940:37|Más de 120 m²:29921:71
+arriendo-m2-tamano/barranquilla/villa-country,barrio,barranquilla/villa-country,Villa Country,,0.6344,31875,223,40 a 60 m²:45400:14|80 a 120 m²:35119:87|Más de 120 m²:27778:113
+arriendo-m2-tamano/barranquilla/localidad-norte-centro-historico,barrio,barranquilla/localidad-norte-centro-historico,Localidad Norte Centro Histórico,,0.6020,30469,223,Menos de 40 m²:38095:24|40 a 60 m²:30000:61|60 a 80 m²:29412:61|80 a 120 m²:29718:49|Más de 120 m²:23780:28
+arriendo-m2-tamano/barranquilla/paraiso,barrio,barranquilla/paraiso,Paraiso,,0.5539,29524,249,40 a 60 m²:34000:71|60 a 80 m²:30000:55|80 a 120 m²:26190:46|Más de 120 m²:21880:72
+arriendo-m2-tamano/barranquilla/la-concepcion,barrio,barranquilla/la-concepcion,La Concepcion,,0.5295,27778,129,40 a 60 m²:32058:38|60 a 80 m²:26429:36|Más de 120 m²:20960:46
+arriendo-m2-tamano/barranquilla/la-castellana,barrio,barranquilla/la-castellana,La Castellana,,0.5055,45753,71,60 a 80 m²:59478:18|80 a 120 m²:48063:22|Más de 120 m²:39509:28
+arriendo-m2-tamano/barranquilla/granadillo,barrio,barranquilla/granadillo,Granadillo,,0.5025,31010,162,40 a 60 m²:38636:28|60 a 80 m²:29333:48|80 a 120 m²:31549:42|Más de 120 m²:25714:39
+arriendo-m2-tamano/barranquilla/los-alpes,barrio,barranquilla/los-alpes,Los Alpes,,0.4960,31343,135,40 a 60 m²:34000:38|60 a 80 m²:31746:35|80 a 120 m²:31667:23|Más de 120 m²:22727:29
+arriendo-m2-tamano/barranquilla/cr-la-castellana,barrio,barranquilla/cr-la-castellana,Cr.la Castellana,,0.4780,45822,59,60 a 80 m²:57667:15|80 a 120 m²:58824:19|Más de 120 m²:39017:23
+arriendo-m2-tamano/barranquilla/la-cumbre,barrio,barranquilla/la-cumbre,La Cumbre,,0.4257,26601,114,40 a 60 m²:29702:33|60 a 80 m²:23373:18|Más de 120 m²:20833:47
+arriendo-m2-tamano/barranquilla/altamira,barrio,barranquilla/altamira,Altamira,,0.3730,45000,104,40 a 60 m²:49853:48|60 a 80 m²:42556:27|80 a 120 m²:36310:16
+arriendo-m2-tamano/barranquilla/las-tres-avemarias,barrio,barranquilla/las-tres-avemarias,Las Tres Avemarias,,0.3690,43678,93,60 a 80 m²:53240:12|80 a 120 m²:43519:31|Más de 120 m²:38889:43
+arriendo-m2-tamano/barranquilla/el-prado,barrio,barranquilla/el-prado,El Prado,,0.3203,23571,293,40 a 60 m²:30123:22|60 a 80 m²:22388:27|80 a 120 m²:25560:20|Más de 120 m²:22815:220
+arriendo-m2-tamano/barranquilla/altos-del-limon,barrio,barranquilla/altos-del-limon,Altos del Limon,,0.2636,36360,146,40 a 60 m²:42800:24|60 a 80 m²:41025:12|80 a 120 m²:34043:58|Más de 120 m²:33871:51
+arriendo-m2-tamano/barranquilla/villa-del-este,barrio,barranquilla/villa-del-este,Villa del Este,,0.2457,40000,43,40 a 60 m²:47911:13|80 a 120 m²:26309:13|Más de 120 m²:38462:14
+arriendo-m2-tamano/barranquilla/riomar,barrio,barranquilla/riomar,Riomar,,0.1656,39352,469,40 a 60 m²:41600:39|60 a 80 m²:45455:66|80 a 120 m²:40000:177|Más de 120 m²:35689:182
+arriendo-m2-tamano/barranquilla/el-recreo,barrio,barranquilla/el-recreo,El Recreo,,0.1656,21548,106,40 a 60 m²:23842:26|60 a 80 m²:21429:40|Más de 120 m²:20455:24
+arriendo-m2-tamano/barranquilla/san-salvador,barrio,barranquilla/san-salvador,San Salvador,,0.1472,39474,195,40 a 60 m²:43021:12|60 a 80 m²:53240:18|80 a 120 m²:39352:87|Más de 120 m²:37500:78
+arriendo-m2-tamano/barranquilla/boston,barrio,barranquilla/boston,Boston,,0.1429,27704,135,40 a 60 m²:33333:35|60 a 80 m²:23770:31|80 a 120 m²:25000:35|Más de 120 m²:29167:31
+arriendo-m2-tamano/barranquilla/villa-carolina,barrio,barranquilla/villa-carolina,Villa Carolina,,0.0967,34296,256,40 a 60 m²:35185:19|60 a 80 m²:34286:140|80 a 120 m²:34524:79|Más de 120 m²:32083:14
+arriendo-m2-tamano/barranquilla/sin-datos,barrio,barranquilla/sin-datos,Sin Datos,,0.0593,31944,256,40 a 60 m²:29289:58|60 a 80 m²:30000:77|80 a 120 m²:33607:66|Más de 120 m²:27650:47
+arriendo-m2-tamano/barranquilla/miramar,barrio,barranquilla/miramar,Miramar,,0.0487,34286,280,40 a 60 m²:35150:104|60 a 80 m²:32681:104|80 a 120 m²:33516:69
+arriendo-m2-tamano/barranquilla/villa-campestre,barrio,barranquilla/villa-campestre,Villa Campestre,,0.0193,33333,248,40 a 60 m²:36700:12|60 a 80 m²:30882:33|80 a 120 m²:32323:101|Más de 120 m²:36007:102
+arriendo-m2-tamano/barranquilla/santa-monica,barrio,barranquilla/santa-monica,Santa Monica,,-0.0442,34722,65,60 a 80 m²:35714:13|80 a 120 m²:29911:26|Más de 120 m²:37367:20
+arriendo-m2-tamano/barranquilla/el-golf,barrio,barranquilla/el-golf,El Golf,,-0.2795,29851,171,40 a 60 m²:24561:54|60 a 80 m²:29851:15|80 a 120 m²:34375:21|Más de 120 m²:34091:79

@@ -1,0 +1,18 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_nuevo_viejo,venta_m2_mediana,avisos,bandas
+venta-m2-antiguedad/cali,ciudad,cali,Cali,,0.2958,4596774,12551,Hasta 5 años:4711945:7828|6 a 15 años:4614035:3293|16 a 30 años:4029851:1311|Más de 30 años:3636364:119
+venta-m2-antiguedad/cali/santa-rita,barrio,cali/santa-rita,Santa Rita,,0.5680,6641791,103,Hasta 5 años:7017544:65|6 a 15 años:6641791:21|16 a 30 años:4475338:16
+venta-m2-antiguedad/cali/santa-teresita,barrio,cali/santa-teresita,Santa Teresita,,0.3538,5666667,504,Hasta 5 años:6160256:286|6 a 15 años:6027397:119|16 a 30 años:4550448:96
+venta-m2-antiguedad/cali/cristales,barrio,cali/cristales,Cristales,,0.3053,6280738,238,Hasta 5 años:6377575:172|6 a 15 años:6375839:43|16 a 30 años:4885851:20
+venta-m2-antiguedad/cali/normandia,barrio,cali/normandia,Normandia,,0.2893,6198347,331,Hasta 5 años:6392857:187|6 a 15 años:6384488:106|16 a 30 años:4958333:33
+venta-m2-antiguedad/cali/ciudad-jardin,barrio,cali/ciudad-jardin,Ciudad Jardin,,0.2561,6363636,495,Hasta 5 años:6636102:318|6 a 15 años:5666667:135|16 a 30 años:5283094:40
+venta-m2-antiguedad/cali/juanambu,barrio,cali/juanambu,Juanambu,,0.2333,6250000,139,Hasta 5 años:6508876:87|6 a 15 años:6684783:23|16 a 30 años:5277778:27
+venta-m2-antiguedad/cali/bellavista,barrio,cali/bellavista,Bellavista,,0.1781,6181818,264,Hasta 5 años:6343583:208|6 a 15 años:5977099:36|16 a 30 años:5384615:19
+venta-m2-antiguedad/cali/prados-del-norte,barrio,cali/prados-del-norte,Prados del Norte,,0.1375,4202128,114,Hasta 5 años:4333333:59|6 a 15 años:4500000:33|16 a 30 años:3809524:19
+venta-m2-antiguedad/cali/el-limonar,barrio,cali/el-limonar,El Limonar,,0.1204,4032459,73,Hasta 5 años:4051724:35|6 a 15 años:4327273:21|16 a 30 años:3616197:16
+venta-m2-antiguedad/cali/valle-del-lili,barrio,cali/valle-del-lili,Valle del Lili,,0.0850,4639175,1232,Hasta 5 años:4725137:934|6 a 15 años:4384615:275|16 a 30 años:4354839:23
+venta-m2-antiguedad/cali/santa-anita,barrio,cali/santa-anita,Santa Anita,,0.0694,4000000,97,Hasta 5 años:4090164:54|6 a 15 años:4329897:19|16 a 30 años:3824601:23
+venta-m2-antiguedad/cali/el-ingenio,barrio,cali/el-ingenio,El Ingenio,,0.0649,4511628,251,Hasta 5 años:4500000:156|6 a 15 años:4565217:63|16 a 30 años:4225853:28
+venta-m2-antiguedad/cali/la-hacienda,barrio,cali/la-hacienda,La Hacienda,,0.0366,5000000,117,Hasta 5 años:5000000:59|6 a 15 años:5079365:41|16 a 30 años:4823321:16
+venta-m2-antiguedad/cali/caney,barrio,cali/caney,Caney,,0.0021,4050633,188,Hasta 5 años:4062500:111|6 a 15 años:4000000:57|16 a 30 años:4054012:20
+venta-m2-antiguedad/cali/quintas-de-don-simon,barrio,cali/quintas-de-don-simon,Quintas de Don Simon,,-0.0098,4357143,93,Hasta 5 años:4331933:54|6 a 15 años:4347826:21|16 a 30 años:4375000:17
+venta-m2-antiguedad/cali/versalles,barrio,cali/versalles,Versalles,,-0.0330,3208333,115,Hasta 5 años:3205128:63|6 a 15 años:3257329:17|16 a 30 años:3314607:33

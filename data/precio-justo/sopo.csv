@@ -1,0 +1,39 @@
+﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos
+Sopo,Altos de Yerbabuena,casa,,,4889000,6000000,7143000,9
+Sopo,,casa,,5,5157000,6348000,8440000,70
+Sopo,,casa,,,5250000,6579000,8006000,467
+Sopo,,casa,,4,5000000,6108000,7098000,31
+Sopo,,casa,,6,5959000,7303000,8333000,203
+Sopo,,casa,,3,3651000,5278000,6683000,35
+Sopo,Aposentos,casa,,,6031000,7065000,8249000,78
+Sopo,Aposentos,casa,4 o más,,6040000,7098000,8289000,68
+Sopo,Aposentos,casa,3,,6909000,7059000,7292000,9
+Sopo,,apartamento,,,4204000,4926000,5308000,40
+Sopo,,apartamento,,4,5028000,5255000,5645000,8
+Sopo,Aposentos Parte Alta,casa,,,5305000,6086000,7787000,14
+Sopo,Aposentos Parte Alta,casa,4 o más,,5509000,6172000,7980000,11
+Sopo,Briceño,casa,,,5729000,7838000,8882000,12
+Sopo,Centro,apartamento,,,4222000,4907000,5076000,9
+Sopo,Centro,casa,,,3370000,4065000,6558000,51
+Sopo,Centro,casa,4 o más,,3725000,4477000,6643000,22
+Sopo,Centro,casa,3,,5167000,7752000,8211000,10
+Sopo,Condominio Pionono,apartamento,,,4587000,4972000,5298000,12
+Sopo,Hatogrande,casa,,,5619000,6714000,7880000,19
+Sopo,Hatogrande,casa,4 o más,,5667000,6471000,7205000,13
+Sopo,La Violeta,casa,,,6589000,6911000,7936000,18
+Sopo,La Violeta,casa,4 o más,,6672000,7215000,7943000,14
+Sopo,Mercenario,casa,,,5590000,6843000,8244000,19
+Sopo,Mercenario,casa,4 o más,,5556000,6315000,8800000,12
+Sopo,Meusa,casa,,,6619000,8058000,8542000,23
+Sopo,Meusa,casa,3,,8235000,8557000,8654000,8
+Sopo,Meusa,casa,4 o más,,6238000,7508000,8486000,14
+Sopo,Rincon del Norte,casa,,,5233000,6001000,6781000,12
+Sopo,Rincon del Norte,casa,4 o más,,5263000,6108000,6667000,9
+Sopo,Sopo,casa,,,6428000,7486000,8455000,24
+Sopo,Sopo,casa,3,,6685000,8333000,8827000,11
+Sopo,Sopo,casa,4 o más,,6324000,6955000,8065000,12
+Sopo,Yerbabonita Bosque Nativo,casa,,,6788000,8808000,9591000,15
+Sopo,Yerbabonita Bosque Nativo,casa,4 o más,,7964000,8960000,9518000,12
+Sopo,Yerbabuena,casa,,,4821000,5930000,6928000,68
+Sopo,Yerbabuena,casa,3,,5343000,5946000,6667000,17
+Sopo,Yerbabuena,casa,4 o más,,4594000,5828000,6944000,49

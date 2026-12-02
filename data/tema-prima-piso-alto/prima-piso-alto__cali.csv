@@ -1,0 +1,10 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-piso-alto/cali,ciudad,cali,Cali,,0.0345,0.4459,3000000,1550000,1164,519,645
+prima-piso-alto/cali/apartamentos,ciudad,cali,Cali,apartamentos,0.0345,0.4459,3000000,1550000,1164,519,645
+prima-piso-alto/cali/2-habitaciones,ciudad,cali,Cali,2-habitaciones,0.0968,0.4193,1800000,1250000,477,200,277
+prima-piso-alto/cali/3-habitaciones,ciudad,cali,Cali,3-habitaciones,-0.0678,0.5135,4900000,2200000,444,228,216
+prima-piso-alto/cali/estrato-4,ciudad,cali,Cali,estrato-4,0.0164,0.4933,1600000,1500000,373,184,189
+prima-piso-alto/cali/estrato-6,ciudad,cali,Cali,estrato-6,0.0500,0.6301,7500000,5000000,292,184,108
+prima-piso-alto/cali/valle-del-lili,barrio,cali/valle-del-lili,Valle del Lili,,0.0968,0.6875,1850000,1600000,80,55,25
+prima-piso-alto/cali/bochalema,barrio,cali/bochalema,Bochalema,,0.0333,0.6364,1750000,1550000,66,42,24
+prima-piso-alto/cali/pance,barrio,cali/pance,Pance,,-0.0678,0.3514,5500000,4000000,74,26,48

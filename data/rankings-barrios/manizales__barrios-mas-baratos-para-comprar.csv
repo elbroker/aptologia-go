@@ -1,0 +1,26 @@
+﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje
+1,Manizales,Villamaría,3730000,,,3730000,,,,,,3,1,72,
+2,Manizales,Estambul,4000000,,,4000000,,,,,,3,11,49,
+3,Manizales,Villa Pilar,4000000,,,4000000,,,,,,4,9,77,
+4,Manizales,Campohermoso,4100000,2390000,36300,4100000,10.6,1460000,3940000,61,1.4,4,51,139,46
+5,Manizales,Villa Carmenza,4140000,,,4140000,,,,,,4,0,33,
+6,Manizales,Puerta del Sol,4170000,1900000,28800,4170000,8.3,,2930000,46,0,3,54,72,53
+7,Manizales,Puertas del Sol,4210000,,,4210000,,,,,,3,1,24,
+8,Manizales,Villapilar,4300000,2440000,36400,4300000,10.2,1700000,4280000,55,0,4,43,165,33
+9,Manizales,San Antonio,4330000,2790000,36400,4330000,10.1,1440000,,49,0,4,40,22,24
+10,Manizales,La Argentina,4350000,,,4350000,,,,,,3,2,22,
+11,Manizales,El Bosque,4560000,1980000,33000,4560000,8.7,1330000,3570000,52,2.9,3,54,42,55
+12,Manizales,El centro,4560000,2500000,37600,4560000,9.9,1460000,3750000,60,0,4,51,102,37
+13,Manizales,Nogales,4630000,,,4630000,,,,,,3,0,27,
+14,Manizales,Guamal,4670000,,,4670000,,,,,,3,6,31,
+15,Manizales,La Rambla,4700000,1800000,25300,4700000,6.5,1090000,2710000,42,0,2,52,43,54
+16,Manizales,La Toscana,4700000,,,4700000,,,,,,3,4,21,
+17,Manizales,Las Américas,4810000,,,4810000,,,,,,3,2,27,
+18,Manizales,Los Rosales,4900000,5020000,59200,4900000,14.5,2390000,6530000,73,1.4,6,51,49,45
+19,Manizales,Palermo,5000000,2790000,31300,5000000,7.5,1550000,3680000,70,3.6,6,87,947,80
+20,Manizales,Belén,5100000,2210000,26900,5100000,6.3,1100000,,34,0,2,38,92,31
+21,Manizales,Arboleda,5100000,,,5100000,,,,,,5,3,86,
+22,Manizales,Leonora,5120000,,,5120000,,,,,,4,3,40,
+23,Manizales,San Jorge,5230000,,,5230000,,,,,,4,9,139,
+24,Manizales,Panamericana,5270000,,,5270000,,,,,,,2,26,
+25,Manizales,Bosques de Niza,5290000,,,5290000,,,,,,4,4,31,

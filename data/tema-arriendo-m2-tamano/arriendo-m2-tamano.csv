@@ -1,0 +1,583 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/antioquia,ciudad,antioquia,Antioquia,,-0.0667,43182,123,40 a 60 m²:35000:37|60 a 80 m²:52379:28|80 a 120 m²:45000:21|Más de 120 m²:37500:27
+arriendo-m2-tamano/apartado,ciudad,apartado,Apartadó,,0.2275,21111,180,40 a 60 m²:21919:74|60 a 80 m²:22667:47|80 a 120 m²:21250:25|Más de 120 m²:17857:31
+arriendo-m2-tamano/armenia,ciudad,armenia,Armenia,,0.5952,31401,1010,Menos de 40 m²:42424:109|40 a 60 m²:31481:261|60 a 80 m²:32813:255|80 a 120 m²:30863:180|Más de 120 m²:26596:205
+arriendo-m2-tamano/armenia/2-habitaciones,ciudad,armenia,Armenia,2-habitaciones,-0.1505,35231,290,40 a 60 m²:30769:119|60 a 80 m²:36007:111|80 a 120 m²:36220:53
+arriendo-m2-tamano/armenia/3-habitaciones,ciudad,armenia,Armenia,3-habitaciones,-0.1298,27750,343,40 a 60 m²:24138:47|60 a 80 m²:27273:126|80 a 120 m²:29825:103|Más de 120 m²:27737:67
+arriendo-m2-tamano/armenia/apartamentos,ciudad,armenia,Armenia,apartamentos,0.0462,31209,712,40 a 60 m²:30104:200|60 a 80 m²:32560:244|80 a 120 m²:31765:163|Más de 120 m²:28774:90
+arriendo-m2-tamano/armenia/conjunto-residencial-coinca,barrio,armenia/conjunto-residencial-coinca,"Conjunto Residencial Coinca, Armenia",,0.0189,35065,69,40 a 60 m²:34483:21|60 a 80 m²:36239:26|80 a 120 m²:33842:14
+arriendo-m2-tamano/armenia/estrato-4,ciudad,armenia,Armenia,estrato-4,0.4667,30667,129,Menos de 40 m²:37750:24|40 a 60 m²:30672:34|60 a 80 m²:30667:37|80 a 120 m²:25738:22
+arriendo-m2-tamano/armenia/estrato-5,ciudad,armenia,Armenia,estrato-5,0.7906,34286,363,Menos de 40 m²:47700:54|40 a 60 m²:37322:79|60 a 80 m²:36002:84|80 a 120 m²:33003:70|Más de 120 m²:26640:76
+arriendo-m2-tamano/armenia/la-castellana,barrio,armenia/la-castellana,"La Castellana, Armenia",,0.2913,35231,72,40 a 60 m²:36049:18|60 a 80 m²:36923:19|Más de 120 m²:27918:20
+arriendo-m2-tamano/armenia/laureles,barrio,armenia/laureles,"Laureles, Armenia",,0.5788,30179,52,40 a 60 m²:41444:12|60 a 80 m²:32292:14|80 a 120 m²:26250:15
+arriendo-m2-tamano/armenia/sector-centro,barrio,armenia/sector-centro,"Sector Centro, Armenia",,0.2062,29333,77,40 a 60 m²:29583:26|60 a 80 m²:30306:18|80 a 120 m²:24525:15
+arriendo-m2-tamano/atlantico,ciudad,atlantico,Atlantico,,-0.0394,30126,141,40 a 60 m²:29310:65|60 a 80 m²:30666:28|80 a 120 m²:32412:20|Más de 120 m²:30512:28
+arriendo-m2-tamano/barranquilla,ciudad,barranquilla,Barranquilla,,0.6327,32688,11135,Menos de 40 m²:47619:334|40 a 60 m²:33971:2500|60 a 80 m²:33333:2249|80 a 120 m²:33043:2671|Más de 120 m²:29167:3381
+arriendo-m2-tamano/barranquilla/1-habitacion,ciudad,barranquilla,Barranquilla,1-habitacion,-0.0239,46000,933,Menos de 40 m²:43924:161|40 a 60 m²:47414:601|60 a 80 m²:45000:152
+arriendo-m2-tamano/barranquilla/2-habitaciones,ciudad,barranquilla,Barranquilla,2-habitaciones,0.2487,32000,3323,40 a 60 m²:29267:1152|60 a 80 m²:35714:1234|80 a 120 m²:34234:846|Más de 120 m²:23438:87
+arriendo-m2-tamano/barranquilla/3-habitaciones,ciudad,barranquilla,Barranquilla,3-habitaciones,-0.2007,32000,4321,40 a 60 m²:26425:236|60 a 80 m²:29851:733|80 a 120 m²:33043:1692|Más de 120 m²:33058:1660
+arriendo-m2-tamano/barranquilla/altamira,barrio,barranquilla/altamira,"Altamira, Barranquilla",,0.3730,45000,104,40 a 60 m²:49853:48|60 a 80 m²:42556:27|80 a 120 m²:36310:16
+arriendo-m2-tamano/barranquilla/alto-prado,barrio,barranquilla/alto-prado,"Alto Prado, Barranquilla",,1.4996,35000,612,Menos de 40 m²:72129:17|40 a 60 m²:53753:128|60 a 80 m²:44629:62|80 a 120 m²:31918:113|Más de 120 m²:28857:292
+arriendo-m2-tamano/barranquilla/altos-de-riomar,barrio,barranquilla/altos-de-riomar,"Altos de Riomar, Barranquilla",,0.7567,33205,681,40 a 60 m²:54717:61|60 a 80 m²:41158:46|80 a 120 m²:30000:211|Más de 120 m²:31148:354
+arriendo-m2-tamano/barranquilla/altos-del-limon,barrio,barranquilla/altos-del-limon,"Altos del Limon, Barranquilla",,0.2636,36360,146,40 a 60 m²:42800:24|60 a 80 m²:41025:12|80 a 120 m²:34043:58|Más de 120 m²:33871:51
+arriendo-m2-tamano/barranquilla/altos-del-prado,barrio,barranquilla/altos-del-prado,"Altos del Prado, Barranquilla",,0.7676,35833,371,40 a 60 m²:51137:74|60 a 80 m²:47945:33|80 a 120 m²:35714:71|Más de 120 m²:28929:184
+arriendo-m2-tamano/barranquilla/andalucia,barrio,barranquilla/andalucia,"Andalucia, Barranquilla",,1.4915,34186,138,Menos de 40 m²:71081:12|40 a 60 m²:38780:24|60 a 80 m²:28481:27|80 a 120 m²:32442:53|Más de 120 m²:28530:22
+arriendo-m2-tamano/barranquilla/apartaestudios,ciudad,barranquilla,Barranquilla,apartaestudios,0.6204,42500,766,Menos de 40 m²:48611:165|40 a 60 m²:42679:498|60 a 80 m²:30000:97
+arriendo-m2-tamano/barranquilla/apartamentos,ciudad,barranquilla,Barranquilla,apartamentos,0.3985,33333,8846,Menos de 40 m²:44286:169|40 a 60 m²:32000:1994|60 a 80 m²:33824:2133|80 a 120 m²:33350:2586|Más de 120 m²:31667:1964
+arriendo-m2-tamano/barranquilla/boston,barrio,barranquilla/boston,"Boston, Barranquilla",,0.1429,27704,135,40 a 60 m²:33333:35|60 a 80 m²:23770:31|80 a 120 m²:25000:35|Más de 120 m²:29167:31
+arriendo-m2-tamano/barranquilla/ciudad-jardin,barrio,barranquilla/ciudad-jardin,"Ciudad Jardin, Barranquilla",,0.7061,31250,395,Menos de 40 m²:41429:23|40 a 60 m²:37500:121|60 a 80 m²:34722:43|80 a 120 m²:29546:102|Más de 120 m²:24282:106
+arriendo-m2-tamano/barranquilla/cr-la-castellana,barrio,barranquilla/cr-la-castellana,"Cr.la Castellana, Barranquilla",,0.4780,45822,59,60 a 80 m²:57667:15|80 a 120 m²:58824:19|Más de 120 m²:39017:23
+arriendo-m2-tamano/barranquilla/el-golf,barrio,barranquilla/el-golf,"El Golf, Barranquilla",,-0.2795,29851,171,40 a 60 m²:24561:54|60 a 80 m²:29851:15|80 a 120 m²:34375:21|Más de 120 m²:34091:79
+arriendo-m2-tamano/barranquilla/el-poblado,barrio,barranquilla/el-poblado,"El Poblado, Barranquilla",,1.1869,38636,127,40 a 60 m²:56859:38|60 a 80 m²:33571:21|80 a 120 m²:36145:29|Más de 120 m²:26000:34
+arriendo-m2-tamano/barranquilla/el-porvenir,barrio,barranquilla/el-porvenir,"El Porvenir, Barranquilla",,0.8095,29517,224,Menos de 40 m²:42857:20|40 a 60 m²:31111:55|60 a 80 m²:28000:25|80 a 120 m²:25926:35|Más de 120 m²:23684:89
+arriendo-m2-tamano/barranquilla/el-prado,barrio,barranquilla/el-prado,"El Prado, Barranquilla",,0.3203,23571,293,40 a 60 m²:30123:22|60 a 80 m²:22388:27|80 a 120 m²:25560:20|Más de 120 m²:22815:220
+arriendo-m2-tamano/barranquilla/el-recreo,barrio,barranquilla/el-recreo,"El Recreo, Barranquilla",,0.1656,21548,106,40 a 60 m²:23842:26|60 a 80 m²:21429:40|Más de 120 m²:20455:24
+arriendo-m2-tamano/barranquilla/el-tabor,barrio,barranquilla/el-tabor,"El Tabor, Barranquilla",,0.7768,30609,194,40 a 60 m²:44256:26|60 a 80 m²:35333:38|80 a 120 m²:33721:68|Más de 120 m²:24908:59
+arriendo-m2-tamano/barranquilla/estrato-3,ciudad,barranquilla,Barranquilla,estrato-3,1.0899,26667,1243,Menos de 40 m²:38048:64|40 a 60 m²:27000:661|60 a 80 m²:24736:300|80 a 120 m²:20000:118|Más de 120 m²:18205:100
+arriendo-m2-tamano/barranquilla/estrato-4,ciudad,barranquilla,Barranquilla,estrato-4,0.7032,31169,2542,Menos de 40 m²:42262:80|40 a 60 m²:34615:509|60 a 80 m²:30767:662|80 a 120 m²:30220:678|Más de 120 m²:24814:613
+arriendo-m2-tamano/barranquilla/estrato-5,ciudad,barranquilla,Barranquilla,estrato-5,1.4076,36054,2563,Menos de 40 m²:63636:83|40 a 60 m²:44231:441|60 a 80 m²:41429:502|80 a 120 m²:36207:739|Más de 120 m²:26432:798
+arriendo-m2-tamano/barranquilla/estrato-6,ciudad,barranquilla,Barranquilla,estrato-6,1.1615,39286,1865,Menos de 40 m²:75738:31|40 a 60 m²:54535:246|60 a 80 m²:52857:185|80 a 120 m²:37209:407|Más de 120 m²:35039:996
+arriendo-m2-tamano/barranquilla/granadillo,barrio,barranquilla/granadillo,"Granadillo, Barranquilla",,0.5025,31010,162,40 a 60 m²:38636:28|60 a 80 m²:29333:48|80 a 120 m²:31549:42|Más de 120 m²:25714:39
+arriendo-m2-tamano/barranquilla/la-campina,barrio,barranquilla/la-campina,"La Campiña, Barranquilla",,0.9525,31545,136,40 a 60 m²:57273:31|60 a 80 m²:28571:22|80 a 120 m²:27525:42|Más de 120 m²:29333:40
+arriendo-m2-tamano/barranquilla/la-castellana,barrio,barranquilla/la-castellana,"La Castellana, Barranquilla",,0.5055,45753,71,60 a 80 m²:59478:18|80 a 120 m²:48063:22|Más de 120 m²:39509:28
+arriendo-m2-tamano/barranquilla/la-concepcion,barrio,barranquilla/la-concepcion,"La Concepcion, Barranquilla",,0.5295,27778,129,40 a 60 m²:32058:38|60 a 80 m²:26429:36|Más de 120 m²:20960:46
+arriendo-m2-tamano/barranquilla/la-cumbre,barrio,barranquilla/la-cumbre,"La Cumbre, Barranquilla",,0.4257,26601,114,40 a 60 m²:29702:33|60 a 80 m²:23373:18|Más de 120 m²:20833:47
+arriendo-m2-tamano/barranquilla/las-tres-avemarias,barrio,barranquilla/las-tres-avemarias,"Las Tres Avemarias, Barranquilla",,0.3690,43678,93,60 a 80 m²:53240:12|80 a 120 m²:43519:31|Más de 120 m²:38889:43
+arriendo-m2-tamano/barranquilla/localidad-norte-centro-historico,barrio,barranquilla/localidad-norte-centro-historico,"Localidad Norte Centro Histórico, Barranquilla",,0.6020,30469,223,Menos de 40 m²:38095:24|40 a 60 m²:30000:61|60 a 80 m²:29412:61|80 a 120 m²:29718:49|Más de 120 m²:23780:28
+arriendo-m2-tamano/barranquilla/los-alpes,barrio,barranquilla/los-alpes,"Los Alpes, Barranquilla",,0.4960,31343,135,40 a 60 m²:34000:38|60 a 80 m²:31746:35|80 a 120 m²:31667:23|Más de 120 m²:22727:29
+arriendo-m2-tamano/barranquilla/miramar,barrio,barranquilla/miramar,"Miramar, Barranquilla",,0.0487,34286,280,40 a 60 m²:35150:104|60 a 80 m²:32681:104|80 a 120 m²:33516:69
+arriendo-m2-tamano/barranquilla/nuevo-horizonte,barrio,barranquilla/nuevo-horizonte,"Nuevo Horizonte, Barranquilla",,1.7975,29528,99,40 a 60 m²:40122:24|60 a 80 m²:40000:15|80 a 120 m²:27301:20|Más de 120 m²:14342:32
+arriendo-m2-tamano/barranquilla/paraiso,barrio,barranquilla/paraiso,"Paraiso, Barranquilla",,0.5539,29524,249,40 a 60 m²:34000:71|60 a 80 m²:30000:55|80 a 120 m²:26190:46|Más de 120 m²:21880:72
+arriendo-m2-tamano/barranquilla/riomar,barrio,barranquilla/riomar,"Riomar, Barranquilla",,0.1656,39352,469,40 a 60 m²:41600:39|60 a 80 m²:45455:66|80 a 120 m²:40000:177|Más de 120 m²:35689:182
+arriendo-m2-tamano/barranquilla/san-salvador,barrio,barranquilla/san-salvador,"San Salvador, Barranquilla",,0.1472,39474,195,40 a 60 m²:43021:12|60 a 80 m²:53240:18|80 a 120 m²:39352:87|Más de 120 m²:37500:78
+arriendo-m2-tamano/barranquilla/san-vicente,barrio,barranquilla/san-vicente,"San Vicente, Barranquilla",,0.7057,35398,293,40 a 60 m²:51036:119|60 a 80 m²:27143:64|80 a 120 m²:29940:37|Más de 120 m²:29921:71
+arriendo-m2-tamano/barranquilla/santa-monica,barrio,barranquilla/santa-monica,"Santa Monica, Barranquilla",,-0.0442,34722,65,60 a 80 m²:35714:13|80 a 120 m²:29911:26|Más de 120 m²:37367:20
+arriendo-m2-tamano/barranquilla/sin-datos,barrio,barranquilla/sin-datos,"Sin Datos, Barranquilla",,0.0593,31944,256,40 a 60 m²:29289:58|60 a 80 m²:30000:77|80 a 120 m²:33607:66|Más de 120 m²:27650:47
+arriendo-m2-tamano/barranquilla/villa-campestre,barrio,barranquilla/villa-campestre,"Villa Campestre, Barranquilla",,0.0193,33333,248,40 a 60 m²:36700:12|60 a 80 m²:30882:33|80 a 120 m²:32323:101|Más de 120 m²:36007:102
+arriendo-m2-tamano/barranquilla/villa-carolina,barrio,barranquilla/villa-carolina,"Villa Carolina, Barranquilla",,0.0967,34296,256,40 a 60 m²:35185:19|60 a 80 m²:34286:140|80 a 120 m²:34524:79|Más de 120 m²:32083:14
+arriendo-m2-tamano/barranquilla/villa-country,barrio,barranquilla/villa-country,"Villa Country, Barranquilla",,0.6344,31875,223,40 a 60 m²:45400:14|80 a 120 m²:35119:87|Más de 120 m²:27778:113
+arriendo-m2-tamano/barranquilla/villa-del-este,barrio,barranquilla/villa-del-este,"Villa del Este, Barranquilla",,0.2457,40000,43,40 a 60 m²:47911:13|80 a 120 m²:26309:13|Más de 120 m²:38462:14
+arriendo-m2-tamano/barranquilla/villa-santos,barrio,barranquilla/villa-santos,"Villa Santos, Barranquilla",,0.8606,38133,752,Menos de 40 m²:60000:12|40 a 60 m²:42373:94|60 a 80 m²:42762:188|80 a 120 m²:37037:225|Más de 120 m²:32249:233
+arriendo-m2-tamano/bello,ciudad,bello,Bello,,0.8983,33824,2652,Menos de 40 m²:36911:73|40 a 60 m²:34000:1113|60 a 80 m²:33824:1082|80 a 120 m²:33738:321|Más de 120 m²:19444:63
+arriendo-m2-tamano/bello/3-habitaciones,ciudad,bello,Bello,3-habitaciones,-0.0148,34286,1668,40 a 60 m²:34483:573|60 a 80 m²:33871:829|80 a 120 m²:35000:253
+arriendo-m2-tamano/bello/apartamentos,ciudad,bello,Bello,apartamentos,0.4545,33962,2453,Menos de 40 m²:36364:21|40 a 60 m²:34000:1071|60 a 80 m²:33846:1057|80 a 120 m²:35000:278|Más de 120 m²:25000:26
+arriendo-m2-tamano/bello/casas,ciudad,bello,Bello,casas,0.3765,25000,111,60 a 80 m²:26548:22|80 a 120 m²:26066:42|Más de 120 m²:19286:37
+arriendo-m2-tamano/bello/estrato-3,ciudad,bello,Bello,estrato-3,0.9611,32380,1144,Menos de 40 m²:37143:41|40 a 60 m²:33333:602|60 a 80 m²:30833:393|80 a 120 m²:28750:81|Más de 120 m²:18939:27
+arriendo-m2-tamano/bello/estrato-4,ciudad,bello,Bello,estrato-4,-0.0003,36538,782,40 a 60 m²:36237:196|60 a 80 m²:36765:418|80 a 120 m²:36250:146
+arriendo-m2-tamano/bello/niquia,barrio,bello/niquia,"Niquia, Bello",,0.0256,34730,230,40 a 60 m²:34545:66|60 a 80 m²:34641:118|80 a 120 m²:33684:30
+arriendo-m2-tamano/bello/san-jose-obrero,barrio,bello/san-jose-obrero,"San Jose Obrero, Bello",,0.0065,40964,61,40 a 60 m²:40741:12|60 a 80 m²:42188:29|80 a 120 m²:40476:19
+arriendo-m2-tamano/bello/santa-ana,barrio,bello/santa-ana,"Santa Ana, Bello",,-0.0394,35625,217,40 a 60 m²:34821:71|60 a 80 m²:35484:111|80 a 120 m²:36250:29
+arriendo-m2-tamano/bogota,ciudad,bogota,Bogotá,,0.2650,50000,28801,Menos de 40 m²:61755:6950|40 a 60 m²:42000:6347|60 a 80 m²:46667:3591|80 a 120 m²:48780:3284|Más de 120 m²:48819:8629
+arriendo-m2-tamano/bogota/1-habitacion,ciudad,bogota,Bogotá,1-habitacion,-0.1056,62857,5906,Menos de 40 m²:63600:2869|40 a 60 m²:59649:1998|60 a 80 m²:65499:790|80 a 120 m²:72222:209|Más de 120 m²:71112:40
+arriendo-m2-tamano/bogota/2-habitaciones,ciudad,bogota,Bogotá,2-habitaciones,-0.3190,44444,7341,Menos de 40 m²:44063:854|40 a 60 m²:35556:2709|60 a 80 m²:46667:1561|80 a 120 m²:59444:1439|Más de 120 m²:64706:778
+arriendo-m2-tamano/bogota/3-habitaciones,ciudad,bogota,Bogotá,3-habitaciones,-0.5306,47619,6788,40 a 60 m²:27083:673|60 a 80 m²:34426:949|80 a 120 m²:41557:1326|Más de 120 m²:57692:3831
+arriendo-m2-tamano/bogota/alameda,barrio,bogota/alameda,"Alameda, Bogotá",,0.0109,42893,82,40 a 60 m²:42683:33|60 a 80 m²:44937:22|80 a 120 m²:42222:19
+arriendo-m2-tamano/bogota/antiguo-country,barrio,bogota/antiguo-country,"Antiguo Country, Bogotá",,0.3599,69250,172,Menos de 40 m²:99992:24|40 a 60 m²:58476:22|60 a 80 m²:69853:29|80 a 120 m²:62887:47|Más de 120 m²:73529:50
+arriendo-m2-tamano/bogota/apartaestudios,ciudad,bogota,Bogotá,apartaestudios,0.1333,63711,4200,Menos de 40 m²:66667:3065|40 a 60 m²:56307:910|60 a 80 m²:60000:193|80 a 120 m²:58824:27
+arriendo-m2-tamano/bogota/apartamentos,ciudad,bogota,Bogotá,apartamentos,0.0272,50402,21586,Menos de 40 m²:58232:3863|40 a 60 m²:40000:5410|60 a 80 m²:46103:3322|80 a 120 m²:50000:3091|Más de 120 m²:56689:5900
+arriendo-m2-tamano/bogota/barrios-unidos,barrio,bogota/barrios-unidos,"Barrios Unidos, Bogotá",,0.7944,54054,215,Menos de 40 m²:60000:139|40 a 60 m²:46890:32|Más de 120 m²:33438:32
+arriendo-m2-tamano/bogota/bella-suiza,barrio,bogota/bella-suiza,"Bella Suiza, Bogotá",,0.1926,53846,203,40 a 60 m²:62963:44|60 a 80 m²:50000:49|80 a 120 m²:51111:36|Más de 120 m²:52795:65
+arriendo-m2-tamano/bogota/belmira,barrio,bogota/belmira,"Belmira, Bogotá",,0.4634,46561,80,40 a 60 m²:54674:22|80 a 120 m²:38043:15|Más de 120 m²:37361:30
+arriendo-m2-tamano/bogota/casas,ciudad,bogota,Bogotá,casas,0.3090,32479,3015,Menos de 40 m²:42568:22|40 a 60 m²:26667:27|60 a 80 m²:27692:76|80 a 120 m²:30713:166|Más de 120 m²:32520:2724
+arriendo-m2-tamano/bogota/castilla,barrio,bogota/castilla,"Castilla, Bogotá",,0.2514,34367,114,Menos de 40 m²:38350:30|40 a 60 m²:32606:56|60 a 80 m²:30645:19
+arriendo-m2-tamano/bogota/cedritos,barrio,bogota/cedritos,"Cedritos, Bogotá",,1.9138,44706,743,Menos de 40 m²:90909:112|40 a 60 m²:50000:226|60 a 80 m²:41026:177|80 a 120 m²:37209:127|Más de 120 m²:31200:101
+arriendo-m2-tamano/bogota/centro-internacional,barrio,bogota/centro-internacional,"Centro Internacional, Bogotá",,0.5583,61667,270,Menos de 40 m²:68750:155|40 a 60 m²:53659:57|60 a 80 m²:55738:35|80 a 120 m²:44118:18
+arriendo-m2-tamano/bogota/chapinero,barrio,bogota/chapinero,"Chapinero, Bogotá",,0.2742,58333,750,Menos de 40 m²:66647:327|40 a 60 m²:47723:152|60 a 80 m²:56667:63|80 a 120 m²:46488:40|Más de 120 m²:52304:168
+arriendo-m2-tamano/bogota/chapinero-alto,barrio,bogota/chapinero-alto,"Chapinero Alto, Bogotá",,0.5354,57976,464,Menos de 40 m²:65000:135|40 a 60 m²:59808:156|60 a 80 m²:51806:81|80 a 120 m²:49938:30|Más de 120 m²:42333:62
+arriendo-m2-tamano/bogota/chapinero-central,barrio,bogota/chapinero-central,"Chapinero Central, Bogotá",,0.3361,56571,353,Menos de 40 m²:60000:244|40 a 60 m²:45800:54|60 a 80 m²:48333:16|80 a 120 m²:42683:15|Más de 120 m²:44908:24
+arriendo-m2-tamano/bogota/chico,barrio,bogota/chico,"Chico, Bogotá",,0.7778,73802,570,Menos de 40 m²:114286:62|40 a 60 m²:76271:77|60 a 80 m²:72307:98|80 a 120 m²:72464:109|Más de 120 m²:64287:224
+arriendo-m2-tamano/bogota/chico-navarra,barrio,bogota/chico-navarra,"Chicó Navarra, Bogotá",,1.2869,62552,272,Menos de 40 m²:115385:13|40 a 60 m²:69328:54|60 a 80 m²:60833:48|80 a 120 m²:63636:43|Más de 120 m²:50454:114
+arriendo-m2-tamano/bogota/chico-norte,barrio,bogota/chico-norte,"Chico Norte, Bogotá",,0.7305,75949,1316,Menos de 40 m²:113043:241|40 a 60 m²:79810:254|60 a 80 m²:75475:196|80 a 120 m²:68182:233|Más de 120 m²:65325:392
+arriendo-m2-tamano/bogota/chico-norte-iii,barrio,bogota/chico-norte-iii,"Chico Norte Iii, Bogotá",,1.4038,71014,81,Menos de 40 m²:104167:17|40 a 60 m²:76415:23|60 a 80 m²:61842:21|Más de 120 m²:43333:13
+arriendo-m2-tamano/bogota/chico-reservado,barrio,bogota/chico-reservado,"Chicó Reservado, Bogotá",,0.6842,75565,448,Menos de 40 m²:115789:15|40 a 60 m²:98780:36|60 a 80 m²:79373:59|80 a 120 m²:80000:57|Más de 120 m²:68750:281
+arriendo-m2-tamano/bogota/ciudad-salitre,barrio,bogota/ciudad-salitre,"Ciudad Salitre, Bogotá",,0.4776,62144,168,Menos de 40 m²:68954:60|40 a 60 m²:68333:29|60 a 80 m²:59662:32|80 a 120 m²:50000:29|Más de 120 m²:46667:18
+arriendo-m2-tamano/bogota/colina-campestre,barrio,bogota/colina-campestre,"Colina Campestre, Bogotá",,0.5025,44741,332,Menos de 40 m²:52632:114|40 a 60 m²:40351:49|60 a 80 m²:38525:37|80 a 120 m²:38793:67|Más de 120 m²:35028:65
+arriendo-m2-tamano/bogota/el-chico,barrio,bogota/el-chico,"El Chico, Bogotá",,0.9318,73620,398,Menos de 40 m²:125000:50|40 a 60 m²:82143:57|60 a 80 m²:82073:48|80 a 120 m²:63953:63|Más de 120 m²:64706:180
+arriendo-m2-tamano/bogota/el-contador,barrio,bogota/el-contador,"El Contador, Bogotá",,1.9955,48268,92,Menos de 40 m²:78571:13|40 a 60 m²:54167:25|Más de 120 m²:26230:36
+arriendo-m2-tamano/bogota/el-nogal,barrio,bogota/el-nogal,"El Nogal, Bogotá",,0.6892,66154,325,Menos de 40 m²:101351:50|40 a 60 m²:91377:22|60 a 80 m²:88702:20|80 a 120 m²:73438:44|Más de 120 m²:60000:189
+arriendo-m2-tamano/bogota/el-redil,barrio,bogota/el-redil,"El Redil, Bogotá",,0.3546,33992,205,Menos de 40 m²:45154:90|40 a 60 m²:25000:91|80 a 120 m²:33333:13
+arriendo-m2-tamano/bogota/el-salitre,barrio,bogota/el-salitre,"El Salitre, Bogotá",,0.2610,71987,72,Menos de 40 m²:93527:22|40 a 60 m²:92116:18|60 a 80 m²:74167:12
+arriendo-m2-tamano/bogota/el-virrey,barrio,bogota/el-virrey,"El Virrey, Bogotá",,-0.0329,73529,180,40 a 60 m²:71111:21|60 a 80 m²:79499:20|80 a 120 m²:74457:46|Más de 120 m²:73529:90
+arriendo-m2-tamano/bogota/engativa,barrio,bogota/engativa,"Engativá, Bogotá",,1.4514,41250,171,Menos de 40 m²:58621:86|40 a 60 m²:28571:29|60 a 80 m²:34903:18|80 a 120 m²:31938:19|Más de 120 m²:23913:19
+arriendo-m2-tamano/bogota/estrato-2,ciudad,bogota,Bogotá,estrato-2,0.8536,24286,743,Menos de 40 m²:41791:195|40 a 60 m²:23333:385|60 a 80 m²:19261:92|80 a 120 m²:16667:33|Más de 120 m²:22545:38
+arriendo-m2-tamano/bogota/estrato-3,ciudad,bogota,Bogotá,estrato-3,1.2768,38298,5493,Menos de 40 m²:53125:2298|40 a 60 m²:33721:2026|60 a 80 m²:29136:582|80 a 120 m²:29091:282|Más de 120 m²:23333:305
+arriendo-m2-tamano/bogota/estrato-4,ciudad,bogota,Bogotá,estrato-4,1.0091,49819,6423,Menos de 40 m²:63889:2400|40 a 60 m²:47619:1508|60 a 80 m²:44050:999|80 a 120 m²:40000:659|Más de 120 m²:31800:857
+arriendo-m2-tamano/bogota/estrato-5,ciudad,bogota,Bogotá,estrato-5,1.0119,53533,3381,Menos de 40 m²:83333:500|40 a 60 m²:63029:536|60 a 80 m²:54430:513|80 a 120 m²:47916:578|Más de 120 m²:41420:1254
+arriendo-m2-tamano/bogota/estrato-6,ciudad,bogota,Bogotá,estrato-6,0.8499,63298,8163,Menos de 40 m²:105040:480|40 a 60 m²:74576:771|60 a 80 m²:70513:789|80 a 120 m²:65934:1168|Más de 120 m²:56782:4955
+arriendo-m2-tamano/bogota/fontibon,barrio,bogota/fontibon,"Fontibon, Bogotá",,0.6936,36210,398,Menos de 40 m²:56852:115|40 a 60 m²:29622:199|60 a 80 m²:44444:29|80 a 120 m²:47443:32|Más de 120 m²:33569:23
+arriendo-m2-tamano/bogota/galerias,barrio,bogota/galerias,"Galerias, Bogotá",,0.6672,46857,114,Menos de 40 m²:55556:66|40 a 60 m²:47500:19|Más de 120 m²:33322:15
+arriendo-m2-tamano/bogota/hayuelos,barrio,bogota/hayuelos,"Hayuelos, Bogotá",,0.1968,39872,102,Menos de 40 m²:45455:19|40 a 60 m²:40357:39|60 a 80 m²:37981:30
+arriendo-m2-tamano/bogota/la-cabrera,barrio,bogota/la-cabrera,"La Cabrera, Bogotá",,0.1813,75000,570,40 a 60 m²:83678:16|60 a 80 m²:76923:37|80 a 120 m²:87500:76|Más de 120 m²:70833:433
+arriendo-m2-tamano/bogota/la-calleja,barrio,bogota/la-calleja,"La Calleja, Bogotá",,0.4757,50536,140,40 a 60 m²:68654:20|60 a 80 m²:54209:25|80 a 120 m²:48889:25|Más de 120 m²:46524:62
+arriendo-m2-tamano/bogota/la-carolina,barrio,bogota/la-carolina,"La Carolina, Bogotá",,0.3805,55107,170,60 a 80 m²:72600:18|80 a 120 m²:55914:37|Más de 120 m²:52589:106
+arriendo-m2-tamano/bogota/la-castellana,barrio,bogota/la-castellana,"La Castellana, Bogotá",,1.5526,45534,170,Menos de 40 m²:79915:58|40 a 60 m²:61538:20|80 a 120 m²:38835:17|Más de 120 m²:31307:66
+arriendo-m2-tamano/bogota/la-felicidad,barrio,bogota/la-felicidad,"La Felicidad, Bogotá",,0.1141,47778,133,Menos de 40 m²:53229:30|40 a 60 m²:47355:40|60 a 80 m²:46868:27|80 a 120 m²:47778:31
+arriendo-m2-tamano/bogota/la-macarena,barrio,bogota/la-macarena,"La Macarena, Bogotá",,0.7593,58333,118,Menos de 40 m²:72381:44|40 a 60 m²:57143:38|60 a 80 m²:40323:21|Más de 120 m²:41143:12
+arriendo-m2-tamano/bogota/lagos-de-torca,barrio,bogota/lagos-de-torca,"Lagos de Torca, Bogotá",,0.3028,36667,273,Menos de 40 m²:45735:28|40 a 60 m²:35714:205|60 a 80 m²:40141:17|Más de 120 m²:35105:16
+arriendo-m2-tamano/bogota/los-andes,barrio,bogota/los-andes,"Los Andes, Bogotá",,1.5278,53228,66,Menos de 40 m²:70000:18|40 a 60 m²:71818:12|Más de 120 m²:27692:20
+arriendo-m2-tamano/bogota/los-rosales,barrio,bogota/los-rosales,"Los Rosales, Bogotá",,0.2668,59266,634,40 a 60 m²:73897:18|60 a 80 m²:64335:48|80 a 120 m²:66667:81|Más de 120 m²:58333:481
+arriendo-m2-tamano/bogota/mazuren,barrio,bogota/mazuren,"Mazuren, Bogotá",,-0.1814,40870,64,40 a 60 m²:32191:12|60 a 80 m²:37838:20|80 a 120 m²:39324:18
+arriendo-m2-tamano/bogota/modelia,barrio,bogota/modelia,"Modelia, Bogotá",,1.8584,58333,163,Menos de 40 m²:65293:92|60 a 80 m²:41401:20|80 a 120 m²:40686:15|Más de 120 m²:22843:25
+arriendo-m2-tamano/bogota/nicolas-de-federman,barrio,bogota/nicolas-de-federman,"Nicolas de Federman, Bogotá",,0.9316,47363,102,Menos de 40 m²:65895:20|40 a 60 m²:55429:24|60 a 80 m²:46377:13|80 a 120 m²:40230:23|Más de 120 m²:34115:22
+arriendo-m2-tamano/bogota/normandia,barrio,bogota/normandia,"Normandia, Bogotá",,0.9733,34783,104,Menos de 40 m²:54792:18|40 a 60 m²:46000:17|60 a 80 m²:38699:12|Más de 120 m²:27767:46
+arriendo-m2-tamano/bogota/parque-del-virrey,barrio,bogota/parque-del-virrey,"Parque del Virrey, Bogotá",,0.1600,73931,46,60 a 80 m²:82857:13|80 a 120 m²:76872:12|Más de 120 m²:71429:17
+arriendo-m2-tamano/bogota/pasadena,barrio,bogota/pasadena,"Pasadena, Bogotá",,1.6724,52525,205,Menos de 40 m²:77500:51|40 a 60 m²:60000:34|60 a 80 m²:49863:37|80 a 120 m²:45000:24|Más de 120 m²:29000:59
+arriendo-m2-tamano/bogota/puente-largo,barrio,bogota/puente-largo,"Puente Largo, Bogotá",,1.6088,45745,66,Menos de 40 m²:74537:18|80 a 120 m²:37283:20|Más de 120 m²:28571:18
+arriendo-m2-tamano/bogota/quinta-paredes,barrio,bogota/quinta-paredes,"Quinta Paredes, Bogotá",,1.1826,60241,111,Menos de 40 m²:83667:54|40 a 60 m²:50000:17|60 a 80 m²:47581:15|Más de 120 m²:38333:15
+arriendo-m2-tamano/bogota/rincon-del-chico,barrio,bogota/rincon-del-chico,"Rincon del Chico, Bogotá",,1.3564,51667,142,Menos de 40 m²:103960:14|40 a 60 m²:64000:22|80 a 120 m²:47680:28|Más de 120 m²:44118:68
+arriendo-m2-tamano/bogota/rosales,barrio,bogota/rosales,"Rosales, Bogotá",,0.1071,60000,163,60 a 80 m²:64286:13|80 a 120 m²:70755:25|Más de 120 m²:58065:119
+arriendo-m2-tamano/bogota/san-jose-de-bavaria,barrio,bogota/san-jose-de-bavaria,"San Jose de Bavaria, Bogotá",,0.6794,37158,229,Menos de 40 m²:48684:39|40 a 60 m²:45000:36|Más de 120 m²:28990:148
+arriendo-m2-tamano/bogota/san-patricio,barrio,bogota/san-patricio,"San Patricio, Bogotá",,0.6084,56667,280,40 a 60 m²:70185:56|60 a 80 m²:62295:64|80 a 120 m²:58362:58|Más de 120 m²:43636:91
+arriendo-m2-tamano/bogota/santa-ana-oriental,barrio,bogota/santa-ana-oriental,"Santa Ana Oriental, Bogotá",,0.6176,64274,134,40 a 60 m²:97053:16|60 a 80 m²:96875:14|Más de 120 m²:60000:101
+arriendo-m2-tamano/bogota/santa-barbara,barrio,bogota/santa-barbara,"Santa Barbara, Bogotá",,0.9729,55778,612,Menos de 40 m²:83846:85|40 a 60 m²:68858:104|60 a 80 m²:57786:78|80 a 120 m²:47652:116|Más de 120 m²:42500:229
+arriendo-m2-tamano/bogota/santa-barbara-central,barrio,bogota/santa-barbara-central,"Santa Barbara Central, Bogotá",,1.0706,49288,220,Menos de 40 m²:84211:17|40 a 60 m²:65385:25|60 a 80 m²:53846:35|80 a 120 m²:46877:62|Más de 120 m²:40670:81
+arriendo-m2-tamano/bogota/santa-barbara-norte,barrio,bogota/santa-barbara-norte,"Santa Barbara Norte, Bogotá",,0.6550,58333,109,Menos de 40 m²:76246:14|40 a 60 m²:68750:19|60 a 80 m²:60635:16|80 a 120 m²:57368:20|Más de 120 m²:46071:40
+arriendo-m2-tamano/bogota/santa-barbara-occidental,barrio,bogota/santa-barbara-occidental,"Santa Barbara Occidental, Bogotá",,0.4549,55536,152,40 a 60 m²:62903:26|60 a 80 m²:59155:33|80 a 120 m²:52222:29|Más de 120 m²:43235:59
+arriendo-m2-tamano/bogota/santa-barbara-oriental,barrio,bogota/santa-barbara-oriental,"Santa Barbara Oriental, Bogotá",,0.6548,62441,106,Menos de 40 m²:93774:22|40 a 60 m²:72174:13|80 a 120 m²:48780:23|Más de 120 m²:56667:37
+arriendo-m2-tamano/bogota/santa-bibiana,barrio,bogota/santa-bibiana,"Santa Bibiana, Bogotá",,0.3327,61111,87,40 a 60 m²:66431:18|60 a 80 m²:58655:17|80 a 120 m²:63636:19|Más de 120 m²:49848:28
+arriendo-m2-tamano/bogota/santa-paula,barrio,bogota/santa-paula,"Santa Paula, Bogotá",,1.2011,56670,266,Menos de 40 m²:93750:29|40 a 60 m²:60345:69|60 a 80 m²:66004:34|80 a 120 m²:54545:35|Más de 120 m²:42593:99
+arriendo-m2-tamano/bogota/sin-datos,barrio,bogota/sin-datos,"Sin Datos, Bogotá",,0.8827,42553,285,Menos de 40 m²:64286:89|40 a 60 m²:35278:104|60 a 80 m²:39789:30|80 a 120 m²:44375:20|Más de 120 m²:34145:42
+arriendo-m2-tamano/bogota/suba,barrio,bogota/suba,"Suba, Bogotá",,0.4521,38378,71,Menos de 40 m²:51614:21|40 a 60 m²:33333:23|Más de 120 m²:35545:12
+arriendo-m2-tamano/bogota/teusaquillo,barrio,bogota/teusaquillo,"Teusaquillo, Bogotá",,1.2488,57500,206,Menos de 40 m²:71272:118|40 a 60 m²:55000:19|60 a 80 m²:43077:25|Más de 120 m²:31693:36
+arriendo-m2-tamano/bogota/usaquen,barrio,bogota/usaquen,"Usaquen, Bogotá",,0.2013,49261,217,Menos de 40 m²:59083:35|40 a 60 m²:43539:40|60 a 80 m²:47059:25|80 a 120 m²:44444:25|Más de 120 m²:49180:92
+arriendo-m2-tamano/bucaramanga,ciudad,bucaramanga,Bucaramanga,,0.6812,27778,1249,Menos de 40 m²:39394:122|40 a 60 m²:27719:166|60 a 80 m²:26342:238|80 a 120 m²:31250:285|Más de 120 m²:23431:438
+arriendo-m2-tamano/bucaramanga/2-habitaciones,ciudad,bucaramanga,Bucaramanga,2-habitaciones,-0.1700,30000,203,40 a 60 m²:26871:74|60 a 80 m²:33239:94|80 a 120 m²:32375:24
+arriendo-m2-tamano/bucaramanga/3-habitaciones,ciudad,bucaramanga,Bucaramanga,3-habitaciones,-0.0410,29032,459,40 a 60 m²:26852:37|60 a 80 m²:25000:129|80 a 120 m²:31814:212|Más de 120 m²:28000:81
+arriendo-m2-tamano/bucaramanga/apartamentos,ciudad,bucaramanga,Bucaramanga,apartamentos,0.4401,28462,811,Menos de 40 m²:37143:28|40 a 60 m²:27386:138|60 a 80 m²:26517:230|80 a 120 m²:31811:251|Más de 120 m²:25793:164
+arriendo-m2-tamano/bucaramanga/cabecera-del-llano,barrio,bucaramanga/cabecera-del-llano,"Cabecera del Llano, Bucaramanga",,0.3676,30909,181,60 a 80 m²:36471:17|80 a 120 m²:34762:50|Más de 120 m²:26667:106
+arriendo-m2-tamano/bucaramanga/estrato-3,ciudad,bucaramanga,Bucaramanga,estrato-3,0.8468,25000,185,Menos de 40 m²:31429:24|40 a 60 m²:27660:57|60 a 80 m²:22500:53|Más de 120 m²:17018:32
+arriendo-m2-tamano/bucaramanga/estrato-4,ciudad,bucaramanga,Bucaramanga,estrato-4,1.2244,27273,345,Menos de 40 m²:43326:48|40 a 60 m²:28889:41|60 a 80 m²:28000:73|80 a 120 m²:30698:80|Más de 120 m²:19478:103
+arriendo-m2-tamano/cajica,ciudad,cajica,Cajicá,,0.4153,33333,1257,Menos de 40 m²:44658:26|40 a 60 m²:32692:227|60 a 80 m²:35000:249|80 a 120 m²:38120:126|Más de 120 m²:31553:629
+arriendo-m2-tamano/cajica/3-habitaciones,ciudad,cajica,Cajicá,3-habitaciones,-0.2727,33333,209,40 a 60 m²:27273:24|60 a 80 m²:31333:104|80 a 120 m²:37500:75
+arriendo-m2-tamano/cajica/apartamentos,ciudad,cajica,Cajicá,apartamentos,-0.1342,33929,555,40 a 60 m²:32143:206|60 a 80 m²:35000:248|80 a 120 m²:37123:80
+arriendo-m2-tamano/cajica/calahorra,barrio,cajica/calahorra,"Calahorra, Cajicá",,0.0640,36842,195,40 a 60 m²:35000:33|60 a 80 m²:38571:47|80 a 120 m²:38095:31|Más de 120 m²:32895:79
+arriendo-m2-tamano/cajica/canelon,barrio,cajica/canelon,"Canelon, Cajicá",,0.0799,32857,120,60 a 80 m²:35484:19|80 a 120 m²:35417:12|Más de 120 m²:32857:79
+arriendo-m2-tamano/cajica/centro,barrio,cajica/centro,"Centro, Cajicá",,0.2499,31111,63,40 a 60 m²:34821:21|60 a 80 m²:26911:12|Más de 120 m²:27860:26
+arriendo-m2-tamano/cajica/chuntame,barrio,cajica/chuntame,"Chuntame, Cajicá",,-0.0164,29796,117,40 a 60 m²:28889:23|60 a 80 m²:29147:16|Más de 120 m²:29372:68
+arriendo-m2-tamano/cajica/estrato-3,ciudad,cajica,Cajicá,estrato-3,0.3793,26902,123,40 a 60 m²:28571:55|60 a 80 m²:24497:32|Más de 120 m²:20714:21
+arriendo-m2-tamano/cajica/estrato-4,ciudad,cajica,Cajicá,estrato-4,0.1624,33333,449,40 a 60 m²:33648:124|60 a 80 m²:34399:135|80 a 120 m²:37500:58|Más de 120 m²:28947:119
+arriendo-m2-tamano/cajica/estrato-5,ciudad,cajica,Cajicá,estrato-5,0.1750,37037,380,60 a 80 m²:39744:43|80 a 120 m²:43216:40|Más de 120 m²:33824:277
+arriendo-m2-tamano/cali,ciudad,cali,Cali,,0.7556,28182,5755,Menos de 40 m²:53333:801|40 a 60 m²:25000:1326|60 a 80 m²:24167:1355|80 a 120 m²:30000:592|Más de 120 m²:30380:1681
+arriendo-m2-tamano/cali/1-habitacion,ciudad,cali,Cali,1-habitacion,0.4365,50000,542,Menos de 40 m²:66667:243|40 a 60 m²:39800:200|60 a 80 m²:46410:72
+arriendo-m2-tamano/cali/2-habitaciones,ciudad,cali,Cali,2-habitaciones,-0.2806,24615,1466,40 a 60 m²:24545:536|60 a 80 m²:23810:692|80 a 120 m²:32609:155|Más de 120 m²:34118:67
+arriendo-m2-tamano/cali/3-habitaciones,ciudad,cali,Cali,3-habitaciones,-0.3715,28333,1626,40 a 60 m²:22642:177|60 a 80 m²:24194:492|80 a 120 m²:29000:354|Más de 120 m²:36024:602
+arriendo-m2-tamano/cali/apartaestudios,ciudad,cali,Cali,apartaestudios,0.4423,36000,997,Menos de 40 m²:46875:528|40 a 60 m²:25000:402|60 a 80 m²:32500:59
+arriendo-m2-tamano/cali/apartamentos,ciudad,cali,Cali,apartamentos,0.9048,27778,3887,Menos de 40 m²:66667:265|40 a 60 m²:25000:913|60 a 80 m²:24167:1270|80 a 120 m²:30963:544|Más de 120 m²:35000:895
+arriendo-m2-tamano/cali/bellavista,barrio,cali/bellavista,"Bellavista, Cali",,0.1895,46154,117,40 a 60 m²:47826:21|60 a 80 m²:58333:16|80 a 120 m²:48171:23|Más de 120 m²:40207:57
+arriendo-m2-tamano/cali/bochalema,barrio,cali/bochalema,"Bochalema, Cali",,-0.1716,26154,124,40 a 60 m²:27922:30|60 a 80 m²:24638:81|80 a 120 m²:33708:13
+arriendo-m2-tamano/cali/casas,ciudad,cali,Cali,casas,-0.2000,25000,871,60 a 80 m²:20000:26|80 a 120 m²:15000:40|Más de 120 m²:25000:786
+arriendo-m2-tamano/cali/ciudad-jardin,barrio,cali/ciudad-jardin,"Ciudad Jardin, Cali",,0.7231,40270,230,Menos de 40 m²:66445:35|40 a 60 m²:46553:36|60 a 80 m²:34459:13|80 a 120 m²:40000:29|Más de 120 m²:38562:117
+arriendo-m2-tamano/cali/cristales,barrio,cali/cristales,"Cristales, Cali",,1.0867,34222,76,40 a 60 m²:60283:15|80 a 120 m²:45093:12|Más de 120 m²:28889:40
+arriendo-m2-tamano/cali/el-ingenio,barrio,cali/el-ingenio,"El Ingenio, Cali",,0.4205,33333,63,40 a 60 m²:42614:22|60 a 80 m²:28205:13|Más de 120 m²:30000:16
+arriendo-m2-tamano/cali/el-jardin,barrio,cali/el-jardin,"El Jardin, Cali",,0.8667,21250,57,Menos de 40 m²:26667:21|40 a 60 m²:18600:19|60 a 80 m²:14286:13
+arriendo-m2-tamano/cali/estrato-3,ciudad,cali,Cali,estrato-3,1.1000,19000,736,Menos de 40 m²:28000:96|40 a 60 m²:20000:293|60 a 80 m²:16333:223|80 a 120 m²:13789:50|Más de 120 m²:13333:74
+arriendo-m2-tamano/cali/estrato-4,ciudad,cali,Cali,estrato-4,0.9261,26087,1233,Menos de 40 m²:39286:123|40 a 60 m²:27273:386|60 a 80 m²:24615:502|80 a 120 m²:25828:104|Más de 120 m²:20397:118
+arriendo-m2-tamano/cali/estrato-5,ciudad,cali,Cali,estrato-5,1.1137,33333,982,Menos de 40 m²:55000:191|40 a 60 m²:37500:155|60 a 80 m²:32250:128|80 a 120 m²:33333:160|Más de 120 m²:26021:348
+arriendo-m2-tamano/cali/estrato-6,ciudad,cali,Cali,estrato-6,1.3301,41884,1044,Menos de 40 m²:86667:173|40 a 60 m²:65227:74|60 a 80 m²:55694:62|80 a 120 m²:47414:79|Más de 120 m²:37194:656
+arriendo-m2-tamano/cali/la-flora,barrio,cali/la-flora,"La Flora, Cali",,1.1442,36447,104,Menos de 40 m²:51515:36|40 a 60 m²:33472:24|80 a 120 m²:31250:17|Más de 120 m²:24026:21
+arriendo-m2-tamano/cali/miraflores,barrio,cali/miraflores,"Miraflores, Cali",,0.3550,32292,74,Menos de 40 m²:38393:26|40 a 60 m²:38983:13|Más de 120 m²:28333:27
+arriendo-m2-tamano/cali/pance,barrio,cali/pance,"Pance, Cali",,1.2477,54054,373,Menos de 40 m²:86667:131|40 a 60 m²:62500:21|60 a 80 m²:60000:24|80 a 120 m²:45455:29|Más de 120 m²:38558:168
+arriendo-m2-tamano/cali/parcelaciones-pance,barrio,cali/parcelaciones-pance,"Parcelaciones Pance, Cali",,1.2500,39091,202,Menos de 40 m²:83333:51|40 a 60 m²:25935:26|60 a 80 m²:24769:60|80 a 120 m²:40368:18|Más de 120 m²:37037:47
+arriendo-m2-tamano/cali/urbanizacion-la-flora,barrio,cali/urbanizacion-la-flora,"Urbanizacion la Flora, Cali",,1.6672,28638,58,Menos de 40 m²:51597:12|40 a 60 m²:28889:17|Más de 120 m²:19345:16
+arriendo-m2-tamano/cali/valle-del-lili,barrio,cali/valle-del-lili,"Valle del Lili, Cali",,0.0445,26471,403,40 a 60 m²:27200:77|60 a 80 m²:25714:226|80 a 120 m²:28889:79|Más de 120 m²:26042:13
+arriendo-m2-tamano/cartagena,ciudad,cartagena,Cartagena,,0.6162,42582,5491,Menos de 40 m²:60606:45|40 a 60 m²:44000:1141|60 a 80 m²:43056:1184|80 a 120 m²:43750:1572|Más de 120 m²:37500:1549
+arriendo-m2-tamano/cartagena/1-habitacion,ciudad,cartagena,Cartagena,1-habitacion,0.3209,52727,747,Menos de 40 m²:60606:23|40 a 60 m²:52231:375|60 a 80 m²:53333:301|80 a 120 m²:45882:47
+arriendo-m2-tamano/cartagena/2-habitaciones,ciudad,cartagena,Cartagena,2-habitaciones,0.0224,43269,2354,40 a 60 m²:41379:589|60 a 80 m²:41558:727|80 a 120 m²:47500:907|Más de 120 m²:40472:130
+arriendo-m2-tamano/cartagena/3-habitaciones,ciudad,cartagena,Cartagena,3-habitaciones,-0.1024,39583,1585,40 a 60 m²:37255:116|60 a 80 m²:28375:135|80 a 120 m²:39344:532|Más de 120 m²:41507:802
+arriendo-m2-tamano/cartagena/apartamentos,ciudad,cartagena,Cartagena,apartamentos,0.4842,43333,4853,Menos de 40 m²:60606:24|40 a 60 m²:43607:1082|60 a 80 m²:43056:1164|80 a 120 m²:44037:1499|Más de 120 m²:40835:1084
+arriendo-m2-tamano/cartagena/boca-grande,barrio,cartagena/boca-grande,"Boca Grande, Cartagena",,1.0455,47000,117,40 a 60 m²:68182:13|60 a 80 m²:65823:17|80 a 120 m²:44784:34|Más de 120 m²:33333:51
+arriendo-m2-tamano/cartagena/bocagrande,barrio,cartagena/bocagrande,"Bocagrande, Cartagena",,0.6190,47897,454,40 a 60 m²:63909:41|60 a 80 m²:66667:65|80 a 120 m²:46833:148|Más de 120 m²:39474:195
+arriendo-m2-tamano/cartagena/cielo-mar,barrio,cartagena/cielo-mar,"Cielo Mar, Cartagena",,0.5214,47788,124,60 a 80 m²:48684:34|80 a 120 m²:48664:68|Más de 120 m²:32000:17
+arriendo-m2-tamano/cartagena/crespo,barrio,cartagena/crespo,"Crespo, Cartagena",,1.2326,41586,304,40 a 60 m²:69767:37|60 a 80 m²:41333:62|80 a 120 m²:45000:118|Más de 120 m²:31250:85
+arriendo-m2-tamano/cartagena/el-cabrero,barrio,cartagena/el-cabrero,"El Cabrero, Cartagena",,0.4054,44330,191,40 a 60 m²:55769:14|60 a 80 m²:53333:45|80 a 120 m²:40816:63|Más de 120 m²:39683:69
+arriendo-m2-tamano/cartagena/el-centro,barrio,cartagena/el-centro,"El Centro, Cartagena",,0.1306,48649,123,40 a 60 m²:53912:32|60 a 80 m²:45714:33|80 a 120 m²:44792:33|Más de 120 m²:47682:18
+arriendo-m2-tamano/cartagena/el-laguito,barrio,cartagena/el-laguito,"El Laguito, Cartagena",,0.5345,47619,95,40 a 60 m²:49087:23|60 a 80 m²:54667:22|80 a 120 m²:47932:22|Más de 120 m²:31989:24
+arriendo-m2-tamano/cartagena/estrato-3,ciudad,cartagena,Cartagena,estrato-3,0.5144,31429,533,40 a 60 m²:37037:275|60 a 80 m²:26667:158|80 a 120 m²:20625:52|Más de 120 m²:24457:46
+arriendo-m2-tamano/cartagena/estrato-4,ciudad,cartagena,Cartagena,estrato-4,0.5517,39286,823,40 a 60 m²:43103:301|60 a 80 m²:38998:208|80 a 120 m²:32727:160|Más de 120 m²:27778:147
+arriendo-m2-tamano/cartagena/estrato-5,ciudad,cartagena,Cartagena,estrato-5,0.3835,44597,1548,40 a 60 m²:52083:223|60 a 80 m²:48684:348|80 a 120 m²:43692:511|Más de 120 m²:37645:448
+arriendo-m2-tamano/cartagena/estrato-6,ciudad,cartagena,Cartagena,estrato-6,0.2535,50000,1214,40 a 60 m²:57761:93|60 a 80 m²:53333:201|80 a 120 m²:51875:449|Más de 120 m²:46079:467
+arriendo-m2-tamano/cartagena/la-boquilla,barrio,cartagena/la-boquilla,"La Boquilla, Cartagena",,0.4408,45200,288,40 a 60 m²:57692:27|60 a 80 m²:49200:54|80 a 120 m²:45349:145|Más de 120 m²:40041:62
+arriendo-m2-tamano/cartagena/la-providencia,barrio,cartagena/la-providencia,"La Providencia, Cartagena",,0.1619,41053,145,40 a 60 m²:42593:47|60 a 80 m²:40424:42|80 a 120 m²:40473:32|Más de 120 m²:36658:24
+arriendo-m2-tamano/cartagena/manga,barrio,cartagena/manga,"Manga, Cartagena",,0.4840,42202,529,40 a 60 m²:57447:20|60 a 80 m²:49342:29|80 a 120 m²:45588:157|Más de 120 m²:38710:317
+arriendo-m2-tamano/cartagena/marbella,barrio,cartagena/marbella,"Marbella, Cartagena",,0.3315,45455,242,40 a 60 m²:46091:29|60 a 80 m²:50000:44|80 a 120 m²:45455:124|Más de 120 m²:34615:45
+arriendo-m2-tamano/cartagena/pie-de-la-popa,barrio,cartagena/pie-de-la-popa,"Pie de la Popa, Cartagena",,0.1314,31111,120,60 a 80 m²:31429:21|80 a 120 m²:25122:24|Más de 120 m²:27778:67
+arriendo-m2-tamano/cartagena/serena-del-mar,barrio,cartagena/serena-del-mar,"Serena del Mar, Cartagena",,0.1121,43902,633,Menos de 40 m²:55606:12|40 a 60 m²:44828:236|60 a 80 m²:43569:220|80 a 120 m²:42553:126|Más de 120 m²:50000:39
+arriendo-m2-tamano/cartagena/sin-datos,barrio,cartagena/sin-datos,"Sin Datos, Cartagena",,0.1495,37358,43,40 a 60 m²:37358:13|60 a 80 m²:39960:14|80 a 120 m²:32500:13
+arriendo-m2-tamano/cartagena/zona-norte,barrio,cartagena/zona-norte,"Zona Norte, Cartagena",,0.4129,40541,73,60 a 80 m²:41145:20|80 a 120 m²:44357:26|Más de 120 m²:29121:17
+arriendo-m2-tamano/chia,ciudad,chia,Chía,,0.5610,33333,1614,Menos de 40 m²:48571:201|40 a 60 m²:30952:381|60 a 80 m²:33815:136|80 a 120 m²:32099:138|Más de 120 m²:31115:758
+arriendo-m2-tamano/chia/2-habitaciones,ciudad,chia,Chía,2-habitaciones,0.2753,31051,335,Menos de 40 m²:41667:21|40 a 60 m²:30000:242|60 a 80 m²:32673:58
+arriendo-m2-tamano/chia/3-habitaciones,ciudad,chia,Chía,3-habitaciones,-0.1136,31809,184,40 a 60 m²:28070:53|60 a 80 m²:33766:43|80 a 120 m²:32099:65|Más de 120 m²:31667:23
+arriendo-m2-tamano/chia/apartamentos,ciudad,chia,Chía,apartamentos,0.1926,33673,710,Menos de 40 m²:47436:123|40 a 60 m²:30392:355|60 a 80 m²:33815:120|80 a 120 m²:32099:70|Más de 120 m²:39776:42
+arriendo-m2-tamano/chia/estrato-3,ciudad,chia,Chía,estrato-3,0.7793,30556,421,Menos de 40 m²:44782:92|40 a 60 m²:29348:211|60 a 80 m²:28333:37|80 a 120 m²:26042:25|Más de 120 m²:25168:56
+arriendo-m2-tamano/chia/estrato-4,ciudad,chia,Chía,estrato-4,0.8475,34615,424,Menos de 40 m²:50806:50|40 a 60 m²:37500:79|60 a 80 m²:37662:63|80 a 120 m²:35294:67|Más de 120 m²:27500:165
+arriendo-m2-tamano/chia/vereda-la-balsa,barrio,chia/vereda-la-balsa,"Vereda la Balsa, Chía",,1.3788,33784,99,Menos de 40 m²:59869:14|40 a 60 m²:34633:22|60 a 80 m²:42853:16|Más de 120 m²:25168:41
+arriendo-m2-tamano/colombia,pais,colombia,Colombia,,0.4913,42222,181485,Menos de 40 m²:58929:12728|40 a 60 m²:36667:30350|60 a 80 m²:42000:42612|80 a 120 m²:45000:42503|Más de 120 m²:39516:53292
+arriendo-m2-tamano/colombia/1-habitacion,pais,colombia,Colombia,1-habitacion,0.0781,60000,15708,Menos de 40 m²:62500:4601|40 a 60 m²:55172:6275|60 a 80 m²:61667:3626|80 a 120 m²:61047:1015|Más de 120 m²:57971:191
+arriendo-m2-tamano/colombia/2-habitaciones,pais,colombia,Colombia,2-habitaciones,-0.1938,43333,51420,Menos de 40 m²:43590:1227|40 a 60 m²:33333:13343|60 a 80 m²:43077:19386|80 a 120 m²:52222:14303|Más de 120 m²:54070:3161
+arriendo-m2-tamano/colombia/3-habitaciones,pais,colombia,Colombia,3-habitaciones,-0.3729,41333,67866,Menos de 40 m²:28568:28|40 a 60 m²:29310:5594|60 a 80 m²:39437:17196|80 a 120 m²:42593:23817|Más de 120 m²:45556:21231
+arriendo-m2-tamano/colombia/apartaestudios,pais,colombia,Colombia,apartaestudios,0.4411,55392,13134,Menos de 40 m²:60526:6601|40 a 60 m²:48936:4756|60 a 80 m²:56598:1414|80 a 120 m²:51151:274|Más de 120 m²:42000:89
+arriendo-m2-tamano/colombia/apartamentos,pais,colombia,Colombia,apartamentos,0.2642,43103,141755,Menos de 40 m²:57143:6050|40 a 60 m²:35185:25317|60 a 80 m²:41935:40438|80 a 120 m²:45520:40007|Más de 120 m²:45200:29943
+arriendo-m2-tamano/colombia/casas,pais,colombia,Colombia,casas,0.8012,31765,26596,Menos de 40 m²:57895:77|40 a 60 m²:25962:277|60 a 80 m²:26667:760|80 a 120 m²:29505:2222|Más de 120 m²:32143:23260
+arriendo-m2-tamano/colombia/estrato-2,pais,colombia,Colombia,estrato-2,0.7469,23846,2907,Menos de 40 m²:34938:396|40 a 60 m²:23750:1317|60 a 80 m²:22857:653|80 a 120 m²:18713:261|Más de 120 m²:20000:280
+arriendo-m2-tamano/colombia/estrato-3,pais,colombia,Colombia,estrato-3,1.1464,32150,21852,Menos de 40 m²:50000:3764|40 a 60 m²:31250:8433|60 a 80 m²:30667:5424|80 a 120 m²:28889:2213|Más de 120 m²:23295:2018
+arriendo-m2-tamano/colombia/estrato-4,pais,colombia,Colombia,estrato-4,1.0870,40000,37449,Menos de 40 m²:60870:3765|40 a 60 m²:39583:7292|60 a 80 m²:40909:12383|80 a 120 m²:39000:8357|Más de 120 m²:29167:5652
+arriendo-m2-tamano/colombia/estrato-5,pais,colombia,Colombia,estrato-5,0.9048,45317,39382,Menos de 40 m²:71429:1525|40 a 60 m²:53600:3581|60 a 80 m²:48571:8917|80 a 120 m²:47000:12431|Más de 120 m²:37500:12928
+arriendo-m2-tamano/colombia/estrato-6,pais,colombia,Colombia,estrato-6,1.0111,53750,41243,Menos de 40 m²:96424:1042|40 a 60 m²:70194:2810|60 a 80 m²:60256:5592|80 a 120 m²:55556:10235|Más de 120 m²:47945:21564
+arriendo-m2-tamano/copacabana,ciudad,copacabana,Copacabana,,0.4262,30548,252,40 a 60 m²:33957:96|60 a 80 m²:29032:108|Más de 120 m²:23810:31
+arriendo-m2-tamano/cucuta,ciudad,cucuta,Cúcuta,,0.7076,18750,1343,Menos de 40 m²:26563:41|40 a 60 m²:21111:393|60 a 80 m²:20665:274|80 a 120 m²:17743:232|Más de 120 m²:15556:403
+arriendo-m2-tamano/cucuta/2-habitaciones,ciudad,cucuta,Cúcuta,2-habitaciones,0.1522,19474,278,40 a 60 m²:20000:148|60 a 80 m²:20000:88|80 a 120 m²:17359:36
+arriendo-m2-tamano/cucuta/3-habitaciones,ciudad,cucuta,Cúcuta,3-habitaciones,0.3830,19419,548,40 a 60 m²:21277:175|60 a 80 m²:20995:152|80 a 120 m²:17933:120|Más de 120 m²:15385:99
+arriendo-m2-tamano/cucuta/apartamentos,ciudad,cucuta,Cúcuta,apartamentos,0.8323,19450,948,Menos de 40 m²:26615:22|40 a 60 m²:21101:362|60 a 80 m²:20778:247|80 a 120 m²:17853:167|Más de 120 m²:14525:150
+arriendo-m2-tamano/cucuta/bocono,barrio,cucuta/bocono,"Boconó, Cúcuta",,0.0733,19936,140,40 a 60 m²:20125:74|60 a 80 m²:19872:23|80 a 120 m²:17853:15|Más de 120 m²:18750:27
+arriendo-m2-tamano/cucuta/el-centro,barrio,cucuta/el-centro,"El Centro, Cúcuta",,0.9067,18889,403,Menos de 40 m²:29333:15|40 a 60 m²:22013:86|60 a 80 m²:22249:88|80 a 120 m²:19250:69|Más de 120 m²:15385:145
+arriendo-m2-tamano/cucuta/estrato-3,ciudad,cucuta,Cúcuta,estrato-3,0.8900,18182,307,40 a 60 m²:21053:131|60 a 80 m²:16695:83|80 a 120 m²:15981:44|Más de 120 m²:11139:36
+arriendo-m2-tamano/cucuta/estrato-4,ciudad,cucuta,Cúcuta,estrato-4,0.7436,19481,223,40 a 60 m²:26135:35|60 a 80 m²:22790:44|80 a 120 m²:17961:50|Más de 120 m²:14989:90
+arriendo-m2-tamano/dosquebradas,ciudad,dosquebradas,Dosquebradas,,0.8552,28448,396,Menos de 40 m²:41892:34|40 a 60 m²:30217:122|60 a 80 m²:27500:139|80 a 120 m²:26163:41|Más de 120 m²:22581:60
+arriendo-m2-tamano/dosquebradas/3-habitaciones,ciudad,dosquebradas,Dosquebradas,3-habitaciones,0.1579,27200,189,40 a 60 m²:28947:65|60 a 80 m²:26624:94|80 a 120 m²:25000:22
+arriendo-m2-tamano/dosquebradas/apartamentos,ciudad,dosquebradas,Dosquebradas,apartamentos,0.1856,28704,289,40 a 60 m²:29639:108|60 a 80 m²:27500:133|80 a 120 m²:25000:26
+arriendo-m2-tamano/dosquebradas/la-pradera,barrio,dosquebradas/la-pradera,"La Pradera, Dosquebradas",,1.1644,27350,88,Menos de 40 m²:41892:15|40 a 60 m²:28947:23|60 a 80 m²:25385:25|Más de 120 m²:19355:19
+arriendo-m2-tamano/el-carmen-de-viboral,ciudad,el-carmen-de-viboral,El Carmen de Viboral,,-0.1962,26000,334,40 a 60 m²:25000:112|60 a 80 m²:25760:84|Más de 120 m²:31101:122
+arriendo-m2-tamano/el-retiro,ciudad,el-retiro,El Retiro,,0.2785,47778,1987,40 a 60 m²:52830:155|60 a 80 m²:50696:428|80 a 120 m²:50000:565|Más de 120 m²:41321:834
+arriendo-m2-tamano/el-retiro/2-habitaciones,ciudad,el-retiro,El Retiro,2-habitaciones,0.0947,50000,684,40 a 60 m²:52632:33|60 a 80 m²:47619:215|80 a 120 m²:52941:397|Más de 120 m²:48077:39
+arriendo-m2-tamano/el-retiro/apartamentos,ciudad,el-retiro,El Retiro,apartamentos,0.1637,50000,1100,40 a 60 m²:53191:120|60 a 80 m²:50000:387|80 a 120 m²:50000:529|Más de 120 m²:45711:64
+arriendo-m2-tamano/el-retiro/el-carmen,barrio,el-retiro/el-carmen,"El Carmen, El Retiro",,0.2196,51471,51,40 a 60 m²:55437:14|60 a 80 m²:53731:13|Más de 120 m²:45455:13
+arriendo-m2-tamano/el-retiro/estrato-4,ciudad,el-retiro,El Retiro,estrato-4,0.3783,44810,158,40 a 60 m²:53846:27|60 a 80 m²:48387:39|80 a 120 m²:46504:34|Más de 120 m²:39068:58
+arriendo-m2-tamano/el-retiro/estrato-5,ciudad,el-retiro,El Retiro,estrato-5,0.2648,48749,958,40 a 60 m²:53191:57|60 a 80 m²:51781:216|80 a 120 m²:51190:281|Más de 120 m²:42056:403
+arriendo-m2-tamano/el-retiro/los-salados,barrio,el-retiro/los-salados,"Los Salados, El Retiro",,0.4088,55000,263,60 a 80 m²:61227:72|80 a 120 m²:58140:91|Más de 120 m²:43462:91
+arriendo-m2-tamano/el-retiro/pantanillo,barrio,el-retiro/pantanillo,"Pantanillo, El Retiro",,-0.0057,44392,150,60 a 80 m²:43750:35|80 a 120 m²:40474:26|Más de 120 m²:44000:79
+arriendo-m2-tamano/el-retiro/santa-elena,barrio,el-retiro/santa-elena,"Santa Elena, El Retiro",,0.3125,46954,156,60 a 80 m²:50000:50|80 a 120 m²:49425:37|Más de 120 m²:38095:58
+arriendo-m2-tamano/envigado,ciudad,envigado,Envigado,,0.8875,48690,18660,Menos de 40 m²:82759:395|40 a 60 m²:50000:280|60 a 80 m²:51333:4482|80 a 120 m²:48864:8191|Más de 120 m²:43846:5312
+arriendo-m2-tamano/envigado/1-habitacion,ciudad,envigado,Envigado,1-habitacion,0.3327,61940,448,Menos de 40 m²:83409:24|40 a 60 m²:79630:75|60 a 80 m²:58462:249|80 a 120 m²:62585:92
+arriendo-m2-tamano/envigado/2-habitaciones,ciudad,envigado,Envigado,2-habitaciones,-0.1326,52367,5328,40 a 60 m²:43370:56|60 a 80 m²:53425:2496|80 a 120 m²:51724:2599|Más de 120 m²:50000:175
+arriendo-m2-tamano/envigado/3-habitaciones,ciudad,envigado,Envigado,3-habitaciones,-0.1121,46667,8878,40 a 60 m²:41225:86|60 a 80 m²:46154:1600|80 a 120 m²:47059:5237|Más de 120 m²:46429:1953
+arriendo-m2-tamano/envigado/alcala,barrio,envigado/alcala,"Alcala, Envigado",,2.0778,38976,134,Menos de 40 m²:113333:13|60 a 80 m²:40000:35|80 a 120 m²:33000:53|Más de 120 m²:36823:28
+arriendo-m2-tamano/envigado/alto-de-las-palmas,barrio,envigado/alto-de-las-palmas,"Alto de las Palmas, Envigado",,0.3407,63333,89,60 a 80 m²:75077:12|80 a 120 m²:63333:13|Más de 120 m²:56000:61
+arriendo-m2-tamano/envigado/alto-de-misael,barrio,envigado/alto-de-misael,"Alto de Misael, Envigado",,0.0456,45455,57,60 a 80 m²:44000:16|80 a 120 m²:47500:25|Más de 120 m²:42079:15
+arriendo-m2-tamano/envigado/apartaestudios,ciudad,envigado,Envigado,apartaestudios,0.6454,72881,559,Menos de 40 m²:82288:364|40 a 60 m²:72000:53|60 a 80 m²:57799:108|80 a 120 m²:50012:24
+arriendo-m2-tamano/envigado/apartamentos,ciudad,envigado,Envigado,apartamentos,0.7957,49231,15157,Menos de 40 m²:81818:29|40 a 60 m²:45455:218|60 a 80 m²:50833:4361|80 a 120 m²:48913:8044|Más de 120 m²:45565:2505
+arriendo-m2-tamano/envigado/camino-verde,barrio,envigado/camino-verde,"Camino Verde, Envigado",,0.1290,47222,517,60 a 80 m²:48387:195|80 a 120 m²:47000:278|Más de 120 m²:42857:39
+arriendo-m2-tamano/envigado/cumbres,barrio,envigado/cumbres,"Cumbres, Envigado",,0.0218,50000,933,60 a 80 m²:50667:209|80 a 120 m²:48863:578|Más de 120 m²:49587:143
+arriendo-m2-tamano/envigado/el-dorado,barrio,envigado/el-dorado,"El Dorado, Envigado",,1.9629,72727,305,Menos de 40 m²:85000:189|60 a 80 m²:38971:43|80 a 120 m²:34495:42|Más de 120 m²:28689:30
+arriendo-m2-tamano/envigado/el-escobero,barrio,envigado/el-escobero,"El Escobero, Envigado",,0.4333,48748,76,60 a 80 m²:59722:13|80 a 120 m²:48661:44|Más de 120 m²:41667:17
+arriendo-m2-tamano/envigado/el-esmeraldal,barrio,envigado/el-esmeraldal,"El Esmeraldal, Envigado",,0.2507,51212,390,60 a 80 m²:53947:119|80 a 120 m²:51190:213|Más de 120 m²:43132:56
+arriendo-m2-tamano/envigado/el-portal,barrio,envigado/el-portal,"El Portal, Envigado",,0.3784,41667,216,60 a 80 m²:51688:26|80 a 120 m²:40721:104|Más de 120 m²:37500:74
+arriendo-m2-tamano/envigado/el-salado,barrio,envigado/el-salado,"El Salado, Envigado",,1.7586,48000,145,Menos de 40 m²:66667:41|60 a 80 m²:43836:43|80 a 120 m²:47778:40|Más de 120 m²:24167:19
+arriendo-m2-tamano/envigado/escobero,barrio,envigado/escobero,"Escobero, Envigado",,0.2809,50000,313,60 a 80 m²:57692:60|80 a 120 m²:50510:115|Más de 120 m²:45040:132
+arriendo-m2-tamano/envigado/estrato-2,ciudad,envigado,Envigado,estrato-2,0.2316,33333,152,40 a 60 m²:36000:23|60 a 80 m²:30000:63|80 a 120 m²:43611:38|Más de 120 m²:29231:23
+arriendo-m2-tamano/envigado/estrato-3,ciudad,envigado,Envigado,estrato-3,1.5455,39706,1371,Menos de 40 m²:77273:259|40 a 60 m²:40678:105|60 a 80 m²:39130:339|80 a 120 m²:36735:375|Más de 120 m²:30357:293
+arriendo-m2-tamano/envigado/estrato-4,ciudad,envigado,Envigado,estrato-4,1.4286,46154,3666,Menos de 40 m²:85000:79|40 a 60 m²:59615:37|60 a 80 m²:47143:1457|80 a 120 m²:46111:1514|Más de 120 m²:35000:579
+arriendo-m2-tamano/envigado/estrato-5,ciudad,envigado,Envigado,estrato-5,1.1094,50000,8683,Menos de 40 m²:93750:23|40 a 60 m²:70864:62|60 a 80 m²:54545:1659|80 a 120 m²:50000:4322|Más de 120 m²:44444:2617
+arriendo-m2-tamano/envigado/estrato-6,ciudad,envigado,Envigado,estrato-6,0.7025,51190,1876,40 a 60 m²:83333:26|60 a 80 m²:61719:172|80 a 120 m²:51190:516|Más de 120 m²:48947:1160
+arriendo-m2-tamano/envigado/jardines,barrio,envigado/jardines,"Jardines, Envigado",,0.4280,49324,221,60 a 80 m²:55333:53|80 a 120 m²:49438:115|Más de 120 m²:38750:53
+arriendo-m2-tamano/envigado/la-abadia,barrio,envigado/la-abadia,"La Abadia, Envigado",,0.3548,46739,257,60 a 80 m²:54835:40|80 a 120 m²:46899:138|Más de 120 m²:40476:79
+arriendo-m2-tamano/envigado/la-inmaculada,barrio,envigado/la-inmaculada,"La Inmaculada, Envigado",,-0.0308,50000,170,60 a 80 m²:49989:24|80 a 120 m²:50000:111|Más de 120 m²:51576:32
+arriendo-m2-tamano/envigado/la-magnolia,barrio,envigado/la-magnolia,"La Magnolia, Envigado",,0.3523,32174,113,60 a 80 m²:37564:16|80 a 120 m²:31250:27|Más de 120 m²:27778:58
+arriendo-m2-tamano/envigado/la-mesa,barrio,envigado/la-mesa,"La Mesa, Envigado",,0.1816,46132,84,60 a 80 m²:51167:18|80 a 120 m²:43333:35|Más de 120 m²:43301:30
+arriendo-m2-tamano/envigado/la-mina,barrio,envigado/la-mina,"La Mina, Envigado",,0.1897,37097,190,40 a 60 m²:39655:56|60 a 80 m²:37097:58|80 a 120 m²:35227:12|Más de 120 m²:33333:64
+arriendo-m2-tamano/envigado/la-pradera,barrio,envigado/la-pradera,"La Pradera, Envigado",,0.1442,48639,135,60 a 80 m²:50671:28|80 a 120 m²:47739:50|Más de 120 m²:44286:57
+arriendo-m2-tamano/envigado/las-antillas,barrio,envigado/las-antillas,"Las Antillas, Envigado",,0.2727,41729,224,60 a 80 m²:43453:84|80 a 120 m²:41667:99|Más de 120 m²:34143:40
+arriendo-m2-tamano/envigado/las-brujas,barrio,envigado/las-brujas,"Las Brujas, Envigado",,0.1579,49786,148,60 a 80 m²:56410:17|80 a 120 m²:49573:53|Más de 120 m²:48716:78
+arriendo-m2-tamano/envigado/las-palmas,barrio,envigado/las-palmas,"Las Palmas, Envigado",,0.4066,60000,175,60 a 80 m²:77612:27|80 a 120 m²:63063:39|Más de 120 m²:55179:104
+arriendo-m2-tamano/envigado/las-vegas,barrio,envigado/las-vegas,"Las Vegas, Envigado",,0.5200,52907,504,60 a 80 m²:54286:213|80 a 120 m²:50934:264|Más de 120 m²:35714:21
+arriendo-m2-tamano/envigado/loma-benedictinos,barrio,envigado/loma-benedictinos,"Loma Benedictinos, Envigado",,0.1074,48658,276,60 a 80 m²:52174:35|80 a 120 m²:48824:107|Más de 120 m²:47115:132
+arriendo-m2-tamano/envigado/loma-de-las-brujas,barrio,envigado/loma-de-las-brujas,"Loma de las Brujas, Envigado",,0.1104,51250,808,60 a 80 m²:54286:128|80 a 120 m²:51293:329|Más de 120 m²:48889:351
+arriendo-m2-tamano/envigado/loma-del-atravesado,barrio,envigado/loma-del-atravesado,"Loma del Atravesado, Envigado",,-0.0467,51282,99,60 a 80 m²:51274:16|80 a 120 m²:48824:23|Más de 120 m²:53786:60
+arriendo-m2-tamano/envigado/loma-del-chocho,barrio,envigado/loma-del-chocho,"Loma del Chocho, Envigado",,0.2371,51317,516,60 a 80 m²:55769:71|80 a 120 m²:52222:211|Más de 120 m²:45082:231
+arriendo-m2-tamano/envigado/loma-del-escobero,barrio,envigado/loma-del-escobero,"Loma del Escobero, Envigado",,0.9697,50000,842,40 a 60 m²:83333:26|60 a 80 m²:59712:180|80 a 120 m²:48980:347|Más de 120 m²:42308:285
+arriendo-m2-tamano/envigado/loma-del-esmeraldal,barrio,envigado/loma-del-esmeraldal,"Loma del Esmeraldal, Envigado",,0.0909,52222,806,60 a 80 m²:54545:206|80 a 120 m²:51190:482|Más de 120 m²:50000:116
+arriendo-m2-tamano/envigado/mesa,barrio,envigado/mesa,"Mesa, Envigado",,0.2190,40268,327,60 a 80 m²:45714:55|80 a 120 m²:39565:140|Más de 120 m²:37500:117
+arriendo-m2-tamano/envigado/otraparte,barrio,envigado/otraparte,"Otraparte, Envigado",,0.3207,50605,226,60 a 80 m²:53378:73|80 a 120 m²:50272:112|Más de 120 m²:40417:39
+arriendo-m2-tamano/envigado/pontevedra,barrio,envigado/pontevedra,"Pontevedra, Envigado",,-0.0929,49569,97,60 a 80 m²:48052:46|80 a 120 m²:51402:37|Más de 120 m²:52972:14
+arriendo-m2-tamano/envigado/primavera,barrio,envigado/primavera,"Primavera, Envigado",,0.3668,42262,86,60 a 80 m²:43284:33|80 a 120 m²:48315:26|Más de 120 m²:31667:22
+arriendo-m2-tamano/envigado/villagrande,barrio,envigado/villagrande,"Villagrande, Envigado",,0.3129,46782,96,60 a 80 m²:50667:15|80 a 120 m²:47724:50|Más de 120 m²:38590:24
+arriendo-m2-tamano/envigado/zona-centro,barrio,envigado/zona-centro,"Zona Centro, Envigado",,0.3492,44446,184,Menos de 40 m²:48571:20|60 a 80 m²:45163:42|80 a 120 m²:46000:71|Más de 120 m²:36000:49
+arriendo-m2-tamano/envigado/zuniga,barrio,envigado/zuniga,"Zuñiga, Envigado",,0.4471,45769,471,60 a 80 m²:58667:33|80 a 120 m²:47000:273|Más de 120 m²:40541:158
+arriendo-m2-tamano/floridablanca,ciudad,floridablanca,Floridablanca,,0.2931,29093,678,40 a 60 m²:31143:44|60 a 80 m²:30790:218|80 a 120 m²:29727:268|Más de 120 m²:24083:134
+arriendo-m2-tamano/floridablanca/2-habitaciones,ciudad,floridablanca,Floridablanca,2-habitaciones,-0.0405,30882,104,40 a 60 m²:30123:20|60 a 80 m²:29851:46|80 a 120 m²:31395:36
+arriendo-m2-tamano/floridablanca/3-habitaciones,ciudad,floridablanca,Floridablanca,3-habitaciones,0.2324,30000,419,60 a 80 m²:30810:158|80 a 120 m²:31579:198|Más de 120 m²:25000:49
+arriendo-m2-tamano/floridablanca/apartamentos,ciudad,floridablanca,Floridablanca,apartamentos,0.1965,29868,558,40 a 60 m²:28571:37|60 a 80 m²:30810:207|80 a 120 m²:31205:248|Más de 120 m²:23880:60
+arriendo-m2-tamano/floridablanca/canaveral,barrio,floridablanca/canaveral,"Cañaveral, Floridablanca",,0.2260,33000,247,60 a 80 m²:34569:79|80 a 120 m²:32412:104|Más de 120 m²:28196:50
+arriendo-m2-tamano/floridablanca/estrato-4,ciudad,floridablanca,Floridablanca,estrato-4,0.4019,28358,150,60 a 80 m²:30667:56|80 a 120 m²:28153:64|Más de 120 m²:21875:23
+arriendo-m2-tamano/floridablanca/estrato-5,ciudad,floridablanca,Floridablanca,estrato-5,0.3179,30861,186,60 a 80 m²:31429:37|80 a 120 m²:31765:101|Más de 120 m²:23847:42
+arriendo-m2-tamano/girardot,ciudad,girardot,Girardot,,0.6311,13235,123,40 a 60 m²:19981:33|60 a 80 m²:12143:37|Más de 120 m²:12250:34
+arriendo-m2-tamano/guarne,ciudad,guarne,Guarne,,0.0613,31667,185,40 a 60 m²:33167:20|60 a 80 m²:31429:20|Más de 120 m²:31250:127
+arriendo-m2-tamano/ibague,ciudad,ibague,Ibagué,,0.4512,20530,605,Menos de 40 m²:26121:26|40 a 60 m²:18625:247|60 a 80 m²:20968:171|80 a 120 m²:22680:99|Más de 120 m²:18000:62
+arriendo-m2-tamano/ibague/3-habitaciones,ciudad,ibague,Ibagué,3-habitaciones,-0.2061,20683,322,40 a 60 m²:18007:101|60 a 80 m²:20896:125|80 a 120 m²:22680:91
+arriendo-m2-tamano/ibague/apartamentos,ciudad,ibague,Ibagué,apartamentos,-0.1796,20530,520,40 a 60 m²:18606:226|60 a 80 m²:20968:170|80 a 120 m²:22680:95
+arriendo-m2-tamano/ibague/estrato-4,ciudad,ibague,Ibagué,estrato-4,0.0802,23433,150,40 a 60 m²:26271:27|60 a 80 m²:23182:44|80 a 120 m²:24321:58
+arriendo-m2-tamano/itagui,ciudad,itagui,Itagüí,,0.5024,38889,1984,Menos de 40 m²:42262:36|40 a 60 m²:40000:226|60 a 80 m²:39726:1262|80 a 120 m²:37712:322|Más de 120 m²:28130:138
+arriendo-m2-tamano/itagui/2-habitaciones,ciudad,itagui,Itagüí,2-habitaciones,0.0170,40260,557,40 a 60 m²:43860:135|60 a 80 m²:40000:357|80 a 120 m²:43125:59
+arriendo-m2-tamano/itagui/3-habitaciones,ciudad,itagui,Itagüí,3-habitaciones,0.1556,39474,1137,40 a 60 m²:40000:54|60 a 80 m²:39735:856|80 a 120 m²:38097:196|Más de 120 m²:34615:31
+arriendo-m2-tamano/itagui/apartamentos,ciudad,itagui,Itagüí,apartamentos,0.3714,39726,1789,40 a 60 m²:40000:205|60 a 80 m²:40000:1241|80 a 120 m²:39024:275|Más de 120 m²:29167:59
+arriendo-m2-tamano/itagui/casas,ciudad,itagui,Itagüí,casas,0.0813,29412,146,60 a 80 m²:30278:20|80 a 120 m²:29412:47|Más de 120 m²:28000:77
+arriendo-m2-tamano/itagui/estrato-3,ciudad,itagui,Itagüí,estrato-3,1.1224,36923,658,Menos de 40 m²:43333:21|40 a 60 m²:39828:116|60 a 80 m²:37857:399|80 a 120 m²:27889:88|Más de 120 m²:20417:34
+arriendo-m2-tamano/itagui/estrato-4,ciudad,itagui,Itagüí,estrato-4,0.4896,40426,739,40 a 60 m²:45221:36|60 a 80 m²:40625:539|80 a 120 m²:40782:132|Más de 120 m²:30357:32
+arriendo-m2-tamano/itagui/suramerica,barrio,itagui/suramerica,"Suramerica, Itagüí",,0.3077,38516,282,60 a 80 m²:38462:179|80 a 120 m²:41765:67|Más de 120 m²:29412:25
+arriendo-m2-tamano/jamundi,ciudad,jamundi,Jamundí,,0.1874,18750,527,40 a 60 m²:20690:165|60 a 80 m²:18333:243|80 a 120 m²:18204:58|Más de 120 m²:17424:58
+arriendo-m2-tamano/jamundi/apartamentos,ciudad,jamundi,Jamundí,apartamentos,-0.0523,19643,388,40 a 60 m²:21154:152|60 a 80 m²:18769:205|80 a 120 m²:22321:25
+arriendo-m2-tamano/jamundi/casas,ciudad,jamundi,Jamundí,casas,-0.3978,13750,133,60 a 80 m²:10000:37|80 a 120 m²:13455:33|Más de 120 m²:16605:54
+arriendo-m2-tamano/jamundi/sin-datos,barrio,jamundi/sin-datos,"Sin Datos, Jamundí",,-0.1526,16667,137,40 a 60 m²:14000:45|60 a 80 m²:17692:63|80 a 120 m²:17807:12|Más de 120 m²:16522:17
+arriendo-m2-tamano/la-calera,ciudad,la-calera,La Calera,,-0.2378,31935,415,40 a 60 m²:24157:38|80 a 120 m²:35635:34|Más de 120 m²:31696:328
+arriendo-m2-tamano/la-ceja,ciudad,la-ceja,La Ceja,,0.0800,35294,1089,40 a 60 m²:32000:169|60 a 80 m²:37323:458|80 a 120 m²:34066:69|Más de 120 m²:29630:386
+arriendo-m2-tamano/la-ceja/3-habitaciones,ciudad,la-ceja,La Ceja,3-habitaciones,0.2728,36765,311,40 a 60 m²:29700:24|60 a 80 m²:37500:233|80 a 120 m²:32917:34|Más de 120 m²:23333:20
+arriendo-m2-tamano/la-ceja/apartamentos,ciudad,la-ceja,La Ceja,apartamentos,0.4050,36364,656,40 a 60 m²:30909:143|60 a 80 m²:37500:434|80 a 120 m²:32500:47|Más de 120 m²:22000:29
+arriendo-m2-tamano/la-ceja/el-tambo,barrio,la-ceja/el-tambo,"El Tambo, La Ceja",,0.2798,35150,60,40 a 60 m²:38393:12|60 a 80 m²:38689:20|Más de 120 m²:30000:25
+arriendo-m2-tamano/la-ceja/estrato-3,ciudad,la-ceja,La Ceja,estrato-3,0.0500,29412,137,40 a 60 m²:30000:56|60 a 80 m²:29333:43|Más de 120 m²:28571:29
+arriendo-m2-tamano/la-ceja/estrato-4,ciudad,la-ceja,La Ceja,estrato-4,0.3340,36765,317,40 a 60 m²:38298:33|60 a 80 m²:38235:155|80 a 120 m²:35000:24|Más de 120 m²:28709:102
+arriendo-m2-tamano/la-ceja/san-nicolas,barrio,la-ceja/san-nicolas,"San Nicolas, La Ceja",,0.2109,36151,94,40 a 60 m²:30612:23|60 a 80 m²:38235:51|Más de 120 m²:25280:18
+arriendo-m2-tamano/la-estrella,ciudad,la-estrella,La Estrella,,0.2333,38462,1359,40 a 60 m²:36000:286|60 a 80 m²:39286:860|80 a 120 m²:37222:134|Más de 120 m²:29190:70
+arriendo-m2-tamano/la-estrella/3-habitaciones,ciudad,la-estrella,La Estrella,3-habitaciones,-0.0867,38571,661,40 a 60 m²:34000:63|60 a 80 m²:39853:478|80 a 120 m²:37228:104
+arriendo-m2-tamano/la-estrella/apartamentos,ciudad,la-estrella,La Estrella,apartamentos,-0.0400,38462,1281,40 a 60 m²:36000:279|60 a 80 m²:39344:853|80 a 120 m²:37500:123
+arriendo-m2-tamano/la-estrella/estrato-4,ciudad,la-estrella,La Estrella,estrato-4,0.3011,40000,598,40 a 60 m²:41818:64|60 a 80 m²:40000:438|80 a 120 m²:37750:66|Más de 120 m²:32140:30
+arriendo-m2-tamano/la-estrella/la-aldea,barrio,la-estrella/la-aldea,"La Aldea, La Estrella",,0.1848,40000,307,40 a 60 m²:41818:41|60 a 80 m²:40000:245|80 a 120 m²:35294:16
+arriendo-m2-tamano/los-patios,ciudad,los-patios,Los Patios,,0.2220,21905,185,40 a 60 m²:22569:36|60 a 80 m²:24925:61|80 a 120 m²:20690:33|Más de 120 m²:18469:52
+arriendo-m2-tamano/los-patios/apartamentos,ciudad,los-patios,Los Patios,apartamentos,0.1076,23148,131,40 a 60 m²:22917:33|60 a 80 m²:25316:55|80 a 120 m²:20690:25
+arriendo-m2-tamano/manizales,ciudad,manizales,Manizales,,0.5123,28571,1295,Menos de 40 m²:37534:236|40 a 60 m²:27772:349|60 a 80 m²:28571:205|80 a 120 m²:25000:179|Más de 120 m²:24819:326
+arriendo-m2-tamano/manizales/2-habitaciones,ciudad,manizales,Manizales,2-habitaciones,0.3659,28569,320,Menos de 40 m²:35855:32|40 a 60 m²:28070:168|60 a 80 m²:26667:82|80 a 120 m²:26250:35
+arriendo-m2-tamano/manizales/3-habitaciones,ciudad,manizales,Manizales,3-habitaciones,-0.1837,26923,313,40 a 60 m²:25000:71|60 a 80 m²:31250:103|80 a 120 m²:24722:86|Más de 120 m²:30625:52
+arriendo-m2-tamano/manizales/apartamentos,ciudad,manizales,Manizales,apartamentos,0.3929,27369,720,Menos de 40 m²:37500:51|40 a 60 m²:26852:263|60 a 80 m²:28333:185|80 a 120 m²:25107:132|Más de 120 m²:26923:89
+arriendo-m2-tamano/manizales/estrato-3,ciudad,manizales,Manizales,estrato-3,0.4236,25000,152,Menos de 40 m²:32498:36|40 a 60 m²:24351:66|60 a 80 m²:22829:32
+arriendo-m2-tamano/manizales/estrato-4,ciudad,manizales,Manizales,estrato-4,0.5068,32813,205,Menos de 40 m²:37670:50|40 a 60 m²:33071:77|60 a 80 m²:32867:44|80 a 120 m²:25000:21
+arriendo-m2-tamano/manizales/estrato-5,ciudad,manizales,Manizales,estrato-5,0.9166,31915,133,Menos de 40 m²:45392:32|40 a 60 m²:32500:21|60 a 80 m²:32836:26|80 a 120 m²:23928:33|Más de 120 m²:23684:21
+arriendo-m2-tamano/manizales/estrato-6,ciudad,manizales,Manizales,estrato-6,0.9858,33333,281,Menos de 40 m²:55556:35|40 a 60 m²:41667:41|60 a 80 m²:39683:30|80 a 120 m²:38000:37|Más de 120 m²:27977:138
+arriendo-m2-tamano/manizales/la-francia,barrio,manizales/la-francia,"La Francia, Manizales",,0.0782,26521,68,40 a 60 m²:26058:19|60 a 80 m²:28571:12|80 a 120 m²:27273:23|Más de 120 m²:24167:13
+arriendo-m2-tamano/manizales/palermo,barrio,manizales/palermo,"Palermo, Manizales",,1.3478,32901,104,Menos de 40 m²:59643:14|40 a 60 m²:35369:21|Más de 120 m²:25404:55
+arriendo-m2-tamano/marinilla,ciudad,marinilla,Marinilla,,0.1250,29630,390,40 a 60 m²:30000:133|60 a 80 m²:29769:152|80 a 120 m²:28283:47|Más de 120 m²:26667:47
+arriendo-m2-tamano/marinilla/3-habitaciones,ciudad,marinilla,Marinilla,3-habitaciones,0.0733,29091,135,40 a 60 m²:30357:45|60 a 80 m²:28333:50|80 a 120 m²:28283:40
+arriendo-m2-tamano/marinilla/apartamentos,ciudad,marinilla,Marinilla,apartamentos,0.0607,29630,330,40 a 60 m²:30000:128|60 a 80 m²:29769:152|80 a 120 m²:28283:45
+arriendo-m2-tamano/marinilla/estrato-3,ciudad,marinilla,Marinilla,estrato-3,0.0941,29231,136,40 a 60 m²:30000:57|60 a 80 m²:26984:34|Más de 120 m²:27419:26
+arriendo-m2-tamano/marinilla/estrato-4,ciudad,marinilla,Marinilla,estrato-4,0.0787,30000,153,40 a 60 m²:30508:47|60 a 80 m²:31081:73|80 a 120 m²:28283:28
+arriendo-m2-tamano/marinilla/la-industrial,barrio,marinilla/la-industrial,"La Industrial, Marinilla",,0.1088,29688,81,40 a 60 m²:30909:19|60 a 80 m²:30769:30|Más de 120 m²:27876:20
+arriendo-m2-tamano/medellin,ciudad,medellin,Medellín,,0.3684,49250,57029,Menos de 40 m²:60000:2477|40 a 60 m²:50000:6540|60 a 80 m²:52273:11708|80 a 120 m²:50980:16143|Más de 120 m²:43846:20161
+arriendo-m2-tamano/medellin/1-habitacion,ciudad,medellin,Medellín,1-habitacion,0.2161,66667,4524,Menos de 40 m²:73333:724|40 a 60 m²:68421:1733|60 a 80 m²:66667:1398|80 a 120 m²:61111:565|Más de 120 m²:60303:104
+arriendo-m2-tamano/medellin/2-habitaciones,ciudad,medellin,Medellín,2-habitaciones,-0.0453,53333,15094,Menos de 40 m²:52778:177|40 a 60 m²:42222:2227|60 a 80 m²:52273:5336|80 a 120 m²:57992:5840|Más de 120 m²:55285:1514
+arriendo-m2-tamano/medellin/3-habitaciones,ciudad,medellin,Medellín,3-habitaciones,-0.2232,47198,23824,40 a 60 m²:36451:760|60 a 80 m²:48101:4045|80 a 120 m²:47826:8533|Más de 120 m²:46923:10482
+arriendo-m2-tamano/medellin/aguacatala,barrio,medellin/aguacatala,"Aguacatala, Medellín",,0.7373,50000,131,40 a 60 m²:65000:13|60 a 80 m²:50667:37|80 a 120 m²:47024:41|Más de 120 m²:37415:39
+arriendo-m2-tamano/medellin/alejandria,barrio,medellin/alejandria,"Alejandría, Medellín",,0.6887,55941,876,40 a 60 m²:81307:66|60 a 80 m²:68157:144|80 a 120 m²:56522:226|Más de 120 m²:48148:437
+arriendo-m2-tamano/medellin/altos-del-poblado,barrio,medellin/altos-del-poblado,"Altos del Poblado, Medellín",,0.4666,58750,986,40 a 60 m²:71111:38|60 a 80 m²:60000:272|80 a 120 m²:61763:340|Más de 120 m²:48488:336
+arriendo-m2-tamano/medellin/apartaestudios,ciudad,medellin,Medellín,apartaestudios,0.0395,59848,4163,Menos de 40 m²:57407:1525|40 a 60 m²:58696:1744|60 a 80 m²:63235:683|80 a 120 m²:56701:155|Más de 120 m²:55229:56
+arriendo-m2-tamano/medellin/apartamentos,ciudad,medellin,Medellín,apartamentos,0.4150,50000,46461,Menos de 40 m²:65714:940|40 a 60 m²:47500:4744|60 a 80 m²:51667:10837|80 a 120 m²:51685:15321|Más de 120 m²:46440:14619
+arriendo-m2-tamano/medellin/astorga,barrio,medellin/astorga,"Astorga, Medellín",,0.5731,58182,183,40 a 60 m²:72414:31|60 a 80 m²:58378:30|80 a 120 m²:56250:25|Más de 120 m²:46032:97
+arriendo-m2-tamano/medellin/barrio-cristobal,barrio,medellin/barrio-cristobal,"Barrio Cristobal, Medellín",,1.2340,44338,250,Menos de 40 m²:52500:100|40 a 60 m²:40000:99|60 a 80 m²:35385:21|80 a 120 m²:30086:18|Más de 120 m²:23500:12
+arriendo-m2-tamano/medellin/belen,barrio,medellin/belen,"Belén, Medellín",,0.7800,41429,774,Menos de 40 m²:54884:68|40 a 60 m²:50000:134|60 a 80 m²:41484:200|80 a 120 m²:41000:205|Más de 120 m²:30833:167
+arriendo-m2-tamano/medellin/belen-la-gloria,barrio,medellin/belen-la-gloria,"Belen la Gloria, Medellín",,0.7778,35714,73,40 a 60 m²:42222:15|60 a 80 m²:37564:22|80 a 120 m²:27583:14|Más de 120 m²:23750:12
+arriendo-m2-tamano/medellin/belen-la-palma,barrio,medellin/belen-la-palma,"Belen la Palma, Medellín",,0.9250,44000,175,Menos de 40 m²:58333:14|40 a 60 m²:45119:30|60 a 80 m²:44615:73|80 a 120 m²:38947:35|Más de 120 m²:30303:23
+arriendo-m2-tamano/medellin/belen-las-playas,barrio,medellin/belen-las-playas,"Belen las Playas, Medellín",,1.0690,36442,58,Menos de 40 m²:60000:14|60 a 80 m²:36538:14|80 a 120 m²:29000:15
+arriendo-m2-tamano/medellin/belen-parque,barrio,medellin/belen-parque,"Belen Parque, Medellín",,0.5879,45455,101,Menos de 40 m²:56712:32|40 a 60 m²:45455:27|60 a 80 m²:35714:25
+arriendo-m2-tamano/medellin/belen-rosales,barrio,medellin/belen-rosales,"Belen Rosales, Medellín",,1.1212,34783,123,Menos de 40 m²:55405:12|40 a 60 m²:46667:19|60 a 80 m²:39685:14|80 a 120 m²:35238:29|Más de 120 m²:26119:49
+arriendo-m2-tamano/medellin/belen-san-bernardo,barrio,medellin/belen-san-bernardo,"Belén San Bernardo, Medellín",,0.7870,33333,179,Menos de 40 m²:47059:29|40 a 60 m²:37778:18|60 a 80 m²:34667:59|80 a 120 m²:31010:54|Más de 120 m²:26333:19
+arriendo-m2-tamano/medellin/bolivariana,barrio,medellin/bolivariana,"Bolivariana, Medellín",,1.0314,44727,166,Menos de 40 m²:64286:17|40 a 60 m²:46429:17|60 a 80 m²:46753:37|80 a 120 m²:43648:52|Más de 120 m²:31646:43
+arriendo-m2-tamano/medellin/boston,barrio,medellin/boston,"Boston, Medellín",,1.3128,35000,381,Menos de 40 m²:58125:96|40 a 60 m²:35136:110|60 a 80 m²:33824:55|80 a 120 m²:27957:60|Más de 120 m²:25132:60
+arriendo-m2-tamano/medellin/buenos-aires,barrio,medellin/buenos-aires,"Buenos Aires, Medellín",,0.2897,40000,345,Menos de 40 m²:43333:39|40 a 60 m²:36250:89|60 a 80 m²:43333:131|80 a 120 m²:43902:63|Más de 120 m²:33600:23
+arriendo-m2-tamano/medellin/cabecera-san-antonio-de-prado,barrio,medellin/cabecera-san-antonio-de-prado,"Cabecera San Antonio de Prado, Medellín",,0.3684,30000,99,Menos de 40 m²:34211:13|40 a 60 m²:30000:67|60 a 80 m²:25000:13
+arriendo-m2-tamano/medellin/calasanz,barrio,medellin/calasanz,"Calasanz, Medellín",,0.9059,40000,1285,Menos de 40 m²:52899:56|40 a 60 m²:44000:297|60 a 80 m²:41406:470|80 a 120 m²:38750:246|Más de 120 m²:27755:216
+arriendo-m2-tamano/medellin/calasanz-parte-alta,barrio,medellin/calasanz-parte-alta,"Calasanz Parte Alta, Medellín",,-0.0200,46774,316,40 a 60 m²:42593:48|60 a 80 m²:47059:98|80 a 120 m²:50000:81|Más de 120 m²:43463:86
+arriendo-m2-tamano/medellin/candelaria-centro,barrio,medellin/candelaria-centro,"Candelaria Centro, Medellín",,0.6154,44697,79,60 a 80 m²:62500:13|80 a 120 m²:52051:20|Más de 120 m²:38690:35
+arriendo-m2-tamano/medellin/casas,ciudad,medellin,Medellín,casas,-0.0283,34615,6405,40 a 60 m²:33636:52|60 a 80 m²:35714:188|80 a 120 m²:33333:667|Más de 120 m²:34615:5486
+arriendo-m2-tamano/medellin/castropol,barrio,medellin/castropol,"Castropol, Medellín",,0.3877,53000,1891,40 a 60 m²:66182:44|60 a 80 m²:53333:253|80 a 120 m²:54255:974|Más de 120 m²:47692:618
+arriendo-m2-tamano/medellin/centro,barrio,medellin/centro,"Centro, Medellín",,0.8889,34111,73,Menos de 40 m²:47222:19|40 a 60 m²:34913:20|Más de 120 m²:25000:19
+arriendo-m2-tamano/medellin/ciudad-del-rio,barrio,medellin/ciudad-del-rio,"Ciudad del Rio, Medellín",,0.4519,60000,1009,40 a 60 m²:77778:187|60 a 80 m²:60000:399|80 a 120 m²:55102:371|Más de 120 m²:53571:41
+arriendo-m2-tamano/medellin/cola-del-zorro,barrio,medellin/cola-del-zorro,"Cola del Zorro, Medellín",,0.4286,52381,124,60 a 80 m²:71429:14|80 a 120 m²:55932:26|Más de 120 m²:50000:76
+arriendo-m2-tamano/medellin/conquistadores,barrio,medellin/conquistadores,"Conquistadores, Medellín",,1.6018,41121,529,Menos de 40 m²:88571:38|40 a 60 m²:58696:43|60 a 80 m²:48000:79|80 a 120 m²:41667:160|Más de 120 m²:34043:209
+arriendo-m2-tamano/medellin/cristo-rey,barrio,medellin/cristo-rey,"Cristo Rey, Medellín",,0.4423,36000,70,40 a 60 m²:37500:13|60 a 80 m²:37143:17|80 a 120 m²:31250:13|Más de 120 m²:26000:19
+arriendo-m2-tamano/medellin/el-campestre,barrio,medellin/el-campestre,"El Campestre, Medellín",,0.7331,52083,209,60 a 80 m²:79683:28|80 a 120 m²:57778:25|Más de 120 m²:45977:153
+arriendo-m2-tamano/medellin/el-castillo,barrio,medellin/el-castillo,"El Castillo, Medellín",,0.3872,55769,210,60 a 80 m²:62857:23|80 a 120 m²:59783:91|Más de 120 m²:45313:95
+arriendo-m2-tamano/medellin/el-diamante-2,barrio,medellin/el-diamante-2,"El Diamante 2, Medellín",,0.7477,50000,53,60 a 80 m²:80000:13|80 a 120 m²:49569:19|Más de 120 m²:45775:21
+arriendo-m2-tamano/medellin/el-diamante-no-2,barrio,medellin/el-diamante-no-2,"El Diamante No. 2, Medellín",,1.5958,47662,374,Menos de 40 m²:109375:12|60 a 80 m²:64167:61|80 a 120 m²:47435:108|Más de 120 m²:42135:185
+arriendo-m2-tamano/medellin/el-nogal-los-almendros,barrio,medellin/el-nogal-los-almendros,"El Nogal-los Almendros, Medellín",,0.8284,37417,92,40 a 60 m²:53600:14|60 a 80 m²:41667:13|80 a 120 m²:38202:15|Más de 120 m²:29315:44
+arriendo-m2-tamano/medellin/el-poblado,barrio,medellin/el-poblado,"El Poblado, Medellín",,1.0313,56000,7441,Menos de 40 m²:100000:98|40 a 60 m²:70761:546|60 a 80 m²:59459:1547|80 a 120 m²:56701:2315|Más de 120 m²:49231:2935
+arriendo-m2-tamano/medellin/el-rincon,barrio,medellin/el-rincon,"El Rincón, Medellín",,0.6034,35449,150,40 a 60 m²:38750:29|60 a 80 m²:38333:41|80 a 120 m²:34216:38|Más de 120 m²:24167:33
+arriendo-m2-tamano/medellin/el-salvador,barrio,medellin/el-salvador,"El Salvador, Medellín",,1.2388,26636,84,Menos de 40 m²:36667:15|40 a 60 m²:31364:22|60 a 80 m²:24643:22|Más de 120 m²:16378:16
+arriendo-m2-tamano/medellin/el-tesoro,barrio,medellin/el-tesoro,"El Tesoro, Medellín",,1.0836,55138,2006,Menos de 40 m²:105714:49|40 a 60 m²:73509:102|60 a 80 m²:65625:185|80 a 120 m²:59130:305|Más de 120 m²:50735:1365
+arriendo-m2-tamano/medellin/el-velodromo,barrio,medellin/el-velodromo,"El Velodromo, Medellín",,2.1896,36125,136,Menos de 40 m²:88158:13|40 a 60 m²:65000:13|60 a 80 m²:45000:13|80 a 120 m²:38000:33|Más de 120 m²:27639:64
+arriendo-m2-tamano/medellin/estadio,barrio,medellin/estadio,"Estadio, Medellín",,1.2815,42498,378,Menos de 40 m²:73333:77|40 a 60 m²:52596:54|60 a 80 m²:38158:60|80 a 120 m²:41375:68|Más de 120 m²:32143:119
+arriendo-m2-tamano/medellin/estrato-2,ciudad,medellin,Medellín,estrato-2,0.7857,28273,428,Menos de 40 m²:35714:95|40 a 60 m²:28889:186|60 a 80 m²:25934:64|80 a 120 m²:20263:52|Más de 120 m²:20000:31
+arriendo-m2-tamano/medellin/estrato-3,ciudad,medellin,Medellín,estrato-3,0.9649,34172,3910,Menos de 40 m²:46667:610|40 a 60 m²:35417:1417|60 a 80 m²:33333:1000|80 a 120 m²:29091:554|Más de 120 m²:23750:329
+arriendo-m2-tamano/medellin/estrato-4,ciudad,medellin,Medellín,estrato-4,1.0771,42188,7588,Menos de 40 m²:60000:683|40 a 60 m²:46000:1402|60 a 80 m²:43333:2316|80 a 120 m²:39024:1855|Más de 120 m²:28886:1332
+arriendo-m2-tamano/medellin/estrato-5,ciudad,medellin,Medellín,estrato-5,1.0073,47561,13326,Menos de 40 m²:73333:498|40 a 60 m²:60000:1313|60 a 80 m²:52308:2809|80 a 120 m²:47222:4286|Más de 120 m²:36533:4420
+arriendo-m2-tamano/medellin/estrato-6,ciudad,medellin,Medellín,estrato-6,1.1313,55952,22133,Menos de 40 m²:105714:198|40 a 60 m²:74138:1171|60 a 80 m²:61538:3503|80 a 120 m²:57778:6613|Más de 120 m²:49600:10648
+arriendo-m2-tamano/medellin/fatima,barrio,medellin/fatima,"Fátima, Medellín",,3.0404,43761,88,Menos de 40 m²:113636:32|60 a 80 m²:41176:17|80 a 120 m²:32986:12|Más de 120 m²:28125:17
+arriendo-m2-tamano/medellin/floresta,barrio,medellin/floresta,"Floresta, Medellín",,1.0805,38172,97,Menos de 40 m²:52941:15|40 a 60 m²:60000:13|60 a 80 m²:39028:18|80 a 120 m²:36471:27|Más de 120 m²:25447:24
+arriendo-m2-tamano/medellin/florida-nueva,barrio,medellin/florida-nueva,"Florida Nueva, Medellín",,1.1304,37956,375,Menos de 40 m²:70000:22|40 a 60 m²:50000:29|60 a 80 m²:40000:35|80 a 120 m²:38407:82|Más de 120 m²:32857:207
+arriendo-m2-tamano/medellin/guayabal,barrio,medellin/guayabal,"Guayabal, Medellín",,0.6500,44048,215,40 a 60 m²:49029:40|60 a 80 m²:48000:81|80 a 120 m²:38546:54|Más de 120 m²:29714:31
+arriendo-m2-tamano/medellin/la-aguacatala,barrio,medellin/la-aguacatala,"La Aguacatala, Medellín",,1.1889,55778,380,Menos de 40 m²:98438:30|40 a 60 m²:55556:87|60 a 80 m²:59194:88|80 a 120 m²:57778:83|Más de 120 m²:44972:92
+arriendo-m2-tamano/medellin/la-america,barrio,medellin/la-america,"La América, Medellín",,1.2329,38095,302,Menos de 40 m²:52778:32|40 a 60 m²:44444:77|60 a 80 m²:37500:75|80 a 120 m²:32797:66|Más de 120 m²:23636:52
+arriendo-m2-tamano/medellin/la-candelaria,barrio,medellin/la-candelaria,"La Candelaria, Medellín",,1.0812,48571,182,Menos de 40 m²:74000:56|40 a 60 m²:33875:24|60 a 80 m²:46154:30|80 a 120 m²:47267:30|Más de 120 m²:35556:42
+arriendo-m2-tamano/medellin/la-castellana,barrio,medellin/la-castellana,"La Castellana, Medellín",,1.5108,39130,623,Menos de 40 m²:77500:40|40 a 60 m²:46552:59|60 a 80 m²:42667:73|80 a 120 m²:40000:219|Más de 120 m²:30866:232
+arriendo-m2-tamano/medellin/la-floresta,barrio,medellin/la-floresta,"La Floresta, Medellín",,1.2099,36250,248,Menos de 40 m²:65714:21|40 a 60 m²:47273:33|60 a 80 m²:37333:52|80 a 120 m²:34321:74|Más de 120 m²:29737:68
+arriendo-m2-tamano/medellin/la-florida,barrio,medellin/la-florida,"La Florida, Medellín",,0.7508,50000,722,40 a 60 m²:83000:23|60 a 80 m²:63333:51|80 a 120 m²:52768:146|Más de 120 m²:47406:492
+arriendo-m2-tamano/medellin/la-frontera,barrio,medellin/la-frontera,"La Frontera, Medellín",,0.2445,48000,143,60 a 80 m²:49965:18|80 a 120 m²:48913:67|Más de 120 m²:40149:44
+arriendo-m2-tamano/medellin/la-loma-del-indio,barrio,medellin/la-loma-del-indio,"La Loma del Indio, Medellín",,0.2008,52238,56,40 a 60 m²:54705:18|60 a 80 m²:52941:23|80 a 120 m²:45556:13
+arriendo-m2-tamano/medellin/la-milagrosa,barrio,medellin/la-milagrosa,"La Milagrosa, Medellín",,0.8000,27500,79,40 a 60 m²:33750:32|60 a 80 m²:24359:15|Más de 120 m²:18750:17
+arriendo-m2-tamano/medellin/la-mota,barrio,medellin/la-mota,"La Mota, Medellín",,0.5645,39680,146,40 a 60 m²:44821:14|60 a 80 m²:41667:38|80 a 120 m²:36875:63|Más de 120 m²:28649:28
+arriendo-m2-tamano/medellin/la-palma,barrio,medellin/la-palma,"La Palma, Medellín",,1.1000,40000,217,Menos de 40 m²:60000:27|40 a 60 m²:43170:34|60 a 80 m²:40000:63|80 a 120 m²:37778:51|Más de 120 m²:28571:42
+arriendo-m2-tamano/medellin/la-pilarica,barrio,medellin/la-pilarica,"La Pilarica, Medellín",,0.3179,40230,109,40 a 60 m²:51250:29|60 a 80 m²:39394:31|80 a 120 m²:38889:29
+arriendo-m2-tamano/medellin/lalinde,barrio,medellin/lalinde,"Lalinde, Medellín",,0.2627,63043,660,40 a 60 m²:72727:41|60 a 80 m²:58824:74|80 a 120 m²:64317:306|Más de 120 m²:57595:229
+arriendo-m2-tamano/medellin/las-acacias,barrio,medellin/las-acacias,"Las Acacias, Medellín",,1.8175,41073,334,Menos de 40 m²:92000:19|40 a 60 m²:52990:32|60 a 80 m²:51471:39|80 a 120 m²:42727:95|Más de 120 m²:32653:149
+arriendo-m2-tamano/medellin/las-lomas,barrio,medellin/las-lomas,"Las Lomas, Medellín",,0.6610,50000,481,40 a 60 m²:73000:38|60 a 80 m²:54667:57|80 a 120 m²:52000:121|Más de 120 m²:43949:263
+arriendo-m2-tamano/medellin/las-palmas,barrio,medellin/las-palmas,"Las Palmas, Medellín",,0.0880,57353,998,40 a 60 m²:56071:54|60 a 80 m²:56757:416|80 a 120 m²:59804:317|Más de 120 m²:51538:201
+arriendo-m2-tamano/medellin/laureles,barrio,medellin/laureles,"Laureles, Medellín",,1.2325,42168,3062,Menos de 40 m²:76000:161|40 a 60 m²:55000:340|60 a 80 m²:46667:304|80 a 120 m²:44340:917|Más de 120 m²:34043:1340
+arriendo-m2-tamano/medellin/loma-de-los-bernal,barrio,medellin/loma-de-los-bernal,"Loma de los Bernal, Medellín",,0.4960,42857,752,40 a 60 m²:51000:97|60 a 80 m²:42857:307|80 a 120 m²:43000:268|Más de 120 m²:34091:77
+arriendo-m2-tamano/medellin/loma-de-los-gonzalez,barrio,medellin/loma-de-los-gonzalez,"Loma de los Gonzalez, Medellín",,0.5000,58400,510,40 a 60 m²:75000:19|60 a 80 m²:64615:147|80 a 120 m²:58036:183|Más de 120 m²:50000:161
+arriendo-m2-tamano/medellin/loma-de-san-julian,barrio,medellin/loma-de-san-julian,"Loma de San Julian, Medellín",,0.1273,50000,132,40 a 60 m²:56364:13|60 a 80 m²:49306:54|80 a 120 m²:50000:61
+arriendo-m2-tamano/medellin/loma-del-indio,barrio,medellin/loma-del-indio,"Loma del Indio, Medellín",,0.8079,52488,374,40 a 60 m²:54237:71|60 a 80 m²:52941:169|80 a 120 m²:50000:119|Más de 120 m²:30000:13
+arriendo-m2-tamano/medellin/loma-los-gonzalez,barrio,medellin/loma-los-gonzalez,"Loma los Gonzalez, Medellín",,0.3329,61429,201,60 a 80 m²:68254:81|80 a 120 m²:58889:69|Más de 120 m²:51208:44
+arriendo-m2-tamano/medellin/lorena,barrio,medellin/lorena,"Lorena, Medellín",,1.2804,43103,363,Menos de 40 m²:66667:23|40 a 60 m²:49020:53|60 a 80 m²:45968:41|80 a 120 m²:45000:116|Más de 120 m²:29235:130
+arriendo-m2-tamano/medellin/los-alpes,barrio,medellin/los-alpes,"Los Alpes, Medellín",,0.9652,36498,80,Menos de 40 m²:66032:12|40 a 60 m²:40000:17|60 a 80 m²:40000:25|80 a 120 m²:33600:17
+arriendo-m2-tamano/medellin/los-balsos,barrio,medellin/los-balsos,"Los Balsos, Medellín",,0.6693,54312,2502,40 a 60 m²:78000:93|60 a 80 m²:64615:334|80 a 120 m²:57627:829|Más de 120 m²:46725:1244
+arriendo-m2-tamano/medellin/los-balsos-no-1,barrio,medellin/los-balsos-no-1,"Los Balsos No.1, Medellín",,0.2783,57143,75,60 a 80 m²:67164:13|80 a 120 m²:57321:30|Más de 120 m²:52542:31
+arriendo-m2-tamano/medellin/los-colores,barrio,medellin/los-colores,"Los Colores, Medellín",,0.8580,42553,424,40 a 60 m²:52256:32|60 a 80 m²:46667:141|80 a 120 m²:41176:156|Más de 120 m²:28125:86
+arriendo-m2-tamano/medellin/los-conquistadores,barrio,medellin/los-conquistadores,"Los Conquistadores, Medellín",,2.0709,41250,221,Menos de 40 m²:105057:14|40 a 60 m²:58173:20|60 a 80 m²:47682:26|80 a 120 m²:40686:85|Más de 120 m²:34211:76
+arriendo-m2-tamano/medellin/los-naranjos,barrio,medellin/los-naranjos,"Los Naranjos, Medellín",,0.4326,56522,407,40 a 60 m²:75000:21|60 a 80 m²:65625:76|80 a 120 m²:55085:113|Más de 120 m²:52353:195
+arriendo-m2-tamano/medellin/los-parra,barrio,medellin/los-parra,"Los Parra, Medellín",,-0.0278,53063,184,40 a 60 m²:50000:14|60 a 80 m²:58333:16|80 a 120 m²:66827:18|Más de 120 m²:51429:133
+arriendo-m2-tamano/medellin/manila,barrio,medellin/manila,"Manila, Medellín",,0.2800,56667,237,40 a 60 m²:72000:41|60 a 80 m²:56036:32|80 a 120 m²:50000:61|Más de 120 m²:56250:99
+arriendo-m2-tamano/medellin/milla-de-oro,barrio,medellin/milla-de-oro,"Milla de Oro, Medellín",,0.4296,55556,228,40 a 60 m²:67544:15|60 a 80 m²:62500:23|80 a 120 m²:57500:71|Más de 120 m²:47246:118
+arriendo-m2-tamano/medellin/miravalle,barrio,medellin/miravalle,"Miravalle, Medellín",,1.2887,37500,61,Menos de 40 m²:60500:12|80 a 120 m²:33464:18|Más de 120 m²:26434:18
+arriendo-m2-tamano/medellin/oriente,barrio,medellin/oriente,"Oriente, Medellín",,0.7202,46154,93,Menos de 40 m²:68571:17|40 a 60 m²:42222:21|80 a 120 m²:50588:18|Más de 120 m²:39864:26
+arriendo-m2-tamano/medellin/oviedo,barrio,medellin/oviedo,"Oviedo, Medellín",,0.4259,56250,73,40 a 60 m²:67426:14|60 a 80 m²:56452:13|80 a 120 m²:57778:23|Más de 120 m²:47286:22
+arriendo-m2-tamano/medellin/patio-bonito,barrio,medellin/patio-bonito,"Patio Bonito, Medellín",,0.7320,49587,681,40 a 60 m²:69811:49|60 a 80 m²:55224:166|80 a 120 m²:45652:209|Más de 120 m²:40306:254
+arriendo-m2-tamano/medellin/pilarica,barrio,medellin/pilarica,"Pilarica, Medellín",,0.0937,38284,58,40 a 60 m²:41818:15|60 a 80 m²:36000:21|80 a 120 m²:38235:17
+arriendo-m2-tamano/medellin/poblado,barrio,medellin/poblado,"Poblado, Medellín",,0.4727,57895,2359,40 a 60 m²:74788:142|60 a 80 m²:65068:377|80 a 120 m²:58235:799|Más de 120 m²:50781:1036
+arriendo-m2-tamano/medellin/prado,barrio,medellin/prado,"Prado, Medellín",,0.9102,30885,142,Menos de 40 m²:40000:30|40 a 60 m²:31000:25|60 a 80 m²:30000:26|80 a 120 m²:27000:19|Más de 120 m²:20940:42
+arriendo-m2-tamano/medellin/provenza,barrio,medellin/provenza,"Provenza, Medellín",,0.2364,60714,230,40 a 60 m²:74537:18|60 a 80 m²:75000:34|80 a 120 m²:55000:43|Más de 120 m²:60287:132
+arriendo-m2-tamano/medellin/robledo,barrio,medellin/robledo,"Robledo, Medellín",,0.6992,33702,438,Menos de 40 m²:46111:38|40 a 60 m²:33636:268|60 a 80 m²:33973:92|80 a 120 m²:27136:30
+arriendo-m2-tamano/medellin/rodeo-alto,barrio,medellin/rodeo-alto,"Rodeo Alto, Medellín",,0.3313,38462,330,40 a 60 m²:42164:86|60 a 80 m²:37500:211|80 a 120 m²:31672:24
+arriendo-m2-tamano/medellin/rosales,barrio,medellin/rosales,"Rosales, Medellín",,0.9898,37234,264,Menos de 40 m²:55714:13|40 a 60 m²:45276:44|60 a 80 m²:41905:50|80 a 120 m²:35294:60|Más de 120 m²:28000:97
+arriendo-m2-tamano/medellin/san-bernardo,barrio,medellin/san-bernardo,"San Bernardo, Medellín",,0.8868,34143,92,Menos de 40 m²:50000:12|60 a 80 m²:34833:32|80 a 120 m²:33229:30|Más de 120 m²:26500:14
+arriendo-m2-tamano/medellin/san-diego,barrio,medellin/san-diego,"San Diego, Medellín",,0.5989,50000,391,40 a 60 m²:53571:67|60 a 80 m²:52857:181|80 a 120 m²:43875:122|Más de 120 m²:33505:15
+arriendo-m2-tamano/medellin/san-german,barrio,medellin/san-german,"San German, Medellín",,0.2161,47143,312,40 a 60 m²:54545:76|60 a 80 m²:47143:144|80 a 120 m²:44853:72
+arriendo-m2-tamano/medellin/san-javier,barrio,medellin/san-javier,"San Javier, Medellín",,0.6576,41233,94,Menos de 40 m²:51667:25|40 a 60 m²:78750:33|60 a 80 m²:31169:19
+arriendo-m2-tamano/medellin/san-joaquin,barrio,medellin/san-joaquin,"San Joaquín, Medellín",,1.0000,41250,333,Menos de 40 m²:66667:37|40 a 60 m²:53009:50|60 a 80 m²:44079:91|80 a 120 m²:37500:99|Más de 120 m²:33333:56
+arriendo-m2-tamano/medellin/san-lucas,barrio,medellin/san-lucas,"San Lucas, Medellín",,1.1908,52500,1287,40 a 60 m²:104455:46|60 a 80 m²:80328:87|80 a 120 m²:63366:324|Más de 120 m²:47679:825
+arriendo-m2-tamano/medellin/santa-fe,barrio,medellin/santa-fe,"Santa Fé, Medellín",,1.5460,52603,184,40 a 60 m²:71429:41|60 a 80 m²:52941:78|80 a 120 m²:47494:28|Más de 120 m²:28056:30
+arriendo-m2-tamano/medellin/santa-lucia,barrio,medellin/santa-lucia,"Santa Lucia, Medellín",,0.8491,36626,86,Menos de 40 m²:61481:20|40 a 60 m²:40149:12|60 a 80 m²:40000:18|80 a 120 m²:33864:12|Más de 120 m²:33250:24
+arriendo-m2-tamano/medellin/santa-maria-de-los-angeles,barrio,medellin/santa-maria-de-los-angeles,"Santa María de los Ángeles, Medellín",,0.3103,52222,1381,40 a 60 m²:65517:32|60 a 80 m²:53226:300|80 a 120 m²:52551:519|Más de 120 m²:50000:525
+arriendo-m2-tamano/medellin/santa-monica,barrio,medellin/santa-monica,"Santa Mónica, Medellín",,1.1726,35636,280,Menos de 40 m²:51351:41|40 a 60 m²:39583:70|60 a 80 m²:35357:42|80 a 120 m²:27778:58|Más de 120 m²:23636:69
+arriendo-m2-tamano/medellin/santa-teresita,barrio,medellin/santa-teresita,"Santa Teresita, Medellín",,0.6291,42857,112,40 a 60 m²:56000:22|80 a 120 m²:40449:48|Más de 120 m²:34375:30
+arriendo-m2-tamano/medellin/simon-bolivar,barrio,medellin/simon-bolivar,"Simon Bolivar, Medellín",,1.2032,36339,440,Menos de 40 m²:60000:32|40 a 60 m²:47500:66|60 a 80 m²:40000:49|80 a 120 m²:36220:99|Más de 120 m²:27233:194
+arriendo-m2-tamano/medellin/suramericana,barrio,medellin/suramericana,"Suramericana, Medellín",,1.1310,33707,168,Menos de 40 m²:65453:16|40 a 60 m²:49926:14|60 a 80 m²:43077:14|80 a 120 m²:37585:20|Más de 120 m²:30714:104
+arriendo-m2-tamano/medellin/transversal-inferior,barrio,medellin/transversal-inferior,"Transversal Inferior, Medellín",,0.2727,48392,76,60 a 80 m²:53333:19|80 a 120 m²:50588:19|Más de 120 m²:41905:37
+arriendo-m2-tamano/medellin/velodromo,barrio,medellin/velodromo,"Velodromo, Medellín",,1.0700,36667,203,Menos de 40 m²:65714:30|40 a 60 m²:65000:26|60 a 80 m²:44857:16|80 a 120 m²:37500:48|Más de 120 m²:31746:83
+arriendo-m2-tamano/medellin/via-las-palmas,barrio,medellin/via-las-palmas,"Vía las Palmas, Medellín",,0.0385,58889,351,40 a 60 m²:55769:25|60 a 80 m²:59848:115|80 a 120 m²:59653:128|Más de 120 m²:53704:83
+arriendo-m2-tamano/medellin/villa-carlota,barrio,medellin/villa-carlota,"Villa Carlota, Medellín",,0.5718,58750,345,40 a 60 m²:78571:61|60 a 80 m²:60156:99|80 a 120 m²:54821:152|Más de 120 m²:49987:30
+arriendo-m2-tamano/medellin/villa-hermosa,barrio,medellin/villa-hermosa,"Villa Hermosa, Medellín",,0.5685,29412,65,Menos de 40 m²:42929:16|40 a 60 m²:36607:12|60 a 80 m²:26667:21|80 a 120 m²:27368:12
+arriendo-m2-tamano/monteria,ciudad,monteria,Montería,,0.8707,18980,260,40 a 60 m²:28000:31|60 a 80 m²:23380:32|80 a 120 m²:22831:60|Más de 120 m²:14968:136
+arriendo-m2-tamano/monteria/apartamentos,ciudad,monteria,Montería,apartamentos,0.2319,22667,119,60 a 80 m²:23690:30|80 a 120 m²:23596:43|Más de 120 m²:19231:29
+arriendo-m2-tamano/monteria/la-castellana,barrio,monteria/la-castellana,"La Castellana, Montería",,0.5242,24107,77,60 a 80 m²:25833:12|80 a 120 m²:27011:27|Más de 120 m²:16949:27
+arriendo-m2-tamano/mosquera,ciudad,mosquera,Mosquera,,-0.0582,27548,266,40 a 60 m²:27232:138|60 a 80 m²:28030:71|80 a 120 m²:28916:27
+arriendo-m2-tamano/mosquera/3-habitaciones,ciudad,mosquera,Mosquera,3-habitaciones,-0.1001,28030,161,40 a 60 m²:26222:77|60 a 80 m²:28134:62|80 a 120 m²:29140:22
+arriendo-m2-tamano/mosquera/apartamentos,ciudad,mosquera,Mosquera,apartamentos,-0.0655,28046,244,40 a 60 m²:27232:138|60 a 80 m²:28030:70|80 a 120 m²:29140:22
+arriendo-m2-tamano/neiva,ciudad,neiva,Neiva,,0.4545,20101,173,40 a 60 m²:27273:27|60 a 80 m²:18750:28|80 a 120 m²:19608:41|Más de 120 m²:18750:71
+arriendo-m2-tamano/neiva/apartamentos,ciudad,neiva,Neiva,apartamentos,0.1781,21110,96,40 a 60 m²:24728:23|60 a 80 m²:19167:23|80 a 120 m²:20990:30
+arriendo-m2-tamano/palmira,ciudad,palmira,Palmira,,2.5077,21667,220,Menos de 40 m²:38000:65|40 a 60 m²:20000:64|60 a 80 m²:18333:51|Más de 120 m²:10833:25
+arriendo-m2-tamano/palmira/apartamentos,ciudad,palmira,Palmira,apartamentos,1.2244,20000,139,Menos de 40 m²:38000:28|40 a 60 m²:20000:61|60 a 80 m²:17083:40
+arriendo-m2-tamano/pasto,ciudad,pasto,Pasto,,0.1360,20779,95,40 a 60 m²:20640:20|60 a 80 m²:23095:22|Más de 120 m²:18168:40
+arriendo-m2-tamano/pereira,ciudad,pereira,Pereira,,1.1039,30556,6054,Menos de 40 m²:51351:158|40 a 60 m²:36000:824|60 a 80 m²:33923:1266|80 a 120 m²:33333:1487|Más de 120 m²:24408:2319
+arriendo-m2-tamano/pereira/1-habitacion,ciudad,pereira,Pereira,1-habitacion,0.5000,40022,290,Menos de 40 m²:50000:58|40 a 60 m²:40741:175|60 a 80 m²:33333:54
+arriendo-m2-tamano/pereira/2-habitaciones,ciudad,pereira,Pereira,2-habitaciones,0.2980,35897,1287,40 a 60 m²:33636:269|60 a 80 m²:36765:571|80 a 120 m²:37222:383|Más de 120 m²:25915:51
+arriendo-m2-tamano/pereira/3-habitaciones,ciudad,pereira,Pereira,3-habitaciones,-0.0349,31452,2237,40 a 60 m²:28571:136|60 a 80 m²:30000:549|80 a 120 m²:33182:928|Más de 120 m²:29605:624
+arriendo-m2-tamano/pereira/alamos,barrio,pereira/alamos,"Alamos, Pereira",,1.1940,32143,339,Menos de 40 m²:50000:15|40 a 60 m²:43250:38|60 a 80 m²:37243:76|80 a 120 m²:31111:103|Más de 120 m²:22789:107
+arriendo-m2-tamano/pereira/apartaestudios,ciudad,pereira,Pereira,apartaestudios,0.5000,41667,383,Menos de 40 m²:50000:87|40 a 60 m²:42000:231|60 a 80 m²:33333:58
+arriendo-m2-tamano/pereira/apartamentos,ciudad,pereira,Pereira,apartamentos,0.8016,33333,3991,Menos de 40 m²:51724:71|40 a 60 m²:33894:588|60 a 80 m²:33871:1191|80 a 120 m²:34379:1330|Más de 120 m²:28710:811
+arriendo-m2-tamano/pereira/centro,barrio,pereira/centro,"Centro, Pereira",,0.6727,30000,508,Menos de 40 m²:38636:33|40 a 60 m²:37500:92|60 a 80 m²:34667:77|80 a 120 m²:32203:126|Más de 120 m²:23098:180
+arriendo-m2-tamano/pereira/cerritos,barrio,pereira/cerritos,"Cerritos, Pereira",,0.0766,32857,953,40 a 60 m²:30839:84|60 a 80 m²:34929:166|80 a 120 m²:40816:240|Más de 120 m²:28646:458
+arriendo-m2-tamano/pereira/circunvalar,barrio,pereira/circunvalar,"Circunvalar, Pereira",,0.5075,28070,64,60 a 80 m²:33784:13|80 a 120 m²:28070:20|Más de 120 m²:22411:26
+arriendo-m2-tamano/pereira/condina,barrio,pereira/condina,"Condina, Pereira",,0.2769,28571,134,40 a 60 m²:29245:73|60 a 80 m²:27004:30|Más de 120 m²:22903:19
+arriendo-m2-tamano/pereira/cuba-cuba,barrio,pereira/cuba-cuba,"Cuba Cuba, Pereira",,0.3688,28226,73,40 a 60 m²:29091:25|60 a 80 m²:28226:19|Más de 120 m²:21253:22
+arriendo-m2-tamano/pereira/estrato-3,ciudad,pereira,Pereira,estrato-3,0.2273,25245,118,40 a 60 m²:27000:30|60 a 80 m²:25000:25|80 a 120 m²:24375:25|Más de 120 m²:22000:27
+arriendo-m2-tamano/pereira/estrato-4,ciudad,pereira,Pereira,estrato-4,0.5168,27407,579,40 a 60 m²:29825:174|60 a 80 m²:27596:180|80 a 120 m²:24375:99|Más de 120 m²:19663:107
+arriendo-m2-tamano/pereira/estrato-5,ciudad,pereira,Pereira,estrato-5,1.4136,29167,1359,Menos de 40 m²:54545:34|40 a 60 m²:34615:146|60 a 80 m²:32639:365|80 a 120 m²:31791:324|Más de 120 m²:22599:490
+arriendo-m2-tamano/pereira/estrato-6,ciudad,pereira,Pereira,estrato-6,1.0304,33182,2223,Menos de 40 m²:53846:53|40 a 60 m²:44000:238|60 a 80 m²:37821:333|80 a 120 m²:35294:619|Más de 120 m²:26521:980
+arriendo-m2-tamano/pereira/galicia,barrio,pereira/galicia,"Galicia, Pereira",,0.6934,27500,239,40 a 60 m²:40000:12|60 a 80 m²:28571:103|80 a 120 m²:27143:92|Más de 120 m²:23622:32
+arriendo-m2-tamano/pereira/jardin-de-velez-y-velez,barrio,pereira/jardin-de-velez-y-velez,"Jardin de Velez y Velez, Pereira",,0.3736,32379,84,40 a 60 m²:31500:18|60 a 80 m²:34677:21|80 a 120 m²:32702:24|Más de 120 m²:22933:20
+arriendo-m2-tamano/pereira/jardin-ii,barrio,pereira/jardin-ii,"Jardín Ii, Pereira",,0.6092,30882,61,60 a 80 m²:34783:19|80 a 120 m²:33661:18|Más de 120 m²:21615:20
+arriendo-m2-tamano/pereira/los-alamos,barrio,pereira/los-alamos,"Los Alamos, Pereira",,0.8604,32530,523,Menos de 40 m²:50676:12|40 a 60 m²:47595:64|60 a 80 m²:38013:90|80 a 120 m²:31977:163|Más de 120 m²:27239:194
+arriendo-m2-tamano/pereira/los-alpes,barrio,pereira/los-alpes,"Los Alpes, Pereira",,0.6000,33333,247,40 a 60 m²:40000:33|60 a 80 m²:34921:62|80 a 120 m²:35294:75|Más de 120 m²:25000:74
+arriendo-m2-tamano/pereira/los-angeles,barrio,pereira/los-angeles,"Los Angeles, Pereira",,0.5181,33164,56,60 a 80 m²:40806:12|80 a 120 m²:32020:20|Más de 120 m²:26879:19
+arriendo-m2-tamano/pereira/maraya,barrio,pereira/maraya,"Maraya, Pereira",,0.5404,24576,146,60 a 80 m²:34423:36|80 a 120 m²:17500:17|Más de 120 m²:22346:84
+arriendo-m2-tamano/pereira/pinares,barrio,pereira/pinares,"Pinares, Pereira",,1.0342,34634,696,Menos de 40 m²:53846:23|40 a 60 m²:43406:118|60 a 80 m²:37879:99|80 a 120 m²:35625:205|Más de 120 m²:26471:251
+arriendo-m2-tamano/pereira/pinares-alto,barrio,pereira/pinares-alto,"Pinares Alto, Pereira",,0.7043,38021,159,40 a 60 m²:52808:20|60 a 80 m²:38516:20|80 a 120 m²:43444:44|Más de 120 m²:30986:69
+arriendo-m2-tamano/pereira/pinares-de-san-martin,barrio,pereira/pinares-de-san-martin,"Pinares de San Martin, Pereira",,0.5470,34649,203,40 a 60 m²:41000:32|60 a 80 m²:37143:25|80 a 120 m²:36364:52|Más de 120 m²:26503:83
+arriendo-m2-tamano/piedecuesta,ciudad,piedecuesta,Piedecuesta,,-0.3576,19692,186,40 a 60 m²:16247:52|60 a 80 m²:19231:65|80 a 120 m²:29939:38|Más de 120 m²:25291:30
+arriendo-m2-tamano/piedecuesta/3-habitaciones,ciudad,piedecuesta,Piedecuesta,3-habitaciones,-0.5059,18350,100,40 a 60 m²:16148:27|60 a 80 m²:17033:50|80 a 120 m²:32683:21
+arriendo-m2-tamano/piedecuesta/apartamentos,ciudad,piedecuesta,Piedecuesta,apartamentos,-0.4978,18519,143,40 a 60 m²:16071:47|60 a 80 m²:17143:61|80 a 120 m²:32001:32
+arriendo-m2-tamano/puerto-colombia,ciudad,puerto-colombia,Puerto Colombia,,-0.0964,32158,642,40 a 60 m²:30120:227|60 a 80 m²:33333:129|80 a 120 m²:33786:148|Más de 120 m²:33333:136
+arriendo-m2-tamano/puerto-colombia/2-habitaciones,ciudad,puerto-colombia,Puerto Colombia,2-habitaciones,-0.1798,30909,317,40 a 60 m²:29825:201|60 a 80 m²:32895:90|80 a 120 m²:36364:23
+arriendo-m2-tamano/puerto-colombia/3-habitaciones,ciudad,puerto-colombia,Puerto Colombia,3-habitaciones,-0.1466,33898,191,60 a 80 m²:33772:30|80 a 120 m²:32978:110|Más de 120 m²:39571:40
+arriendo-m2-tamano/puerto-colombia/apartamentos,ciudad,puerto-colombia,Puerto Colombia,apartamentos,-0.1982,32237,535,40 a 60 m²:30000:223|60 a 80 m²:33333:125|80 a 120 m²:34343:137|Más de 120 m²:37417:48
+arriendo-m2-tamano/retiro,ciudad,retiro,Retiro,,0.2445,49123,117,40 a 60 m²:51887:20|60 a 80 m²:51131:34|80 a 120 m²:50526:35|Más de 120 m²:41692:28
+arriendo-m2-tamano/rionegro,ciudad,rionegro,Rionegro,,0.2857,37838,9729,Menos de 40 m²:50000:55|40 a 60 m²:33333:2387|60 a 80 m²:38710:3647|80 a 120 m²:38889:1343|Más de 120 m²:38889:2297
+arriendo-m2-tamano/rionegro/2-habitaciones,ciudad,rionegro,Rionegro,2-habitaciones,-0.3885,37838,4285,40 a 60 m²:33000:1470|60 a 80 m²:38806:2077|80 a 120 m²:51852:558|Más de 120 m²:53968:175
+arriendo-m2-tamano/rionegro/3-habitaciones,ciudad,rionegro,Rionegro,3-habitaciones,-0.3472,36250,2551,40 a 60 m²:31579:487|60 a 80 m²:37500:1274|80 a 120 m²:36667:639|Más de 120 m²:48372:151
+arriendo-m2-tamano/rionegro/apartaestudios,ciudad,rionegro,Rionegro,apartaestudios,-0.0457,45455,294,Menos de 40 m²:50000:30|40 a 60 m²:43396:190|60 a 80 m²:52394:58
+arriendo-m2-tamano/rionegro/apartamentos,ciudad,rionegro,Rionegro,apartamentos,-0.0652,37556,7337,Menos de 40 m²:48611:24|40 a 60 m²:33333:2189|60 a 80 m²:38667:3548|80 a 120 m²:38889:1220|Más de 120 m²:52000:356
+arriendo-m2-tamano/rionegro/barro-blanco,barrio,rionegro/barro-blanco,"Barro Blanco, Rionegro",,0.1084,39706,540,40 a 60 m²:43103:60|60 a 80 m²:40000:362|80 a 120 m²:36667:59|Más de 120 m²:38889:58
+arriendo-m2-tamano/rionegro/casas,ciudad,rionegro,Rionegro,casas,0.4476,37667,2098,60 a 80 m²:54286:41|80 a 120 m²:48246:113|Más de 120 m²:37500:1935
+arriendo-m2-tamano/rionegro/centro,barrio,rionegro/centro,"Centro, Rionegro",,-0.0588,37838,294,40 a 60 m²:33333:91|60 a 80 m²:38806:122|80 a 120 m²:37500:40|Más de 120 m²:35417:33
+arriendo-m2-tamano/rionegro/cuatro-esquinas,barrio,rionegro/cuatro-esquinas,"Cuatro Esquinas, Rionegro",,0.0004,32653,102,40 a 60 m²:32503:68|60 a 80 m²:38083:14|Más de 120 m²:32489:14
+arriendo-m2-tamano/rionegro/el-porvenir,barrio,rionegro/el-porvenir,"El Porvenir, Rionegro",,-0.0812,36486,1239,40 a 60 m²:34694:550|60 a 80 m²:38571:396|80 a 120 m²:38438:138|Más de 120 m²:37760:151
+arriendo-m2-tamano/rionegro/estrato-3,ciudad,rionegro,Rionegro,estrato-3,0.1662,31111,685,40 a 60 m²:31731:379|60 a 80 m²:29865:124|80 a 120 m²:26250:48|Más de 120 m²:27208:124
+arriendo-m2-tamano/rionegro/estrato-4,ciudad,rionegro,Rionegro,estrato-4,-0.0564,34229,2700,40 a 60 m²:32353:1171|60 a 80 m²:37143:824|80 a 120 m²:36522:282|Más de 120 m²:34286:406
+arriendo-m2-tamano/rionegro/estrato-5,ciudad,rionegro,Rionegro,estrato-5,0.0776,40123,3763,40 a 60 m²:43103:372|60 a 80 m²:39726:1827|80 a 120 m²:40244:622|Más de 120 m²:40000:927
+arriendo-m2-tamano/rionegro/estrato-6,ciudad,rionegro,Rionegro,estrato-6,0.0418,48889,628,60 a 80 m²:49351:132|80 a 120 m²:56122:95|Más de 120 m²:47368:385
+arriendo-m2-tamano/rionegro/gualanday,barrio,rionegro/gualanday,"Gualanday, Rionegro",,-0.0011,39157,107,60 a 80 m²:37838:13|80 a 120 m²:43750:15|Más de 120 m²:37879:78
+arriendo-m2-tamano/rionegro/llano-grande,barrio,rionegro/llano-grande,"Llano Grande, Rionegro",,0.2447,48381,532,40 a 60 m²:57895:35|60 a 80 m²:48333:91|80 a 120 m²:58559:73|Más de 120 m²:46512:327
+arriendo-m2-tamano/rionegro/llanogrande,barrio,rionegro/llanogrande,"Llanogrande, Rionegro",,0.6699,50000,326,40 a 60 m²:70000:15|60 a 80 m²:73770:51|80 a 120 m²:68000:31|Más de 120 m²:41918:223
+arriendo-m2-tamano/rionegro/los-colegios,barrio,rionegro/los-colegios,"Los Colegios, Rionegro",,0.0196,35938,379,40 a 60 m²:35714:31|60 a 80 m²:36785:278|80 a 120 m²:35028:60
+arriendo-m2-tamano/rionegro/sajonia,barrio,rionegro/sajonia,"Sajonia, Rionegro",,0.0440,54684,184,60 a 80 m²:53030:15|80 a 120 m²:58604:68|Más de 120 m²:50793:98
+arriendo-m2-tamano/rionegro/san-antonio,barrio,rionegro/san-antonio,"San Antonio, Rionegro",,0.3615,38333,411,40 a 60 m²:41379:60|60 a 80 m²:38462:232|80 a 120 m²:36197:76|Más de 120 m²:30392:41
+arriendo-m2-tamano/rionegro/san-antonio-de-pereira,barrio,rionegro/san-antonio-de-pereira,"San Antonio de Pereira, Rionegro",,0.2554,40000,439,40 a 60 m²:42500:59|60 a 80 m²:40000:262|80 a 120 m²:37500:66|Más de 120 m²:33854:50
+arriendo-m2-tamano/rionegro/san-nicolas,barrio,rionegro/san-nicolas,"San Nicolas, Rionegro",,0.1143,39324,100,40 a 60 m²:41818:20|60 a 80 m²:39189:55|80 a 120 m²:37528:24
+arriendo-m2-tamano/rionegro/santa-ana,barrio,rionegro/santa-ana,"Santa Ana, Rionegro",,-0.0833,36508,247,40 a 60 m²:34375:33|60 a 80 m²:37033:176|80 a 120 m²:37500:28
+arriendo-m2-tamano/sabaneta,ciudad,sabaneta,Sabaneta,,0.6696,40714,8713,Menos de 40 m²:53333:61|40 a 60 m²:42593:1132|60 a 80 m²:41912:4204|80 a 120 m²:39286:2771|Más de 120 m²:31944:545
+arriendo-m2-tamano/sabaneta/1-habitacion,ciudad,sabaneta,Sabaneta,1-habitacion,0.4976,50000,244,Menos de 40 m²:64706:25|40 a 60 m²:50000:161|60 a 80 m²:43205:52
+arriendo-m2-tamano/sabaneta/2-habitaciones,ciudad,sabaneta,Sabaneta,2-habitaciones,0.1255,41538,2580,40 a 60 m²:42373:559|60 a 80 m²:42500:1526|80 a 120 m²:37647:476
+arriendo-m2-tamano/sabaneta/3-habitaciones,ciudad,sabaneta,Sabaneta,3-habitaciones,0.0871,40244,5369,40 a 60 m²:38182:268|60 a 80 m²:41667:2572|80 a 120 m²:39796:2233|Más de 120 m²:35124:296
+arriendo-m2-tamano/sabaneta/apartaestudios,ciudad,sabaneta,Sabaneta,apartaestudios,0.3338,44444,209,Menos de 40 m²:51299:36|40 a 60 m²:44444:136|60 a 80 m²:38462:26
+arriendo-m2-tamano/sabaneta/apartamentos,ciudad,sabaneta,Sabaneta,apartamentos,0.9412,40741,8292,Menos de 40 m²:64706:25|40 a 60 m²:42232:990|60 a 80 m²:41912:4157|80 a 120 m²:39286:2742|Más de 120 m²:33333:378
+arriendo-m2-tamano/sabaneta/aves-maria,barrio,sabaneta/aves-maria,"Aves Maria, Sabaneta",,0.4455,38462,607,40 a 60 m²:48182:23|60 a 80 m²:41176:215|80 a 120 m²:37273:285|Más de 120 m²:33333:84
+arriendo-m2-tamano/sabaneta/calle-larga,barrio,sabaneta/calle-larga,"Calle Larga, Sabaneta",,0.1924,41667,227,40 a 60 m²:44643:58|60 a 80 m²:40323:123|80 a 120 m²:37441:32
+arriendo-m2-tamano/sabaneta/canaveralejo,barrio,sabaneta/canaveralejo,"Cañaveralejo, Sabaneta",,0.0169,41379,179,40 a 60 m²:40909:22|60 a 80 m²:42857:108|80 a 120 m²:40230:47
+arriendo-m2-tamano/sabaneta/entreamigos,barrio,sabaneta/entreamigos,"Entreamigos, Sabaneta",,0.1990,40297,150,40 a 60 m²:46414:24|60 a 80 m²:40909:78|80 a 120 m²:38710:33
+arriendo-m2-tamano/sabaneta/estrato-3,ciudad,sabaneta,Sabaneta,estrato-3,1.0533,38182,1093,Menos de 40 m²:55000:24|40 a 60 m²:38889:347|60 a 80 m²:38333:521|80 a 120 m²:35276:158|Más de 120 m²:26786:43
+arriendo-m2-tamano/sabaneta/estrato-4,ciudad,sabaneta,Sabaneta,estrato-4,0.6061,41333,5158,Menos de 40 m²:53125:22|40 a 60 m²:48276:392|60 a 80 m²:42667:2541|80 a 120 m²:39773:1888|Más de 120 m²:33077:315
+arriendo-m2-tamano/sabaneta/estrato-5,ciudad,sabaneta,Sabaneta,estrato-5,0.7019,41267,266,40 a 60 m²:47000:20|60 a 80 m²:46818:98|80 a 120 m²:40000:91|Más de 120 m²:27615:57
+arriendo-m2-tamano/sabaneta/la-doctora,barrio,sabaneta/la-doctora,"La Doctora, Sabaneta",,0.4746,40000,386,40 a 60 m²:43103:25|60 a 80 m²:42667:224|80 a 120 m²:39535:81|Más de 120 m²:29231:56
+arriendo-m2-tamano/sabaneta/la-florida,barrio,sabaneta/la-florida,"La Florida, Sabaneta",,0.0820,41333,163,40 a 60 m²:40741:35|60 a 80 m²:41333:89|80 a 120 m²:37652:28
+arriendo-m2-tamano/sabaneta/las-lomitas,barrio,sabaneta/las-lomitas,"Las Lomitas, Sabaneta",,0.3831,40000,667,40 a 60 m²:45763:31|60 a 80 m²:42105:285|80 a 120 m²:37574:298|Más de 120 m²:33088:53
+arriendo-m2-tamano/sabaneta/loma-de-san-jose,barrio,sabaneta/loma-de-san-jose,"Loma de San Jose, Sabaneta",,-0.0342,40000,98,40 a 60 m²:38535:14|60 a 80 m²:41262:42|80 a 120 m²:39898:38
+arriendo-m2-tamano/sabaneta/mayorca,barrio,sabaneta/mayorca,"Mayorca, Sabaneta",,0.0940,42782,260,40 a 60 m²:43636:33|60 a 80 m²:43333:163|80 a 120 m²:39886:60
+arriendo-m2-tamano/sabaneta/monteazul,barrio,sabaneta/monteazul,"Monteazul, Sabaneta",,0.1858,43333,173,40 a 60 m²:47937:32|60 a 80 m²:43377:104|80 a 120 m²:40427:36
+arriendo-m2-tamano/sabaneta/pan-de-azucar,barrio,sabaneta/pan-de-azucar,"Pan de Azucar, Sabaneta",,0.0705,42308,300,40 a 60 m²:42818:46|60 a 80 m²:43077:193|80 a 120 m²:40000:52
+arriendo-m2-tamano/sabaneta/prados-de-sabaneta,barrio,sabaneta/prados-de-sabaneta,"Prados de Sabaneta, Sabaneta",,0.3369,41667,296,40 a 60 m²:51852:32|60 a 80 m²:42857:175|80 a 120 m²:38787:82
+arriendo-m2-tamano/sabaneta/san-jose,barrio,sabaneta/san-jose,"San Jose, Sabaneta",,0.1589,40506,423,40 a 60 m²:38889:39|60 a 80 m²:41667:174|80 a 120 m²:40000:187|Más de 120 m²:33557:23
+arriendo-m2-tamano/sabaneta/tres-esquinas,barrio,sabaneta/tres-esquinas,"Tres Esquinas, Sabaneta",,0.0853,42424,133,40 a 60 m²:44768:24|60 a 80 m²:42424:81|80 a 120 m²:41250:27
+arriendo-m2-tamano/sabaneta/vegas-de-la-doctora,barrio,sabaneta/vegas-de-la-doctora,"Vegas de la Doctora, Sabaneta",,0.3344,38430,111,60 a 80 m²:43056:35|80 a 120 m²:37750:46|Más de 120 m²:32266:24
+arriendo-m2-tamano/sabaneta/vereda-san-jose,barrio,sabaneta/vereda-san-jose,"Vereda San Jose, Sabaneta",,-0.1022,39474,165,40 a 60 m²:35913:20|60 a 80 m²:38333:64|80 a 120 m²:40000:76
+arriendo-m2-tamano/santa-marta,ciudad,santa-marta,Santa Marta,,1.0627,41176,1445,Menos de 40 m²:66667:179|40 a 60 m²:45346:282|60 a 80 m²:39474:355|80 a 120 m²:38043:319|Más de 120 m²:32321:310
+arriendo-m2-tamano/santa-marta/1-habitacion,ciudad,santa-marta,Santa Marta,1-habitacion,0.3718,54286,379,Menos de 40 m²:66667:133|40 a 60 m²:53333:149|60 a 80 m²:48600:83
+arriendo-m2-tamano/santa-marta/2-habitaciones,ciudad,santa-marta,Santa Marta,2-habitaciones,-0.2808,40351,469,40 a 60 m²:31043:91|60 a 80 m²:42188:173|80 a 120 m²:46610:165|Más de 120 m²:43165:40
+arriendo-m2-tamano/santa-marta/3-habitaciones,ciudad,santa-marta,Santa Marta,3-habitaciones,-0.2021,33827,334,60 a 80 m²:29333:85|80 a 120 m²:34483:104|Más de 120 m²:36765:133
+arriendo-m2-tamano/santa-marta/apartamentos,ciudad,santa-marta,Santa Marta,apartamentos,0.7987,42986,1211,Menos de 40 m²:67117:136|40 a 60 m²:44670:252|60 a 80 m²:40000:345|80 a 120 m²:40803:284|Más de 120 m²:37313:194
+arriendo-m2-tamano/santa-marta/bello-horizonte,barrio,santa-marta/bello-horizonte,"Bello Horizonte, Santa Marta",,0.4706,54354,102,40 a 60 m²:69694:20|60 a 80 m²:54861:23|80 a 120 m²:52467:33|Más de 120 m²:47392:22
+arriendo-m2-tamano/santa-marta/estrato-3,ciudad,santa-marta,Santa Marta,estrato-3,1.7289,26667,175,Menos de 40 m²:51167:23|40 a 60 m²:26852:53|60 a 80 m²:26563:61|80 a 120 m²:18750:27
+arriendo-m2-tamano/santa-marta/estrato-4,ciudad,santa-marta,Santa Marta,estrato-4,1.5333,36275,187,Menos de 40 m²:54286:31|40 a 60 m²:43909:42|60 a 80 m²:31545:46|80 a 120 m²:30110:43|Más de 120 m²:21429:25
+arriendo-m2-tamano/santa-marta/estrato-5,ciudad,santa-marta,Santa Marta,estrato-5,1.7079,41935,181,Menos de 40 m²:70206:28|40 a 60 m²:52083:34|60 a 80 m²:42188:41|80 a 120 m²:38043:35|Más de 120 m²:25926:43
+arriendo-m2-tamano/santa-marta/estrato-6,ciudad,santa-marta,Santa Marta,estrato-6,0.9294,49091,533,Menos de 40 m²:71875:57|40 a 60 m²:55556:89|60 a 80 m²:50000:109|80 a 120 m²:48997:128|Más de 120 m²:37252:150
+arriendo-m2-tamano/santa-marta/pozos-colorados,barrio,santa-marta/pozos-colorados,"Pozos Colorados, Santa Marta",,0.7712,53835,126,Menos de 40 m²:66667:21|40 a 60 m²:58021:44|60 a 80 m²:46154:23|80 a 120 m²:49573:26|Más de 120 m²:37639:12
+arriendo-m2-tamano/santa-marta/rodadero,barrio,santa-marta/rodadero,"Rodadero, Santa Marta",,0.3437,35714,71,40 a 60 m²:40630:16|60 a 80 m²:34055:18|80 a 120 m²:34322:14|Más de 120 m²:30238:20
+arriendo-m2-tamano/santa-marta/rodadero-sur,barrio,santa-marta/rodadero-sur,"Rodadero Sur, Santa Marta",,1.2159,45166,80,Menos de 40 m²:63687:16|40 a 60 m²:45690:15|60 a 80 m²:50000:16|80 a 120 m²:40000:15|Más de 120 m²:28742:18
+arriendo-m2-tamano/santa-marta/rodadero-tradicional,barrio,santa-marta/rodadero-tradicional,"Rodadero Tradicional, Santa Marta",,0.6305,37688,167,Menos de 40 m²:53125:21|40 a 60 m²:39286:24|60 a 80 m²:40000:49|80 a 120 m²:33645:43|Más de 120 m²:32582:30
+arriendo-m2-tamano/soacha,ciudad,soacha,Soacha,,0.3675,16418,632,Menos de 40 m²:20513:45|40 a 60 m²:16405:468|60 a 80 m²:15000:99
+arriendo-m2-tamano/soacha/2-habitaciones,ciudad,soacha,Soacha,2-habitaciones,0.3158,16889,300,Menos de 40 m²:19737:32|40 a 60 m²:16409:241|60 a 80 m²:15000:22
+arriendo-m2-tamano/soacha/apartamentos,ciudad,soacha,Soacha,apartamentos,0.2700,16442,592,Menos de 40 m²:20125:40|40 a 60 m²:16435:457|60 a 80 m²:15846:88
+arriendo-m2-tamano/soacha/estrato-3,ciudad,soacha,Soacha,estrato-3,0.2821,16667,309,Menos de 40 m²:20513:26|40 a 60 m²:16500:235|60 a 80 m²:16000:41
+arriendo-m2-tamano/soledad,ciudad,soledad,Soledad,,0.1176,15000,134,40 a 60 m²:17021:58|60 a 80 m²:12500:31|Más de 120 m²:15230:24
+arriendo-m2-tamano/tunja,ciudad,tunja,Tunja,,0.9398,29059,168,Menos de 40 m²:39828:37|40 a 60 m²:29059:65|60 a 80 m²:24627:32|80 a 120 m²:20533:21
+arriendo-m2-tamano/villa-del-rosario,ciudad,villa-del-rosario,Villa del Rosario,,-0.1193,15918,145,40 a 60 m²:17173:52|60 a 80 m²:12414:28|80 a 120 m²:11613:26|Más de 120 m²:19500:37
+arriendo-m2-tamano/villa-del-rosario/casas,ciudad,villa-del-rosario,Villa del Rosario,casas,-0.2652,16073,98,60 a 80 m²:14329:22|80 a 120 m²:11905:22|Más de 120 m²:19500:37
+arriendo-m2-tamano/villavicencio,ciudad,villavicencio,Villavicencio,,0.5000,22426,158,40 a 60 m²:25000:54|60 a 80 m²:26310:30|80 a 120 m²:29273:24|Más de 120 m²:16667:39
+arriendo-m2-tamano/zipaquira,ciudad,zipaquira,Zipaquirá,,-0.5398,21296,565,40 a 60 m²:21296:175|60 a 80 m²:19077:246|80 a 120 m²:41976:50|Más de 120 m²:46273:88
+arriendo-m2-tamano/zipaquira/3-habitaciones,ciudad,zipaquira,Zipaquirá,3-habitaciones,-0.5800,20370,435,40 a 60 m²:21429:145|60 a 80 m²:18667:221|80 a 120 m²:22892:26|Más de 120 m²:51020:43
+arriendo-m2-tamano/zipaquira/algarra-iii,barrio,zipaquira/algarra-iii,"Algarra Iii, Zipaquirá",,-0.0698,50817,118,60 a 80 m²:48000:17|80 a 120 m²:54444:27|Más de 120 m²:51602:62
+arriendo-m2-tamano/zipaquira/apartamentos,ciudad,zipaquira,Zipaquirá,apartamentos,-0.5873,21186,526,40 a 60 m²:21296:173|60 a 80 m²:19167:245|80 a 120 m²:43631:46|Más de 120 m²:51602:60

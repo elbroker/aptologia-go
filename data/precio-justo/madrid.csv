@@ -1,0 +1,57 @@
+﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos
+Madrid,,casa,,4,3680000,4307000,4900000,8
+Madrid,,casa,,,2917000,3452000,4179000,149
+Madrid,,casa,,3,3054000,3469000,4028000,63
+Madrid,,apartamento,,3,3202000,3594000,3917000,291
+Madrid,,apartamento,,,3270000,3638000,4150000,1115
+Madrid,,apartamento,,2,3216000,3314000,3587000,21
+Madrid,,apartamento,,4,3281000,3727000,4379000,311
+Madrid,Centro,apartamento,,,3625000,3947000,4500000,17
+Madrid,Centro,apartamento,3,,3828000,3983000,4929000,14
+Madrid,,apartaestudio,,,3441000,3684000,3913000,11
+Madrid,Conjunto Residencial Abundara,apartamento,,,3239000,3556000,3912000,12
+Madrid,Conjunto Residencial Abundara,apartamento,3,,3197000,3651000,3917000,11
+Madrid,Conjunto Residencial Alameda del Río,apartamento,,,3264000,3439000,3813000,21
+Madrid,Conjunto Residencial Alameda del Río,apartamento,3,,3245000,3439000,3669000,17
+Madrid,Conjunto Residencial Boreal,apartamento,,,3599000,3889000,4165000,11
+Madrid,Conjunto Residencial Boreal,apartamento,3,,3599000,3889000,4165000,11
+Madrid,Conjunto Residencial Solera la Prosperidad,apartamento,,,3260000,3319000,3704000,8
+Madrid,Conjunto Residencial Solera la Prosperidad,apartamento,3,,3260000,3319000,3704000,8
+Madrid,Conjunto Residencial Zaragoza,apartamento,,,3500000,4146000,4966000,11
+Madrid,,casa,,2,2569000,2917000,4597000,15
+Madrid,Echavarria,apartamento,,,2993000,3584000,4188000,12
+Madrid,Echavarria,apartamento,3,,2993000,3584000,4188000,12
+Madrid,El Cortijo,apartamento,,,3636000,4327000,4981000,9
+Madrid,El Cortijo,casa,,,3003000,3194000,3275000,8
+Madrid,El Sosiego,apartamento,,,3069000,3371000,3778000,12
+Madrid,El Sosiego,apartamento,3,,3069000,3371000,3778000,12
+Madrid,Fac,apartamento,,,3319000,4105000,4469000,10
+Madrid,La Estancia,apartamento,,,4323000,4602000,5262000,8
+Madrid,La Magnolia,apartamento,,,3333000,3707000,4500000,9
+Madrid,La Prosperidad,apartamento,,,3135000,3526000,4036000,244
+Madrid,La Prosperidad,apartamento,3,,3102000,3509000,4030000,215
+Madrid,La Prosperidad,apartamento,2,,3374000,3721000,4345000,27
+Madrid,Madrid,apartamento,,,3120000,3500000,3975000,37
+Madrid,Madrid,apartamento,3,,3080000,3491000,3930000,30
+Madrid,San Pedro,apartamento,,,3333000,3839000,4615000,57
+Madrid,San Pedro,apartamento,2,,4161000,4701000,5378000,16
+Madrid,San Pedro,apartamento,3,,3220000,3608000,4211000,41
+Madrid,Serrezuela,apartamento,,,3135000,3885000,4189000,12
+Madrid,Serrezuela,apartamento,3,,3352000,3906000,4343000,11
+Madrid,Sosiego,apartamento,,,3270000,3569000,3931000,175
+Madrid,Sosiego,apartamento,3,,3245000,3554000,3892000,156
+Madrid,Sosiego,apartamento,2,,3473000,3906000,4438000,19
+Madrid,Sosiego,casa,,,3061000,3524000,3927000,8
+Madrid,Urbanización el Pinar,apartamento,,,3437000,3917000,4409000,47
+Madrid,Urbanización el Pinar,apartamento,3,,3264000,3771000,4113000,30
+Madrid,Urbanización el Pinar,apartamento,2,,3902000,4388000,4981000,17
+Madrid,Urbanización Hacienda Casablanca,apartamento,,,3283000,3665000,4257000,80
+Madrid,Urbanización Hacienda Casablanca,apartamento,2,,3156000,3911000,4192000,12
+Madrid,Urbanización Hacienda Casablanca,apartamento,3,,3306000,3622000,4271000,64
+Madrid,Urbanización Hacienda Casablanca,casa,,,3020000,4138000,4764000,14
+Madrid,Urbanización Hacienda Casablanca,casa,4 o más,,3028000,4138000,4995000,12
+Madrid,Urbanización Hacienda los Alcaparros,apartamento,,,3633000,4094000,4637000,10
+Madrid,Zaragoza,apartamento,,,3316000,4923000,5745000,12
+Madrid,Zona Centro,apartamento,,,3051000,3404000,3902000,21
+Madrid,Zona Centro,apartamento,3,,3013000,3304000,3798000,14
+Madrid,Zona Centro,casa,,,3250000,3898000,4464000,13

@@ -1,0 +1,9 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-mascotas/chia,ciudad,chia,Chía,,-0.0870,0.1821,5815000,3500000,1724,314,1410
+prima-mascotas/chia/apartamentos,ciudad,chia,Chía,apartamentos,0.0357,0.1616,1888500,1650000,718,116,602
+prima-mascotas/chia/casas,ciudad,chia,Chía,casas,-0.2110,0.2060,8500000,8000000,898,185,713
+prima-mascotas/chia/2-habitaciones,ciudad,chia,Chía,2-habitaciones,0.0357,0.1493,1600000,1500000,335,50,285
+prima-mascotas/chia/estrato-3,ciudad,chia,Chía,estrato-3,-0.0542,0.1598,1532500,1550000,438,70,368
+prima-mascotas/chia/estrato-4,ciudad,chia,Chía,estrato-4,0.0294,0.1774,3300000,3200000,434,77,357
+prima-mascotas/chia/estrato-5,ciudad,chia,Chía,estrato-5,-0.3818,0.2684,5958000,7000000,231,62,169
+prima-mascotas/chia/estrato-6,ciudad,chia,Chía,estrato-6,-0.0968,0.3052,11400000,12000000,308,94,214

@@ -1,0 +1,9 @@
+estudio,nivel,lugar,nombre,segmento,diferencia_pequeno_grande,arriendo_m2_mediano,avisos,bandas
+arriendo-m2-tamano/cucuta,ciudad,cucuta,Cúcuta,,0.7076,18750,1343,Menos de 40 m²:26563:41|40 a 60 m²:21111:393|60 a 80 m²:20665:274|80 a 120 m²:17743:232|Más de 120 m²:15556:403
+arriendo-m2-tamano/cucuta/apartamentos,ciudad,cucuta,Cúcuta,apartamentos,0.8323,19450,948,Menos de 40 m²:26615:22|40 a 60 m²:21101:362|60 a 80 m²:20778:247|80 a 120 m²:17853:167|Más de 120 m²:14525:150
+arriendo-m2-tamano/cucuta/2-habitaciones,ciudad,cucuta,Cúcuta,2-habitaciones,0.1522,19474,278,40 a 60 m²:20000:148|60 a 80 m²:20000:88|80 a 120 m²:17359:36
+arriendo-m2-tamano/cucuta/3-habitaciones,ciudad,cucuta,Cúcuta,3-habitaciones,0.3830,19419,548,40 a 60 m²:21277:175|60 a 80 m²:20995:152|80 a 120 m²:17933:120|Más de 120 m²:15385:99
+arriendo-m2-tamano/cucuta/estrato-3,ciudad,cucuta,Cúcuta,estrato-3,0.8900,18182,307,40 a 60 m²:21053:131|60 a 80 m²:16695:83|80 a 120 m²:15981:44|Más de 120 m²:11139:36
+arriendo-m2-tamano/cucuta/estrato-4,ciudad,cucuta,Cúcuta,estrato-4,0.7436,19481,223,40 a 60 m²:26135:35|60 a 80 m²:22790:44|80 a 120 m²:17961:50|Más de 120 m²:14989:90
+arriendo-m2-tamano/cucuta/el-centro,barrio,cucuta/el-centro,El Centro,,0.9067,18889,403,Menos de 40 m²:29333:15|40 a 60 m²:22013:86|60 a 80 m²:22249:88|80 a 120 m²:19250:69|Más de 120 m²:15385:145
+arriendo-m2-tamano/cucuta/bocono,barrio,cucuta/bocono,Boconó,,0.0733,19936,140,40 a 60 m²:20125:74|60 a 80 m²:19872:23|80 a 120 m²:17853:15|Más de 120 m²:18750:27

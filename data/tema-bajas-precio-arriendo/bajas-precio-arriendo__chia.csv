@@ -1,0 +1,7 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-arriendo/chia,ciudad,chia,Chía,,0.0643,0.0857,0.0287,1011,65
+bajas-precio-arriendo/chia/apartamentos,ciudad,chia,Chía,apartamentos,0.0822,0.1000,0.0239,377,31
+bajas-precio-arriendo/chia/casas,ciudad,chia,Chía,casas,0.0439,0.0857,0.0334,569,25
+bajas-precio-arriendo/chia/2-habitaciones,ciudad,chia,Chía,2-habitaciones,0.1243,0.0961,0.0282,177,22
+bajas-precio-arriendo/chia/estrato-3,ciudad,chia,Chía,estrato-3,0.1098,0.1026,0.0227,264,29
+bajas-precio-arriendo/chia/estrato-4,ciudad,chia,Chía,estrato-4,0.0648,0.0857,0.0341,293,19

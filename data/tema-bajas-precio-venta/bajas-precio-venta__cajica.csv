@@ -1,0 +1,13 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/cajica,ciudad,cajica,Cajicá,,0.0284,0.0286,0.0172,3662,104
+bajas-precio-venta/cajica/apartamentos,ciudad,cajica,Cajicá,apartamentos,0.0372,0.0281,0.0143,1398,52
+bajas-precio-venta/cajica/casas,ciudad,cajica,Cajicá,casas,0.0230,0.0295,0.0180,2222,51
+bajas-precio-venta/cajica/2-habitaciones,ciudad,cajica,Cajicá,2-habitaciones,0.0305,0.0429,0.0095,524,16
+bajas-precio-venta/cajica/3-habitaciones,ciudad,cajica,Cajicá,3-habitaciones,0.0400,0.0209,0.0182,825,33
+bajas-precio-venta/cajica/estrato-3,ciudad,cajica,Cajicá,estrato-3,0.0302,0.0462,0.0101,398,12
+bajas-precio-venta/cajica/estrato-4,ciudad,cajica,Cajicá,estrato-4,0.0344,0.0286,0.0217,1336,46
+bajas-precio-venta/cajica/estrato-5,ciudad,cajica,Cajicá,estrato-5,0.0266,0.0260,0.0137,1314,35
+bajas-precio-venta/cajica/estrato-6,ciudad,cajica,Cajicá,estrato-6,0.0218,0.0267,0.0240,459,10
+bajas-precio-venta/cajica/calahorra,barrio,cajica/calahorra,Calahorra,,0.0455,0.0185,0.0245,286,13
+bajas-precio-venta/cajica/canelon,barrio,cajica/canelon,Canelon,,0.0336,0.0588,0.0306,327,11
+bajas-precio-venta/cajica/chuntame,barrio,cajica/chuntame,Chuntame,,0.0259,0.0332,0.0155,386,10

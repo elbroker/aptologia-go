@@ -1,0 +1,12 @@
+estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin
+prima-parqueadero/cali,ciudad,cali,Cali,,0.0323,0.7793,4000000,1450000,2746,2140,606
+prima-parqueadero/cali/apartamentos,ciudad,cali,Cali,apartamentos,0.0323,0.7687,3500000,1450000,1673,1286,387
+prima-parqueadero/cali/apartaestudios,ciudad,cali,Cali,apartaestudios,0.1000,0.6714,2000000,1145000,493,331,162
+prima-parqueadero/cali/casas,ciudad,cali,Cali,casas,-0.1667,0.9017,10000000,6000000,580,523,57
+prima-parqueadero/cali/2-habitaciones,ciudad,cali,Cali,2-habitaciones,0.0667,0.6557,1700000,1400000,575,377,198
+prima-parqueadero/cali/3-habitaciones,ciudad,cali,Cali,3-habitaciones,0.0323,0.8377,4600000,1500000,770,645,125
+prima-parqueadero/cali/estrato-4,ciudad,cali,Cali,estrato-4,0.0667,0.7006,1700000,1500000,708,496,212
+prima-parqueadero/cali/estrato-5,ciudad,cali,Cali,estrato-5,0.1000,0.8496,3800000,1925000,705,599,106
+prima-parqueadero/cali/estrato-6,ciudad,cali,Cali,estrato-6,-0.0385,0.9454,7800000,2600000,897,848,49
+prima-parqueadero/cali/valle-del-lili,barrio,cali/valle-del-lili,Valle del Lili,,0.3333,0.8261,1800000,1600000,138,114,24
+prima-parqueadero/cali/ciudad-melendez,barrio,cali/ciudad-melendez,Ciudad Melendez,,0.0323,0.6538,1600000,1550000,52,34,18

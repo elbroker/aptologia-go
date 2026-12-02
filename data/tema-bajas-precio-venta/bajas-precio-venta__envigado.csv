@@ -1,0 +1,14 @@
+estudio,nivel,lugar,nombre,segmento,pct_bajaron,rebaja_mediana,pct_subieron,avisos,avisos_bajaron
+bajas-precio-venta/envigado,ciudad,envigado,Envigado,,0.0158,0.0364,0.0079,9919,157
+bajas-precio-venta/envigado/apartamentos,ciudad,envigado,Envigado,apartamentos,0.0220,0.0351,0.0093,6129,135
+bajas-precio-venta/envigado/casas,ciudad,envigado,Envigado,casas,0.0059,0.0483,0.0054,3702,22
+bajas-precio-venta/envigado/2-habitaciones,ciudad,envigado,Envigado,2-habitaciones,0.0224,0.0260,0.0116,1471,33
+bajas-precio-venta/envigado/3-habitaciones,ciudad,envigado,Envigado,3-habitaciones,0.0214,0.0358,0.0092,3917,84
+bajas-precio-venta/envigado/estrato-3,ciudad,envigado,Envigado,estrato-3,0.0141,0.0565,0.0124,566,8
+bajas-precio-venta/envigado/estrato-4,ciudad,envigado,Envigado,estrato-4,0.0263,0.0303,0.0086,2088,55
+bajas-precio-venta/envigado/estrato-5,ciudad,envigado,Envigado,estrato-5,0.0148,0.0375,0.0071,5064,75
+bajas-precio-venta/envigado/estrato-6,ciudad,envigado,Envigado,estrato-6,0.0077,0.0472,0.0065,1696,13
+bajas-precio-venta/envigado/camino-verde,barrio,envigado/camino-verde,Camino Verde,,0.0239,0.0339,0.0072,419,10
+bajas-precio-venta/envigado/cumbres,barrio,envigado/cumbres,Cumbres,,0.0210,0.0388,0.0079,381,8
+bajas-precio-venta/envigado/loma-del-escobero,barrio,envigado/loma-del-escobero,Loma del Escobero,,0.0149,0.0231,0.0017,603,9
+bajas-precio-venta/envigado/loma-de-las-brujas,barrio,envigado/loma-de-las-brujas,Loma de las Brujas,,0.0136,0.0322,0.0119,589,8
